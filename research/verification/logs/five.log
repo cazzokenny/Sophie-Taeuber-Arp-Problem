@@ -1,0 +1,5 @@
+Checked 74 separation words against the actual Lean source.
+73 irrational obstructions, by degree {2: 20, 3: 6, 4: 27, 6: 5, 7: 3, 8: 9, 12: 2, 16: 1}
+Case 35: exact tangent rows and a reflected pair up to translation.
+370 area identities verified at 2922 integer evaluation points in total.
+All residual weights, exterior totals, perimeter floors, selected affine terms and projective tests pass.

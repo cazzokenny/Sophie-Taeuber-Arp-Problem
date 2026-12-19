@@ -1,0 +1,93 @@
+\input{common}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\deficit}{\Delta}
+\newcommand{\vpp}{v_p}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\setlength{\parskip}{2pt}
+\title[Hexagon studies \quad / \quad 26]{Projections and arithmetic restrictions in eight thin trapezoids}
+\author{CazzoKenny}
+\date{Research manuscript \quad\textbullet\quad December 2026}
+\begin{document}
+\begin{abstract}
+A projection argument excludes exactly two non-parallelograms in eight thin sectors of a six-junction hexagon diagram. We separate this unrestricted assertion from the arithmetic filters for three trapezoids, a conditional lattice-scale lower bound and the stronger counting bounds for one specified pair of internal lines.
+\end{abstract}
+\maketitle
+
+\section{A two-tile obstruction without a cutting order}
+Write $P=119989756886297$. The sectors of Paper 11 have
+\[
+ k\in\{254744,289779,716677,833152,1198076,1575863,1657303,1692338\}.
+\]
+In determinant area $A=3/P$ take $W=12k/P$, $0\le x\le W$, $0\le y\le1/4+W/2-x$. With $X=x/W,Y=yW/A$ the domain is
+\[
+ 0\le X\le1,\qquad 0\le Y\le k+\delta-2\delta X,\qquad
+ \delta=D/P,\quad D=24k^2<P.
+\]
+The following proof needs only integral $0<D<P$ and prime $P$. Weights $w$ are positive integral areas summing to $k$. Every tile has positive vertical sides at both endpoints of its projection, since a vanishing end bounds the area by $\delta$ by integrating the maximum slope difference.
+
+At the endpoints of each interval $[l,h]$ record $-w/(h-l),w/(h-l)$ and let $g_x$ be the summed record. For a prime $q$ and ball $B=\{x:v_q(x-c)\ge b\}$,
+\[
+ v_q\Big(\sum_{x\in B}g_x\Big)\ge1-b,\qquad
+ \sum_{x\in B}(x-c)g_x\equiv K(B)\pmod q.
+\]
+Here $K$ counts the weight of intervals entirely in $B$. Such intervals cancel in the first sum and contribute their weight to the second. For an interval with one endpoint in the ball the reciprocal span has valuation at least $1-b$, proving both assertions.
+
+\begin{theorem}
+Exactly two exceptional tiles, meaning tiles other than parallelograms, are impossible. This includes cuts with repetitions and arbitrary contacts.
+\end{theorem}
+\begin{proof}
+Across a generic column record $+1$ for a horizontal bottom and sloping top, $-1$ for the reverse and zero otherwise. The sum telescopes to one. With two exceptional tiles only one positive and zero elsewhere are possible. Convexity makes each record nondecreasing along its projection. An identically zero record gives parallel straight sides. Hence the two positive intervals are $[0,t]$ and $[t,1]$, with the second tile possibly extending left to $b\le t$ at constant height.
+
+Replacing endpoint heights by mean heights leaves the following contributions, added when positions coincide, with $L=(1-t)^2/(1-b)$:
+\[
+\begin{array}{c|rrrr}x&0&t&b&1\\\hline
+g_x&-k-\delta(1-t)&\delta t&\delta L&k-\delta+2\delta(1-t)-\delta L
+\end{array}
+\]
+Indeed the first linear height differs from its mean by $\delta t$ at either end. The second height loses a triangle of area $\delta(1-t)^2$ from its constant extension. If $t=m/n$ is reduced and $v_q(n)>v_q(D)$, then $0,t,1$ occupy distinct balls at threshold one. The first two entries have negative valuation. The position $b$ can repair at most one ball, a contradiction. Thus $n\mid D$. Now $0<m<n\le D<P$ separates the same three positions at $P$ and yields exactly the same contradiction.
+\end{proof}
+The original one- and three-exception examples permit repetitions. The Relay archive records the cuts and the embedded 139-piece regions. Primality matters. In unscaled coordinates $W=1$, $r=17/10$ and area $3/5$, a vertical cut at $2/5$ works for the region $y\le r-x$.
+
+\section{Three different trapezoids}
+From here all weights equal one. Orient each trapezoid interval by the sign above. The three edges make a unit flow from zero to one. A remaining cycle would require two coincident opposite edges, whose equal spans force congruence by area and slope. Thus the path is $0,t,u,1$ with $0<t,u<1$, $t\ne u$. Put $h=u-t$, $S=(1-t)u$. The middle orientation is allowed to be negative. At the two internal vertices the mean-height corrections are $\delta u,\delta(1-t)$ respectively, with the corresponding exterior corrections. This follows by adding the signed spans at each joint.
+
+The Relay sieve groups candidates by $(k,G)$ for $G=\operatorname{den}(DS)$. The two implementations compare 360 rows and retain 96 sample groups. Each stored sample fails the width numerator test on all three widths. This computation excludes those samples only. The finiteness step for nondegenerate directed width equations uses the unit-equation theorem of Evertse, Schlickewei and Schmidt [1] after decomposing vanishing subsums.
+
+\paragraph{The branch $k=289779$.}
+We record the following computer-assisted consequences with their dependencies. In the unit branch of $S$ the first layer at $P$ forces $t\equiv0,u\equiv1$. For the corresponding component counts $K_0,K_1$ one obtains
+\[
+ K_0\equiv Dt/P,\quad K_1\equiv-D(1-u)/P\pmod P,\qquad
+ h\equiv S+K_0K_1 P^2/D^2\pmod{P^3}.
+\]
+The last line follows from $S-h=t(1-u)$. The complementary branch and the denominator reduction are in Lift, pp.~3--7. For each of the eight resulting rows the simultaneous residue classes give lattices modulo $P^2$. The two finite searches, using Euclidean bases and bounding rectangles, agree on $48\,856\,032$ lattices. We use the resulting exclusion tables of Lift, pp.~8--12 as a computational lemma.
+
+To see why the output bounds an actual side $N$, each $w=t,|h|,1-u$ satisfies $NWw\in\Z$ and the sum of parallel edges is $N/(2kw)\in\Z$ by area. Thus the reduced numerator of each $w$ divides $N$, as do the denominators of $W,Wt,Wu$ and $1/P$. Taking the lcm, with intersections accounted for as in the tables, gives $N>3\cdot10^{61}$, and $N>3\cdot10^{105}$ in the five positive-sign rows of that parametrization. These bounds do not construct a solution.
+
+For the connectivity test group ordinary tiles by contact through positive-length vertical sides as specified in Span, p.~2. A line is touched only by a side on it. Apply the two ball sums to each group separately, retaining the boundary imbalances. The spanning test of Span, pp.~3--5 requires a group touching both exterior positions and an internal one for all eight $k$ at prime $P>24k^2$. At the fixed $P,k$ above the separate diagonal search of pp.~6--17 requires every pair among $0,t,u,1$ to occur in a group touching at least three marks. Consequently one group touches all four or at least three different triples occur. Two triples alone omit the pair of their missing marks. These statements use the archived finite exclusions, including the two residual coordinate cases.
+
+\section{A weighted count in the forward case}
+Take $t<u$ and require the ordinary tiles to be pairwise noncongruent. In the lower layer use $Y$ and in the upper layer $k+\delta-2\delta X-Y$. On either side of the three trapezoids the tiles become area-one rectangles. Classify ordinary tiles as outer, crossing both internal lines, crossing one, or middle, with counts $o,m,b,n$. Choose one generic horizontal row through each double crosser. Its width is one minus the total outer width on that row. Order these rows cyclically, separating the two layers by empty rows. Every consecutive gap needs at least one outer horizontal edge to change the width, as equal widths imply congruence. Each outer tile contributes two edges, whence $m\le\max(1,2o)$.
+
+For the first coordinate pair in Rows take
+\[
+ t=\frac{13562557279648168363}{259264742527420331184},\qquad
+ u=\frac{448290176805612304}{515845824067901439}.
+\]
+Use $L=t,R=1-u$ and set $r_z=h/(h+2z)$, $\phi=(1+3r_z^2)/4$, $\psi=(3r_z-1)/2$, $G(z)=z(1+3r_z)/4$. Thus $G'=\phi$. Put $\beta=2\phi(\max(L,R))-1>0.35997$. Assign a horizontal edge the average of $\phi$ over its distances from the internal line. A gap with $e\ge2$ edges receives at least $1+\beta(e-1)$. For $e=1$ the edge fills the interval between two successive penetration depths $a,d$ on one side. Its weight less the average of the endpoint $\psi$ values equals $3(1-r_a)(1-r_d)/4\ge0$. Charge the adjacent rows half of $1-\psi$ at their respective depths. Each row pays at most the larger of its two deficits. This is available from its double crosser by $(h+x)(1-\psi(x))=x+2G(x)$, monotonicity of $\psi$ and $\psi\ge0$ here.
+
+The available side areas have integer parts $15157$ and $37948$, bounding $o$ by their sum. The exact areas are $A_L=L(k+\delta-\delta L)-1$, $A_R=R(k-\delta+\delta R)-1$. Integrate $1+2\phi$ over them to obtain
+\[
+ m+o+\beta(2o-m)\le A_L(1+2G(L)/L)+A_R(1+2G(R)/R)<142915.463 .
+\]
+If $m+o=142915$ the slack $2o-m$ is nonnegative and two modulo three. This is impossible. For $m\le1$ use $o\le53105$ directly. Hence $m+o\le142914$ and $n+b\ge146862$.
+The prime-layer calculation of Gate, pp.~6--14 gives at least 50,794 ordinary widths whose numerators contain both 138899 and 201673. For $b=0$ at least 9,956 also contain 102077, and at least 22,181 contain both 138899 and $P$. For $b=1$ replace the last two bounds by $\max(0,9955-M)$ and $\max(0,22180-M)$, with $M$ the number of middle tiles reached by vertical-side contacts from the inner side of the single crosser. The latter arithmetic refinements are quoted from the named calculation. They do not extend the weighted bound to different coordinates.
+
+\section*{Sources and contributions}
+\small\raggedright
+This article consolidates the project notes \file{Prime-Cycle}, \file{Prime-Relay}, \file{Prime-Lift}, \file{Prime-Span}, \file{Prime-Rows}, \file{Prime-Gate}, \file{Prime-Return}. Numbered companion papers refer to the two volumes of \emph{Hexagon studies}. [1] J.-H. Evertse, H. P. Schlickewei and W. M. Schmidt, \emph{Linear equations in variables which lie in a multiplicative group}, Ann. Math. 155 (2002), 807--836, \href{https://doi.org/10.2307/3062133}{Theorem 1.1}.
+\par CazzoKenny directed the project, selected the questions and requested the comparisons and verification. GPT-6.3 Astra developed the project derivations, calculations and draft arguments. \AIcredit
+\end{document}

@@ -1,0 +1,42 @@
+Count12 perfect pieces 12 classes 12
+Count14 perfect pieces 14 classes 14
+Count16 perfect pieces 16 classes 16
+Count18 perfect pieces 18 classes 18
+Count24 perfect pieces 24 classes 24
+Count27 perfect pieces 27 classes 27
+Count48 perfect pieces 48 classes 48
+Count75 perfect pieces 75 classes 75
+Gap11 hexagon pieces 11 classes 9
+Gap13 hexagon pieces 13 classes 11
+Gap139 hexagon pieces 139 classes 137
+Gap17 hexagon pieces 17 classes 15
+Gap79 hexagon pieces 79 classes 77
+Gaparm arm pieces 18 classes 18
+Local11 local pieces 4 classes 4
+Local13 local pieces 3 classes 3
+Local17 local pieces 3 classes 3
+Local23 local pieces 3 classes 3
+Local47 local pieces 4 classes 4
+Local73 local pieces 3 classes 3
+LocalY11 local pieces 3 classes 3
+Nine4788 perfect pieces 9 classes 9
+Prime73 perfect pieces 73 classes 73
+Side111 perfect pieces 9 classes 9
+Side112 perfect pieces 9 classes 9
+Side113 perfect pieces 9 classes 9
+Side121 perfect pieces 9 classes 9
+Side122 perfect pieces 9 classes 9
+Side123 perfect pieces 9 classes 9
+Side211 perfect pieces 9 classes 9
+Side212 perfect pieces 9 classes 9
+Side213 perfect pieces 9 classes 9
+Side221 perfect pieces 9 classes 9
+Side222 perfect pieces 9 classes 9
+Side223 perfect pieces 9 classes 9
+D6 checks: 724 tiles; side 504: 12 orbits, 3 tile sets of multiplicity 4
+Template: 156 elementary grid cells, connected supports, 48 distinct lengths
+Frame: 169 deletions, d = 296350 T00 = 161215 ; 126 candidate primes > 24; 255 pairs distinguished in round 2; lcm = 34927200000
+tail 24 (Fraction(123759, 16777216), 2, 13)
+tail 25 (Fraction(3, 437), 19, 1)
+236 inputs, 100064 half-perimeters, both exceptions included
+PASS

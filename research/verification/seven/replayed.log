@@ -1,0 +1,5 @@
+7 stored 5422 payloads removed 4417 external 0 stream 60192e0e57c900b85034ad52047a7feca5ab22721bb2e9484e7507e4df5a58f8
+7 18 disks 21866 tables d8790a1ca91a4fb6bbfe4d98b67c5a9116aa3675d320a3ad783aea80c87af1e4
+8 stored 10254 payloads removed 9227 external 6126 stream 0c67c242e2e510f9479b8bf69a7656044c8508298ad8cf43b1cd6f92be3c4547
+8 180 disks 503953 tables 326fa837df83c7c8d316cd38af84116afc7e4158414267eaa55f4f60b7670a74
+PASS 198 complete disk blocks with the updated arithmetic databases.

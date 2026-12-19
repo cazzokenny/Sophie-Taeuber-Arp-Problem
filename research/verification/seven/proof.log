@@ -1,0 +1,1032 @@
+'Chain105.combineOk' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ChainColumn
+'Chain105.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ChainHorner
+replaying CacheWords
+'L105.lineStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying WordRefinement
+'L105.rowsEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RowRefinement
+'L105.checkEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L105.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CheckRefinement
+'Pack104.AlternateFive.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying AlternateFive
+'Close105.saved' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ReadPacked
+'Proposals.Eight13865.checked' depends on axioms: [propext]
+replaying Wide13865
+'Proposals.Eight4553.checked' depends on axioms: [propext]
+replaying Wide4553
+'Proposals.Eight14419.checked' depends on axioms: [propext]
+replaying Wide14419
+'Proposals.Eight14412.checked' depends on axioms: [propext]
+replaying Wide14412
+'Proposals.Eight14410.checked' depends on axioms: [propext]
+replaying Wide14410
+'Proposals.Eight14417.checked' depends on axioms: [propext]
+replaying Wide14417
+'Proposals.Eight4985.checked' depends on axioms: [propext]
+replaying Wide4985
+'Close105.PartWide00.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartWide00
+'Proposals.Eight4987.checked' depends on axioms: [propext]
+replaying Wide4987
+'Proposals.Eight4984.checked' depends on axioms: [propext]
+replaying Wide4984
+'Proposals.Eight9707.checked' depends on axioms: [propext]
+replaying Wide9707
+'Proposals.Eight4979.checked' depends on axioms: [propext]
+replaying Wide4979
+'Proposals.Eight4980.checked' depends on axioms: [propext]
+replaying Wide4980
+'Proposals.Eight1763.checked' depends on axioms: [propext]
+replaying Wide1763
+'Proposals.Eight4986.checked' depends on axioms: [propext]
+replaying Wide4986
+'Close105.PartWide01.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartWide01
+'Close105.firstCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Close105.secondCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CutWitnesses
+'Close105.byFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Close105.splitFourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TwoMethods
+'Proposals.Seven371.checked' depends on axioms: [propext]
+replaying Pilot371
+'Proposals.Seven469.checked' depends on axioms: [propext]
+replaying Pilot469
+'Proposals.Seven461.checked' depends on axioms: [propext]
+replaying Pilot461
+'Proposals.Seven462.checked' depends on axioms: [propext]
+replaying Pilot462
+'Proposals.Seven443.checked' depends on axioms: [propext]
+replaying Pilot443
+'Proposals.Seven441.checked' depends on axioms: [propext]
+replaying Pilot441
+'Proposals.Seven457.checked' depends on axioms: [propext]
+replaying Pilot457
+'Proposals.Seven259.checked' depends on axioms: [propext]
+replaying Pilot259
+'Proposals.Seven496.checked' depends on axioms: [propext]
+replaying Pilot496
+'Proposals.Seven458.checked' depends on axioms: [propext]
+replaying Pilot458
+'Close105.PartSeven00.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartSeven00
+'Proposals.Seven473.checked' depends on axioms: [propext]
+replaying Pilot473
+'Proposals.Seven497.checked' depends on axioms: [propext]
+replaying Pilot497
+'Proposals.Seven444.checked' depends on axioms: [propext]
+replaying Pilot444
+'Proposals.Seven153.checked' depends on axioms: [propext]
+replaying Pilot153
+'Proposals.Seven1107.checked' depends on axioms: [propext]
+replaying Pilot1107
+'Proposals.Seven505.checked' depends on axioms: [propext]
+replaying Pilot505
+'Proposals.Seven151.checked' depends on axioms: [propext]
+replaying Pilot151
+'Proposals.Seven706.checked' depends on axioms: [propext]
+replaying Pilot706
+'Proposals.Seven147.checked' depends on axioms: [propext]
+replaying Pilot147
+'Proposals.Seven440.checked' depends on axioms: [propext]
+replaying Pilot440
+'Close105.PartSeven01.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartSeven01
+'Proposals.Seven504.checked' depends on axioms: [propext]
+replaying Pilot504
+'Proposals.Seven775.checked' depends on axioms: [propext]
+replaying Pilot775
+'Proposals.Seven463.checked' depends on axioms: [propext]
+replaying Pilot463
+'Proposals.Seven1012.checked' depends on axioms: [propext]
+replaying Pilot1012
+'Proposals.Seven284.checked' depends on axioms: [propext]
+replaying Pilot284
+'Proposals.Seven704.checked' depends on axioms: [propext]
+replaying Pilot704
+'Proposals.Seven214.checked' depends on axioms: [propext]
+replaying Pilot214
+'Proposals.Seven454.checked' depends on axioms: [propext]
+replaying Pilot454
+'Proposals.Seven260.checked' depends on axioms: [propext]
+replaying Pilot260
+'Proposals.Seven765.checked' depends on axioms: [propext]
+replaying Pilot765
+'Close105.PartSeven02.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartSeven02
+'Proposals.Seven144.checked' depends on axioms: [propext]
+replaying Pilot144
+'Proposals.Seven1010.checked' depends on axioms: [propext]
+replaying Pilot1010
+'Proposals.Seven283.checked' depends on axioms: [propext]
+replaying Pilot283
+'Proposals.Seven152.checked' depends on axioms: [propext]
+replaying Pilot152
+'Proposals.Seven258.checked' depends on axioms: [propext]
+replaying Pilot258
+'Proposals.Seven361.checked' depends on axioms: [propext]
+replaying Pilot361
+'Proposals.Seven485.checked' depends on axioms: [propext]
+replaying Pilot485
+'Proposals.Seven736.checked' depends on axioms: [propext]
+replaying Pilot736
+'Proposals.Seven703.checked' depends on axioms: [propext]
+replaying Pilot703
+'Proposals.Seven163.checked' depends on axioms: [propext]
+replaying Pilot163
+'Close105.PartSeven03.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartSeven03
+'Proposals.Seven141.checked' depends on axioms: [propext]
+replaying Pilot141
+'Proposals.Seven471.checked' depends on axioms: [propext]
+replaying Pilot471
+'Proposals.Seven478.checked' depends on axioms: [propext]
+replaying Pilot478
+'Proposals.Seven273.checked' depends on axioms: [propext]
+replaying Pilot273
+'Proposals.Seven149.checked' depends on axioms: [propext]
+replaying Pilot149
+'Proposals.Seven291.checked' depends on axioms: [propext]
+replaying Pilot291
+'Proposals.Seven236.checked' depends on axioms: [propext]
+replaying Pilot236
+'Proposals.Seven700.checked' depends on axioms: [propext]
+replaying Pilot700
+'Proposals.Seven189.checked' depends on axioms: [propext]
+replaying Pilot189
+'Proposals.Seven354.checked' depends on axioms: [propext]
+replaying Pilot354
+'Close105.PartSeven04.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartSeven04
+'Proposals.Seven1103.checked' depends on axioms: [propext]
+replaying Pilot1103
+'Proposals.Seven732.checked' depends on axioms: [propext]
+replaying Pilot732
+'Proposals.Seven793.checked' depends on axioms: [propext]
+replaying Pilot793
+'Proposals.Seven844.checked' depends on axioms: [propext]
+replaying Pilot844
+'Proposals.Seven777.checked' depends on axioms: [propext]
+replaying Pilot777
+'Proposals.Seven253.checked' depends on axioms: [propext]
+replaying Pilot253
+'Proposals.Seven705.checked' depends on axioms: [propext]
+replaying Pilot705
+'Proposals.Seven888.checked' depends on axioms: [propext]
+replaying Pilot888
+'Proposals.Seven143.checked' depends on axioms: [propext]
+replaying Pilot143
+'Proposals.Seven282.checked' depends on axioms: [propext]
+replaying Pilot282
+'Close105.PartSeven05.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartSeven05
+'Proposals.Seven1021.checked' depends on axioms: [propext]
+replaying Pilot1021
+'Proposals.Seven293.checked' depends on axioms: [propext]
+replaying Pilot293
+'Proposals.Seven229.checked' depends on axioms: [propext]
+replaying Pilot229
+'Proposals.Seven215.checked' depends on axioms: [propext]
+replaying Pilot215
+'Proposals.Seven142.checked' depends on axioms: [propext]
+replaying Pilot142
+'Proposals.Seven242.checked' depends on axioms: [propext]
+replaying Pilot242
+'Proposals.Seven1244.checked' depends on axioms: [propext]
+replaying Pilot1244
+'Proposals.Seven239.checked' depends on axioms: [propext]
+replaying Pilot239
+'Proposals.Seven1101.checked' depends on axioms: [propext]
+replaying Pilot1101
+'Proposals.Seven205.checked' depends on axioms: [propext]
+replaying Pilot205
+'Close105.PartSeven06.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartSeven06
+'Proposals.Seven439.checked' depends on axioms: [propext]
+replaying Pilot439
+'Proposals.Seven488.checked' depends on axioms: [propext]
+replaying Pilot488
+'Proposals.Seven240.checked' depends on axioms: [propext]
+replaying Pilot240
+'Proposals.Seven174.checked' depends on axioms: [propext]
+replaying Pilot174
+'Proposals.Seven481.checked' depends on axioms: [propext]
+replaying Pilot481
+'Proposals.Seven495.checked' depends on axioms: [propext]
+replaying Pilot495
+'Proposals.Seven735.checked' depends on axioms: [propext]
+replaying Pilot735
+'Proposals.Seven249.checked' depends on axioms: [propext]
+replaying Cluster249
+'Proposals.Seven289.checked' depends on axioms: [propext]
+replaying Cluster289
+'Proposals.Seven483.checked' depends on axioms: [propext]
+replaying Cluster483
+'Close105.PartSeven07.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartSeven07
+'Proposals.Seven164.checked' depends on axioms: [propext]
+replaying Cluster164
+'Proposals.Seven292.checked' depends on axioms: [propext]
+replaying Cluster292
+'Proposals.Seven731.checked' depends on axioms: [propext]
+replaying Cluster731
+'Proposals.Seven1097.checked' depends on axioms: [propext]
+replaying Cluster1097
+'Proposals.Seven831.checked' depends on axioms: [propext]
+replaying Cluster831
+'Proposals.Seven176.checked' depends on axioms: [propext]
+replaying Cluster176
+'Proposals.Seven228.checked' depends on axioms: [propext]
+replaying Cluster228
+'Proposals.Seven177.checked' depends on axioms: [propext]
+replaying Cluster177
+'Proposals.Seven1239.checked' depends on axioms: [propext]
+replaying Cluster1239
+'Proposals.Seven290.checked' depends on axioms: [propext]
+replaying Cluster290
+'Close105.PartSeven08.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartSeven08
+'Proposals.Seven476.checked' depends on axioms: [propext]
+replaying Cluster476
+'Proposals.Seven246.checked' depends on axioms: [propext]
+replaying Cluster246
+'Proposals.Seven146.checked' depends on axioms: [propext]
+replaying Cluster146
+'Proposals.Seven987.checked' depends on axioms: [propext]
+replaying Cluster987
+'Proposals.Seven917.checked' depends on axioms: [propext]
+replaying Cluster917
+'Proposals.Seven889.checked' depends on axioms: [propext]
+replaying Cluster889
+'Proposals.Seven477.checked' depends on axioms: [propext]
+replaying Cluster477
+'Proposals.Seven921.checked' depends on axioms: [propext]
+replaying Cluster921
+'Proposals.Seven334.checked' depends on axioms: [propext]
+replaying Cluster334
+'Proposals.Seven503.checked' depends on axioms: [propext]
+replaying Cluster503
+'Close105.PartSeven09.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartSeven09
+'Proposals.Seven1092.checked' depends on axioms: [propext]
+replaying Cluster1092
+'Proposals.Seven265.checked' depends on axioms: [propext]
+replaying Cluster265
+'Proposals.Seven227.checked' depends on axioms: [propext]
+replaying Cluster227
+'Proposals.Seven893.checked' depends on axioms: [propext]
+replaying Cluster893
+'Proposals.Seven296.checked' depends on axioms: [propext]
+replaying Cluster296
+'Proposals.Seven1241.checked' depends on axioms: [propext]
+replaying Cluster1241
+'Proposals.Seven175.checked' depends on axioms: [propext]
+replaying Cluster175
+'Proposals.Seven256.checked' depends on axioms: [propext]
+replaying Cluster256
+'Proposals.Seven231.checked' depends on axioms: [propext]
+replaying Cluster231
+'Proposals.Seven897.checked' depends on axioms: [propext]
+replaying Cluster897
+'Close105.PartSeven10.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartSeven10
+'Proposals.Seven1089.checked' depends on axioms: [propext]
+replaying Cluster1089
+'Proposals.Seven965.checked' depends on axioms: [propext]
+replaying Cluster965
+'Proposals.Seven482.checked' depends on axioms: [propext]
+replaying Cluster482
+'Proposals.Seven255.checked' depends on axioms: [propext]
+replaying Cluster255
+'Proposals.Seven916.checked' depends on axioms: [propext]
+replaying Cluster916
+'Proposals.Seven1250.checked' depends on axioms: [propext]
+replaying Cluster1250
+'Proposals.Seven968.checked' depends on axioms: [propext]
+replaying Cluster968
+'Proposals.Seven796.checked' depends on axioms: [propext]
+replaying Cluster796
+'Proposals.Seven1248.checked' depends on axioms: [propext]
+replaying Cluster1248
+'Proposals.Seven226.checked' depends on axioms: [propext]
+replaying Cluster226
+'Close105.PartSeven11.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartSeven11
+'Proposals.Seven234.checked' depends on axioms: [propext]
+replaying Cluster234
+'Proposals.Seven307.checked' depends on axioms: [propext]
+replaying Cluster307
+'Proposals.Seven1090.checked' depends on axioms: [propext]
+replaying Cluster1090
+'Proposals.Seven301.checked' depends on axioms: [propext]
+replaying Cluster301
+'Proposals.Seven896.checked' depends on axioms: [propext]
+replaying Cluster896
+'Proposals.Seven816.checked' depends on axioms: [propext]
+replaying Cluster816
+'Proposals.Seven247.checked' depends on axioms: [propext]
+replaying Cluster247
+'Proposals.Seven306.checked' depends on axioms: [propext]
+replaying Cluster306
+'Proposals.Seven991.checked' depends on axioms: [propext]
+replaying Cluster991
+'Proposals.Seven967.checked' depends on axioms: [propext]
+replaying Cluster967
+'Close105.PartSeven12.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartSeven12
+'Proposals.Seven241.checked' depends on axioms: [propext]
+replaying Cluster241
+'Proposals.Seven270.checked' depends on axioms: [propext]
+replaying Cluster270
+'Proposals.Seven1096.checked' depends on axioms: [propext]
+replaying Cluster1096
+'Proposals.Seven1240.checked' depends on axioms: [propext]
+replaying Cluster1240
+'Proposals.Seven336.checked' depends on axioms: [propext]
+replaying Cluster336
+'Proposals.Seven305.checked' depends on axioms: [propext]
+replaying Cluster305
+'Proposals.Seven966.checked' depends on axioms: [propext]
+replaying Cluster966
+'Proposals.Seven817.checked' depends on axioms: [propext]
+replaying Cluster817
+'Proposals.Seven1091.checked' depends on axioms: [propext]
+replaying Cluster1091
+'Proposals.Seven892.checked' depends on axioms: [propext]
+replaying Cluster892
+'Close105.PartSeven13.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartSeven13
+'Proposals.Seven1242.checked' depends on axioms: [propext]
+replaying Cluster1242
+'Proposals.Seven353.checked' depends on axioms: [propext]
+replaying Cluster353
+'Proposals.Seven281.checked' depends on axioms: [propext]
+replaying Cluster281
+'Proposals.Seven245.checked' depends on axioms: [propext]
+replaying Cluster245
+'Proposals.Seven299.checked' depends on axioms: [propext]
+replaying Cluster299
+'Proposals.Seven230.checked' depends on axioms: [propext]
+replaying Cluster230
+'Proposals.Seven920.checked' depends on axioms: [propext]
+replaying Cluster920
+'Proposals.Seven271.checked' depends on axioms: [propext]
+replaying Cluster271
+'Proposals.Seven1238.checked' depends on axioms: [propext]
+replaying Cluster1238
+'Proposals.Seven1237.checked' depends on axioms: [propext]
+replaying Cluster1237
+'Close105.PartSeven14.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartSeven14
+'Proposals.Seven331.checked' depends on axioms: [propext]
+replaying Cluster331
+'Proposals.Seven329.checked' depends on axioms: [propext]
+replaying Cluster329
+'Proposals.Seven298.checked' depends on axioms: [propext]
+replaying Cluster298
+'Proposals.Seven351.checked' depends on axioms: [propext]
+replaying Cluster351
+'Proposals.Seven333.checked' depends on axioms: [propext]
+replaying Cluster333
+'Proposals.Seven349.checked' depends on axioms: [propext]
+replaying Cluster349
+'Proposals.Seven233.checked' depends on axioms: [propext]
+replaying Cluster233
+'Proposals.Seven894.checked' depends on axioms: [propext]
+replaying Cluster894
+'Proposals.Seven1022.checked' depends on axioms: [propext]
+replaying Cluster1022
+'Proposals.Seven244.checked' depends on axioms: [propext]
+replaying Cluster244
+'Close105.PartSeven15.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartSeven15
+'Close105.ClosedRows.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ClosedRows
+'Pack104.FiveSet000.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet000
+'Pack104.FiveSet001.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet001
+'Pack104.FiveSet002.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet002
+'Pack104.FiveSet003.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet003
+'Pack104.FiveSet004.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet004
+'Pack104.FiveSet005.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet005
+'Pack104.FiveSet006.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet006
+'Pack104.FiveSet007.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet007
+'Pack104.FiveSet008.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet008
+'Pack104.FiveSet009.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet009
+'Pack104.FiveSet010.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet010
+'Close105.PartFive00.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartFive00
+'Pack104.FiveSet011.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet011
+'Pack104.FiveSet012.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet012
+'Pack104.FiveSet013.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet013
+'Pack104.FiveSet014.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet014
+'Pack104.FiveSet015.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet015
+'Pack104.FiveSet016.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet016
+'Pack104.FiveSet017.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet017
+'Pack104.FiveSet018.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet018
+'Pack104.FiveSet019.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet019
+'Pack104.FiveSet020.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet020
+'Pack104.FiveSet021.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet021
+'Close105.PartFive01.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartFive01
+'Pack104.FiveSet022.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet022
+'Pack104.FiveSet023.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet023
+'Pack104.FiveSet024.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet024
+'Pack104.FiveSet025.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet025
+'Pack104.FiveSet026.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet026
+'Pack104.FiveSet027.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet027
+'Pack104.FiveSet028.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet028
+'Pack104.FiveSet029.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet029
+'Pack104.FiveSet030.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet030
+'Pack104.FiveSet031.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet031
+'Pack104.FiveSet032.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet032
+'Close105.PartFive02.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartFive02
+'Pack104.FiveSet033.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet033
+'Pack104.FiveSet034.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet034
+'Pack104.FiveSet035.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet035
+'Pack104.FiveSet036.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet036
+'Pack104.FiveSet037.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet037
+'Pack104.FiveSet038.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet038
+'Pack104.FiveSet039.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet039
+'Pack104.FiveSet040.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet040
+'Pack104.FiveSet041.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet041
+'Pack104.FiveSet042.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet042
+'Pack104.FiveSet043.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet043
+'Close105.PartFive03.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartFive03
+'Pack104.FiveSet044.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet044
+'Pack104.FiveSet045.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet045
+'Pack104.FiveSet046.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet046
+'Pack104.FiveSet047.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet047
+'Pack104.FiveSet048.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet048
+'Pack104.FiveSet049.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet049
+'Pack104.FiveSet050.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet050
+'Pack104.FiveSet051.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet051
+'Pack104.FiveSet052.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet052
+'Pack104.FiveSet053.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet053
+'Pack104.FiveSet054.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet054
+'Close105.PartFive04.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartFive04
+'Pack104.FiveSet055.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet055
+'Pack104.FiveSet056.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet056
+'Pack104.FiveSet057.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet057
+'Pack104.FiveSet058.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet058
+'Pack104.FiveSet059.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet059
+'Pack104.FiveSet060.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet060
+'Pack104.FiveSet061.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet061
+'Pack104.FiveSet062.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet062
+'Pack104.FiveSet063.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet063
+'Pack104.FiveSet064.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet064
+'Pack104.FiveSet065.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet065
+'Close105.PartFive05.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartFive05
+'Pack104.FiveSet066.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet066
+'Pack104.FiveSet067.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet067
+'Pack104.FiveSet068.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet068
+'Pack104.FiveSet069.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet069
+'Pack104.FiveSet070.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet070
+'Pack104.FiveSet071.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet071
+'Pack104.FiveSet072.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet072
+'Pack104.FiveSet073.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet073
+'Pack104.FiveSet074.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet074
+'Pack104.FiveSet075.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet075
+'Pack104.FiveSet076.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet076
+'Close105.PartFive06.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartFive06
+'Pack104.FiveSet077.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet077
+'Pack104.FiveSet078.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet078
+'Pack104.FiveSet079.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet079
+'Pack104.FiveSet080.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet080
+'Pack104.FiveSet081.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet081
+'Pack104.FiveSet082.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet082
+'Pack104.FiveSet083.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet083
+'Pack104.FiveSet084.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet084
+'Pack104.FiveSet085.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet085
+'Pack104.FiveSet086.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet086
+'Pack104.FiveSet087.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet087
+'Close105.PartFive07.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartFive07
+'Pack104.FiveSet088.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet088
+'Pack104.FiveSet089.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet089
+'Pack104.FiveSet090.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet090
+'Pack104.FiveSet091.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet091
+'Pack104.FiveSet092.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet092
+'Pack104.FiveSet093.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet093
+'Pack104.FiveSet094.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet094
+'Pack104.FiveSet095.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet095
+'Pack104.FiveSet096.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet096
+'Pack104.FiveSet097.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet097
+'Pack104.FiveSet098.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet098
+'Close105.PartFive08.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartFive08
+'Pack104.FiveSet099.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet099
+'Pack104.FiveSet100.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet100
+'Pack104.FiveSet101.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet101
+'Pack104.FiveSet102.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet102
+'Pack104.FiveSet103.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet103
+'Pack104.FiveSet104.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet104
+'Pack104.FiveSet105.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet105
+'Pack104.FiveSet106.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet106
+'Pack104.FiveSet107.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet107
+'Pack104.FiveSet108.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet108
+'Pack104.FiveSet109.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSet109
+'Close105.PartFive09.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartFive09
+'Close105.AddedRows.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying AddedRows
+'Proposals.Eight10036.checked' depends on axioms: [propext]
+replaying Hot10036
+'Proposals.Eight9838.checked' depends on axioms: [propext]
+replaying Hot9838
+'Proposals.Eight9916.checked' depends on axioms: [propext]
+replaying Hot9916
+'Proposals.Eight9924.checked' depends on axioms: [propext]
+replaying Hot9924
+'Proposals.Eight10940.checked' depends on axioms: [propext]
+replaying Hot10940
+'Proposals.Eight9915.checked' depends on axioms: [propext]
+replaying Hot9915
+'Proposals.Eight10052.checked' depends on axioms: [propext]
+replaying Hot10052
+'Proposals.Eight9872.checked' depends on axioms: [propext]
+replaying Hot9872
+'Proposals.Eight10930.checked' depends on axioms: [propext]
+replaying Hot10930
+'Proposals.Eight9864.checked' depends on axioms: [propext]
+replaying Hot9864
+'Proposals.Eight10038.checked' depends on axioms: [propext]
+replaying Hot10038
+'Close105.PartHot00.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartHot00
+'Proposals.Eight10037.checked' depends on axioms: [propext]
+replaying Hot10037
+'Proposals.Eight9840.checked' depends on axioms: [propext]
+replaying Hot9840
+'Proposals.Eight9839.checked' depends on axioms: [propext]
+replaying Hot9839
+'Proposals.Eight10092.checked' depends on axioms: [propext]
+replaying Hot10092
+'Proposals.Eight10091.checked' depends on axioms: [propext]
+replaying Hot10091
+'Proposals.Eight10987.checked' depends on axioms: [propext]
+replaying Hot10987
+'Proposals.Eight9973.checked' depends on axioms: [propext]
+replaying Hot9973
+'Proposals.Eight11011.checked' depends on axioms: [propext]
+replaying Hot11011
+'Proposals.Eight10026.checked' depends on axioms: [propext]
+replaying Hot10026
+'Proposals.Eight10911.checked' depends on axioms: [propext]
+replaying Hot10911
+'Proposals.Eight9823.checked' depends on axioms: [propext]
+replaying Hot9823
+'Close105.PartHot01.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartHot01
+'Proposals.Eight9826.checked' depends on axioms: [propext]
+replaying Hot9826
+'Proposals.Eight10933.checked' depends on axioms: [propext]
+replaying Hot10933
+'Proposals.Eight9894.checked' depends on axioms: [propext]
+replaying Hot9894
+'Proposals.Eight11021.checked' depends on axioms: [propext]
+replaying Hot11021
+'Proposals.Eight10055.checked' depends on axioms: [propext]
+replaying Hot10055
+'Proposals.Eight10054.checked' depends on axioms: [propext]
+replaying Hot10054
+'Proposals.Eight9867.checked' depends on axioms: [propext]
+replaying Hot9867
+'Proposals.Eight9866.checked' depends on axioms: [propext]
+replaying Hot9866
+'Proposals.Eight11013.checked' depends on axioms: [propext]
+replaying Hot11013
+'Proposals.Eight10030.checked' depends on axioms: [propext]
+replaying Hot10030
+'Proposals.Eight10059.checked' depends on axioms: [propext]
+replaying Hot10059
+'Close105.PartHot02.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartHot02
+'Proposals.Eight10914.checked' depends on axioms: [propext]
+replaying Hot10914
+'Proposals.Eight9832.checked' depends on axioms: [propext]
+replaying Hot9832
+'Proposals.Eight10028.checked' depends on axioms: [propext]
+replaying Hot10028
+'Proposals.Eight9874.checked' depends on axioms: [propext]
+replaying Hot9874
+'Proposals.Eight10931.checked' depends on axioms: [propext]
+replaying Hot10931
+'Proposals.Eight10027.checked' depends on axioms: [propext]
+replaying Hot10027
+'Proposals.Eight9825.checked' depends on axioms: [propext]
+replaying Hot9825
+'Proposals.Eight9830.checked' depends on axioms: [propext]
+replaying Hot9830
+'Proposals.Eight9829.checked' depends on axioms: [propext]
+replaying Hot9829
+'Proposals.Eight10912.checked' depends on axioms: [propext]
+replaying Hot10912
+'Proposals.Eight9901.checked' depends on axioms: [propext]
+replaying Hot9901
+'Close105.PartHot03.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartHot03
+'Proposals.Eight10074.checked' depends on axioms: [propext]
+replaying Hot10074
+'Proposals.Eight11027.checked' depends on axioms: [propext]
+replaying Hot11027
+'Proposals.Eight10043.checked' depends on axioms: [propext]
+replaying Hot10043
+'Proposals.Eight10042.checked' depends on axioms: [propext]
+replaying Hot10042
+'Proposals.Eight9856.checked' depends on axioms: [propext]
+replaying Hot9856
+'Proposals.Eight9824.checked' depends on axioms: [propext]
+replaying Hot9824
+'Proposals.Eight11014.checked' depends on axioms: [propext]
+replaying Hot11014
+'Proposals.Eight9855.checked' depends on axioms: [propext]
+replaying Hot9855
+'Proposals.Eight10079.checked' depends on axioms: [propext]
+replaying Hot10079
+'Proposals.Eight10032.checked' depends on axioms: [propext]
+replaying Hot10032
+'Proposals.Eight10921.checked' depends on axioms: [propext]
+replaying Hot10921
+'Close105.PartHot04.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartHot04
+'Proposals.Eight9834.checked' depends on axioms: [propext]
+replaying Hot9834
+'Proposals.Eight10934.checked' depends on axioms: [propext]
+replaying Hot10934
+'Proposals.Eight9895.checked' depends on axioms: [propext]
+replaying Hot9895
+'Proposals.Eight10936.checked' depends on axioms: [propext]
+replaying Hot10936
+'Proposals.Eight9900.checked' depends on axioms: [propext]
+replaying Hot9900
+'Proposals.Eight10053.checked' depends on axioms: [propext]
+replaying Hot10053
+'Proposals.Eight10068.checked' depends on axioms: [propext]
+replaying Hot10068
+'Proposals.Eight11025.checked' depends on axioms: [propext]
+replaying Hot11025
+'Proposals.Eight9865.checked' depends on axioms: [propext]
+replaying Hot9865
+'Proposals.Eight11486.checked' depends on axioms: [propext]
+replaying Hot11486
+'Proposals.Eight9896.checked' depends on axioms: [propext]
+replaying Hot9896
+'Close105.PartHot05.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartHot05
+'Proposals.Eight11478.checked' depends on axioms: [propext]
+replaying Hot11478
+'Proposals.Eight10704.checked' depends on axioms: [propext]
+replaying Hot10704
+'Proposals.Eight10705.checked' depends on axioms: [propext]
+replaying Hot10705
+'Proposals.Eight10583.checked' depends on axioms: [propext]
+replaying Hot10583
+'Proposals.Eight10584.checked' depends on axioms: [propext]
+replaying Hot10584
+'Proposals.Eight10109.checked' depends on axioms: [propext]
+replaying Hot10109
+'Proposals.Eight11045.checked' depends on axioms: [propext]
+replaying Hot11045
+'Proposals.Eight11480.checked' depends on axioms: [propext]
+replaying Hot11480
+'Proposals.Eight10075.checked' depends on axioms: [propext]
+replaying Hot10075
+'Proposals.Eight10069.checked' depends on axioms: [propext]
+replaying Hot10069
+'Proposals.Eight10758.checked' depends on axioms: [propext]
+replaying Hot10758
+'Close105.PartHot06.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartHot06
+'Close105.FrequentRows.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FrequentRows
+'Pack104.SixSet000.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet000
+'Pack104.SixSet001.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet001
+'Pack104.SixSet002.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet002
+'Pack104.SixSet003.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet003
+'Pack104.SixSet004.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet004
+'Pack104.SixSet005.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet005
+'Pack104.SixSet006.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet006
+'Pack104.SixSet007.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet007
+'Pack104.SixSet008.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet008
+'Pack104.SixSet009.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet009
+'Close105.PartSix00.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartSix00
+'Pack104.SixSet010.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet010
+'Pack104.SixSet011.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet011
+'Pack104.SixSet012.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet012
+'Pack104.SixSet013.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet013
+'Pack104.SixSet014.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet014
+'Pack104.SixSet015.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet015
+'Pack104.SixSet016.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet016
+'Pack104.SixSet017.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet017
+'Pack104.SixSet018.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet018
+'Pack104.SixSet019.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet019
+'Close105.PartSix01.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartSix01
+'Pack104.SixSet020.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet020
+'Pack104.SixSet100.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet100
+'Pack104.SixSet101.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet101
+'Pack104.SixSet102.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet102
+'Pack104.SixSet103.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet103
+'Pack104.SixSet104.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet104
+'Pack104.SixSet105.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet105
+'Pack104.SixSet106.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet106
+'Pack104.SixSet107.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet107
+'Pack104.SixSet108.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet108
+'Close105.PartSix02.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartSix02
+'Pack104.SixSet109.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet109
+'Pack104.SixSet110.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet110
+'Pack104.SixSet111.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet111
+'Pack104.SixSet112.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet112
+'Pack104.SixSet200.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet200
+'Pack104.SixSet201.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet201
+'Pack104.SixSet202.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet202
+'Pack104.SixSet203.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet203
+'Pack104.SixSet204.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet204
+'Pack104.SixSet205.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet205
+'Close105.PartSix03.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartSix03
+'Pack104.SixSet206.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet206
+'Pack104.SixSet207.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet207
+'Pack104.SixSet208.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet208
+'Pack104.SixSet209.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet209
+'Pack104.SixSet210.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet210
+'Pack104.SixSet211.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet211
+'Pack104.SixSet212.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet212
+'Pack104.SixSet213.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet213
+'Pack104.SixSet214.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet214
+'Pack104.SixSet215.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet215
+'Close105.PartSix04.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartSix04
+'Pack104.SixSet216.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet216
+'Pack104.SixSet217.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet217
+'Pack104.SixSet218.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet218
+'Pack104.SixSet219.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet219
+'Pack104.SixSet220.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet220
+'Pack104.SixSet221.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet221
+'Pack104.SixSet222.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet222
+'Pack104.SixSet223.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet223
+'Pack104.SixSet224.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet224
+'Pack104.SixSet225.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet225
+'Close105.PartSix05.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartSix05
+'Pack104.SixSet300.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet300
+'Pack104.SixSet301.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet301
+'Pack104.SixSet302.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet302
+'Pack104.SixSet303.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet303
+'Pack104.SixSet304.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet304
+'Pack104.SixSet305.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet305
+'Pack104.SixSet306.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet306
+'Pack104.SixSet307.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet307
+'Pack104.SixSet308.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet308
+'Pack104.SixSet309.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet309
+'Close105.PartSix06.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartSix06
+'Pack104.SixSet310.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet310
+'Pack104.SixSet311.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet311
+'Pack104.SixSet312.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet312
+'Pack104.SixSet400.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet400
+'Pack104.SixSet401.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet401
+'Pack104.SixSet500.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet500
+'Pack104.SixSet501.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet501
+'Pack104.SixSet502.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet502
+'Pack104.SixSet503.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet503
+'Pack104.SixSet504.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet504
+'Close105.PartSix07.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartSix07
+'Pack104.SixSet505.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet505
+'Pack104.SixSet506.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet506
+'Pack104.SixSet507.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixSet507
+'Close105.PartSix08.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartSix08
+'Close105.SixRows.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixRows
+'Close105.LateEight.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LateEight
+'Close105.EightRows.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EightRows
+'Close105.BatchRows.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BatchRows
+'Close105.compactCertified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Close105.compactLookup' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DropWitness
+'Close105.LatestRows.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Close105.LatestRows.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LatestRows
+'Close105.OpenEight.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OpenEight
+'Close105.Remaining8.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Remaining8
+'Close105.covers7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Close105.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SevenFixed
+'Close105.exactGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Close105.available' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ExactDomain
+'Close105.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Close105.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Close105.installed8' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FixedTask

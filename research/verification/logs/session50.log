@@ -1,0 +1,35 @@
+Private verification 670, 2026-12-18
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+613 older module hashes unchanged. 57 new modules, excluding the entry points.
+23 junction-order, 13 triple-Y, 12 two-exception and 9 stable-class modules.
+
+Executed in stages with existing build caches for unchanged inputs.
+First build used lean -o for additions, then the combined Plus.lean.
+Second build used Lake in a separate build directory, retaining its local build cache.
+Checked the module sources and both root sources for byte equality between the builds.
+lake build Plus
+Build completed successfully (674 jobs).
+25 linter warnings in existing FiveWall and Six sources. No warnings in the additions.
+leanchecker --verbose run separately on each of 670 modules in BOTH directories.
+Every invocation exited successfully. Both sets of module replay records agree.
+Ran index/Roots.lean with replayFromImports for Poly and Plus in both builds.
+Ran index/Claims.lean in both builds. The two full outputs agree byte for byte.
+434 checks covering 418 distinct names. The previous 325 unique signatures are retained.
+Across the indexed declarations: Classical.choice, Quot.sound, propext.
+No sorryAx, leanTrustCompiler or native_decide in the declaration report.
+AuditAll.lean scanned 62,803 entries in both environments, including 45,560 theorem entries.
+Generated equations and auxiliary declarations are included. Outputs agree byte for byte.
+The dependencies in both groups were limited to Classical.choice, Quot.sound and propext.
+25 audit programs ran successfully. Program logs include regressions and finite checks.
+Some programs share inputs. These are internal checks, not external peer review.
+Source coverage: 39 studies, 122 indexed items. 53 proved, 9 partial, 2 conditional counts, 58 open.
+Remaining scope includes unnumbered claims, geometric models, and original data provenance.
+
+SHA-256 for cross-checks
+38eb6e14b4d8b07911ca15d206359aa3822fc311486732c28fbcda426db5b8b2  index/replay.csv
+0974858c9c435df431b5f3c2e24b3a50622906d2a41e6efca896aff5b4e7a32b  index/Claims.txt
+ad4a4a2cd0d18610f7b5c4220ccbaeba457708a78ea4105650b7f2697cf50c91  index/outstanding-zh.csv
+61033531bcd59cee7be1453979bf15ae257ef6458e6ed7e22a04f16b95761050  index/release-zh.csv
+744d26a5a40726097a369358ab87b2f6451f1fec0079bcdf7caac03d03bcd6f1  logs/replay50.log
+37043a30efc997cf95d22cba96f2e0afe2e0dfe685741e6da789f7216b912949  logs/recheck50.log
+28b7d19a8d2c2489d74271b74bf6ca13d79a339f0e84b89ca6f24925dad9ac3a  logs/axioms50.log

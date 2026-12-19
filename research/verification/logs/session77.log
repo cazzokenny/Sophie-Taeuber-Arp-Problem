@@ -1,0 +1,124 @@
+Private verification edition 2614, 19 December 2026
+Lean 4.28.0. The incoming verification tree is 53bef7c57740fc2eaff46e6997eedf0a3600e389.
+
+The 2,602 core modules and the separate FaceCycles module are unchanged.
+The earlier core replay records, 48 audit logs and 86 FaceCycles references
+are preserved. No fresh replay of the entire core is claimed in this run.
+The hashes in session69.log record that edition. Use the updated list below
+for paths revised in the current edition.
+
+This run added 11 proof modules with 5,386 lines and 371 named results.
+The two roots and verification drivers are excluded from the line count.
+Overall 311,303 + 1,449 + 5,386 = 318,138 lines in 2,614 proof modules.
+There are 87 complete, 34 partial and one conditional count among 122
+indexed items. Both 01.01 and 02.01 are partial.
+
+Each new module was compiled in two output directories using two prior
+core builds with FaceCycles. leanchecker replayed each new module in each
+build. The compiled modules, compilation reports, kernel replay output and
+Audit.lean results agreed byte for byte. disks/builds.log records the source,
+object and replay digests. Machine-specific object files are excluded.
+The new declaration inventory has 1,635 entries including generated entries.
+The 1,268 theorem entries and 367 other entries use at most propext,
+Classical.choice and Quot.sound. Audit.lean also follows 64 paths in proof
+bodies and checks all 371 named declarations in disks/references.csv.
+Readback.verified42 and Readback.twelve use only propext and Quot.sound.
+
+The released scripts were run after building the core.
+bash disks/check.sh --proofs
+ANGLE_JOBS=7 bash disks/check.sh --census
+Both returned zero. The first rebuilt FaceCycles and all new proofs in
+a temporary directory. The second compiled both executable searches.
+Their stdout appears in disks/verification.log. The per-group counts
+and sorted-content digests are in disks/disks.log and disks/angles.log.
+These computational comparisons concern 15 pairs of order and rim size
+and 1,667 representative disks, with 12,071,207 full tables. The quotient
+is a program comparison. The coverage proof uses numbered data.
+
+The terminal test verifies 42 given records and recovers 12 survivors.
+It does not establish exhaustiveness of those records. The outstanding
+goals are Rebuild77.Remaining for the two smaller orders at all positive
+sides, and Rebuild77.FinalCheck for the bounded nine-tile classification.
+See disks/README.md for assumptions and a proof-to-source map.
+
+SHA-256 for cross-checks
+f8d9d1f3b90258fab257a7c40bfc35df63699b1ee09ad5ca61af2c09a041aa4c  README.md
+8e7ebe10f3033b7c4adadf436344f64884f52a942808fec66c9b4fcf532b9944  audit/NETWORKS.md
+4ae9fb48e6093e8158211b09365e88adeeb30487f3837e8cfa5cff828b8e2407  audit/Study01-02-Networks.pdf
+fa884c25d2618779b20f422d26416eb7c44ffdfc5c281d1d57c6dbbf1edc0e8d  audit/Study01-02-Networks.tex
+d6daa5f87598f45892184815a06dc9e5b7893bbcfd1e9fdfe21c640cee1aea97  audit/network69.py
+d253e1a265d7108a030525810ce760b3d04d59dc4316596b6751c5a7d9fc8a9e  disks/AngleDriver.lean
+16bb778820d3e28bf376635724a8c2563f4fa06f67b5e705012bc1e5679dce68  disks/Audit.lean
+a942d397054744f96dc47232357e4b410c8516131fe36006c929248daf531625  disks/BoundaryRecursion.lean
+196c22175e382a56c5f80da55738b92089fef572fc6593c9463055ee28186269  disks/Directions.lean
+f7138580aa80eb2dc0f2c28fef0ef0f8f02fa021c7d602fffae04d410d6276b7  disks/Driver.lean
+f0627d3a8d944124354760965791b2a93b63c033512b34254d8dc86eb08eb89b  disks/EndChecks.lean
+e624082b8b1c1250688e8f701e1c2772af46cfe86d517b7b57f1a23768d2c052  disks/IntegerModel.lean
+0d1471a814d053e332c1054d9c44c6bf8bff2b1cd6d07c30e2ab02fb12ada068  disks/Patterns.lean
+b90cb9df20cf4dadedd0c33db8dea7b628ad33cbb3e3afb175dfef7cd482dfed  disks/PolygonEnumeration.lean
+5847e41ac985fca16546dbc5e10394f6724405633fe08a9decc10e5ec8dabbc3  disks/README.md
+5496c8120af93e0b7c78b18cb1e9cfba7d8094a0624e56a9a89a502796157460  disks/Reconstruction.lean
+ed516482015f18230353f5406d740aa82a16d873997aa884be46e94ecc3d79b7  disks/RecordTransfer.lean
+dffe430e300020d9470a6c404eaa5e22bbce221e21cf28f23fe6524f51a90081  disks/Replay42.lean
+06fbb71b913c5b332f51a0ffcb0d5b134ca909d7d502f2945d1a099869097c61  disks/SearchCompleteness.lean
+f79d12415f2f7e24893b0e438c9f4ff89e5827fb6e2a74d61857136847b886f1  disks/Study01-02-Disks.pdf
+a241581570f27ac8b4c9b62ab1de66019c6cba0e6f54cfb81150efe3529d74d8  disks/Study01-02-Disks.tex
+76f2b821281248a3af59bc23a61103379822a49a4d80c74960d0dfecac347316  disks/Turning.lean
+c193ff4f0f518b9ff4acf30413315477f185856b37f93f06a1ec4752b6a1a418  disks/Words.lean
+250a703f6fdf74fdea3a4d3c990a39dc5803a76f60700d8ecf23641a98d0b5d4  disks/angles.log
+aae0e72dffe7cd291699987949c3ae57a7105078d49f47eb1d0dc820d83fb64d  disks/builds.log
+781370407c82fd669ac40bc4a8be99da54a02d6299fac42081cb662f23f838a6  disks/census.sh
+d5b28aa4fea58c2d939dec4015db37e466f0e4ca0202d6ffd8783a53ea401684  disks/check.sh
+818218a3433af2a01320f4a3f1397ec74adf2327a683ab92ffc124e15ec0d77c  disks/claims.txt
+49402f95886eb4bfa0bc60e74e5422396283564e0df5bb7d8822f37c2a41f88b  disks/compare.py
+fee2f1f0b64bce01abe892510d571f2e87c916066756142b443a7f3bfbcf69d5  disks/disks.log
+6eed452d67f413eb5ce7cb0b584ff37c53b4c2ca09e70fd0f77885b4d429a187  disks/loose.log
+0a9f438384307ce594b8575d0bd0459102a9ffdc33c8e4cb718fd046b57bd7d0  disks/proof.log
+6aa58d380adcb7708574cbdc66a1ec2063cc29cd46b1442ce4be051ce1be3ead  disks/records.log
+bd08081b813d943cfc081f1926645384d073ef74bad83ab1c96aaed59c49d828  disks/reference.cpp
+04c9fa29dc5672f843a8b1ad301844e9b196d6b193bfe021070fae4f5b7b5f73  disks/references.csv
+7d66a19a7080304f14904e16976081f530e467a47241b4c3a5e7725b00e9c6c6  disks/verification.log
+682ad7dcfa9726492ef219dc73c8b9d15da870a0a742cf2bda577592e33c81c6  disks/verify_angles.py
+0896d94265f0c425cc2b814f0df2055f8ac233820764872c6e94844bb39d3ce7  extension/Audit.lean
+d31d85d778c8dbb1f742a701648ec705950b00f63ecd20d4c2bcadc6e9cfabdf  extension/FaceCycles.lean
+323c440d65b1388080515daf800c271bb6ec9e9eb2108642a74c480af7c9dda4  extension/README.md
+6054f8d469a3ec27ea4dcf847871e3b010482e43e7283745aee960ae4850984b  extension/check.sh
+37df853515e038e4395cdb97abc834275b8fbf9b2e829f487b28b93c5002dad7  extension/claims.txt
+c0b8dfca3f7770acefd27743e3589501f711c537c853078fb45fd691fd323aaa  extension/face.log
+36494965e6541b463f539781253329985ab6c499565e3a1741ee7aabc8fcf39f  extension/references.csv
+23fd87dce3736eaf0ffcaf46c3057c14c3076c743ac4d2d52b435159a8142c1a  extension/replay.log
+8af344326d4f9f909e784987b1f6bafc7e11fa0772a21a75083707f658b4596c  extension/verification.log
+76c63f74fe5e94c2c38f1869f8bfa2ea23843faea43f8dac87d3dc5c70f8470b  index/AuditAll.lean
+cc04bb737c8145197184d7c5c83c249944858dd029c2fe32f3877aa12fd4de66  index/Claims.lean
+53b28b6c3104f2ceeda16f49748fcb019a7512959fea295458c10a75d27f8efc  index/Claims.txt
+c5d439221d76b3e31807959e91d277ba50a79a396d4238ed6d787ad3cd7171fd  index/Controls66.lean
+d6dfc534ac98e5ad7684a9b64be0ab9afcab175b99d3d0c27a91ae15b51deaf7  index/Controls67.lean
+92608a57cfe8e34231f68dd8f74cd14714f16dcaaed4b2f0fde61689f8c3fd63  index/Controls68.lean
+d01610e1100d78e6d90b4536f14157b036dcae2f52b09b9b20bf94a413bae425  index/Controls69.lean
+6b5333ba0d73d00ab2ba2b598252fb1cbac6ad23e308540316469e69714222df  index/Roots.lean
+c7a2b19f10c52f3f8efb2661ea2027b4b689470c8af8319a71c99249bf501a91  index/Trace66.lean
+890e18b338fda5784d03e3706f00b5e47de680b6aa927b346b437a3a531fcc80  index/Trace67.lean
+2ef8d539d72ce3b7ae00c35f9dcf453bbff4a4144719792ffe082969bbdc1dd4  index/Trace68.lean
+3d673f7daec5145b58c000efd8d4b769d29c9adf89d67493a5f03b9e6eb8939b  index/Trace69.lean
+49959661db1814decf0c70bfbe82e7616d57c1bc10bbcaf2288a4d1a75624cb1  index/declarations.csv
+fe36fc851dd8ffacb66296bd17da50874b69df5287294ef64255f538da87c8fa  index/edition.csv
+9c97a2785d76b9467200bad3fd9b5faa5ddc2b15b27688dd60c470c061d1c6f8  index/matched.tsv
+92a8e51c869bf350f3d81c71ec07fa6cafba7113500b96300deef3ee8f91f966  index/outstanding-zh.csv
+e285d8ac8150c6d32dee4c7fb638783ce86aa661dea2afb03ffc4dea768083fc  index/papers-zh.csv
+afa9b28f86668abb31e0911299b344d5663403dc20e0cb050eed95217c7fb4cb  index/release-zh.csv
+53fe1e179dd382172e14f384704dca3cb8f97ec3d8958c65ffdd9214b1b1987b  index/replay.csv
+fc3dca8d21391920d4d76df636be050105f5bbdcee7a8622c19d6fd10b413b9a  index/sites.csv
+7d3e10c7c2e0aba757dc24809f5b9ddf2ad50a902eac6c74af915c0635fbccae  index/statements.csv
+4d8d621e864157303fe7be3a9238037fe5ffb6c0df9a2d3acdda3743782d1a9b  logs/axioms69.log
+6e1f41feacbed81c8269278f18bebe2df2d17058c902c82eb0e5bfab3bac2698  logs/controls69.log
+b0c9db7fe0b7a46fe548c844f2018eda2a86694c42bad5b76762725a16514f2e  logs/network69.log
+7944ba6d128428438af42855ca14d623f962c06822072fa9477de23a1234b126  logs/recheck69.log
+8f64b61d54033e8f1d1eb03cb20fe0a7dc52526933bfca247607fd820a702783  logs/replay69.log
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  logs/roots69.log
+7ff035f64428c3238df0ea389a815f8709fcf466d85f038fb16b2d594e927966  logs/second69.log
+ba1440de7c55b02527592558100b034b08a44fa43b03e67b3db91b7614cb679b  logs/session69.log
+1b59eed753fbfb1a6d163c37b24abd8f65891a9650f1030e46dcb6594ab7f8f6  logs/trace69.log
+febc832df2adf75f1a94b239db93e30341b767132df06cb085c8a2bb4e709b04  src/Plus.lean
+15782426e18772dd08e99d161665bfb8e185426f2941fab66d0a48c5d88bce9d  src/Poly.lean
+a71d1263205a331d065c415e6edf94eecf12b2af6eed8af34645f506d7820a07  verify.sh
+f8a3f63efde9d9d3fa520a5e214d3264e67aa903211aebad71766e11235ce7ca  说明.md

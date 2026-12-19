@@ -1,0 +1,91 @@
+\input{common}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\deficit}{\Delta}
+\newcommand{\vpp}{v_p}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\setlength{\parskip}{2pt}
+\title[Hexagon studies \quad / \quad 34]{From seam rank modulo a prime to repeated shapes}
+\author{CazzoKenny}
+\date{Research manuscript \quad\textbullet\quad December 2026}
+\begin{document}
+\begin{abstract}
+For integral three-direction dissections we bound the number of distinct short measurements by a linear function of a rank over the prime field. A planar chain count is responsible for the linear dependence. A second estimate works without an upper bound on the common denominator.
+\end{abstract}
+\maketitle
+
+\section{Resolution and missing arms}
+Let $p\ge29$ be prime. Divide a regular hexagon of integral side $L$ into $p$ equal-area convex lattice tiles, using the three lattice directions. Put $A=3L^2/p$ in determinant units, $s$ the number of congruence classes, $\Delta=p-s$ and $T(A)=\max_{A\le j\le2A}\lceil\tau(j)/2\rceil$ over integers. Since $p\mid L$, $A$ is integral. Triangles are excluded by the odd $p$-valuation of $2A$.
+
+Resolve junctions of degree above three along a through line, ordering the other arms on each side in planar order, inserting zero segments. Such a line exists by the three directions. At the boundary use its own line. Move a branch at a frame corner onto the adjoining side by a zero segment. Delete redundant straight points. Every split acute corner is represented by two obtuse corners and the corresponding zero slot. The resulting $y$ three-obtuse junctions and $t$ branch ends satisfy $y+t=2p-2$ by Euler and the degree sum. The set $F$ of tiles retaining an acute corner has $|F|\ge t/2$, as each branch end has one acute angle and a tile has at most two.
+
+Follow straight lines between three-obtuse junctions, discarding arms ending on a branch end. The resulting plane graph has positive edge lengths, three arms at angles $120^\circ$ and at most $t$ missing arms. For every subgraph with $v$ vertices and $m$ edges,
+\[
+ b=3v-2m,\qquad 6v\le b^2.
+\]
+Indeed use induction, with $b\ge3$ in nonempty cases. Components add. At a bridge $b=b_1+b_2-2$, whose square is at least $b_1^2+b_2^2$ unless both are three, when both sides are singletons. In the remaining nonsingleton case there is no cut vertex since degrees are at most three. The simple outside cycle has six more convex than reflex turns. If $b_0$ arms are missing there, the cycle has at most $2b_0-6$ vertices and sends at most $b_0-6$ arms inside. Removal leaves at most $b-6$ missing arms. Thus $6v\le6(2b-6)+(b-6)^2=b^2$. Consequently $t\ge a_p=\lceil\sqrt{12p-3}-3\rceil$.
+
+\section{Which rank is being measured?}
+Use forms $x,y,-x-y$ and orient so each tile has common difference $h_i=\ell_{ia}^+-\ell_{ia}^-$ in all three directions. In direction $a$ form the graph of maximal straight runs, continuing through branch ends on the through line. Each remaining missing slot gets its own private vertex. Tile $i$ is an arc between its lower and upper runs, with signed incidence $B_a$ and head incidence $C_a$. For $u_{ia}=\ell_{ia}^-$ the equations are
+$B_a u_a+C_a h=L b_a$ with signs $+1,-1$ on opposite outer sides. Take as rows of $N$ the arc indicators of all components of these three graphs. Homogeneous solutions project onto $\ker N$ in $h$ coordinates. Summing on each component proves necessity. A spanning tree solves each incidence equation for every zero-sum right side. Put
+\[
+ r_p(I)=\dim_{\F_p}\operatorname{pr}_I\ker N
+ =|I|-\rank_{\F_p}N+\rank_{\F_p}N_{:,I^c}.
+\]
+The components are fixed before deleting columns.
+
+An equivalent basis uses internal support positions. From lengths take prefixes along each run in the prescribed order, then integrate the resulting segments around the disk. Face closures generate all cycle equations. Conversely intersection of supporting lines uses only matrices of determinant $\pm1$. The only equations are the three-position sums at the three-obtuse junctions. Give these junctions signs according to their three outgoing rays. Retain each internal run as an edge between these junctions, replacing every other end by a common root $o$, allowing loops. The signed equations are precisely incidence equations with the root row omitted. Every junction connects to the root, since a maximum of a generic linear functional in a closed component would have a strictly increasing outgoing arm. Fundamental cycles therefore supply a basis over every field.
+
+There are $E=3p+3$ small segments, $E-t-6$ internal runs and cycle dimension $E-t-6-y=p-1$. Including private vertices the three run graphs have $E$ vertices, since each branch end accounts for a missing slot. If $N$ has $c$ rows then $\sum_a\dim\ker B_a=c-3$. Subtracting dimensions gives $\rank N=c-2$ over every field. Thus a rank drop on the complementary columns subtracts exactly that drop from $r_\Q(I)$.
+
+\section{Planarity controls actual lengths}
+\begin{theorem}
+With $r=r_p(F)$,
+\[
+ \Delta\ge |F|-(69r+1)T(A),\qquad |F|\ge\lceil a_p/2\rceil.
+\]
+In particular, $\Delta\le1$ and $L\le p^C$ for fixed $C$ imply $r\ge p^{1/2-o(1)}$ for every resolution.
+\end{theorem}
+\begin{proof}
+Temporarily set outer side to one. A selected slot is an integer plus a linear response to the cycle parameters, each coefficient in $[-3,3]\cap\Z$. Indeed the two endpoint readings along a supporting line are other positions or their negatives minus the common position, so at most three positions remain. For $i\in F$, $h_i$ is up to sign the slot opposite a missing one, and $|h_i|\le\sqrt{6/p}<1/2$.
+
+Select $r$ cycle columns forming a column basis for these responses modulo $p$. Equality up to sign on those columns implies the same relation on all columns, then over the integers by the coefficient bound. The constant terms differ by integers, so the absolute readings agree. The union of the selected cycles has cycle dimension $r$ since it uses exactly $r$ nontree edges. Suppress degree-two junctions except the root, counting an isolated cycle as one chain. A component of cycle dimension $k$ gives at most $3k$ chains by the degree sum. Thus there are $n\le3r$ chains, each carrying a single response vector up to sign.
+
+In the plane separate root ends, shorten chains at branch points, and connect an interior point of each tile to each chain it touches by noncrossing arcs within the tile. Zero segments have topological interiors in the resolution. Contraction gives a simple bipartite planar incidence graph after duplicate removal. Hence at most $2n$ tiles meet at least three chains. Suppress tiles meeting exactly two chains in their subgraph, then discard parallel edges. At most $3n$ distinct pairs remain by planarity. Single-chain nonzero readings contribute at most $3n$ absolute values. For a pair of chains the absolute coefficients are $(1,1),(1,2),(2,1)$, each with two relative signs. This gives at most $3n+6(3n)+2n\le69r$ nonzero magnitudes.
+
+Return to integral scale. If $c=|h|$ and the three shorter slots are $0,b,d$, then $(b+c)(d+c)=A+c^2/2\in[A,2A]$. Unordered factor pairs determine the shape. Include the zero magnitude and apply the divisor bound. The final implication follows from $T(A)=p^{o(1)}$.
+\end{proof}
+
+\begin{proposition}[No height bound]
+At unit scale write the three shorter slots $u\le w\le l$. Mark $u,u+c,w$ on each tile of a set $I$. If the stacked slot responses have rank $R_I$ modulo $p$, then $s_I\le7455R_I$. For $I\subset F$ one has $s_I\le1563R_I$.
+\end{proposition}
+\begin{proof}
+All three readings are below $1/2$ since $3/p\ge(w+c)^2/2$. They determine $l$ by the area equation, with positive coefficient $u+w+c$. On one chain they take at most four values including zero. On a given pair they take at most thirteen including zero. For $d$ possible readings the number of triples is bounded by $\sum_{j=1}^d j^2-1$, since the first is minimal and all-zero is impossible. If $u=0$ the bound is $d^2-1$. Apply the preceding chain count to get $3(29+3\cdot818+2)$ or $3(15+3\cdot168+2)$ times the rank. For trapezoids a single leg determines the bases, and for parallelograms the shorter nonzero side determines the other, giving $69$ times the corresponding single-reading rank in either family.
+\end{proof}
+
+\section{The prime-free part of the side}
+Write $L=p^e M$, $p\nmid M$, $U=\tau(3M^2)$. Parallelograms give at most $U$ shapes. The first side lies between $3L/(2p)$ and $2L$, with at most two exponents for each prime-free divisor of $3M^2$. Swapping sides divides by two because the area has odd valuation. A true trapezoid has leg $c$ with $c/2\mid A$, in $[3L/(2p),L\sqrt{6/p}]$, a ratio less than $p$, so contributes at most another $U$ shapes over all legs. Consequently $2\Delta+s_5\ge a_p-4U$, where $s_5$ counts pentagon shapes. Indeed count the acute incidences from each type with repetitions charged at most twice.
+
+At frame side $M$, for a retained pentagon with $h$ integral at $p$, the magnitude $c$ is integral and at most $M\sqrt{6/p}$. The two factors have product $(6M^2+pc^2)/(2p)$, so exactly one has nonnegative valuation. It is an integer at most $2M$ whose prime-free part divides $6M^2+pc^2$. Thus these shapes number at most
+\[
+ D(M)=(1+\lfloor\log_p(2M)\rfloor)
+ \sum_{0\le c\le M\sqrt{6/p}}\tau(6M^2+pc^2).
+\]
+The identical argument works for every tile of $F$ with integral difference at $p$. For the rest $J\subset F$, $\Delta\ge |F|-D(M)-\min(|J|,69r_p(J)T(A))$.
+For retained pentagons with a pole write $s_+$ for their shape count. Then
+$2\Delta+s_+\ge a_p-4U-D(M)$. If $M\le p^{1-\eta}$ and $\Delta\le1$, this forces at least $(2\sqrt3-o(1))\sqrt p$ such shapes.
+
+More generally put $d=\max(0,-\nu_p(h))$ at unit side, and divide retained pentagons into $P_{\le D}$ and $P_{>D}$ at depth $D$. At integral scale $c=p^{e-d}z$, $z$ even, so the prime-free part of $A+c^2/2$ is at most $6M^2p^{\max(0,2D-1)}$ for $d\le D$. Each divisor of this part yields at most two possible first factors in $[3L/(2p),2L]$, hence at most $\tau$ unordered pairs after exchange and rounding. If $V_D$ denotes the maximum divisor count up to that bound, then
+\[
+ 2\Delta+|P_{>D}|+69r_p(P_{\le D})V_D\ge a_p-4U .
+\]
+These inequalities concern restricted classes of diagrams. The constructed prime examples in Paper 07 preclude the earlier unrestricted repetition conjecture.
+
+\section*{Sources and contributions}
+\small\raggedright
+This article consolidates the project notes \file{Hexagon-Rank}. Numbered companion papers refer to the two volumes of \emph{Hexagon studies}. 
+\par CazzoKenny directed the project, selected the questions and requested the comparisons and verification. GPT-6.3 Astra developed the project derivations, calculations and draft arguments. \AIcredit
+\end{document}

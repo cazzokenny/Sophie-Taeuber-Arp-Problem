@@ -1,0 +1,1760 @@
+'Pack104.readZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack104.merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DigitBound
+'Pack104.imageFits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack104.formFits' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ColumnWord
+'Pack104.buildOk' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CachedRows
+'Pack104.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack104.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PackedHorner
+'Pack104.matched' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Subsystem
+'Pack104.compressed' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Substitute
+'Pack104.Pattern3x000.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern3x000
+'Pack104.Worked.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack104.Worked.directAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying WorkedTriple
+'Pack104.matrixOk' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FillRows
+'Pack104.registerOk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack104.reuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Archive
+'Pack104.fromCensus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack104.unite' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying KeySet
+'Pack104.Case00011.verified' depends on axioms: [propext]
+replaying Case00011
+'Pack104.Case00012.verified' depends on axioms: [propext]
+replaying Case00012
+'Pack104.Case00013.verified' depends on axioms: [propext]
+replaying Case00013
+'Pack104.Case00014.verified' depends on axioms: [propext]
+replaying Case00014
+'Pack104.Case00120.verified' depends on axioms: [propext]
+replaying Case00120
+'Pack104.Case01588.verified' depends on axioms: [propext]
+replaying Case01588
+'Pack104.Case01589.verified' depends on axioms: [propext]
+replaying Case01589
+'Pack104.Case04193.verified' depends on axioms: [propext]
+replaying Case04193
+'Pack104.Case04915.verified' depends on axioms: [propext]
+replaying Case04915
+'Pack104.Case05004.verified' depends on axioms: [propext]
+replaying Case05004
+'Pack104.Case05029.verified' depends on axioms: [propext]
+replaying Case05029
+'Pack104.Case05229.verified' depends on axioms: [propext]
+replaying Case05229
+'Pack104.Case05475.verified' depends on axioms: [propext]
+replaying Case05475
+'Pack104.Case05550.verified' depends on axioms: [propext]
+replaying Case05550
+'Pack104.Case05751.verified' depends on axioms: [propext]
+replaying Case05751
+'Pack104.Case08775.verified' depends on axioms: [propext]
+replaying Case08775
+'Pack104.Case08865.verified' depends on axioms: [propext]
+replaying Case08865
+'Pack104.Case09136.verified' depends on axioms: [propext]
+replaying Case09136
+'Pack104.Case09410.verified' depends on axioms: [propext]
+replaying Case09410
+'Pack104.Case09417.verified' depends on axioms: [propext]
+replaying Case09417
+'Pack104.Case09418.verified' depends on axioms: [propext]
+replaying Case09418
+'Pack104.Case09708.verified' depends on axioms: [propext]
+replaying Case09708
+'Pack104.StrictEntries.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying StrictEntries
+'Pack104.UnaryEntries.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying UnaryEntries
+'Pack104.squareFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Squares
+'Pack104.SquareSet00.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SquareSet00
+'Pack104.LedgerA00.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerA00
+'Pack104.SquareSet01.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SquareSet01
+'Pack104.LedgerA01.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerA01
+'Pack104.SquareSet02.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SquareSet02
+'Pack104.LedgerA02.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerA02
+'Pack104.SquareSet03.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SquareSet03
+'Pack104.SquareSet04.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SquareSet04
+'Pack104.SquareSet05.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SquareSet05
+'Pack104.SquareSet06.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SquareSet06
+'Pack104.LedgerA03.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerA03
+'Pack104.LedgerA04.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerA04
+'Pack104.Pattern3x001.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern3x001
+'Pack104.Pattern3x002.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern3x002
+'Pack104.Pattern4x000.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x000
+'Pack104.LedgerA05.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerA05
+'Pack104.Pattern4x001.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x001
+'Pack104.Pattern4x002.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x002
+'Pack104.LedgerA06.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerA06
+'Pack104.Pattern4x003.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x003
+'Pack104.Pattern4x004.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x004
+'Pack104.LedgerA07.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerA07
+'Pack104.Pattern4x005.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x005
+'Pack104.Pattern4x006.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x006
+'Pack104.LedgerA08.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerA08
+'Pack104.Pattern4x007.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x007
+'Pack104.Pattern4x008.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x008
+'Pack104.LedgerA09.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerA09
+'Pack104.Pattern4x009.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x009
+'Pack104.Pattern4x010.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x010
+'Pack104.LedgerA10.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerA10
+'Pack104.Pattern4x011.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x011
+'Pack104.Pattern4x012.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x012
+'Pack104.LedgerA11.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerA11
+'Pack104.Pattern4x013.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x013
+'Pack104.Pattern4x014.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x014
+'Pack104.Pattern4x015.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x015
+'Pack104.LedgerA12.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerA12
+'Pack104.Pattern4x016.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x016
+'Pack104.Pattern4x017.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x017
+'Pack104.Pattern4x018.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x018
+'Pack104.Pattern4x019.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x019
+'Pack104.LedgerA13.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerA13
+'Pack104.Pattern4x020.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x020
+'Pack104.Pattern4x021.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x021
+'Pack104.Pattern4x022.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x022
+'Pack104.Pattern4x023.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x023
+'Pack104.Pattern4x024.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x024
+'Pack104.Pattern4x025.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x025
+'Pack104.Pattern4x026.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x026
+'Pack104.Pattern4x027.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x027
+'Pack104.Pattern4x028.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x028
+'Pack104.Pattern4x029.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x029
+'Pack104.LedgerA14.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerA14
+'Pack104.Pattern4x030.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x030
+'Pack104.Pattern4x031.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x031
+'Pack104.Pattern4x032.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x032
+'Pack104.Pattern4x033.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x033
+'Pack104.Pattern4x034.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x034
+'Pack104.Pattern4x035.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x035
+'Pack104.Pattern4x036.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x036
+'Pack104.Pattern4x037.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x037
+'Pack104.Pattern4x038.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x038
+'Pack104.Pattern4x039.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x039
+'Pack104.Pattern4x040.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x040
+'Pack104.Pattern4x041.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x041
+'Pack104.Pattern4x042.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x042
+'Pack104.Pattern4x043.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x043
+'Pack104.Pattern4x044.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x044
+'Pack104.Pattern4x045.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x045
+'Pack104.Pattern4x046.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x046
+'Pack104.Pattern4x047.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x047
+'Pack104.Pattern4x048.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x048
+'Pack104.Pattern4x049.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x049
+'Pack104.Pattern4x050.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x050
+'Pack104.Pattern4x051.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x051
+'Pack104.LedgerA15.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerA15
+'Pack104.Pattern4x052.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x052
+'Pack104.Pattern4x053.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x053
+'Pack104.Pattern4x054.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern4x054
+'Pack104.LedgerA16.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerA16
+'Pack104.SmallSystems.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack104.SmallSystems.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SmallSystems
+'Pack104.Pattern5x875.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x875
+'Pack104.Pattern5x885.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x885
+'Pack104.Pattern5x884.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x884
+'Pack104.Pattern5x897.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x897
+'Pack104.Pattern5x872.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x872
+'Pack104.Pattern5x879.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x879
+'Pack104.Pattern5x876.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x876
+'Pack104.Pattern5x878.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x878
+'Pack104.Pattern5x846.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x846
+'Pack104.Pattern5x886.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x886
+'Pack104.Pattern5x631.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x631
+'Pack104.Pattern5x882.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x882
+'Pack104.Pattern5x891.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x891
+'Pack104.Pattern5x873.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x873
+'Pack104.Pattern5x887.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x887
+'Pack104.Pattern5x845.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x845
+'Pack104.Pattern5x896.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x896
+'Pack104.Pattern5x877.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x877
+'Pack104.Pattern5x892.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x892
+'Pack104.Pattern5x859.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x859
+'Pack104.Pattern5x802.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x802
+'Pack104.Pattern5x856.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x856
+'Pack104.LedgerB00.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerB00
+'Pack104.Pattern5x569.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x569
+'Pack104.Pattern5x646.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x646
+'Pack104.Pattern5x575.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x575
+'Pack104.Pattern5x857.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x857
+'Pack104.Pattern5x858.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x858
+'Pack104.Pattern5x559.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x559
+'Pack104.Pattern5x871.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x871
+'Pack104.Pattern5x551.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x551
+'Pack104.Pattern5x552.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x552
+'Pack104.Pattern5x571.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x571
+'Pack104.Pattern5x642.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x642
+'Pack104.Pattern5x795.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x795
+'Pack104.Pattern5x801.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x801
+'Pack104.Pattern5x587.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x587
+'Pack104.Pattern5x527.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x527
+'Pack104.Pattern5x779.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x779
+'Pack104.Pattern5x798.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x798
+'Pack104.Pattern5x810.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x810
+'Pack104.Pattern5x576.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x576
+'Pack104.Pattern5x360.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x360
+'Pack104.Pattern5x865.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x865
+'Pack104.Pattern5x790.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x790
+'Pack104.LedgerB01.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerB01
+'Pack104.Pattern5x869.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x869
+'Pack104.Pattern5x888.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x888
+'Pack104.Pattern5x342.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x342
+'Pack104.Pattern5x812.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x812
+'Pack104.Pattern5x553.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x553
+'Pack104.Pattern5x358.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x358
+'Pack104.Pattern5x539.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x539
+'Pack104.Pattern5x881.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x881
+'Pack104.Pattern5x395.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x395
+'Pack104.Pattern5x893.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x893
+'Pack104.Pattern5x367.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x367
+'Pack104.Pattern5x380.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x380
+'Pack104.Pattern5x545.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x545
+'Pack104.Pattern5x811.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x811
+'Pack104.Pattern5x451.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x451
+'Pack104.Pattern5x369.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x369
+'Pack104.Pattern5x889.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x889
+'Pack104.Pattern5x822.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x822
+'Pack104.Pattern5x347.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x347
+'Pack104.Pattern5x808.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x808
+'Pack104.Pattern5x537.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x537
+'Pack104.Pattern5x582.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x582
+'Pack104.LedgerB02.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerB02
+'Pack104.Pattern5x577.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x577
+'Pack104.Pattern5x336.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x336
+'Pack104.Pattern5x820.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x820
+'Pack104.Pattern5x334.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x334
+'Pack104.Pattern5x528.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x528
+'Pack104.Pattern5x448.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x448
+'Pack104.Pattern5x437.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x437
+'Pack104.Pattern5x643.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x643
+'Pack104.Pattern5x578.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x578
+'Pack104.Pattern5x789.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x789
+'Pack104.Pattern5x572.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x572
+'Pack104.Pattern5x426.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x426
+'Pack104.Pattern5x332.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x332
+'Pack104.Pattern5x529.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x529
+'Pack104.Pattern5x791.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x791
+'Pack104.Pattern5x781.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x781
+'Pack104.Pattern5x601.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x601
+'Pack104.Pattern5x640.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x640
+'Pack104.Pattern5x409.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x409
+'Pack104.Pattern5x855.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x855
+'Pack104.Pattern5x431.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x431
+'Pack104.Pattern5x785.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x785
+'Pack104.LedgerB03.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerB03
+'Pack104.Pattern5x401.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x401
+'Pack104.Pattern5x524.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x524
+'Pack104.Pattern5x819.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x819
+'Pack104.Pattern5x424.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x424
+'Pack104.Pattern5x446.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x446
+'Pack104.Pattern5x441.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x441
+'Pack104.Pattern5x548.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x548
+'Pack104.Pattern5x641.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x641
+'Pack104.Pattern5x411.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x411
+'Pack104.Pattern5x591.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x591
+'Pack104.Pattern5x364.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x364
+'Pack104.Pattern5x370.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x370
+'Pack104.Pattern5x792.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x792
+'Pack104.Pattern5x854.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x854
+'Pack104.Pattern5x433.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x433
+'Pack104.Pattern5x848.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x848
+'Pack104.Pattern5x579.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x579
+'Pack104.Pattern5x777.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x777
+'Pack104.Pattern5x567.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x567
+'Pack104.Pattern5x541.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x541
+'Pack104.Pattern5x349.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x349
+'Pack104.Pattern5x429.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x429
+'Pack104.LedgerB04.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerB04
+'Pack104.Pattern5x536.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x536
+'Pack104.Pattern5x778.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x778
+'Pack104.Pattern5x449.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x449
+'Pack104.Pattern5x439.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x439
+'Pack104.Pattern5x566.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x566
+'Pack104.Pattern5x435.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x435
+'Pack104.Pattern5x605.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x605
+'Pack104.Pattern5x813.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x813
+'Pack104.Pattern5x868.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x868
+'Pack104.Pattern5x814.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x814
+'Pack104.Pattern5x796.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x796
+'Pack104.Pattern5x407.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x407
+'Pack104.Pattern5x637.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x637
+'Pack104.Pattern5x806.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x806
+'Pack104.Pattern5x647.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x647
+'Pack104.Pattern5x416.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x416
+'Pack104.Pattern5x405.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x405
+'Pack104.Pattern5x596.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x596
+'Pack104.Pattern5x589.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x589
+'Pack104.Pattern5x350.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x350
+'Pack104.Pattern5x530.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x530
+'Pack104.Pattern5x404.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x404
+'Pack104.LedgerB05.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerB05
+'Pack104.Pattern5x780.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x780
+'Pack104.Pattern5x860.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x860
+'Pack104.Pattern5x434.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x434
+'Pack104.Pattern5x598.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x598
+'Pack104.Pattern5x428.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x428
+'Pack104.Pattern5x389.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x389
+'Pack104.Pattern5x354.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x354
+'Pack104.Pattern5x805.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x805
+'Pack104.Pattern5x883.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x883
+'Pack104.Pattern5x634.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x634
+'Pack104.Pattern5x590.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x590
+'Pack104.Pattern5x574.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x574
+'Pack104.Pattern5x639.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x639
+'Pack104.Pattern5x584.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x584
+'Pack104.Pattern5x344.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x344
+'Pack104.Pattern5x556.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x556
+'Pack104.Pattern5x420.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x420
+'Pack104.Pattern5x593.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x593
+'Pack104.Pattern5x773.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x773
+'Pack104.Pattern5x402.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x402
+'Pack104.Pattern5x368.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x368
+'Pack104.Pattern5x445.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x445
+'Pack104.LedgerB06.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerB06
+'Pack104.Pattern5x382.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x382
+'Pack104.Pattern5x375.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x375
+'Pack104.Pattern5x864.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x864
+'Pack104.Pattern5x355.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x355
+'Pack104.Pattern5x538.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x538
+'Pack104.Pattern5x391.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x391
+'Pack104.Pattern5x383.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x383
+'Pack104.Pattern5x592.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x592
+'Pack104.Pattern5x638.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x638
+'Pack104.Pattern5x635.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x635
+'Pack104.Pattern5x339.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x339
+'Pack104.Pattern5x644.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x644
+'Pack104.Pattern5x809.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x809
+'Pack104.Pattern5x555.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x555
+'Pack104.Pattern5x345.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x345
+'Pack104.Pattern5x815.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x815
+'Pack104.Pattern5x851.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x851
+'Pack104.Pattern5x867.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x867
+'Pack104.Pattern5x452.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x452
+'Pack104.Pattern5x561.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x561
+'Pack104.Pattern5x547.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x547
+'Pack104.Pattern5x636.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x636
+'Pack104.LedgerB07.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerB07
+'Pack104.Pattern5x776.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x776
+'Pack104.Pattern5x379.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x379
+'Pack104.Pattern5x565.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x565
+'Pack104.Pattern5x385.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x385
+'Pack104.Pattern5x568.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x568
+'Pack104.Pattern5x408.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x408
+'Pack104.Pattern5x357.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x357
+'Pack104.Pattern5x549.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x549
+'Pack104.Pattern5x583.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x583
+'Pack104.Pattern5x415.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x415
+'Pack104.Pattern5x794.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x794
+'Pack104.Pattern5x554.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x554
+'Pack104.Pattern5x531.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x531
+'Pack104.Pattern5x353.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x353
+'Pack104.Pattern5x546.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x546
+'Pack104.Pattern5x365.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x365
+'Pack104.Pattern5x816.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x816
+'Pack104.Pattern5x521.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x521
+'Pack104.Pattern5x341.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x341
+'Pack104.Pattern5x377.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x377
+'Pack104.Pattern5x606.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x606
+'Pack104.Pattern5x786.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x786
+'Pack104.LedgerB08.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerB08
+'Pack104.Pattern5x580.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x580
+'Pack104.Pattern5x522.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x522
+'Pack104.Pattern5x436.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x436
+'Pack104.Pattern5x849.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x849
+'Pack104.Pattern5x853.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x853
+'Pack104.Pattern5x585.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x585
+'Pack104.Pattern5x870.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x870
+'Pack104.Pattern5x526.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x526
+'Pack104.Pattern5x558.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x558
+'Pack104.Pattern5x362.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x362
+'Pack104.Pattern5x535.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x535
+'Pack104.Pattern5x392.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x392
+'Pack104.Pattern5x562.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x562
+'Pack104.Pattern5x444.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x444
+'Pack104.Pattern5x774.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x774
+'Pack104.Pattern5x338.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x338
+'Pack104.Pattern5x430.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x430
+'Pack104.Pattern5x372.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x372
+'Pack104.Pattern5x610.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x610
+'Pack104.Pattern5x386.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x386
+'Pack104.Pattern5x563.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x563
+'Pack104.Pattern5x443.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x443
+'Pack104.LedgerB09.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerB09
+'Pack104.Pattern5x340.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x340
+'Pack104.Pattern5x440.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x440
+'Pack104.Pattern5x880.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x880
+'Pack104.Pattern5x418.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x418
+'Pack104.Pattern5x597.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x597
+'Pack104.Pattern5x356.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x356
+'Pack104.Pattern5x570.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x570
+'Pack104.Pattern5x442.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x442
+'Pack104.Pattern5x821.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x821
+'Pack104.Pattern5x784.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x784
+'Pack104.Pattern5x890.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x890
+'Pack104.Pattern5x343.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x343
+'Pack104.Pattern5x374.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x374
+'Pack104.Pattern5x373.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x373
+'Pack104.Pattern5x852.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x852
+'Pack104.Pattern5x412.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x412
+'Pack104.Pattern5x363.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x363
+'Pack104.Pattern5x632.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x632
+'Pack104.Pattern5x371.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x371
+'Pack104.Pattern5x399.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x399
+'Pack104.Pattern5x604.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x604
+'Pack104.Pattern5x413.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x413
+'Pack104.LedgerB10.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerB10
+'Pack104.Pattern5x611.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x611
+'Pack104.Pattern5x800.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x800
+'Pack104.Pattern5x534.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x534
+'Pack104.Pattern5x406.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x406
+'Pack104.Pattern5x612.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x612
+'Pack104.Pattern5x581.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x581
+'Pack104.Pattern5x803.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x803
+'Pack104.Pattern5x797.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x797
+'Pack104.Pattern5x523.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x523
+'Pack104.Pattern5x603.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x603
+'Pack104.Pattern5x599.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x599
+'Pack104.Pattern5x387.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x387
+'Pack104.Pattern5x335.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x335
+'Pack104.Pattern5x557.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x557
+'Pack104.Pattern5x894.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x894
+'Pack104.Pattern5x400.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x400
+'Pack104.Pattern5x817.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x817
+'Pack104.Pattern5x633.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x633
+'Pack104.Pattern5x850.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x850
+'Pack104.Pattern5x595.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x595
+'Pack104.Pattern5x422.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x422
+'Pack104.Pattern5x417.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x417
+'Pack104.LedgerB11.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerB11
+'Pack104.Pattern5x608.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x608
+'Pack104.Pattern5x398.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x398
+'Pack104.Pattern5x333.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x333
+'Pack104.Pattern5x607.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x607
+'Pack104.Pattern5x863.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x863
+'Pack104.Pattern5x818.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x818
+'Pack104.Pattern5x550.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x550
+'Pack104.Pattern5x560.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x560
+'Pack104.Pattern5x384.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x384
+'Pack104.Pattern5x861.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x861
+'Pack104.Pattern5x594.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x594
+'Pack104.Pattern5x346.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x346
+'Pack104.Pattern5x427.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x427
+'Pack104.Pattern5x542.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x542
+'Pack104.Pattern5x586.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x586
+'Pack104.Pattern5x648.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x648
+'Pack104.Pattern5x862.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x862
+'Pack104.Pattern5x419.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x419
+'Pack104.Pattern5x630.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x630
+'Pack104.Pattern5x588.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x588
+'Pack104.Pattern5x782.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x782
+'Pack104.Pattern5x394.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x394
+'Pack104.LedgerB12.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerB12
+'Pack104.Pattern5x393.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x393
+'Pack104.Pattern5x540.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x540
+'Pack104.Pattern5x421.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x421
+'Pack104.Pattern5x775.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x775
+'Pack104.Pattern5x866.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x866
+'Pack104.Pattern5x396.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x396
+'Pack104.Pattern5x532.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x532
+'Pack104.Pattern5x397.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x397
+'Pack104.Pattern5x337.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x337
+'Pack104.Pattern5x376.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x376
+'Pack104.Pattern5x804.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x804
+'Pack104.Pattern5x823.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x823
+'Pack104.Pattern5x378.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x378
+'Pack104.Pattern5x381.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x381
+'Pack104.Pattern5x609.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x609
+'Pack104.Pattern5x366.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x366
+'Pack104.Pattern5x359.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x359
+'Pack104.Pattern5x787.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x787
+'Pack104.Pattern5x543.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x543
+'Pack104.Pattern5x645.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x645
+'Pack104.Pattern5x432.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x432
+'Pack104.Pattern5x520.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x520
+'Pack104.LedgerB13.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerB13
+'Pack104.Pattern5x895.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x895
+'Pack104.Pattern5x799.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x799
+'Pack104.Pattern5x438.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x438
+'Pack104.Pattern5x600.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x600
+'Pack104.Pattern5x807.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x807
+'Pack104.Pattern5x564.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x564
+'Pack104.Pattern5x450.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x450
+'Pack104.Pattern5x602.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x602
+'Pack104.Pattern5x793.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x793
+'Pack104.Pattern5x425.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x425
+'Pack104.Pattern5x447.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x447
+'Pack104.Pattern5x352.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x352
+'Pack104.Pattern5x544.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x544
+'Pack104.Pattern5x533.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x533
+'Pack104.Pattern5x525.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x525
+'Pack104.Pattern5x351.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x351
+'Pack104.Pattern5x874.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x874
+'Pack104.Pattern5x847.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x847
+'Pack104.Pattern5x361.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x361
+'Pack104.Pattern5x423.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x423
+'Pack104.Pattern5x788.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x788
+'Pack104.Pattern5x403.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x403
+'Pack104.LedgerB14.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerB14
+'Pack104.Pattern5x783.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x783
+'Pack104.Pattern5x573.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x573
+'Pack104.Pattern5x390.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x390
+'Pack104.Pattern5x348.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x348
+'Pack104.Pattern5x414.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x414
+'Pack104.Pattern5x388.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x388
+'Pack104.Pattern5x410.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x410
+'Pack104.LedgerB15.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerB15
+'Pack104.FiveSeven.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack104.FiveSeven.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveSeven
+'Pack104.Pattern5x085.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x085
+'Pack104.Pattern5x062.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x062
+'Pack104.Pattern5x735.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x735
+'Pack104.Pattern5x056.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x056
+'Pack104.Pattern5x075.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x075
+'Pack104.Pattern5x206.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x206
+'Pack104.Pattern5x070.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x070
+'Pack104.Pattern5x165.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x165
+'Pack104.Pattern5x166.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x166
+'Pack104.Pattern5x142.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x142
+'Pack104.Pattern5x742.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x742
+'Pack104.Pattern5x495.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x495
+'Pack104.Pattern5x037.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x037
+'Pack104.Pattern5x017.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x017
+'Pack104.Pattern5x229.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x229
+'Pack104.Pattern5x042.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x042
+'Pack104.Pattern5x038.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x038
+'Pack104.Pattern5x243.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x243
+'Pack104.Pattern5x049.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x049
+'Pack104.Pattern5x322.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x322
+'Pack104.Pattern5x152.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x152
+'Pack104.Pattern5x104.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x104
+'Pack104.LedgerC00.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerC00
+'Pack104.Pattern5x088.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x088
+'Pack104.Pattern5x120.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x120
+'Pack104.Pattern5x151.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x151
+'Pack104.Pattern5x191.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x191
+'Pack104.Pattern5x326.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x326
+'Pack104.Pattern5x116.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x116
+'Pack104.Pattern5x295.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x295
+'Pack104.Pattern5x097.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x097
+'Pack104.Pattern5x746.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x746
+'Pack104.Pattern5x216.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x216
+'Pack104.Pattern5x138.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x138
+'Pack104.Pattern5x177.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x177
+'Pack104.Pattern5x014.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x014
+'Pack104.Pattern5x000.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x000
+'Pack104.Pattern5x052.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x052
+'Pack104.Pattern5x040.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x040
+'Pack104.Pattern5x051.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x051
+'Pack104.Pattern5x274.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x274
+'Pack104.Pattern5x469.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x469
+'Pack104.Pattern5x197.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x197
+'Pack104.Pattern5x128.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x128
+'Pack104.Pattern5x023.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x023
+'Pack104.LedgerC01.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerC01
+'Pack104.Pattern5x078.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x078
+'Pack104.Pattern5x487.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x487
+'Pack104.Pattern5x154.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x154
+'Pack104.Pattern5x048.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x048
+'Pack104.Pattern5x331.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x331
+'Pack104.Pattern5x148.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x148
+'Pack104.Pattern5x679.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x679
+'Pack104.Pattern5x199.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x199
+'Pack104.Pattern5x161.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x161
+'Pack104.Pattern5x107.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x107
+'Pack104.Pattern5x269.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x269
+'Pack104.Pattern5x275.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x275
+'Pack104.Pattern5x225.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x225
+'Pack104.Pattern5x071.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x071
+'Pack104.Pattern5x315.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x315
+'Pack104.Pattern5x483.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x483
+'Pack104.Pattern5x499.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x499
+'Pack104.Pattern5x297.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x297
+'Pack104.Pattern5x303.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x303
+'Pack104.Pattern5x092.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x092
+'Pack104.Pattern5x237.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x237
+'Pack104.Pattern5x321.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x321
+'Pack104.LedgerC02.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerC02
+'Pack104.Pattern5x170.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x170
+'Pack104.Pattern5x309.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x309
+'Pack104.Pattern5x009.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x009
+'Pack104.Pattern5x035.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x035
+'Pack104.Pattern5x022.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x022
+'Pack104.Pattern5x494.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x494
+'Pack104.Pattern5x235.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x235
+'Pack104.Pattern5x268.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x268
+'Pack104.Pattern5x238.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x238
+'Pack104.Pattern5x089.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x089
+'Pack104.Pattern5x100.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x100
+'Pack104.Pattern5x036.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x036
+'Pack104.Pattern5x106.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x106
+'Pack104.Pattern5x504.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x504
+'Pack104.Pattern5x480.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x480
+'Pack104.Pattern5x059.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x059
+'Pack104.Pattern5x044.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x044
+'Pack104.Pattern5x156.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x156
+'Pack104.Pattern5x130.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x130
+'Pack104.Pattern5x207.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x207
+'Pack104.Pattern5x227.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x227
+'Pack104.Pattern5x187.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x187
+'Pack104.LedgerC03.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerC03
+'Pack104.Pattern5x080.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x080
+'Pack104.Pattern5x325.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x325
+'Pack104.Pattern5x242.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x242
+'Pack104.Pattern5x293.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x293
+'Pack104.Pattern5x486.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x486
+'Pack104.Pattern5x101.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x101
+'Pack104.Pattern5x084.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x084
+'Pack104.Pattern5x033.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x033
+'Pack104.Pattern5x313.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x313
+'Pack104.Pattern5x245.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x245
+'Pack104.Pattern5x300.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x300
+'Pack104.Pattern5x329.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x329
+'Pack104.Pattern5x684.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x684
+'Pack104.Pattern5x175.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x175
+'Pack104.Pattern5x068.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x068
+'Pack104.Pattern5x041.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x041
+'Pack104.Pattern5x463.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x463
+'Pack104.Pattern5x122.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x122
+'Pack104.Pattern5x289.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x289
+'Pack104.Pattern5x112.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x112
+'Pack104.Pattern5x114.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x114
+'Pack104.Pattern5x025.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x025
+'Pack104.LedgerC04.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerC04
+'Pack104.Pattern5x063.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x063
+'Pack104.Pattern5x183.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x183
+'Pack104.Pattern5x252.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x252
+'Pack104.Pattern5x099.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x099
+'Pack104.Pattern5x205.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x205
+'Pack104.Pattern5x050.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x050
+'Pack104.Pattern5x047.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x047
+'Pack104.Pattern5x143.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x143
+'Pack104.Pattern5x195.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x195
+'Pack104.Pattern5x026.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x026
+'Pack104.Pattern5x153.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x153
+'Pack104.Pattern5x103.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x103
+'Pack104.Pattern5x167.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x167
+'Pack104.Pattern5x030.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x030
+'Pack104.Pattern5x144.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x144
+'Pack104.Pattern5x039.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x039
+'Pack104.Pattern5x500.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x500
+'Pack104.Pattern5x505.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x505
+'Pack104.Pattern5x096.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x096
+'Pack104.Pattern5x674.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x674
+'Pack104.Pattern5x011.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x011
+'Pack104.Pattern5x240.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x240
+'Pack104.LedgerC05.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerC05
+'Pack104.Pattern5x188.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x188
+'Pack104.Pattern5x113.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x113
+'Pack104.Pattern5x155.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x155
+'Pack104.Pattern5x010.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x010
+'Pack104.Pattern5x021.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x021
+'Pack104.Pattern5x200.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x200
+'Pack104.Pattern5x178.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x178
+'Pack104.Pattern5x267.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x267
+'Pack104.Pattern5x307.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x307
+'Pack104.Pattern5x082.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x082
+'Pack104.Pattern5x475.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x475
+'Pack104.Pattern5x149.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x149
+'Pack104.Pattern5x001.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x001
+'Pack104.Pattern5x474.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x474
+'Pack104.Pattern5x201.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x201
+'Pack104.Pattern5x168.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x168
+'Pack104.Pattern5x163.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x163
+'Pack104.Pattern5x110.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x110
+'Pack104.Pattern5x176.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x176
+'Pack104.Pattern5x124.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x124
+'Pack104.Pattern5x147.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x147
+'Pack104.Pattern5x007.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x007
+'Pack104.LedgerC06.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerC06
+'Pack104.Pattern5x173.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x173
+'Pack104.Pattern5x087.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x087
+'Pack104.Pattern5x272.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x272
+'Pack104.Pattern5x291.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x291
+'Pack104.Pattern5x306.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x306
+'Pack104.Pattern5x108.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x108
+'Pack104.Pattern5x133.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x133
+'Pack104.Pattern5x253.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x253
+'Pack104.Pattern5x255.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x255
+'Pack104.Pattern5x209.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x209
+'Pack104.Pattern5x294.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x294
+'Pack104.Pattern5x519.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x519
+'Pack104.Pattern5x221.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x221
+'Pack104.Pattern5x492.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x492
+'Pack104.Pattern5x189.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x189
+'Pack104.Pattern5x260.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x260
+'Pack104.Pattern5x127.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x127
+'Pack104.Pattern5x517.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x517
+'Pack104.Pattern5x473.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x473
+'Pack104.Pattern5x069.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x069
+'Pack104.Pattern5x467.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x467
+'Pack104.Pattern5x002.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x002
+'Pack104.LedgerC07.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerC07
+'Pack104.Pattern5x282.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x282
+'Pack104.Pattern5x072.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x072
+'Pack104.Pattern5x479.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x479
+'Pack104.Pattern5x254.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x254
+'Pack104.Pattern5x171.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x171
+'Pack104.Pattern5x019.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x019
+'Pack104.Pattern5x117.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x117
+'Pack104.Pattern5x005.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x005
+'Pack104.Pattern5x174.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x174
+'Pack104.Pattern5x182.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x182
+'Pack104.Pattern5x135.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x135
+'Pack104.Pattern5x150.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x150
+'Pack104.Pattern5x046.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x046
+'Pack104.Pattern5x076.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x076
+'Pack104.Pattern5x086.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x086
+'Pack104.Pattern5x476.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x476
+'Pack104.Pattern5x180.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x180
+'Pack104.Pattern5x290.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x290
+'Pack104.Pattern5x027.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x027
+'Pack104.Pattern5x222.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x222
+'Pack104.Pattern5x102.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x102
+'Pack104.Pattern5x721.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x721
+'Pack104.LedgerC08.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerC08
+'Pack104.Pattern5x518.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x518
+'Pack104.Pattern5x134.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x134
+'Pack104.Pattern5x137.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x137
+'Pack104.Pattern5x208.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x208
+'Pack104.Pattern5x506.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x506
+'Pack104.Pattern5x460.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x460
+'Pack104.Pattern5x186.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x186
+'Pack104.Pattern5x020.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x020
+'Pack104.Pattern5x145.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x145
+'Pack104.Pattern5x179.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x179
+'Pack104.Pattern5x140.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x140
+'Pack104.Pattern5x286.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x286
+'Pack104.Pattern5x318.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x318
+'Pack104.Pattern5x119.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x119
+'Pack104.Pattern5x016.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x016
+'Pack104.Pattern5x172.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x172
+'Pack104.Pattern5x121.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x121
+'Pack104.Pattern5x125.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x125
+'Pack104.Pattern5x512.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x512
+'Pack104.Pattern5x029.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x029
+'Pack104.Pattern5x095.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x095
+'Pack104.Pattern5x060.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x060
+'Pack104.LedgerC09.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerC09
+'Pack104.Pattern5x213.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x213
+'Pack104.Pattern5x157.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x157
+'Pack104.Pattern5x159.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x159
+'Pack104.Pattern5x024.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x024
+'Pack104.Pattern5x283.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x283
+'Pack104.Pattern5x115.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x115
+'Pack104.Pattern5x057.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x057
+'Pack104.Pattern5x308.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x308
+'Pack104.Pattern5x105.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x105
+'Pack104.Pattern5x292.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x292
+'Pack104.Pattern5x219.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x219
+'Pack104.Pattern5x141.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x141
+'Pack104.Pattern5x053.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x053
+'Pack104.Pattern5x034.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x034
+'Pack104.Pattern5x210.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x210
+'Pack104.Pattern5x244.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x244
+'Pack104.Pattern5x489.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x489
+'Pack104.Pattern5x132.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x132
+'Pack104.Pattern5x067.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x067
+'Pack104.Pattern5x468.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x468
+'Pack104.Pattern5x323.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x323
+'Pack104.Pattern5x265.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x265
+'Pack104.LedgerC10.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerC10
+'Pack104.Pattern5x093.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x093
+'Pack104.Pattern5x065.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x065
+'Pack104.Pattern5x061.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x061
+'Pack104.Pattern5x181.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x181
+'Pack104.Pattern5x006.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x006
+'Pack104.Pattern5x136.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x136
+'Pack104.Pattern5x169.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x169
+'Pack104.Pattern5x083.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x083
+'Pack104.Pattern5x270.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x270
+'Pack104.Pattern5x249.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x249
+'Pack104.Pattern5x763.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x763
+'Pack104.Pattern5x324.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x324
+'Pack104.Pattern5x314.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x314
+'Pack104.Pattern5x004.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x004
+'Pack104.Pattern5x129.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x129
+'Pack104.Pattern5x074.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x074
+'Pack104.Pattern5x073.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x073
+'Pack104.Pattern5x094.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x094
+'Pack104.Pattern5x160.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x160
+'Pack104.Pattern5x109.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x109
+'Pack104.Pattern5x228.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x228
+'Pack104.Pattern5x212.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x212
+'Pack104.LedgerC11.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerC11
+'Pack104.Pattern5x311.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x311
+'Pack104.Pattern5x224.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x224
+'Pack104.Pattern5x098.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x098
+'Pack104.Pattern5x218.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x218
+'Pack104.Pattern5x287.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x287
+'Pack104.Pattern5x768.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x768
+'Pack104.Pattern5x064.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x064
+'Pack104.Pattern5x477.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x477
+'Pack104.Pattern5x198.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x198
+'Pack104.Pattern5x077.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x077
+'Pack104.Pattern5x012.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x012
+'Pack104.Pattern5x031.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x031
+'Pack104.Pattern5x015.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x015
+'Pack104.Pattern5x211.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x211
+'Pack104.Pattern5x496.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x496
+'Pack104.Pattern5x139.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x139
+'Pack104.Pattern5x675.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x675
+'Pack104.Pattern5x045.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x045
+'Pack104.Pattern5x185.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x185
+'Pack104.Pattern5x090.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x090
+'Pack104.Pattern5x081.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x081
+'Pack104.Pattern5x736.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x736
+'Pack104.LedgerC12.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerC12
+'Pack104.Pattern5x717.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x717
+'Pack104.Pattern5x266.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x266
+'Pack104.Pattern5x018.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x018
+'Pack104.Pattern5x259.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x259
+'Pack104.Pattern5x162.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x162
+'Pack104.Pattern5x223.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x223
+'Pack104.Pattern5x220.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x220
+'Pack104.Pattern5x184.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x184
+'Pack104.Pattern5x028.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x028
+'Pack104.Pattern5x158.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x158
+'Pack104.Pattern5x651.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x651
+'Pack104.Pattern5x327.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x327
+'Pack104.Pattern5x271.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x271
+'Pack104.Pattern5x032.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x032
+'Pack104.Pattern5x164.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x164
+'Pack104.Pattern5x066.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x066
+'Pack104.Pattern5x258.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x258
+'Pack104.Pattern5x146.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x146
+'Pack104.Pattern5x503.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x503
+'Pack104.Pattern5x008.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x008
+'Pack104.Pattern5x281.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x281
+'Pack104.Pattern5x003.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x003
+'Pack104.LedgerC13.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerC13
+'Pack104.Pattern5x277.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x277
+'Pack104.Pattern5x111.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x111
+'Pack104.Pattern5x493.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x493
+'Pack104.Pattern5x239.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x239
+'Pack104.Pattern5x013.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x013
+'Pack104.Pattern5x485.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x485
+'Pack104.Pattern5x285.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x285
+'Pack104.Pattern5x490.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x490
+'Pack104.Pattern5x241.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x241
+'Pack104.Pattern5x055.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x055
+'Pack104.Pattern5x759.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x759
+'Pack104.Pattern5x123.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x123
+'Pack104.Pattern5x471.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x471
+'Pack104.Pattern5x328.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x328
+'Pack104.Pattern5x091.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x091
+'Pack104.Pattern5x246.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x246
+'Pack104.Pattern5x054.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x054
+'Pack104.Pattern5x261.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x261
+'Pack104.Pattern5x131.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x131
+'Pack104.Pattern5x215.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x215
+'Pack104.Pattern5x263.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x263
+'Pack104.Pattern5x118.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x118
+'Pack104.LedgerC14.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerC14
+'Pack104.Pattern5x716.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x716
+'Pack104.Pattern5x043.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x043
+'Pack104.Pattern5x251.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x251
+'Pack104.Pattern5x310.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x310
+'Pack104.Pattern5x478.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x478
+'Pack104.Pattern5x058.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x058
+'Pack104.Pattern5x079.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pattern5x079
+'Pack104.LedgerC15.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LedgerC15
+'Pack104.FiveEight.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack104.FiveEight.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiveEight
+'Pack104.FullRecords.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack104.FullRecords.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FullRecords
+'Pack104.Known7.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Known7
+'Pack104.Known8.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Known8
+'Pack104.ExtraRecords.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ExtraRecords
+'Pack104.excludeTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TraceSafety
+'Pack104.literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SavedTables
+'Pack104.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack104.passRemaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BlockSafety
+'Pack104.supplement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack104.ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack104.lookupExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LookupSafe
+'Pack104.Residue7.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Residue7
+'Pack104.shortProof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack104.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SevenBook
+'Pack104.Residue8.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Residue8
+'Pack104.allDemand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack104.classified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack104.covered7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack104.exactly7' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ExactKeys
+'Pack104.SignedInput00.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignedInput00
+'Pack104.SignedInput01.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignedInput01
+'Pack104.SignedInput02.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignedInput02
+'Pack104.SignedInput03.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignedInput03
+'Pack104.SignedInput04.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignedInput04
+'Pack104.SignedInput05.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignedInput05
+'Pack104.SignedInput06.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignedInput06
+'Pack104.SignedInput07.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignedInput07
+'Pack104.SignedInput08.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignedInput08
+'Pack104.SignedInput09.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignedInput09
+'Pack104.SignedInput10.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignedInput10
+'Pack104.SignedInput11.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignedInput11
+'Pack104.SignedInput12.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignedInput12
+'Pack104.SignedInput13.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignedInput13
+'Pack104.SignedInput14.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignedInput14
+'Pack104.SignedInput15.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignedInput15
+'Pack104.SignedInput16.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignedInput16
+'Pack104.SignedInput17.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignedInput17
+'Pack104.SignedInput18.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignedInput18
+'Pack104.SignedInput19.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignedInput19
+'Pack104.SignedInput20.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignedInput20
+'Pack104.SignedInput21.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignedInput21
+'Pack104.SignedInput22.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignedInput22
+'Pack104.SignedInput23.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignedInput23
+'Pack104.SignedInput24.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignedInput24
+'Pack104.SignedInput25.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignedInput25
+'Pack104.SignedInput26.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignedInput26
+'Pack104.SignedInput27.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignedInput27
+'Pack104.SignedInput28.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignedInput28
+'Pack104.SignedInput29.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignedInput29
+'Pack104.SignedTables.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack104.SignedTables.distinct' does not depend on any axioms
+replaying SignedTables
+'Pack104.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack104.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack104.available' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ResidualTask

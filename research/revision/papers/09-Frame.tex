@@ -1,0 +1,136 @@
+\input{common}
+\title[Strict rank for a 24-tile frame]{A minimal 24-tile receiving set with strict rank\\ in characteristic zero and every prime above 24}
+\date{Research manuscript 09 $\cdot$ 17 December 2026}
+\begin{document}
+\begin{abstract}
+A natural approach to forcing congruent pieces in equal-area hexagon partitions is to group faces until the seam equations have the least possible rank on within-class differences. We show that minimality of the receiving set, skew symmetry of the support pairing and synchronized prime denominators do not suffice. A 24-tile set inside every prime-count construction of the companion paper, for $p\ge73$, has strict rank for every nontrivial grouping, even with independently exchanged factors. An integral certificate treats all prime fields of characteristic greater than 24, including those where the Gram matrix is singular.
+\end{abstract}
+\maketitle
+
+\section{The question}
+Take a rational equal-area partition of the unit regular hexagon on the triangular grid, with $p$ pieces for a prime $p\ge73$. Use lattice vectors at $60^\circ$, so each piece has area $3/p$. Work in a trivalent resolution as in~\cite{A}. An internal support continues straight through a T-junction. At a Y-junction the three signed coordinate readings sum to zero. Hold the outer scale fixed for variations. A piece's shape records its directed edge lengths. For a set $I$ record, on each support, the difference between the totals of the lengths on the two sides contributed by $I$. A \emph{receiving set} has boundary-difference rank two and can realize any zero-sum vector of area derivatives on $I$ without changing shapes outside $I$. Call it minimal if $|I|\ge2$ and it has no proper receiving subset of size at least two.
+
+Our example is a parallelogram tiled in two directions. We call this region the frame. Write $w_i,y_i$ for the two spans of each tile so that $w_i y_i=3/p$. Include the frame as face 0, with its second span negated. For each face record right minus left in a matrix $X$ of vertical supports, and top minus bottom in $Y$ of horizontal supports, reversing the latter sign at face 0. The names horizontal and vertical refer to rectangular coordinates before the map to the parallelogram. The seam map on a pair of span vectors is
+\[
+ \mathcal D(w,y)=(Y^\top w,X^\top y).
+\]
+For a partition into $c$ classes of the 24 internal faces, choose within each face whether to swap its two entries. In these aligned coordinates let $F$ be the subspace having zero sum in each class separately in each coordinate, with both exterior entries zero. Use the inverse swaps to express $F$ in the original coordinates. Let $D_F$ represent $\mathcal D|_F$.
+\begin{theorem}\label{main}
+The construction of~\cite{C} at each prime $p\ge73$ contains a minimal receiving set of 24 parallelograms, with $X^\top Y=0$. Each face, including the exterior, has span valuations $\{0,-1\}$ at $p$. Yet for every $c<24$ and all choices of swaps,
+\[
+ \rank D_F\ \ge\ 25-c
+\]
+over $\Q$ and over $\F_q$ for every prime $q>24$.
+\end{theorem}
+The prime $p$ controls the geometry. The characteristic $q$ of the rank test can vary independently. This distinction matters when a modular relation is interpreted as evidence for grouping.
+
+\section{The frame and its supports}
+Use arm $U$ of~\cite{C}. The exceptions at 77 and 385 do not occur. In local coordinates start with $[0,1]\times[0,W]$, $W=3m/p$, $m=\lfloor p/3\rfloor$. Remove alternating strips from below and from the left, starting below, until weight 24 remains. Insert the 24 rectangles of platers and contributors~\cite{M}. The following is a reproduction of the template, with our face indices.
+\begin{figure}[ht]
+\centering\resizebox{.49\linewidth}{!}{\input{square}}
+\caption{External template~\cite{M}. Reversing the drawing's vertical convention has no effect on the certificate provided that the exterior row receives the opposite sign.}
+\end{figure}
+
+The side of the square is $4\,435\,200$. Order the distinct coordinates increasingly along each coordinate axis, numbering from 0. If tile $i$ spans labels $a,b$ its corresponding row is $e_b-e_a$. The exterior rows use the full intervals. Direct checks of the coordinate list give
+\begin{equation}\label{xy}
+ X\in\Z^{25\times14},\quad Y\in\Z^{25\times13},\quad
+ X^\top Y=0,\quad \rank X=13,\quad \rank Y=12.
+\end{equation}
+Each coordinate line used as a support is connected over its range. There are four corners and 46 T-junctions. The support graphs, with edges the rows of the matrices, are simple and stay connected after any two vertices are deleted. This takes $\binom{14}{2}+\binom{13}{2}=169$ connectivity tests. The ranks hold over every field by a spanning-tree minor. Extending $X,Y$ to disjoint column blocks gives the skew relation $H^\top G=-G^\top H=0$.
+
+Keep each side of the frame straight at other contacts. At the outer corner $(1,0)$ move the dividing branch towards the $V$ side of the hexagon, leaving the extra zero-length turn outside $U$. In the notation of~\cite{C}, $U$ has $y\ge0$, $x+y\ge c$ with $c=1-W$. At $m=24$ the readings $y,x+y$ at $(c,0)$ may vary independently, the third determined by their difference. They independently vary the two spans. Otherwise $m\ge26$, so both lower supports have been introduced by strip removals and are free at T-junctions. The boundary differences are precisely the two span variations with their opposites, since internal contributions cancel. This gives rank two.
+
+With the frame fixed there are 23 internal supports. Their variations leave all outside shapes unchanged. The total area is constant, so $\sum_i\dot w_i\dot y_i=0$ by the coefficient of degree two. If every area derivative vanishes,
+\[
+ 0=\sum_i\dot w_i\dot y_i=-\sum_i(y_i/w_i)\dot w_i^2 .
+\]
+All internal spans are positive, hence their derivatives vanish in both coordinates. Connectivity propagates from the fixed boundary to all support labels. The map from these 23 variations to the zero-sum area derivatives is therefore onto.
+
+For the valuations, the two sides of the frame are either $(u_{24},Wu_{25})$ or $(Wu_{24},u_{25})$ in the order used in~\cite{C}. The $u_j$ are $p$-units by their recurrence using integers at most $m$. Each normalized template length has prime factors only among $2,3,5,7,11$ in numerator and denominator. Thus every span pair has valuations $\{0,-1\}$. After a global exchange if necessary, take $u$ to be the unit span vector and $v$ to be $p$ times the signed opposite span vector, adjusting the exterior sign convention accordingly. Modulo $p$ all entries are nonzero and
+\[
+ X^\top v=0,\qquad u_0 v_0=-72,\qquad u_i v_i=3\quad (1\le i\le24).
+\]
+Here $X$ denotes the corresponding unit-direction incidence matrix. In what follows we return to the original coordinate order of the table.
+
+\section{Minimality without a classification of frames}
+Let $C=\im X$. By~\eqref{xy}, $\im Y=C^\perp$ and $\ker\mathcal D=L=C\oplus C^\perp$. For a proper subset $I$ of the internal faces let $I^c$ include face 0, and write $r(I)=\rank X_I$. The dimension of the vectors of $L$ supported on $I$ in both entries equals
+\[
+ d_I=13-r(I^c)+|I|-r(I).
+\]
+The first two terms give the dimension for widths, the last two for heights. These are necessary local equations for a variation with all other shapes fixed. In particular the outer span derivatives vanish by cancellation against the rest of the hexagon, whose own exterior is fixed. To receive all zero-sum area derivatives one must have $d_I\ge|I|-1$.
+
+For $2\le |I|\le23$ the two edge subgraphs on their incident vertices have component counts $c_1,c_2$ and $b$ common vertices. The incidence rank formula gives
+\[
+ |I|-d_I=r(I)+r(I^c)-13=b-c_1-c_2+1.
+\]
+Make a bipartite multigraph of the components with an edge for each common vertex. It is connected. Every component has at least two common vertices since the support graph has no cut vertex. If the displayed quantity were at most one, every component would have exactly two. A component with a private vertex would then be separated by deleting its two common vertices. There is a vertex outside the component after deletion because the other edge set has at least two edges in a simple graph. Hence each component is a single edge. This makes the original graph a cycle, contrary to the two-deletion check. Thus $|I|-d_I\ge2$, proving minimality.
+
+\section{From rank equality to an averaging operator}
+Put $b=24-c$. Polarize $Q(w,y)=w^\top y$ using the pairing $w^\top y'+(w')^\top y$. Then $L$ is totally isotropic. The restriction to $F$ is nondegenerate of dimension $2b$, since each class size is invertible. Each independent swap preserves the pairing. Hence $\dim(L\cap F)\le b$ and $\rank D_F\ge b$.
+
+Suppose equality holds. Let $P$ average entries in the aligned classes and undo the alignments, fixing the exterior coordinates. Then $1-P$ is the orthogonal projection onto $F$ for the given pairing. The subspace $L\cap F$ equals its orthogonal complement inside $F$. For $z\in L$, $(1-P)z$ is in $F$ and orthogonal to $L\cap F$. It follows that
+\begin{equation}\label{inv}
+ PL\subseteq L.
+\end{equation}
+Over the rationals one could already use the positive geometric solution. The contribution to $Q((1-P)z)$ from an aligned class $B$ of equal-area tiles is
+\[
+ -\frac{3}{p|B|}\sum_{\{i,j\}\subseteq B}\frac{(w_i-w_j)^2}{w_iw_j}.
+\]
+Its vanishing in every class would identify congruent parallelograms. To treat the finite fields we use an integral certificate.
+
+\section{The integral certificate}
+Delete column 0 of $X$ to obtain $B$. Put
+\[
+ M=B^\top B,\quad d=\det M,\quad T=B\adj(M)B^\top .
+\]
+The data give $d=296350$, $T_{00}=161215$ and $\gcd(d,T_{00})=5$. Let $J(w,y)=(y,w)$ and $z_j=(Te_j,0)$. Then
+\begin{equation}\label{split}
+ z_j\in L,\qquad (d e_j,0)-z_j\in JL ,
+\end{equation}
+because $B^\top T=dB^\top$. This identity avoids division by $d$.
+
+We need uniqueness only for vectors whose exterior coordinates vanish. Indeed $L\cap JL$ consists of two copies of $C\cap C^\perp=B\ker M$. If $d\ne0$ in the field, this is zero. If $d=0$ then $T_{00}\ne0$, so $\adj M\ne0$ and $M$ has corank one. Now $Te_0$ spans $B\ker M$ and has nonzero exterior coordinate. In either case an element of $L\cap JL$ vanishing at both exterior positions is zero.
+
+Since $PJ=JP$, \eqref{inv} implies $P(JL)\subseteq JL$. Whenever $P(e_j,0)=(e_j,0)$, \eqref{split} shows $Pz_j-z_j$ belongs to $L\cap JL$ and vanishes at the exterior. Hence $Pz_j=z_j$. This holds first for $j=0$.
+
+Define $\alpha_i=T_{i0}$ for $1\le i\le24$. Adjoin a dummy row $T_{25,h}=0$ representing any height entry of $z_h$ and put $\alpha_{25}=0$. The first 24 values in order are
+\[
+\begin{array}{rrrrrr}
+69625&56250&35340&20910&14430&6480\\
+7950&-1470&3670&5750&1590&2080\\
+-6730&8320&13375&30865&31200&7830\\
+-17490&48020&335&16150&65510&47685 .
+\end{array}
+\]
+They are nonzero and distinct over $\Q$. In a prime field put
+$f_h=\prod_{1\le r\le25,\ r\ne h}(\alpha_h-\alpha_r)$ for $1\le h\le24$.
+If $f_h\ne0$ then width position $h$ in $z_0$ is unique even among heights. Its class is a singleton. Thus $Pz_h=z_h$.
+
+Any nontrivial grouping averages some width $i$ with another width $j$ or with a height, encoded by $j=25$. A fixed vector has equal entries in those positions. Consequently the characteristic must divide
+\[
+ g_{ij}=\gcd\big(\alpha_i-\alpha_j,\
+       (f_h(T_{ih}-T_{jh}))_{1\le h\le24}\big),\qquad 1\le i<j\le25 .
+\]
+The terms for non-singletons can safely vanish. Integer calculation gives
+\[
+ \lcm_{i<j}g_{ij}=34\,927\,200\,000=2^8\,3^4\,5^5\,7^2\,11.
+\]
+This excludes every prime $q>24$ and proves Theorem~\ref{main}.
+
+\section{Reproducing the arithmetic}
+The companion program \file{independent.py} uses a second expression for $T$. For the graph Laplacian $X^\top X$, let $R_{ij}$ be its principal minor with $i,j$ deleted and $R_{ii}=0$. Grounding vertex $j$ and applying the cofactor formula gives $R_{ij}/d$ for the voltage difference under unit current from $i$ to $j$. Polarization gives
+\[
+ 2T_{(a,b),(c,d')}=R_{a d'}+R_{bc}-R_{ac}-R_{b d'}.
+\]
+The code checks the action on both complementary column spaces, then separately factors every first-column difference. There are 126 possible prime divisors above 24 and 255 colliding pairs counted over them. A singleton column separates every such pair.
+
+The Lean module \file{Poly.Frame} checks the supplied coordinates, the projection identities in incidence coordinates and the 300 divisibilities $g_{ij}\mid34\,927\,200\,000$. It proves the consequent exclusion for every prime divisor above 24. \file{Poly.Supports} verifies the incidence labels against the coordinates and checks connectivity after every two-vertex deletion. The determinant, the link to averaging and geometric minimality require separate arguments.
+
+\smallskip\noindent\textbf{Contributions.}
+CazzoKenny requested a test combining minimality, skew symmetry and synchronized valuations at arbitrary size. GPT-6.3 Astra found the counterexample in the external template of platers and contributors, derived the averaging obstruction and prepared the initial proof and programs. \AIcredit
+\begin{thebibliography}{9}
+\bibitem{C}\emph{Perfect partitions of a regular hexagon at counts coprime to six}, companion manuscript 07.
+\bibitem{A}\emph{Perimeter coordinates and real solutions of the area equations for hexagon dissections}, companion manuscript 08.
+\bibitem{M}\plat
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,35 @@
+\documentclass[11pt,a4paper,reqno]{amsart}
+\usepackage[no-math]{fontspec}
+\setmainfont{Latin Modern Roman}[SmallCapsFont=Latin Modern Roman Caps]
+\usepackage{amsmath,amssymb,mathtools,booktabs,graphicx}
+
+\usepackage{fancyvrb}
+\usepackage[a4paper,textwidth=156mm,textheight=239mm,heightrounded,centering,headheight=14pt,headsep=14pt]{geometry}
+\usepackage{xcolor}
+\definecolor{links}{HTML}{125B63}
+\usepackage[colorlinks,linkcolor=links,citecolor=links,urlcolor=links,bookmarksnumbered=true]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\A}{\mathcal A}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\bd}{\partial H}
+\newcommand{\file}[1]{\nolinkurl{#1}}
+\newcommand{\dd}{\det}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\usepackage{tikz}
+\input{colors}
+\allowdisplaybreaks[2]
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\F}{\mathbb F}
+\DeclareMathOperator{\im}{im}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\adj}{adj}
+\DeclareMathOperator{\lcm}{lcm}
+\newcommand{\AIcredit}{In Chat mode GPT-6.2 Sol contributed ideas and helped him read and interpret the research drafts. Further AI assistance was used for the English revision, independent checks and Lean companion. This manuscript awaits external review.}
+\newcommand{\rol}{\'E. Rold\'an, \emph{The Sophie Taeuber-Arp problem: partitioning hexagons into non-congruent convex polyiamonds}, \href{https://arxiv.org/abs/2612.12915v1}{arXiv:2612.12915v1} (2026).}
+\newcommand{\plat}{platers and contributors, \emph{The Perfect Mondrian Problem}, \href{https://github.com/platers/mondrian-problem/blob/main/perfect/solution24.csv}{perfect/solution24.csv}, MIT license, Git blob \texttt{b8f5c6fac34abdac6c30839a60858475fc0d9ba5}.}

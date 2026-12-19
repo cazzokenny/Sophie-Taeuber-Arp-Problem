@@ -1,0 +1,257 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=182mm,paperheight=248mm,left=16mm,right=16mm,top=18mm,bottom=18mm]{geometry}
+\usepackage[no-math]{fontspec}\usepackage{amsmath,amssymb,graphicx,xcolor}
+\usepackage{fancyhdr}
+\setsansfont{Latin Modern Sans}
+\setmainfont{Latin Modern Roman}
+\definecolor{navy}{HTML}{173653}
+\definecolor{teal}{HTML}{056B62}
+\definecolor{ink}{HTML}{192D3F}
+\definecolor{muted}{HTML}{4F6473}
+\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}
+\setlength{\headheight}{20pt}\addtolength{\topmargin}{-6pt}\setlength{\headsep}{9pt}
+\setlength{\footskip}{24pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\bfseries\color{teal}\fontsize{8}{9}\selectfont PRIME COUNTS IN HEXAGON PARTITIONS}
+\fancyhead[R]{\sffamily\color{muted}\fontsize{8}{9}\selectfont STUDY 14\quad /\quad 14 DEC 2026}
+\fancyfoot[L]{\sffamily\color{muted}\fontsize{8.5}{10}\selectfont CazzoKenny\quad /\quad Sophie Taeuber-Arp problem}
+\fancyfoot[R]{\sffamily\bfseries\color{navy}\small\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{teal}\leaders\hrule height 0.6pt\hfill}}
+\newcommand{\head}[1]{\par{\sffamily\bfseries\color{navy}\fontsize{17}{20}\selectfont #1\par}\vspace{2pt}}
+\newcommand{\key}[1]{{\sffamily\bfseries\color{teal}#1}\enspace}
+\newcommand{\captext}[1]{{\sffamily\color{muted}\fontsize{9.3}{11.3}\selectfont #1\par}}
+\newcommand{\fin}{\hfill\ensuremath{\square}}
+\newcommand{\val}{\nu_2}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\RR}{\mathcal R}
+\emergencystretch=1.5em
+\raggedbottom
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\art}[2]{\par\centerline{\includegraphics[width=#1\linewidth]{#2.pdf}}}
+\newcommand{\base}{\mathcal{B}}
+\newcommand{\sect}[1]{\par\vspace{2pt}{\sffamily\color{navy}\bfseries\large #1\par}}
+\begin{document}\color{ink}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{3pt}
+{\sffamily\bfseries\color{navy}\fontsize{21}{24}\selectfont Three cutting directions and two forced\\ repetitions in recursive hexagon partitions\par}
+\vspace{3pt}
+Can a regular hexagon on the triangular lattice be divided into a prime number of equal-area convex polyiamonds, all different up to congruence? A natural way to try is to introduce the third lattice direction inside a parallelogram. We study how far that strategy gets when cuts can be made recursively.
+
+\key{Model.} A step acts on any one current convex region. Choose a straight chord in any of the three grid directions, or a point in the interior and three grid rays $120^\circ$ apart, each drawn all the way to the boundary (a \emph{full Y}). All vertices must be rational in normalized lattice coordinates. A subdivision obtained by repeating such steps is called recursive here. Two tiles of the same shape count as congruent even if one has to be reflected. A subdivision is \emph{perfect} if every shape appears once.
+
+\key{Theorem 1 \enspace / \enspace computer-assisted.} For every prime $11\le p\le199$, a recursive partition of the regular hexagon into $p$ equal-area tiles contains two pairs of congruent tiles involving four different tiles. The maximum number of shapes in this model is exactly $p-2$.
+
+\art{.93}{hex}
+\captext{At $p=17$ the first full Y creates regions of weights $5,5,7$. In the completed partition each highlighted colour identifies one congruent pair. Every other tile has a distinct shape.}
+
+\key{Theorem 2 \enspace / \enspace uniform.} For every prime $p\ge11$, a perfect recursive subdivision of either parallelogram created by the first full Y, if it has at least two tiles, must begin with a cut parallel to one of its sides. A third-direction chord forces a congruent pair even when later steps may use full Ys.
+
+\key{Exceptional arms.} Of the $1{,}340$ possible prime and arm-size combinations in Theorem 1 with at least two tiles per arm, just two permit a perfect recursive subdivision of a single arm. Both occur at $p=139$. Each forces at least six specific tile shapes, so the two arms of the hexagon cannot both be filled this way without repeating shapes.
+
+\vfill
+\captext{Theorem 5 also treats two linked Y junctions inside an arm for every prime $p\ge11$. It gives the only possible position of the connecting segment and proves that a pair is forced under recursive refinement of just two of the four sectors. For unrestricted constructions see Paper 07.}
+\newpage
+\head{1\quad What the first cut forces}
+Take unit basis vectors at $60^\circ$, set $z=x+y$ and use coordinate area. Write
+\[
+ H=\{(x,y)\mid\max(|x|,|y|,|z|)\le1\},\qquad A=3/p.
+\]
+A region of area $kA$ has weight $k$. A cut is compatible if its children have positive integer weights and rational vertices. Clearing all denominators converts a rational partition into a triangular-lattice one. Conversely divide lattice coordinates by the hexagon side length. A triangular child is impossible since its rational side $b$ would give $b^2=6k/p$ with $0<k<p$, of odd valuation at $p$.
+
+\key{No first chord.} The smaller cap cut from $H$ at depth $0<r\le1$ has area $r+r^2/2$. The required square $(1+r)^2=1+6k/p$ has denominator $p$ in lowest terms.
+
+\key{The first full Y.} By symmetry take rays $(1,0),(-1,1),(0,-1)$ and apex $(u,v)$ with $u,v\ge0$ and $u+v<1$. The reflections preserving this set of rays have axes at angles $0^\circ,60^\circ,120^\circ$, so they suffice after choosing the orientation. The sectors $y\ge v,\ z\ge u+v$ and $x\le u,\ z\le u+v$ have areas
+\[
+ iA=(1-v)(1-u-v),\qquad jA=1+2u+v-v^2/2.
+\]
+Indeed the latter is a box in $(x,z)$ of sides $1+u,1+u+v$ with two triangular corners of sides $u,u+v$ removed. Elimination gives
+\[
+ p(v^3+v^2-8v+6)=6j(1-v)+12i.
+\]
+For $v=a/b$ in lowest terms, multiplication by $b^3$ gives $b^2\mid p$, so $v=0$. Put $m=i$, $c=1-mA$, $S=1+c$. Then $u=c>0$ and $1\le m\le\lfloor p/3\rfloor$. The two arms are isometric to
+\[
+ R_m=[0,mA]\times[0,1].
+\]
+The rest, in $X=x+1,\ Y=c-z$, is $G_c=[0,S]^2\cap\{c\le X+Y\le2S-c\}$. These changes preserve the metric in the oblique basis.
+
+\sect{Two finite lemmas used for Theorem 1}
+\key{Arm lemma.} For the 42 primes and $2\le m\le\lfloor p/3\rfloor$, the only recursively perfect $R_m$ occur at $(p,m)=(139,18),(139,19)$. In either size all perfect recursive refinements share at least two shapes. See §§4–6.
+
+\key{Remainder lemma.} For $m=1$ at all 42 primes, and for the two exceptional sizes at $139$, $G_c$ has no perfect recursive refinement. See §7.
+
+\vfill
+\captext{For nonexceptional $m\ge2$ each arm gives one pair. For $m=1$ the arms form one pair and $G_c$ gives another. In either exceptional size, an imperfect arm and $G_c$ suffice, or two perfect arms share at least two shapes. This proves the upper bound on shapes. Section 4 supplies equality.}
+\newpage
+\head{2\quad A trapezoid that keeps its height}
+Write $T(u,r)$ for $0\le x\le u,\ 0\le y\le r-x$, with $r>u$. The bases have lengths $r,r-u$, and the two legs have length $u$, called the lattice height. At weight $n$ we have $r=nA/u+u/2$.
+
+\key{Lemma 3.} Fix a prime $p\ge11$ and an integer $1\le m<p/3$. For $u=mA$, any $T(u,r)$ of weight $1\le n\le m$ admits neither a compatible cut parallel to its bases nor a compatible full Y.
+
+\key{Base cut.} Splitting off weight $i$ at the longer base requires $r^2-2iA$ to be a rational square. Multiplying by $(2pm)^2$ gives an integer square
+\[
+ Q^2=(3m^2+2pn)^2-24pim^2.
+\]
+Choose the sign so $Q\equiv3m^2\pmod p$. By parity $Q=3m^2+2pv$ for an integer $v$. Since $|Q|<3m^2+2pn$,
+\[
+ -n-3m^2/p<v<n,\qquad p(n^2-v^2)=3m^2(v-n+2i).
+\]
+Thus $3m^2\mid n^2-v^2$, while $|n^2-v^2|<3m^2$ by $n\le m$ and $3m^2/p<m$. The choices $v=\pm n$ force $i=0$ or $n$.
+
+\key{Two positions of a Y.} Reflection $(x,y)\mapsto(x,r-x-y)$ lets us choose the rays of §1. Write the apex as $(s,t)$, with $0<s<u$, $t>0$ and $s+t<r$.
+\art{.87}{traps}
+\captext{The two coloured sectors supply the two area equations. The letters $i,j$ give their weights. The position of the endpoint of the horizontal ray distinguishes the cases.}
+
+\key{First case.} If $t\le r-u$, the two areas give $(u-s)t=iA$ and $st+s^2/2=jA$. For $s/u=a/b$ in lowest terms and $d=u^2/(2A)$ this yields
+\[
+ d a^2(b-a)=b^2\bigl(jb-(i+j)a\bigr).
+\]
+Consequently $b^2$ divides the reduced numerator of $d$. At $u=mA$ this numerator divides $3m^2$, so $b\mid m$ and $s=3v/p$ for an integer $0<v<m$. Substitution gives $3v^2(m-v)=2p(jm-(i+j)v)$, impossible modulo $p$.
+
+For clarity, the divisibility follows from $\gcd(b,a^2(b-a))=1$. The same argument works whenever an apex in a box satisfies these two sector equations. The remaining position of a Y in the trapezoid has two trapezoidal sectors, which changes the equations.
+
+\vfill
+\captext{The base-cut and box calculations follow Proposition 14 of [2]. The second Y position needs a different argument.}
+\newpage
+\head{3\quad The other Y and the uniform obstruction}
+\key{Second case of Lemma 3.} If $t>r-u$, put $q=r-t$. Then $s<q<u$ and
+\[
+ iA=s(r-q)+s^2/2,\qquad jA=(q^2-s^2)/2.
+\]
+Set $U=pms,\ V=pmq,\ C=2pn+3m^2$. Then $0<U<V<3m^2$ and
+\[
+ U(C-2V+U)=6ipm^2,\qquad V^2-U^2=6jpm^2.\tag{1}
+\]
+Eliminating $V$ gives $(U^2+CU-6ipm^2)^2=4U^2(U^2+6jpm^2)$. Its leading coefficient after subtraction is $-3$, so $3U$ and hence $3V$ are integers. In fact $X=V+U$ is integral. This is immediate if $U$ is integral. Otherwise $C+3U-2X=6ipm^2/U$ is integral at $3$, forcing $X$ integral there too. Put $Y=V-U$, so $3Y$ is integral.
+
+Since $XY=6jpm^2$ has $p$-valuation one, $U,V$ cannot both vanish modulo $p$. By (1) both are units. There are two cases.
+
+\key{Case $V\equiv U\pmod p$.} Then $U\equiv3m^2$. Write $X=6m^2-pZ$ and $Y=pL/3$ with positive integers $Z,L$. Now $L(6m^2-pZ)=18jm^2$, so $6m^2\mid LZ$. But $L<9m^2/p$ and $Z<6m^2/p$, giving $0<LZ<6m^2$.
+
+\key{Case $V\equiv-U\pmod p$.} Then $U\equiv-m^2$. Write $X=pL$ and $Y=2m^2+pZ/3$, with $L>0$ and $Z$ integral. Again $6m^2\mid LZ$. Since $L,|Z|<6m^2/p<2m$, this forces $Z=0$ and $L=3j$. Thus $2U=3pj-2m^2$ and integrality of $3U$ forces $j=2\ell$. Substituting in (1) gives
+\[
+ (3p\ell-m^2)(2n-3\ell)=6im^2.
+\]
+Hence $m^2\mid 3\ell(2n-3\ell)$, a positive number at most $n^2\le m^2$. Equality would require $3\ell=n=m$, whereas $V=3p\ell+m^2<3m^2$ implies $3\ell<2m^2/p<m$. This proves Lemma 3.\fin
+
+\key{Proof of Theorem 2.} In a box of dimensions $w,h$, a half-turn fixes the desired ray orientation. If $s+t>h$ apply $(x,y)\mapsto(h-y,w-x)$ and swap dimensions. Now $s+t\le h$, giving the first case of §2 with $u=w$. For $R_m$, $w=mA$ is excluded there, and $w=1$ gives $d=p/6$, so $b^2\mid p$ is impossible for $b>1$.
+
+A third-direction chord must therefore be considered separately. It creates two trapezoids of height $mA$, since a triangular child is impossible. By Lemma 3 every further first step in either trapezoid must be parallel to a leg. Such a cut removes a box and leaves a smaller trapezoid of the same height, or gives a forbidden triangle. Following the trapezoid child to weight one in each branch yields congruent tiles.\fin
+\newpage
+\head{4\quad Explicit partitions and a sharp threshold}
+\key{Corollary 4.} Allow repetitions. For $2\le m<p/3$, a recursive equal-area subdivision of $R_m$ can start with a third-direction chord if and only if $3m^2<2p$.
+
+Indeed a terminal trapezoid of height $u=mA$ has shorter base $A/u-u/2$, positive precisely under that inequality. For the converse take the chord $x+y=A/u+u/2$. It separates trapezoids of weights $1,m-1$, since its intercept lies strictly between $u$ and $1$. Peel boxes of thickness $A/u$ parallel to a leg of the larger trapezoid until it has weight one. Both terminal trapezoids have the same shape.\fin
+
+\sect{Attaining $p-2$ shapes}
+Here and below use the clipped box
+\[
+ P(w,h,d)=[0,w]\times[0,h]\cap\{X+Y\le w+h-d\},\qquad 0\le d\le\min(w,h).
+\]
+Its area is $wh-d^2/2$. When instructed to peel, take a unit of area $A$ as a strip along a full side of length $L$, from the end away from the clip. Its thickness is $A/L$. Switch directions after each cut and stop with one tile unless indicated otherwise.
+
+Write $p=3m+r$, $r=1$ or $2$. Use the full Y of §1, with $c=r/p$, $S=1+c$, $W=mA$. Peel the arms starting along $1$ in one and $W$ in the other. Split $G_c$ at $Y=t=(A+c^2/2)/S$. Up to a half-turn the pieces are $P(S,t,c)$ of weight one and $P(S,S-t,c)$ of weight $m+r-1$. Peel the latter starting along $S$ for $r=1$ and $S-t$ for $r=2$. This is the construction of [3]. For each of the 42 primes we verify fit and all congruence claims directly from the vertices (§11).
+
+\sect{Why the third direction matters at 139}
+\art{.90}{example}
+\captext{A perfect subdivision of $R_{18}$ at $p=139$ from [3]. The amber box and green trapezoid have weight one. Only the purple tile in the last panel has five sides.}
+
+Peel four strips from $R_{18}$, starting along $18A$. The box left over has width $w=4032/11815$ and height $h=85/96$. Take a full Y at $(s,t)=(18/139,85/834)$ in its local coordinates. Then $(w-s)t=st+s^2/2=A$ and $s+t<h$. Half-turn the remaining region to $P(w,h-t,s)$ of weight $12$ and peel starting along $w$. One extra strip of dimensions $A,1$ supplies $R_{19}$. Exact checks distinguish all tiles in each arm.
+
+\newpage
+\head{5\quad Finite exclusion for the arms}
+\key{What the computation proves.} A state returns either rejection or a set of shapes forced in every perfect recursive refinement. The latter may be empty, even for an impossible region. We use a box's shorter side as its positive key and minus the height for a trapezoid. At area $A$ these keys determine shape. For simultaneous children, reject any rejected child or intersection of their keys, then take the union. Over alternatives take the intersection of keys among survivors, rejecting only if none survives. Ignoring a child amounts to accepting it with no keys. These rules are sound by induction.
+
+\key{Boxes.} Store a side $w$, weight $k$ and an optional ban on a side length just peeled. The other side is $h=kA/w$. Weight one returns the key $\min(w,h)$. At weight two a full Y is impossible and every bisecting chord of a centrally symmetric box passes through its centre, so the two pieces are congruent. For larger weights try both side directions with smaller child weight $1\le i\le\lfloor k/2\rfloor$. If $i=1$, ban a second consecutive unit strip of the same length. For a third-direction chord try two trapezoids of common height $u=\min(w,h)$ and positive weights summing to $k$, each exceeding $u^2/(2A)$.
+
+For a full Y normalize as in §3 with either ordering of the sides. Write $x=s/w$ and $d=w^2/(2A)$. For $i,j>0$ and $i+j<k$, solve
+\[
+ d x^2+\frac{i x}{1-x}=j,\qquad 0<x<1,\qquad 2dx+\frac{i}{1-x}\le k.\tag{2}
+\]
+The inequality says $s+t\le h$. Test the box of side $w-s$ and weight $i$ and the trapezoid of height $s$ and weight $j$. Ignore the remaining sector except as in §6.
+
+\key{Trapezoids.} The test for height $u$ and weight bound $b$ allows every weight $d<n\le b$, $d=u^2/(2A)$. This discards the boxes peeled by leg cuts before the first other step. If $d<1$ include the terminal key $-u$. A base cut of weight $1\le i<n$ from the shorter end requires
+\[
+ e=(n-d)^2+4di\text{ a rational square},\qquad v=A(\sqrt e-(n-d))/u.
+\]
+Test heights $v,u-v$ at weights $i,n-i$. For a Y with $i+j<n$, use the two cases of §§2–3. In the first use (2) with $w=u$, replacing its final inequality by $i\le(n-d)(1-x)$. Test the trapezoid $(s,j)$ and keep only the weight-one key or weight-two rejection for the box. In the second put $x=s/u,\ y=q/u$ and solve
+\[
+ y=\sqrt{x^2+j/d}<1,\qquad i=(n+d)x+dx^2-2dxy,\quad x>0.\tag{3}
+\]
+Test trapezoids $(ux,i)$ and $(u(y-x),j)$. Each recursive call lowers the weight bound. For fixed $u$, if all alternatives up to the largest admissible bound share a key, any two such trapezoids conflict. This permits skipping an entire box chord test.
+
+\newpage
+\head{6\quad Exact roots and clipped boxes}
+\key{No precision cutoff.} Let $d=D/E$ in lowest terms in (2) or (3). Clearing the cubic in (2) and the squared quartic in (3) yields leading coefficients of absolute values $D,3D^2$. By the rational root theorem every rational solution lies on the respective grid $1/D$ or $1/(3D^2)$. The first function is increasing. The derivative of the right side of (3) is
+\[
+ n-d+2d(1-y)+2dx(1-x/y)>0.
+\]
+Binary search uses exact comparisons, checking $y<1$ and the sign before squaring. The modular filters in §11 can reject a polynomial before this search.
+
+\key{Chords of $P(w,h,d)$.} Here $d$ again denotes the clip size. When a dimension equals $d$ use a trapezoid of height $d$. Otherwise try both axis orders $(u,v)=(w,h),(h,w)$. A side cut either removes a box of weight $i$ along $v$ and leaves $P(u-iA/v,v,d)$, or removes a trapezoid of height $a<d$ with $a(v-d)+a^2/2=iA$. Test the removed box and the remainder in the first case, and just the trapezoid in the second. In the central band of a diagonal cut with $u\ge v$, the lower trapezoid has height $v$ and longer base $iA/v+v/2\in[v,u]$. Beyond it, the upper trapezoid has height $\sqrt{d^2+2iA}-d$ and longer base below $\min(w,h)$. Earlier diagonals give triangles.
+
+\key{Full Y in $P$.} Swapping the axes covers both ray orientations. Use $(s,t)$ as in §2 and $v=h-t$. For weight $k$ after clipping, enumerate $i,j>0$, $i+j<k$. The table gives two sector areas from intersecting the sectors with the box and subtracting any missing corner. The last column lists the children tested, with side or height and weight.
+\begingroup\small\setlength{\tabcolsep}{3.8pt}\renewcommand{\arraystretch}{1.28}
+\[
+\begin{array}{cllll}
+ &\text{Conditions}&iA&jA&\text{Tests}\\\hline
+ A&v\ge d,\ s\le v&(w-s)t&st+s^2/2&B(w-s,i),\ T(s,j)\\
+ B&v\ge d,\ s>v&(w-s)t&(w-s)v+(v^2-d^2)/2&B(w-s,i)\\
+ C&v<d,\ s>v&v(w-d+v-s)&hs-v^2/2&B(v,i)\\
+ D&v<d,\ s\le v&(w-s)t-(d-v)^2/2&st+s^2/2&T(s,j)
+\end{array}
+\]
+\endgroup
+Eliminate $t$ in A and D or $s$ in B and C. The first three yield monic cubics, the last a quartic of leading coefficient $3$. Keep rational roots at interior points satisfying the row conditions. A rejected child suffices. Otherwise allow that Y.
+
+\key{The special branch at 79.} Set $w=1872/1975$, $d=18/79$, $t=25/474$. A box Y at $(d,t)$ creates units of keys $-d$ and $\min(w-d,t)$. The separate test in \texttt{regions.py patch} excludes a perfect $P(w,24A/w-t,d)$ of weight $22$ avoiding $-d$. It uses the box test with this special rule disabled. Hence weight $24$ cannot use that Y. At weight $23$, the corresponding pentagon in a perfect refinement must either use $-d$ or a box tile with side $w$, since adjoining a strip $w$ by $A/w$ would otherwise solve the excluded case. Record the latter key when avoiding $-d$.
+\newpage
+\head{7\quad Closing the remaining cases}
+We need only $m=1$ and the two exceptions at $139$, so $c>1/2$. Write
+\[
+ K(a,b)=[0,S]^2\cap\{a\le X+Y\le2S-b\}.
+\]
+Initially $G_c=K(c,c)$. The following are finite assertions checked by \texttt{regions.py} for every required parameter. The box and trapezoid queries here use the §5 test with the special branch of §6 disabled.
+
+\key{Full Ys.} Swap axes to normalize the rays and, if necessary, apply $(X,Y)\mapsto(S-Y,S-X)$, interchanging $a,b$, to take the apex $(s,t)$ with $a<s+t\le S$. Write $x_+=\max(0,x)$. The left and lower-right sector areas are
+\[
+ \begin{aligned}
+ jA&=s(s+t-a)-(s-a)_+^2/2,\\
+ iA&=(S-s)t-(t+b-S)_+^2/2-(a-s)_+^2/2.
+ \end{aligned}
+\]
+These follow by subtracting the two corner clips. For each sign choice and all positive $i,j$ of sum below the parent weight, solve the first equation for $t$ and substitute in the second. Clearing $s^2$ gives degree at most four. Check all rational roots against the position constraints. In $G_c$ every hit has $s+t=S$, $s=jA\le c$. The left and upper sectors are then two copies of $R_j$, with sides $s,1$. For $j=1$ they repeat, and otherwise the arm lemma prevents two perfect refinements with disjoint shapes.
+
+\key{Chords of $G_c$.} In an end interval an axis cut at depth $t\le c$ would require $(1+t)^2=1+2jA$, impossible. In the constant-width band the smaller part is $P(S,h,c)$ up to a half-turn, where $h=(jA+c^2/2)/S\ge c$, $j\le(p-2m)/2$. All such children fail §6. A diagonal cut requires $q^2=c^2+2jA$ with $c<q\le S$. The only solution has $q=2-c$ and $j=2m$. This cuts off a trapezoid of height $2mA$. At $m=18,19$ it fails §5. For $m=1$ it forces a unit trapezoid of height $2A$ by Lemma 3, leaving $J=K(1+A,1-A)$ with $S=2-A$.
+
+\key{The asymmetric region $J$.} In every Y found by the same equations, $s\le a$ in the chosen orientation. The left sector is a box with side $s$ and weight $j$, rejected by §5. At either end a diagonal would require $q^2=a^2+2iA$ or $b^2+2iA$, $q\le S$. The only hit goes from $1-A$ to $1+A$ and repeats the forced trapezoid.
+
+For an axis cut put $a=1+A,\ b=1-A$. At an end take $(B,D)=(S-a,S-b)$ or its reversal. Test $(B+t)^2=B^2+2iA$ for $0<t\le D$. The only hits have $p\ge13$, $i=4$, $t=4A$. Lemma 3 permits only box removals. Weights two and three with side $4A$ fail §5, so two identical units would be peeled. In the central band $1\le t\le a$, put $w=2-2A$. Using $X$ and $2S-b-X-Y$ as coordinates gives, up to isometry, $P(w,t,1)$ and $P(w,S-t,1-2A)$ with $wt-1/2=jA$. At every admissible integer weight, at least one child fails §6. This proves the remainder lemma.\fin
+
+\newpage
+\input{linked.tex}
+\newpage
+\head{11\quad Verification record and scope}
+\key{Arm calculation.} There are $1{,}340$ pairs $(p,m)$ with $11\le p\le199$ prime and $2\le m\le\lfloor p/3\rfloor$. Weight two is immediate. The diagonal and full-Y tests visit $8{,}569{,}731$ distinct box states across the primes. Only the two arms of §4 survive. Every perfect recursive subdivision of either size forces the keys
+\[
+ -\frac{18}{139},\qquad \frac{54}{2363},\qquad\frac{288}{11815},\qquad
+ \frac{1}{18},\qquad\frac{17}{288},\qquad\frac{85}{834}.
+\]
+At weight $19$ the key $3/139$ is forced as well. Thus in the exceptional cases two perfect arms would share at least six shapes. This completes the arm lemma.
+
+\key{Other checks.} The $9{,}406$ pentagon states include the special case at $79$. The normalized loops find 14 Y candidates in pentagons, $1{,}395$ in symmetric remainders and eight in asymmetric ones. A modular test rejects a polynomial only when its coefficients are integral at the prime, its leading coefficient is a unit and it has no field root. A rational root would reduce to a field root. The remaining tests in §§6–7 use rational factorization or exact quadratic tests. Changing the modular filters gave identical per-prime records.
+
+\key{Positive checks.} For all 42 full hexagons and both arms the verifier constructs rational vertices. It checks the three allowed edge directions, strict convexity, containment, area by the shoelace formula and separating projections on $x,y,x+y$ for all tile pairs. Total area gives coverage. Different sorted side lists certify different shapes. In each whole hexagon the two listed matches are verified by translation.
+
+\art{.92}{layouts}
+\captext{The first two layouts are allowed steps. The third illustrates the incidences of a cycle with neither a chord nor a full Y. The diagrams make no claim about area compatibility.}
+
+\key{What is left.} In the tested range a perfect hexagon with any full Y would need at least one arm that cannot be subdivided recursively, even if the remainder were unrestricted. Layouts without a full Y, such as a cycle, deserve separate study. Its centre could not be a regular hexagon of rational side $u$ since $pu^2$ cannot be an integer strictly between $0$ and $p$.
+
+\vfill
+\begingroup\setlength{\parskip}{2pt}
+\captext{[1] É. Roldán, \emph{The Sophie Taeuber-Arp Problem: Partitioning Hexagons into Non-Congruent Convex Polyiamonds}, arXiv:2612.12915v1 (2026).}
+\captext{[2] \emph{Prime piece counts in perfect hexagon partitions and four families of elliptic curves}, project draft, 14 December 2026, §§5–6.}
+\captext{[3] \emph{Equal-area hexagon partitions at prime counts with only two repeated pairs}, project draft, 14 December 2026, §§2–6.}
+
+\endgroup
+\clearpage\input{review}\end{document}

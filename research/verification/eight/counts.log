@@ -1,0 +1,28 @@
+Direct distinct matrices 39
+Pulled back distinct matrices 1712
+Dimension 6 cores 1064 maps 1322 row exchanges 1156
+Archive 12005 old 10254 new 1751
+Order 7 keys 1304 covered 1304 left 0
+Visits 4459 covered 4459 new 0
+Tables 4388 all 4388 previously 4388 partial 0 none 0
+7 area tickets without lookups 0 []
+7 independent windows a2e0fb1d4f1cabedbf6f3216aee41fd1c4b9d97d382d9abe3e76caa65fd4dbbc
+7 all area tickets including zero visits 4388 retained 4388
+7 representatives with full arithmetic coverage 18 previously 18 no area ticket 7
+Order 8 keys 15056 covered 10681 left 4375
+Visits 36893 covered 27469 new 6232
+Tables 35993 all 26762 previously 20622 partial 76 none 9155
+8 area tickets without lookups 4 [(8, 6, 136, 3734), (8, 6, 136, 10952), (8, 6, 136, 34950), (8, 6, 136, 48882)]
+8 independent windows fb9e4dba313754f03e8318278d5e8940e2490014c6a58d9ab80d6acc7571b88a
+8 all area tickets including zero visits 35997 retained 26766
+8 representatives with full arithmetic coverage 145 previously 142 no area ticket 134
+Representative 84 6706 6706 6748 6748 previously covered 3724
+Most used 214 visits 2996 tables 2982
+Matched literal tables 14 visits 28
+New visits direct 546
+New visits six 5686
+PASS 11985 of 16360 requested keys, 31928 of 41352 visits.
+The counts describe arithmetic availability. Matching the geometric traces is a separate proof.
+Eight-tile tables by distinct missing keys [(0, 26762), (1, 9115), (2, 77), (3, 1), (4, 38)]
+Remaining keys by number of visits [(1, 1284), (2, 2112), (4, 979)]
+PASS 4375 pending indices ranked by tables with just that key missing.

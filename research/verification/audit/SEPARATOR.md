@@ -1,0 +1,25 @@
+# Studies 01 and 02 · The separator lemma and the first three exclusions
+
+The proof now starts at `Poly.Dissection`, with arbitrary positive integer side, a cover of elementary triangular cells by tight integral strip polygons, equal cell counts and pairwise noncongruence. No distinct-spectrum assumption is used. The proof concerns the allowed three directions. It does not apply to arbitrary Euclidean cuts. The hyperplane descriptions encode the polygons, so that a common multiple also handles rational data. The conversion of arbitrary point-set descriptions to this encoding is outside the theorem.
+
+## The assertion checked
+
+`HalfNet.separator` excludes interior chords in all six signed normal descriptions, at positive, zero and negative interior levels. It also excludes either orientation of a full Y at every interior lattice vertex, for $3\le K\le9$. A chord means that every polygon lies to one side or the other of the line. A full Y means that no polygon crosses any of the three specified rays. In the lattice model a vertex joining different directions has integral supports. The theorem asks for no partition into arms. The sublists and their covers are constructed from the original list by `subregion` and `partOfY`.
+
+## A local substitute for planar case enumeration
+
+The new argument follows cells incident to edges. At a lattice point there are six incident elementary triangles. A ray starts along an edge if no tile owns both adjacent triangles. The delay formula finds the first step at which a given strip box crosses the ray. At the first obstruction a tile spans the forward edge and two other tiles must occupy the two backward cells. These are three distinct tiles at a junction. This is a finite induction on the delay, including the first step beside the boundary.
+
+For at most four tiles each junction meets at least three of them. Two different junctions have at least two common tiles. Separation by a tight support implies that the two junctions are on a common support line. A third junction either lies on the same line, where the middle point cannot have the required additional incidence, or gives a triangle. In the latter case a tile meeting all three points must be triangular. Its doubled coordinate area is a square. Two different junctions already require four tiles, so the square test is applied only at size four. The forbidden areas are $3s^2/4$ for a half and $3s^2/2$ for the whole. This qualification matters at three tiles.
+
+The cyclic list of six directions then leaves a straight line, a full Y, or two linked Y vertices. The bridge cannot be crossed by a tile because another common tile touches both endpoints. In the two-junction case the four sectors are nonempty, their labels are constant on each tile and the list has length at most four. Each sector is therefore a single tile. These arguments use finite incidences rather than an assumption about the topology of an unspecified plane graph.
+
+## Half and whole
+
+* In a half, the Y equations, the two regimes for the upper region of the oblique double Y, and the parallel and tip cuts are excluded by the arithmetic lemmas. For horizontal double Ys, reflection puts the end regions in a nested family at common height. Equality of their positive areas makes the regions equal. The remaining half cut leaves a parallelogram with $2mw=3s$. The two halves have the same $m$, so this tile occurs twice. In passing to the halves, the cap equation forces level zero and even $K$.
+* On the whole hexagon, `RayCenter` starts at the central six cells. If no seam starts there, the central tile contains all six. A smallest distance from the centre to its supports provides an interior seam unless that tile is the entire hexagon. The latter contradicts the area equation. With neither a chord nor a full Y, two junctions are necessary for three or four tiles. Three tiles cannot supply them. At four tiles rotation reduces the joining segment to the horizontal case, and the nested end regions are again congruent. Two tiles are excluded separately by central symmetry.
+* The final theorem `HalfNet.lowerFive` is a lower bound at every scale. The later [five-piece proof](FIVE.md) improves the lower bound to six. The counts six to eight still need formal exclusion. It does not prove the lower bound 504 or the completeness of the twelve layouts.
+
+## Independent calculation
+
+The program `separator.py` starts from count ranges and areas rather than the stored resultant coefficients. Lexicographic Gröbner elimination yields degrees seven and eight, both with no rational root. All smaller cap tests and the two branches of the single Y are checked with exact numbers. A second test clips four polygons in the half directly against half-planes and computes signed areas from the vertices. It checked 3,718 parameter triples, including 300 at the transition between the formulas. Those sampled polygon tests assess the translation of formulas. They do not replace the general Lean proofs. This is an internal mathematical cross-check, without external human review.

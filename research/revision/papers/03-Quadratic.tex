@@ -1,0 +1,431 @@
+% Compile twice with xelatex from the directory containing this file.
+\documentclass[11pt,a4paper,reqno]{amsart}
+\usepackage[no-math]{fontspec}
+\setmainfont{Latin Modern Roman}[SmallCapsFont=Latin Modern Roman Caps]
+\usepackage{amsmath,amssymb,mathtools,booktabs,graphicx}
+
+\usepackage{fancyvrb}
+\usepackage[a4paper,textwidth=156mm,textheight=239mm,heightrounded,centering,headheight=14pt,headsep=14pt]{geometry}
+\usepackage{xcolor}
+\definecolor{links}{HTML}{125B63}
+\usepackage[colorlinks,linkcolor=links,citecolor=links,urlcolor=links,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={A family of perfect partitions with three times a square number of pieces},pdfauthor={}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\A}{\mathcal A}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\bd}{\partial H}
+\newcommand{\file}[1]{\nolinkurl{#1}}
+\newcommand{\dd}{\det}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\allowdisplaybreaks[1]
+\newcommand{\Pp}{\mathcal P}
+\newcommand{\ord}{\nu_2}
+\title[Perfect partitions into three times a square]{Perfect partitions of a regular hexagon\\ into $3N^2$ convex polyiamonds}
+\date{Research manuscript 03 $\cdot$ Revised 17 December 2026}
+\begin{document}
+\begin{abstract}
+For every integer $N\ge2$ there is a regular triangular-lattice
+hexagon that can be dissected into exactly $3N^2$ pairwise
+noncongruent convex polyiamonds of equal area. The construction
+removes a unit rhombus at a vertex and divides the complement
+into four pentagons. Alternating parallel cuts reduce the proof
+to inequalities between three rational sequences and the powers
+of two in their terms. One exceptional parameter, $N=3$, is
+settled by a separate explicit dissection. The side length is
+allowed to depend on the number of pieces.
+\end{abstract}
+\maketitle
+
+
+\section{The set of possible piece counts}
+In the Sophie Taeuber-Arp problem of Rold\'an~\cite{R}, a perfect
+partition divides a regular lattice hexagon into at least two convex
+polyiamonds of equal area, no two congruent even by reflection.
+Write $\mathcal K$ for the set of numbers of pieces occurring in
+such partitions, over \emph{all} positive integer side lengths.
+
+\begin{theorem}\label{main}
+For every integer $N\ge2$ we have $3N^2\in\mathcal K$.
+For each of these counts, infinitely many integer side lengths work.
+\end{theorem}
+
+In particular $12,27,48,75,108,147,192,\ldots$ all occur.
+The parameter $N$ is the side in auxiliary units before a final
+dilation. It need not be the side in lattice units. The theorem
+gives at least $\lfloor\sqrt{X/3}\rfloor-1$ distinct counts up to
+$X$ for $X\ge3$.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=.96\linewidth]{regions.pdf}
+\caption{The five regions for $N=2$ and their subdivision into
+twelve pieces. The rhombus $E$ creates a cut corner in both $A$
+and $B$. The pentagon $C$ already has the desired area.}
+\label{fig:base}
+\end{figure}
+
+The construction uses alternating cuts in a parallelogram with a
+corner removed, a technique appearing in the 32-piece example
+of Agent~113~\cite{S}. Here the choice of the initial regions makes
+the method work for an unbounded sequence of prescribed counts.
+The proof for $N=2$ and $N\ge4$ is uniform. Section~\ref{exception}
+gives a finite rational construction for the remaining case.
+
+
+\section{The geometry of the five regions}
+Use unit basis vectors at $60^\circ$ and write $z=x+y$. Work in
+\[
+ \mathcal H_N=\{(x,y): |x|,|y|,|z|\le N\}.
+\]
+We use ordinary \emph{coordinate} area throughout. A coordinate
+parallelogram of dimensions $u,v$ has area $uv$, an elementary
+lattice triangle has area $1/2$, and $\mathcal H_N$ has area $3N^2$.
+Our target area is one.
+
+For $0<p<N-1$ set $W=N-p$ and $H=N+p$. Take the unit rhombus
+$E$ defined by $x,z\ge N-1$ inside the hexagon. Define
+\[
+ \begin{array}{ll}
+ A:\ y\ge0,\ z\ge p,\ x\le N-1, &
+ B:\ y\le0,\ x\ge p,\ z\le N-1,\\
+ G:\ x\le p,\ z\le p.
+ \end{array}
+\]
+Each row of inequalities is intersected with $\mathcal H_N$.
+For $y\ge0$ the larger of $x,z$ is $z$ and the smaller is $x$.
+For $y\le0$ their roles are reversed. This proves that $A,B,G,E$
+cover with disjoint interiors.
+
+Write
+\[
+ \Pp(w,h,c)=\{0\le X\le w,\ 0\le Y\le h,\ X+Y\le w+h-c\},
+ \qquad 0<c<\min(w,h).
+\]
+This pentagon has area $wh-c^2/2$. Both $A$ and $B$ are copies
+of $\Pp(N,W,1)$. Inside $G$ put $u=x+N,\ v=p-z$. Then
+$0\le u,v\le H$ and $p\le u+v\le2H-p$. Cut at $v=t$, where
+$p<t<H-p$. The lower part $C$ is a copy of $\Pp(H,t,p)$,
+and the upper part $D$ is a copy of $\Pp(H,H-t,p)$.
+For clarity, the local-to-global maps are
+\[
+\begin{array}{c|cc}
+ &x&y\\ \hline
+ A&X+Y+p-N&N-X\\
+ B&p+Y&X-N\\
+ C&p-X&X+Y-t\\
+ D&X-N&H-t-X-Y .
+\end{array}
+\]
+In each case the columns of the linear part are lattice unit vectors
+meeting at $60^\circ$. Thus the maps preserve lengths, areas and
+the permitted edge directions.
+
+\subsection{Choice of parameters for the uniform construction}
+Set $Q=N^2$ and take
+\[
+ p=\frac1{2N},\qquad \delta=\frac{p^2}{2}=\frac1{8Q},
+ \qquad t=\frac{1+\delta}{H}.
+\]
+Here $pH=1/2+2\delta<1+\delta$, and $H(H-t)=Q+\delta>pH$,
+so the cut is legal. Direct substitution gives
+\[
+ \A(A)=\A(B)=Q-1,\qquad
+ \A(C)=\A(E)=1,\qquad \A(D)=Q.
+\]
+We keep $C$ and $E$ intact. The equal areas of $A$ and $B$ pose
+a potential problem, since the regions themselves are congruent.
+Starting the two cutting sequences on different sides will separate
+all the resulting shapes.
+
+\subsection{How the parameters arise}
+The small rhombus removes half a unit of area from each of two
+parallelograms of area $N(N-p)$. The requirement that both remnants
+have area $N^2-1$ forces $Np=1/2$. The remaining region $G$ has two
+opposite corners clipped. A single cut separates those corners. We
+place it so that one of the two parts already has area one. Indeed,
+$Ht-p^2/2=1$ gives the displayed value of $t$. This leaves only three
+regions to subdivide. The exceptional construction will retain the
+same five-region geometry but change the allocation of areas.
+
+
+\section{Alternating cuts and their validity}\label{peel}
+In $\Pp(w,h,c)$ of integer area $m\ge2$, cut a strip of area one
+along either of the two sides through $(0,0)$. If the side has
+length $L$, the strip has dimensions $L,1/L$. Translate the
+remaining pentagon to the origin, switch to the other side, and
+continue until its area is one. To justify this procedure, write
+$R=wh=m+c^2/2$ and let $L_0$ be the first side length used. Define
+\begin{equation}\label{rec}
+     L_{i+1}=\frac{R-i-1}{L_i},\qquad 0\le i\le m-2.
+\end{equation}
+The strips use $L_0,\ldots,L_{m-2}$. The last pentagon has dimensions
+$L_{m-2},L_{m-1}$ and corner cut $c$. Indeed a cut reduces the
+transverse dimension from $(R-i)/L_i$ to $(R-i-1)/L_i$. It stays
+clear of the removed corner whenever that new dimension exceeds $c$.
+
+Use the following three sequences, retaining the final term even
+though it does not index a strip. Put $r=Q-1/2$ and $s=Q+\delta$.
+\begin{center}
+\renewcommand{\arraystretch}{1.22}
+\begin{tabular}{cccccc}
+\toprule
+Region & Sequence & $m$ & $R$ & $L_0$ & First cut\\
+\midrule
+$A$ & $a_i$ & $Q-1$ & $r$ & $N$ & $Y=1/N$\\
+$B$ & $b_i$ & $Q-1$ & $r$ & $r/N$ & $X=N/r$\\
+$D$ & $d_i$ & $Q$   & $s$ & $s/H$ & $X=H/s$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{lemma}\label{fit}
+For $N=2$ or $N\ge4$, all three sequences give legal cuts.
+\end{lemma}
+\begin{proof}
+The two-step ratio $L_{i+2}/L_i=(R-i-2)/(R-i-1)$ is less than one.
+It suffices to check the final two dimensions. For $u>1/2$,
+\[
+ \frac{u-1/2}{u+3/2}
+ <\left(\frac{u}{u+1}\right)^2
+ <\frac{u}{u+2}.
+\]
+Both comparisons follow by cross multiplication. Put $j=m-1$,
+let $i=0$ or $1$ according to the parity of $j$, and telescope
+from $i$ to $j$ in steps of two. The resulting bounds are
+\begin{equation}\label{wallis}
+ L_i^2\frac{R-j-1/2}{R-i-1/2}\le L_j^2
+ \le L_i^2\frac{R-j}{R-i}.
+\end{equation}
+For $A,B$, write $L=L_j$ and note that $R-j=3/2$.
+If $N$ is even, $i=0$ and
+\[
+    1<\frac{r^2}{Q(Q-1)}\le L^2
+        \le \frac{3Q}{2r}<\frac94.
+\]
+If $N$ is odd and at least five, $i=1$ and
+$(Q-3/2)/N\le L_1<N$. At the last step $u=3/2$, so
+$9/25$ replaces $1/3$ in the lower product, a gain of $27/25$.
+Consequently
+\[
+ 1<\frac{27(Q-3/2)^2}{25Q(Q-2)}\le L^2
+       \le\frac{3Q}{2(Q-3/2)}<\frac94
+       \qquad(Q\ge25).
+\]
+Thus $1<L<3/2$, and its companion $3/(2L)$ also exceeds one.
+
+For $D$, we have $d_0=s/H$, $d_1=H(s-1)/s$, both in
+$(N/2,H)$. With $R-j=1+\delta$, equation~\eqref{wallis} gives
+\[
+ p^2<\frac18<d_j^2\le\frac{H^2(1+\delta)}{s-1}<4.
+\]
+Here $s-i-1/2<Q$ and $Q\ge4$. Its companion
+$(1+\delta)/d_j$ exceeds $1/2>p$. This proves the claim.
+\end{proof}
+
+
+\section{Why the pieces do not repeat}\label{unique}
+Let $\ord(x)$ denote the exponent of two in a positive rational $x$,
+with factors in the denominator counted negatively. Write $e=\ord(N)$.
+For any integer $i$, we have $\ord(r-i)=-1$ and
+$\ord(s-i)=-3-2e$. In particular $\ord(H)=-1-e$.
+Applying~\eqref{rec} gives
+\[
+\begin{array}{c|rrr}
+          & a_i&b_i&d_i\\ \hline
+ i\ \text{even} & e & -1-e & -2-e\\
+ i\ \text{odd} &-1-e & e & -1-e
+\end{array}
+\]
+Thus most potential equalities are already excluded.
+
+\begin{lemma}\label{different}
+All the terms of the three sequences are mutually distinct, including
+the unused final terms.
+\end{lemma}
+\begin{proof}
+For $x>1$ let $f(x)=(x-1)/x$, which increases strictly. Each
+sequence satisfies $L_{i+2}/L_i=f(R-i-1)$. Terms in any one
+parity subsequence decrease strictly. It remains to interlace
+the subsequences with equal exponents of two. The ordering is
+\begin{align}
+ a_{2j} &> b_{2j+1}> a_{2j+2}, \label{chain1}\\
+ b_{2j} &> d_{2j+1}> a_{2j+1}> b_{2j+2}. \label{chain2}
+\end{align}
+Use each adjacent comparison whenever both indices occur.
+
+For~\eqref{chain1}, $a_0=N>b_1=Nf(r)>a_2=Nf(r-1)$.
+The respective two-step multipliers for the three columns are
+$f(r-2j-1), f(r-2j-2), f(r-2j-3)$, in decreasing order.
+This propagates the inequalities.
+
+For~\eqref{chain2}, $d_1=H(s-1)/s$ and
+\[
+ b_0-d_1=\frac{Q+1/2-s}{Ns}>0,\qquad
+ d_1>Nf(r)>\frac{r-1}{N}=a_1,\qquad
+ a_1-b_2=\frac1{N(r-1)}>0 .
+\]
+The four multipliers are $f$ evaluated respectively at
+\[
+ r-2j-1,\quad s-2j-2,\quad r-2j-2,\quad r-2j-3.
+\]
+They decrease strictly because $r<s<r+1$. This proves the second
+ordering. The $d_{2j}$ terms have their own exponent and need no
+cross-comparison.
+\end{proof}
+
+A strip with length $L_i$ is a parallelogram with side lengths
+$L_i$ and $1/L_i$. Two strips can be congruent only if their lengths
+are equal or reciprocal. The lemma excludes equality. The negative
+exponents in the table have no positive opposites there. The only
+remaining possibility is exponent zero when $N$ is odd, and all
+such lengths exceed one by Lemma~\ref{fit}. No strip is the unit
+rhombus $E$.
+
+A pentagon $\Pp(w,h,c)$ has a unique $60^\circ$ vertex. The adjacent
+side lengths give $\{w,h\}$, and the opposite side gives $c$.
+The final pentagons of $A$ and $B$ are distinguished by
+Lemma~\ref{different}. They have $c=1$, whereas $C$ and the final
+pentagon of $D$ have $c=p$. The latter two differ because $C$ has
+a side of length $H$ and both final dimensions of $D$ are less
+than $H$. No pentagon is congruent to a strip or to $E$.
+
+\subsection{An explicit scale for the uniform case}
+One can put the construction on the lattice without computing any
+least common multiple. Write $P_i=2Q-1-2i$, $T_i=8Q(Q-i)+1$ and set
+\[
+ \Delta=4N(2Q+1)\prod_{i=0}^{Q-2}P_i\prod_{i=0}^{Q-1}T_i.
+\]
+Then $N\Delta$ is a sufficient side length. Indeed
+$r-i=P_i/2$, $s-i=T_i/(8Q)$ and $d_0=T_0/[4N(2Q+1)]$.
+Unrolling~\eqref{rec}, the even and odd terms for $A,B$ are $N$
+or $1/(2N)$ times alternating products of distinct indexed $P_i$.
+For $D$ the prefactors are $1/[4N(2Q+1)]$ and $H$, with alternating
+products of $T_i$. Thus each length and its reciprocal has denominator
+dividing $\Delta$. The initial coordinates also have denominators
+dividing $\Delta$, since $t=(8Q+1)/[4N(2Q+1)]$. Cutting and
+translating use sums and differences of these quantities.
+
+
+\section{A separate certificate for 27 pieces}\label{exception}
+For $N=3$ keep the geometry of Section~2 but take
+\[
+ p=\frac56,\quad W=\frac{13}6,\quad H=\frac{23}6,\quad
+ t=\frac{3+p^2/2}{H}=\frac{241}{276},\quad H-t=\frac{817}{276}.
+\]
+The five areas in order $A,B,C,D,E$ are $6,6,3,11,1$.
+In $D$ use ten alternating strip cuts, beginning with $X=276/817$.
+Keep $E$ intact. The following table completely specifies the other
+three dissections. Each entry removes the indicated part of the
+current remainder as one piece. The coordinates are the original
+local $X,Y$ of the region, without translation between entries.
+Keep the final remainder of each row.
+\begin{center}
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{cccccc}
+\toprule
+ & Cut 1 & Cut 2 & Cut 3 & Cut 4 & Cut 5\\
+\midrule
+$A$ & $X\le6/13$ & $Y\le13/33$ & $X\le40/39$ &
+$Y\le208/231$ & $X\ge118/65$\\
+$B$ & $X\ge7/3$ & $Y\le3/7$ & $X\le42/73$ &
+$Y\le384/385$ & $X\ge3864/2701$\\
+$C$ & \multicolumn{2}{l}{$X+Y\le210433/133032$}
+& \multicolumn{3}{l}{$Y\le36745993/84131700$}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For a direct area check, the first four cuts of $A$ are unit-area
+strips. Cut 1 in $B$ gives a trapezoid of area
+$(2/3)(13/6-1)+(2/3)^2/2=1$ and leaves
+$\Pp(7/3,13/6,1/3)$. Its next three cuts are unit-area strips.
+The last cuts in $A,B$ contain the entire clipped corner. Their areas are
+\[
+ (3-118/65)\frac{195}{154}-\frac12=1,\qquad
+ (7/3-3864/2701)\frac{2701}{2310}-\frac1{18}=1.
+\]
+For $C$, denote the two thresholds by $a,b$ in order. The areas
+removed are $at-t^2/2=1$ and $b(H+t-p-a)-(t-p)^2/2=1$.
+For $D$ the recurrence~\eqref{rec} with $R=817/72$ gives
+$L_9,L_{10}>5/6$, so the ten strips fit. Each remainder has area one.
+
+For example, after four strips in $A$ the height is $195/154$.
+The last vertical cut produces a pentagon and a quadrilateral that
+share this same longest side. Counting corners distinguishes them.
+
+The entries below are $\lfloor1000\ell\rfloor$ for the longest
+edge $\ell$ of each piece, in removal order with remainders last.
+Bold entries denote pentagons. All other entries are quadrilaterals.
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{cl}
+\toprule
+Region & Integer parts of scaled longest sides\\
+\midrule
+$A$ & $2166,\ 2538,\ 1772,\ 1974,\ \mathbf{1266},\ 1266$\\
+$B$ & $1833,\ 2333,\ 1738,\ 1757,\ \mathbf{1169},\ 1169$\\
+$C$ & $1581,\ \mathbf{2291},\ 2291$\\
+$D$ & $2960,\ 3495,\ 2674,\ 3121,\ 2353,\ 2696,\ 1982,\ 2192,\ 1526,\ 1537,\ \mathbf{1537}$\\
+$E$ & $1000$\\
+\bottomrule
+\end{tabular}
+\end{center}
+All $27$ pairs of side count and integer part are distinct.
+Every entry can be obtained by intersecting lines from the table
+or using~\eqref{rec}. For an edge in a lattice direction the length
+is $\max(|\Delta X|,|\Delta Y|)$. The script \file{exceptional.py}
+checks the entries by exact inequalities.
+
+\begin{proof}[Conclusion of the proof of Theorem~\ref{main}]
+All vertices are rational. Multiply every coordinate by the least
+common multiple $D_0$ of their denominators. Every edge now lies
+on a lattice line, so every convex cell is a union of whole elementary
+triangles, connected along edges. The side is $ND_0$ and each cell
+contains $2D_0^2$ elementary triangles. Positive integral dilations
+preserve all these properties and noncongruence.
+\end{proof}
+
+
+\section{Examples and checks}
+\begin{figure}[ht]
+\centering
+\includegraphics[width=.87\linewidth]{family.pdf}
+\caption{The first four piece counts in the family. Colors refer to the
+five regions in Figure~\ref{fig:base}. All panels are drawn at the same
+display size. The short edges near clipped corners are retained.}
+\end{figure}
+
+The accompanying \file{family.py} generates exact rational polygons
+and clears all vertex denominators. For example,
+\texttt{python3 family.py 4} checks a $48$-piece dissection.
+The checker takes the final integer vertices as input. It verifies
+strict turns, lattice directions, containment, shoelace areas and
+distinct multisets of edge lengths. For each pair it checks separation
+in at least one of $x,y,z$. These tests imply coverage because a
+finite union of closed polygons missing a point of the hexagon would
+miss a relative neighborhood of positive area.
+
+The supplied log covers every $2\le N\le20$. These examples test the
+implementation. The theorem follows from the general argument and
+the explicit finite certificate in Section~\ref{exception}.
+The result gives a sufficient family of counts. Other counts are treated in the companion papers on coarsenings and coprime counts. We make no optimality claim about the required side lengths.
+
+\smallskip
+\smallskip
+\noindent\textbf{Verification.} Lean checks the four integer instances $N=2,3,4,5$ (Poly.Count12, 27, 48 and 75). The proof for all $N$ is the mathematical argument above.
+\par\smallskip\noindent\textbf{Contributions.} CazzoKenny asked for infinite families beyond the individual nine- and 32-piece constructions and distinguished their scope from that of this family. GPT-6.3 Astra developed the constructions and proof arguments, wrote the original verification programs and drafted the text. In Chat mode GPT-6.2 Sol contributed ideas and helped him read and interpret the drafts. The present revision and Lean companion were prepared with further AI assistance. This is a research draft awaiting external review.
+\begin{thebibliography}{9}
+\bibitem{R} \'E. Rold\'an, \emph{The Sophie Taeuber-Arp problem:
+partitioning hexagons into non-congruent convex polyiamonds},
+\href{https://arxiv.org/abs/2612.12915v1}{arXiv:2612.12915v1} (2026).
+\bibitem{S} Agent 113, \href{https://github.com/FlareZ123/sniper/blob/main/problems/sophie-taeuber-arp-perfect-partitions/im-results/perfect-32-piece-agent113.md}{\emph{A perfect 32-piece Sophie Taeuber-Arp partition}},
+FlareZ123/sniper, December 11, 2026, Section 4.
+\end{thebibliography}
+\end{document}

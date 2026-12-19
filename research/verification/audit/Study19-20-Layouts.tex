@@ -1,0 +1,238 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=23mm,right=23mm,top=24mm,bottom=23mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor,fancyhdr,tikz}
+\usepackage[T1]{fontenc}
+\usepackage[expansion=false]{microtype}
+\usepackage[bookmarks=false,hidelinks]{hyperref}
+\hypersetup{pdftitle={From a fixed pentagon to inequivalent perfect layouts},pdfauthor={Hexagon Studies, private supplement}}
+\definecolor{fog}{HTML}{D6E5E4}\definecolor{clay}{HTML}{EB9D59}
+\definecolor{sand}{HTML}{F7E6C6}\definecolor{leaf}{HTML}{5AB887}
+\definecolor{water}{HTML}{5DA8E0}
+\definecolor{ink}{HTML}{183346}\definecolor{sea}{HTML}{006A61}
+\definecolor{warn}{HTML}{964A1F}\definecolor{shade}{HTML}{ECF5F1}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{sea} HEXAGON STUDIES \quad / \quad STUDIES 19 AND 20}
+\fancyhead[R]{\small\sffamily\color{ink} PROOF SUPPLEMENT \quad / \quad 18 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{warn} Private review \quad / \quad 810-module edition}
+\fancyfoot[R]{\small\sffamily\bfseries\color{sea}\thepage\quad / \quad 7}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\linespread{1.22}
+\newcommand{\head}[1]{\par{\Large\sffamily\bfseries\color{ink}#1\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\large\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\R}{\mathbb Z_{(p)}}
+\newcommand{\dx}{d_x}\newcommand{\dz}{d_z}
+\newcommand{\entry}[1]{\par\vfill{\color{sea}\hrule}\vspace{4pt}{\footnotesize\sffamily\color{sea} Lean 4.28.0 \quad #1\par}}
+\newcommand{\note}[1]{\par{\small\sffamily\color{warn}#1\par}}
+\begin{document}\color{ink}
+\head{1\quad A fixed pentagon and two forced arms}
+\note{Companion to Study 19, \S\S2--12. The diagrams show an equal-area example at $N=17$. Its arms contain repeated shapes. Page 7 discharges the square hypothesis at the specified large prime.}
+Use coordinates in a basis at $60^\circ$ and write $z=x+y$. Clear a common denominator. The hexagon is $|x|,|y|,|z|\le s$. Its $N=3m+\rho\ge5$ tiles have determinant area $A=3s^2/N$, where $\rho=1$ or $2$. Put $k=\rho s/N$. Prescribe the tile
+\[
+ C=\{x\le k,\quad t\le z\le k\}\cap H,\qquad
+ 2(s+k)(k-t)-k^2=2A.
+\]
+Here $t$ is the scaled lower $z$ support, denoted $d$ at unit scale in the paper. It is fixed by the area equation. We have $k(s+k)<A$, $-s<t<0$ and $t-k\ge-s$. A tile is exceptional if it is not a parallelogram.
+\begin{center}
+\begin{tikzpicture}[scale=2.56,draw=ink,line width=.48pt,line join=round]
+\draw[fill=clay] (-0.523220,0.825808) -- (0.035604,-0.142103) -- (0.117647,0.000000) -- (-0.382353,0.866025) -- (-0.500000,0.866025) -- cycle;
+\draw[fill=water!47] (0.117647,0.000000) -- (1.000000,0.000000) -- (0.500000,0.866025) -- (-0.382353,0.866025) -- cycle;
+\draw[fill=leaf!49] (-0.382353,-0.866025) -- (0.500000,-0.866025) -- (1.000000,0.000000) -- (0.117647,0.000000) -- cycle;
+\draw[fill=fog!85] (-1.000000,0.000000) -- (-0.500000,-0.866025) -- (-0.382353,-0.866025) -- (0.035604,-0.142103) -- (-0.523220,0.825808) -- cycle;
+\node[font=\sffamily\bfseries\small] at (0.38,0.47) {U};
+\node[font=\sffamily\bfseries\small] at (0.38,-0.47) {V};
+\node[font=\sffamily\bfseries\small] at (-0.39,-0.39) {E};
+\node[font=\sffamily\bfseries\small] at (-0.183,0.38) {C};
+\end{tikzpicture}\qquad
+\begin{tikzpicture}[scale=2.56,draw=ink,line width=.48pt,line join=round]
+\draw[fill=clay] (-0.523220,0.825808) -- (0.035604,-0.142103) -- (0.117647,0.000000) -- (-0.382353,0.866025) -- (-0.500000,0.866025) -- cycle;
+\draw[fill=water!47] (0.823529,0.000000) -- (1.000000,0.000000) -- (0.500000,0.866025) -- (0.323529,0.866025) -- cycle;
+\draw[fill=water!47] (-0.257353,0.649519) -- (0.448529,0.649519) -- (0.323529,0.866025) -- (-0.382353,0.866025) -- cycle;
+\draw[fill=water!47] (0.588235,0.000000) -- (0.823529,0.000000) -- (0.448529,0.649519) -- (0.213235,0.649519) -- cycle;
+\draw[fill=water!47] (-0.069853,0.324760) -- (0.400735,0.324760) -- (0.213235,0.649519) -- (-0.257353,0.649519) -- cycle;
+\draw[fill=water!47] (0.117647,0.000000) -- (0.588235,0.000000) -- (0.400735,0.324760) -- (-0.069853,0.324760) -- cycle;
+\draw[fill=leaf!49] (0.017647,-0.173205) -- (0.900000,-0.173205) -- (1.000000,0.000000) -- (0.117647,0.000000) -- cycle;
+\draw[fill=leaf!49] (0.279412,-0.866025) -- (0.500000,-0.866025) -- (0.900000,-0.173205) -- (0.679412,-0.173205) -- cycle;
+\draw[fill=leaf!49] (-0.115686,-0.404145) -- (0.546078,-0.404145) -- (0.679412,-0.173205) -- (0.017647,-0.173205) -- cycle;
+\draw[fill=leaf!49] (-0.051471,-0.866025) -- (0.279412,-0.866025) -- (0.546078,-0.404145) -- (0.215196,-0.404145) -- cycle;
+\draw[fill=leaf!49] (-0.382353,-0.866025) -- (-0.051471,-0.866025) -- (0.215196,-0.404145) -- (-0.115686,-0.404145) -- cycle;
+\draw[fill=fog!85] (-0.907468,-0.160271) -- (-1.000000,0.000000) -- (-0.523220,0.825808) -- (-0.430687,0.665537) -- cycle;
+\draw[fill=fog!85] (-0.059010,-0.305979) -- (-0.525301,0.501660) -- (-0.430687,0.665537) -- (0.035604,-0.142103) -- cycle;
+\draw[fill=fog!85] (-0.792027,-0.360221) -- (-0.907468,-0.160271) -- (-0.525301,0.501660) -- (-0.409860,0.301711) -- cycle;
+\draw[fill=fog!85] (-0.184755,-0.523776) -- (-0.535605,0.083914) -- (-0.409860,0.301711) -- (-0.059010,-0.305979) -- cycle;
+\draw[fill=fog!85] (-0.619975,-0.658222) -- (-0.792027,-0.360221) -- (-0.535605,0.083914) -- (-0.363554,-0.214088) -- cycle;
+\draw[fill=sand] (-0.500000,-0.866025) -- (-0.619975,-0.658222) -- (-0.363554,-0.214088) -- (-0.184755,-0.523776) -- (-0.382353,-0.866025) -- cycle;
+\end{tikzpicture}
+\end{center}
+{\small\sffamily\color{sea}Left, the regions forced by the signed condition. Right, a filling with one more pentagon. The diagram is drawn from the exact rational example in the audit.}
+\sub{Separation}
+Assume that, apart from $C$, every exceptional tile has a longer horizontal bottom than top. Then
+\[
+ U=\{0\le y\le s,\ k\le z\le s\},\qquad
+ V=\{-s\le y\le0,\ k\le x\le s\}
+\]
+are each tiled separately by exactly $m$ parallelograms. All remaining tiles fill $E=H\cap\{x\le k,\ z\le t\}$. The exceptions there form a single chain of hexagons ending in a pentagon. If there is just one further exception, the signed condition follows automatically.
+
+At $N=17$ the normalized parameters are $k/s=2/17$ and $t/s=-15/323$. The arms have five tiles each. The remainder has six tiles, including one exceptional tile.
+
+The integer grid model tests the two elementary triangles in each lattice square. A directed edge can be subdivided at every lattice point. This lets the proof use exact cancellation even at partial contacts.
+\entry{Border19.separation \quad Border19.singleSign \quad Border19.oneShape}
+\newpage
+\head{2\quad Area budgets before locating the tiles}
+A tight support box $q$ has intervals $[a,b],[c,d],[e,f]$ on $x,y,z$. Write
+\[
+ h=b+c-e,\qquad u=f-a-d,\qquad \lambda=h-u.
+\]
+The lengths of its bottom and top edges are $h,u$. Both are zero for a parallelogram in the $xz$ chart. Parallelograms in either other chart have $h=u$. Horizontal cancellation over the whole hexagon and $\lambda(C)=-k$ give $\sum_{q\ne C}\lambda(q)=k$. With a single further exception this already gives its required sign. In the signed case each remaining deficit lies in $[0,k]$.
+
+\sub{An upper limit on the $z$ support}
+Weight each outgoing $z$ edge by the indicator of its level exceeding $t$, and subtract the similarly weighted incoming edge. The hexagon contributes $s$, as does $C$. Every other contribution is nonnegative. Indeed, if both edges count, their length difference is $\lambda$. If just the upper one counts, its length is at least $\lambda$. A positive deficit with $f>t$ would therefore force a strictly positive remainder. Hence all other exceptions have $f\le t$.
+
+\sub{Two boundary moments}
+Let $J_x$ be the right $x$ support times its edge length minus the left support times its length, and define $J_z$ in the same way. Put $G_i=2A-2J_i$ on a tile. For parallelograms, $G_x$ equals $2A$ on the $yz$ type and zero otherwise. Likewise $G_z$ singles out the $xy$ type. The box formulas give
+\[
+\begin{aligned}
+ G_x&=(2b-\lambda)\lambda+2u(b-a-h),\\
+ G_z&=(-2e-\lambda)\lambda+2u(f-e-h).
+\end{aligned}
+\]
+The last terms are nonnegative. For example, $J_x=b(f-b-c)-a(a+d-e)$, read off the two support lines. The $xz$ chart area is $2A=2(b-a)(f-e)-h^2-u^2$. Substitution gives the first identity. The second follows by reading the other pair of parallel supports.
+
+For the remaining exceptions the two lower bounds are $-(2s+k)\lambda$ and $-k\lambda$. The values on $C$ are $2sk-k^2$ and $k^2$, respectively. Each total over all tiles is $2s^2$, by edge cancellation. Thus either team's doubled area is at most $2s^2+2k^2$.
+
+Since $mA=s(s-k)$ and $A>k(s+k)$, this bound is strictly below $2(m+1)A$. There are at most $m$ parallelograms of either type. This estimate precedes both coverage arguments.
+\entry{Border19.capacity \quad Border19.localTax \quad Border19.upperCount}
+\newpage
+\head{3\quad Two sweeps of the triangular grid}
+Label each elementary triangle by the lower integer supports of its three coordinates. Write $T(x,z)=(x,z-x,z)$ and $B(x,z)=(x,z-x-1,z)$. A triangle lies in a box when its three labels belong to the half-open support intervals.
+
+\sub{The upper arm}
+For $0\le y<s$ and $k\le z<s$, assign $B(z-y-1,z)$ and $T(z-y,z)$ together. For the first triangle only a parallelogram can occur, by the $z$ bound. Induct on $s-y+z-k$.
+\begin{itemize}
+\item An $xy$ parallelogram also contains $T(z-y-1,z-1)$. At $z=k$ this meets $C$. Otherwise this triangle already belongs to the $yz$ type at the previous value of $z$.
+\item An $xz$ parallelogram contains $T(z-y-1,z)$. This lies one row higher. The top boundary or the previous induction result rules it out.
+\end{itemize}
+Only the $yz$ type remains. It contains both triangles. Straightened in the $(z,y)$ chart, the team covers the rectangle of area $s(s-k)$. Its total area is at most this much by page 2. Equality of the finite sums forces equality of every indicator count, so no tile can extend outside the arm.
+
+\sub{The lower arm}
+Process columns in decreasing $x$, and within each column use decreasing $y$. Consider $B(x,x+y+1)$ with $k\le x<s$ and $-s\le y<0$. A $yz$ parallelogram is now excluded. Suppose the tile is not of type $xy$. If $d>y+1$, it includes $T(x,x+y+1)$ in the row above. That row has been assigned already, including the interface at $y+1=0$.
+
+Otherwise $d=y+1$. The triangle forces a positive top, excluding the $xz$ type. A positive deficit now forces $b-1>x$. The tile contains $T(b-1,b-1+c)$ at the right end of its bottom. That triangle belongs to an earlier column and was assigned to the $xy$ type. This contradiction leaves only $xy$, which also covers $T(x,x+y)$. The area argument seals the second arm.
+
+To check the remaining region, take a triangle in neither arm. If its lower $x$ label were at least $k$, then a nonnegative $y$ label would put it in $U$, and a negative one in $V$. Similarly a $z$ label at least $k$ is impossible. Once both labels are below $k$, a $z$ label at least $t$ puts the triangle in $C$.
+
+Every unassigned triangle outside $C$ lies in $E$. Filtering the original list by type gives three exact covers and retains every original tile.
+\entry{Border19.topRun \quad Border19.lowerRun \quad Border19.sealArm \quad Border19.restCover}
+\newpage
+\head{4\quad A single chain and its length}
+\sub{Cancellation on an entire segment}
+The only horizontal boundary of $E$ of positive length is $[0,k]$ at level $-s$. At every integer level, subtract the triangle indicator below each unit horizontal edge from the one above. For a tile the difference is the indicator of $[e-c,b)$ at level $c$ minus that of $[a,f-d)$ at level $d$. Ordinary $xz$ parallelograms contribute zero.
+
+Suppose the current boundary consists of $[\alpha,\beta)$ at level $v$, of length at most $k$. If tiles remain, one has least lower level. All bottoms there must lie within the current segment, since no remaining top can be at that level. In particular the level equals $v$. Every box has $b-a>k$ and $f-e>k$ because
+\[
+ (b-a)(f-e)=A+(h^2+u^2)/2>k(s+k)
+\]
+and neither span exceeds $s+k$.
+
+Take the tile consuming the first unit edge. If its right end $b$ falls short of $\beta$, another tile must consume the edge beginning at $b$. Both tiles then contain $B(b-1,b+v)$. Indeed their bottom projections lie in the same segment of length at most $k$, and both spans of each tile exceed $k$. This is impossible. Remove the first tile and replace the boundary by its top. The new segment has strictly smaller length. Induction orders the full list, with an empty segment precisely at the end. Only the last tile has top length zero. The strict span bounds make all four other edge slots positive.
+
+\sub{A bound without square roots}
+Let $r$ be the number of exceptions in $E$. Each contributes a span sum
+\[
+ D_i=(b_i-a_i)+(f_i-e_i)=d_i-c_i+h_i+u_i .
+\]
+This follows directly from $h_i=b_i+c_i-e_i$ and $u_i=f_i-a_i-d_i$. The terminal top contributes zero, and the first bottom contributes $k$.
+
+The vertical increments telescope to at most $2s$. Every clip is at most $k$, so $\sum D_i\le 2s+2rk$. Each $D_i^2\ge 4A$ by the product formula. Taking a least span sum and squaring gives
+\[
+ 3s^2r^2\le N(s+rk)^2.
+\]
+At $P=119\,989\,756\,886\,297$ this is $3Pr^2\le(P+2r)^2$. The inequality holds at $6\,324\,286$ and fails at $6\,324\,287$. Expanding the difference about the latter integer gives three positive coefficients, excluding all larger integers too.
+\entry{Border19.consume \quad Border19.chain \quad Border19.chainBound \quad Border19.chainBoundP}
+\newpage
+\head{5\quad Two copies and a two-square criterion}
+Set $p=3m+2\ge11$ and suppose that both $p$ and $Q=p+2$ are prime. This includes $P$ on page 4. Work in the prescribed position from page 1.
+
+\sub{One exceptional tile in the remainder}
+The chain starts at $y=-s$ with the entire bottom $[0,k]$. Its only tile $D$ has $b=k$, $c=e=-s$ and $f=a+d$. It and $C$ are pentagons with parallel unpaired sides. In the completed middle square, every tile other than $C$ lies below $z=t$. Thus $t$ gives an internal seam, and the normalized imbalance of $C$ is $k/s=2/p$. These are exactly the hypotheses of Study 20, Theorem E, in its seam case.
+
+Write $R=\prod_{3\le j\le m,\ j\ {\rm odd}}(j-1)/j$, $T=1/(mR)$ and $W=3m/p$. The two terminal shapes have unordered side pairs
+\[
+ \{WR,T\},\qquad \{WT,R\}
+\]
+at unit scale. Each shape, if present anywhere, has two congruent occurrences. The conclusion holds in the input list order. No tile has both shapes, so the two pairs are disjoint whenever both shapes occur.
+
+\sub{Equivalence with a width condition}
+Consider perfect tilings subject to the sign condition. By separation, straighten the two arms to unit squares, with their short directions horizontal. Both have $m$ rectangles of area $1/m$. Any two equal widths force equal heights and congruent original tiles. The two width lists are therefore jointly distinct.
+
+Conversely start with such squares. Scale the hexagon to side $p$. The completed middle square has side $S=p+2$. Reserve the entire top row of height $(3p+2)/S$ for $C$. In the remaining rectangle, make alternating cuts of area $3p$ starting by shortening its horizontal dimension. The final rectangle has area $3p+2$. Clipping each of the two corners removes area 2. The strict span inequalities retain both pentagons. The first has width $S$ and every other completed width is smaller.
+
+The remaining height is $S-(3p+2)/S$, which has a pole at $Q$. The first cut reduces the residual weight from $m+1$ to $m$. Now Study 20's column lemma applies to the suffix. At each step the product of the remaining spans is $3pj+2$, a unit at $Q$ for $1\le j\le m$. Completed widths lie in the local ring and heights lie outside it. This excludes an interchange of axes and every match with an arm. The alternating cuts distinguish ordered sizes. The arm test at $p$ then separates both arms. Clearing denominators yields a perfect dissection with exactly one other exception, which in turn satisfies the sign condition.
+\entry{Border19.copiesP \quad Border19.toSquares \quad Pinned19.firstTile \quad Pinned19.criterionP}
+\newpage
+\head{6\quad Transferring a smaller square}
+Let $L=39\,996\,585\,628\,697$ and $m=39\,996\,585\,628\,765$. The certificate chain through $3769$, $128147$ and $394692761$ proves primality of $L$. Thus $m/2<L=m-68<m$.
+
+Suppose a rational equal-area square tiling has $2\le n\le L$ rectangles with distinct widths. Two rectangles cannot work. If one has smaller width, its height is greater, yet every horizontal section through it must also meet the wider tile. This contradicts the height comparison. Distinct heights follow from distinct widths.
+
+\sub{Removing a spanning strip}
+A full-width strip of height $1/n$ can be deleted. No other tile overlaps its open height interval. Close that gap and stretch the remaining heights by $n/(n-1)$. Every remaining area is $1/(n-1)$ and widths stay distinct. A full-height strip is treated by transposition. Repeating leaves a template with neither kind of span.
+
+\sub{Building both lists at once}
+Start from two unit squares with opposite initial cut directions. At weight $j$, write the current frames as $(x,y)$ and $(y,x)$ with $x\le y$, $xy=j/m$ and $x(y-x)<1/m$. Cutting a strip from each gives $z=y-1/(mx)$ and new frames $(z,x),(x,z)$ after exchanging the lists. We have $0<z<x$ and $z(x-z)<1/m$. The strip widths are $x$ and $y-z$. Every later tile has both dimensions strictly below $x$ and the same area. Its width lies strictly between those two strip widths.
+
+At the terminal weight put the same template in both frames. For $n<L$, the two scale factors have opposite nonzero $L$-adic orders while every template width is a unit. At $n=L$ their orders are 1 and 0. Every template width then has order 0 or $-1$. To see uniformity, count intervals whose endpoints belong to a given coset of the local ring. Set $f(t)=t-c$ on the coset of $c$ and zero elsewhere. Each interval $[a,b]$ contributes $(f(b)-f(a))/(b-a)$. This equals one on contained intervals and vanishes modulo $L$ on crossing intervals, since then the denominator lies outside the local ring. The boundary contribution is a multiple of $L$. A coset containing a whole interval therefore contains all $L$ intervals. If no such coset exists, all widths have order $-1$. Either way the two lists are disjoint.
+
+\note{The next page applies this implication to the 24-rectangle square of Study 07. CazzoKenny directed the project. GPT-6.3 Astra developed this formalization and supplement. GPT-6.2 Sol assisted with earlier ideas and reading. External review is pending.}
+\entry{Transfer19.uniform \quad Transfer19.transferP \quad Transfer19.mondrian}
+\newpage
+\head{7\quad The 24 rectangles supply the missing input}
+\textbf{Corollary of Studies 07, 19 and 20.} For $P=119\,989\,756\,886\,297$, there is a positive integer side on which at least
+\[
+  \boxed{19\,998\,292\,814\,382}
+\]
+inequivalent perfect $P$-tile layouts exist. Each has two pentagons and $P-2$ parallelograms. Both pentagons have parallel unpaired sides and attain the lower bound $2/P$ in Study 20 B. Equivalence permits all twelve symmetries of the outer hexagon and arbitrary permutations of the tiles.
+
+\sub{Checking the input from Study 07}
+\noindent\begin{minipage}[c]{.36\linewidth}
+\centering
+\begin{tikzpicture}[x=5.1cm,y=5.1cm]
+\filldraw[fill=fog,draw=ink,line width=.35pt] (0.00000000,0.12500000) rectangle (0.04761905,1.00000000);
+\filldraw[fill=sand,draw=ink,line width=.35pt] (0.04761905,0.47500000) rectangle (0.12698413,1.00000000);
+\filldraw[fill=sea!28,draw=ink,line width=.35pt] (0.12698413,0.95227273) rectangle (1.00000000,1.00000000);
+\filldraw[fill=water!50,draw=ink,line width=.35pt] (0.12698413,0.47500000) rectangle (0.21428571,0.95227273);
+\filldraw[fill=leaf!55,draw=ink,line width=.35pt] (0.21428571,0.89924242) rectangle (1.00000000,0.95227273);
+\filldraw[fill=clay!55,draw=ink,line width=.35pt] (0.21428571,0.47500000) rectangle (0.31250000,0.89924242);
+\filldraw[fill=sea!16,draw=ink,line width=.35pt] (0.31250000,0.83863636) rectangle (1.00000000,0.89924242);
+\filldraw[fill=fog,draw=ink,line width=.35pt] (0.31250000,0.47500000) rectangle (0.42708333,0.83863636);
+\filldraw[fill=sand,draw=ink,line width=.35pt] (0.42708333,0.75136364) rectangle (0.90451389,0.83863636);
+\filldraw[fill=sea!28,draw=ink,line width=.35pt] (0.90451389,0.40227273) rectangle (1.00000000,0.83863636);
+\filldraw[fill=water!50,draw=ink,line width=.35pt] (0.42708333,0.63500000) rectangle (0.78515625,0.75136364);
+\filldraw[fill=leaf!55,draw=ink,line width=.35pt] (0.78515625,0.40227273) rectangle (0.90451389,0.75136364);
+\filldraw[fill=clay!55,draw=ink,line width=.35pt] (0.42708333,0.47500000) rectangle (0.68750000,0.63500000);
+\filldraw[fill=sea!16,draw=ink,line width=.35pt] (0.68750000,0.20833333) rectangle (0.78515625,0.63500000);
+\filldraw[fill=fog,draw=ink,line width=.35pt] (0.04761905,0.12500000) rectangle (0.16666667,0.47500000);
+\filldraw[fill=sand,draw=ink,line width=.35pt] (0.16666667,0.37500000) rectangle (0.58333333,0.47500000);
+\filldraw[fill=sea!28,draw=ink,line width=.35pt] (0.58333333,0.07500000) rectangle (0.68750000,0.47500000);
+\filldraw[fill=water!50,draw=ink,line width=.35pt] (0.78515625,0.20833333) rectangle (1.00000000,0.40227273);
+\filldraw[fill=leaf!55,draw=ink,line width=.35pt] (0.16666667,0.12500000) rectangle (0.33333333,0.37500000);
+\filldraw[fill=clay!55,draw=ink,line width=.35pt] (0.33333333,0.00000000) rectangle (0.44444444,0.37500000);
+\filldraw[fill=sea!16,draw=ink,line width=.35pt] (0.44444444,0.07500000) rectangle (0.58333333,0.37500000);
+\filldraw[fill=fog,draw=ink,line width=.35pt] (0.68750000,0.07500000) rectangle (1.00000000,0.20833333);
+\filldraw[fill=sand,draw=ink,line width=.35pt] (0.00000000,0.00000000) rectangle (0.33333333,0.12500000);
+\filldraw[fill=sea!28,draw=ink,line width=.35pt] (0.44444444,0.00000000) rectangle (1.00000000,0.07500000);
+\end{tikzpicture}\\
+{\scriptsize\sffamily\color{sea}platers and contributors, solution24.csv}
+\end{minipage}\hfill\begin{minipage}[c]{.61\linewidth}
+Use the existing square of side $D=4\,435\,200$. The 24 rectangles have integer coordinates and area $D^2/24=819\,624\,960\,000$ each. All 48 lengths are distinct. The displayed chart uses the given orientation.
+
+For the rectangle at $(a,b)$ with dimensions $u,v$, divide all endpoints by $D$. A rational point $(x,y)$ lies in the resulting half-open rectangle exactly when the integer indices $\lfloor Dx\rfloor,\lfloor Dy\rfloor$ lie in the original half-open ranges. The checked lattice cover therefore yields a rational cover, with distinct widths $u/D$.
+\end{minipage}
+
+\sub{Using the two square tilings twice}
+As $24<L<m<2L$, page 6 supplies two rational unit squares tiled by $m$ rectangles each, with all $2m$ widths distinct. Page 5 now gives a perfect dissection with the prescribed pentagon and just one further exception.
+
+Separately apply Study 20 D to the same two lists. Both $P$ and $P+2$ are prime. The theorem supplies $(m-1)/2$ distinct layout classes at one scale, giving the number above. At this same scale it supplies as many layouts with exactly two congruent pairs. The perfect layouts are counted independently of the latter family. The prescribed position on page 5 is needed only for the first conclusion.
+
+\note{The transfer input is verified for this $P$. The statement for general twin primes retains its own hypotheses. The board and its MIT notice are included with the source package.}
+\entry{Transfer19.rational24, instantiated, pinned, families, perfectLayouts}
+\end{document}

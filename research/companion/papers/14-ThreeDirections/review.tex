@@ -1,0 +1,11 @@
+\head{The arithmetic of the first junction}
+
+Write $x=1-v$ and $d=1-u-v$. The first sector has area $xd$, and the second has area $3-2d-v-v^2/2$. Substituting and multiplying by $2px$ gives
+\[
+ p(1-v)(6-2v-v^2)=12i+6j(1-v).
+\]
+For a reduced rational $v=a/b$, the two leading terms after clearing denominators combine to $pa^2(a+b)$. Both $a$ and $a+b$ are coprime to $b$. Consequently $b^2$ divides $p$. This check uses the squarefree hypothesis at exactly one step. The sector condition $0\le v<1$ now gives $v=0$.
+
+An independent check on the range counts the primes by trial division and adds $\lfloor p/3\rfloor-1$ for each. This gives 42 orders and 1,340 nontrivial arm inputs. These counts check the input list. They do not by themselves certify the recursive classification. Two arms each containing a pair give disjoint witnesses. If just one contains a pair, the remaining region must contribute the other. This explains why the remainder calculation includes the exceptional order 139. Paper 07 permits arbitrary rectangular networks, so its example at 73 is compatible with the recursive obstruction.
+
+\par\vfill{\small\textbf{Contributions and review.} CazzoKenny directed the investigation, set the research questions and requested an audit. GPT-6.3 Astra developed the project arguments and initial drafts. GPT-6.2 Sol in Chat mode suggested ideas and helped him interpret the drafts. The review here is a second AI-assisted derivation of the stated steps. It carries no claim of external peer review. See the accompanying ledger for the precise Lean statements.\par}

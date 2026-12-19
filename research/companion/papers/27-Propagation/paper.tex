@@ -1,0 +1,57 @@
+\input{common}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\deficit}{\Delta}
+\newcommand{\vpp}{v_p}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\setlength{\parskip}{2pt}
+\title[Hexagon studies \quad / \quad 27]{Recursive losses, fixed arms and propagation from a missing corner}
+\author{CazzoKenny}
+\date{Research manuscript \quad\textbullet\quad December 2026}
+\begin{document}
+\begin{abstract}
+We distinguish a local extension obstruction, a bound on recursive dissections with few exceptional pieces, and propagation from a rational dissection of an ordinary arm. The unrestricted prime obstruction that motivated these results has since failed. We state the earlier conditional results with their original hypotheses.
+\end{abstract}
+\maketitle
+
+\section{A rigid core at order 79}
+In triangular coordinates take $A=3/79$, $W=26A$, $w=1872/1975$, $h=575/624$. Keep the 23-tile core of Inside, p.~2, of dimensions $w,h$, including its strip of span $w$. The product $wh=23A$. Placing it in the $W$ by one frame leaves weight three. A third-direction side of the core would force a span $w+h>1$, so it is axis aligned up to exchange.
+
+Regard the core as a single tile. There is no internal circuit enclosing a tile with no positive boundary contact. Such a tile would need a different neighbour per side, hence would be a triangle of weight one or 23, impossible by the odd exponent of 79 in its squared side. A forest without a chord must therefore be a single four-leaf tree, since a tree with $l$ leaves adds $l-1$ regions. A four-valent point yields a through line. With two trivalent points a straight branch yields a through line or a complete Y. Two genuine Y points joined along a side direction force all four regions to have a sloping side. If joined diagonally, the opposite corner has available area at most $\max((W-w)(1-h),(W-h)(1-w))<A$. The complete-Y divisibility lemma for the frame of weight 26 is proved in Inside, p.~10.
+
+A third-direction first chord removes a forbidden triangle or an end of area at least $(75/79)^2/2>3A$. The core spans neither dimension. Splitting off two exterior pieces gives congruent halves by central symmetry. Hence remove one strip. The weight-25 frame has dimensions $(W,25/26)$ or $(75/79,1)$. For both orders $(r,s)$ of $(w,h)$, a Y requires $(L-r)(s+(L-r)/2)=A$ or $(M-s)(r+(M-s)/2)=A$ for frame $(L,M)$. All eight substitutions fail. The second strip must turn or repeat. The remaining dimensions are $(w,25/26)$ or $(75/79,24/25)$. Only the first shares a side with the core, forcing a repeated strip. The argument allows partial side contacts and arbitrary cutting order.
+
+\section{Recursive exceptional counts}
+Write $\Delta$ for the tile count minus the shape count. A recursive step is a full chord or three rays at $120^\circ$ from an interior point to the boundary. The recursive lemmas of Inside, pp.~5--12 and Defect, pp.~2--6 give, for prime $p\ge11$,
+\[
+ \Delta=0\ \Longrightarrow\ r\ge8,\qquad
+ r\le4\ \Longrightarrow\ \Delta\ge2
+\]
+where $r$ is the number of non-parallelograms. The second bound is sharp by Paper 07. Here are the dependencies of that count. Deficits of disjoint subfamilies sum to at most the total deficit. With deficit at most one and $p\ge31$ the initial Y leaves two equal ordinary frames of weight $h$ and a middle $[0,1+c]^2$ truncated at opposite corners by $c=1-3h/p$. The first-cut classification gives either two more equal frames, two truncated pentagons or a diagonal trapezoid and a remainder. At least two exceptional tiles remain in the middle. If $h\ge2$ and both frames are perfect each contributes at least two. With one defective frame the middle is perfect. For $c^2>2A$ the axis case costs four exceptions there, as does the diagonal case by the three-exception lemma for the end. Another Y either repeats two singletons or creates two perfect frames. For $c^2\le2A$ the perfect frame already costs three. The $h=1$ branch and small-prime cases use the separate eliminations in Defect, pp.~4--6, 15. The eight-exception conclusion uses the stronger perfect-branch lemmas in Inside. These are geometric and finite inputs to this synthesis.
+
+\section{An exact formula with fixed arms}
+Let $p=3m+\rho$, $A=3/p$, $c=\rho/p$, $W=1-c$, $S=1+c$. Retain the Y at $(c,0)$ in the unit hexagon. Fill its two $W$ by one arms by ordinary parallelograms. A third edge direction cannot occur there, since an extremal side in that direction would have a neighbour extending farther. Write $F(m)$ for the maximum size of the union of width sets of two rational equal-area tilings of a square of order $m$, each axis fixed. Then
+\[
+ M_B(p)=m+\rho+F(m).
+\]
+Indeed repeated widths force congruence. Distinct widths also give different shapes in the arm since $W=3m/p$ has valuation $-1$ at $p$ while all square dimensions have valuation zero by the factorial lemma of Paper 12. This prevents interchanging the two sides.
+
+For the reverse inequality put $n=m+\rho-1$, $\eta=c^2/2$, $t_i=(iA+\eta)/S$. Use the complementary-index lemma of Defect, pp.~10--11. It supplies $j<k$, $j+k=n+1$, such that each $B_i$ for $i=j,k$ has a prime factor $q_i>n$ not dividing $p+\rho$, where $B_i=6pi+1$ for $\rho=1$ and $3pi+2$ otherwise. The lemma compares the product over a hypothetical half-set of bad indices with its small-prime part and verifies the residual finite range by sieve. Split the middle at $t_j$ since $t_j+t_k=S$. Rotate the left part through a half-turn. Each side is now a $t_i$ by $S$ parallelogram missing a corner of depth $c$. Alternate strips beginning with span $t_i$ until a pentagon remains. The widths stay at least $t_1>c$. Consecutive spans multiply to $(r-1)A+\eta$ at remaining weight $r$. Its $q_i$-valuation vanishes, so the valuations of the spans alternate in sign. The lengths in one direction have positive valuation and the others negative. A span strictly decreases before its next use in that direction. The larger sector is separated from the smaller one by $q_k$, unique to its index, and the square arms are units at both primes. This proves simultaneous avoidance independently of the two chosen arm tilings.
+
+If $\Delta\le1$ in this class, one arm yields $m$ distinct widths. By the transfer in Paper 07 and the prime interval step of Defect, pp.~12--13, every prime $q\ge2p$ admits a perfect dissection. The former equivalence between a universal two-loss bound in this class, infinitely many missing primes and nonexistence of a rational distinct-width example now has all three assertions false.
+
+\section{What survives the propagation argument}
+For the two-pentagon diagram described in Paper 28, complete each notched side with a marked corner. Decompose at separating pairs and follow only the component carrying that corner. The elimination in Propagation, pp.~3--13 covers simple three-connected path maps through eight edges. Anchor, pp.~2--14 enlarges the bound to ten. With $\Delta\le1$ and that bound on both paths, every prime $q\ge2p$ admits a perfect dissection. At $p\ge251$ one internally distinct side with the same bound on the first such map suffices, including a path with no such map. Path, pp.~14--16 also allows mixed-mark wheels of arbitrary size and the enumerated wheels through 1,026 edges. The argument uses a rational all-distinct rectangle extracted off the path or forces the marked weight outside its allowable range. Paper 07 now gives the conclusion directly when $2p\ge73$. This leaves the small input conditions and the structural reductions of independent interest.
+
+In the absence of an all-distinct rectangle of any order from 2 through $\lfloor p/3\rfloor$, the first simple three-connected map on an internally distinct side with $d$ ordinary edges satisfies $p<24d(3d!)^{\lfloor d/2\rfloor}$ for $p\ge1024$ by Path, pp.~3--13. Its hypothesis fails in this range by the external order-24 example. Likewise the premise of Descent, that the first improvement occurs at $119989756886297$, fails at 73. The historical implication would force every continuous two-terminal network in its specified double-L diagram to contain a congruent pair. It supplies no present exclusion at that prime.
+
+One independent observation of Link is geometric. Measure parallel cross sections between two intersecting lines from their common apex. Similarity makes the area difference proportional to the difference of squared widths. Cumulative tile counts are therefore an affine image of rational squares. Four distinct counts in arithmetic progression would contradict Fermat's theorem on four rational squares. Link, pp.~3--12 converts the section restrictions into the bound $\Delta+O(n/\log(2+n))$ on through seams of one direction in a convex $n$-tile subregion. Its separate two-sided counting result on pp.~13--20 assumes a coarsening into two parallel-single-edge pentagons and parallelograms, $c<1/7$. With $D$ the mass of multiple steps and $J$ the count of like-direction singleton pairs in its side decomposition, $D+J\gg_\epsilon p^{14/15-\epsilon}$ on each side. These two quoted estimates depend on the decompositions and counting lemmas there.
+
+\section*{Sources and contributions}
+\small\raggedright
+This article consolidates the project notes \file{Hexagon-Inside}, \file{Hexagon-Defect}, \file{Hexagon-Propagation}, \file{Hexagon-Anchor}, \file{Hexagon-Path}, \file{Hexagon-Link}, \file{Hexagon-Descent}. Numbered companion papers refer to the two volumes of \emph{Hexagon studies}. 
+\par CazzoKenny directed the project, selected the questions and requested the comparisons and verification. GPT-6.3 Astra developed the project derivations, calculations and draft arguments. \AIcredit
+\end{document}

@@ -1,0 +1,130 @@
+\input{common}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\deficit}{\Delta}
+\newcommand{\vpp}{v_p}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\setlength{\parskip}{2pt}
+\title[Hexagon studies \quad / \quad 32]{Directional widths, boundary energy and local divisibility in hexagonal dissections}
+\author{CazzoKenny}
+\date{Research manuscript \quad\textbullet\quad December 2026}
+\begin{document}
+\begin{abstract}
+A directional width is subharmonic at a hexagon surrounded by six matched junctions. A local maximum forces three translates. We give the boundary form of the identity, correct a junction count in the original argument and derive an arithmetic obstruction which only needs local denominators.
+\end{abstract}
+\maketitle
+
+\section{Support coordinates}
+All tiles are convex, with edges in the three lattice directions. Use coordinates in a unit basis making angle $60^\circ$, determinant area $A$ and cyclic supports $t_r=\max e_r$ for the forms
+$x,x+y,y,-x,-x-y,-y$. Subscripts are cyclic. Intersecting consecutive support lines and summing oriented triangles gives
+\[
+ \ell_r=t_{r-1}+t_{r+1}-t_r,\quad 2A=\sum_r\ell_rt_r,\quad
+ w_a=t_a+t_{a+3},\quad P=\sum_{a=0}^2w_a=\sum_r\ell_r.
+\]
+A missing side has length zero. Write $h=\ell_0-\ell_3$, $v=h/2$,
+$x_a=P/2-w_a$ and $z=(x_0,x_1,x_2,v)$. Substitution yields
+\[
+ \ell_r=x_{r\bmod3}+(-1)^rv,\quad
+ Q(z)=x_0x_1+x_1x_2+x_2x_0-v^2=A.
+\]
+Thus $x_a\ge|v|$, $A\ge x_aw_a$, $h^2\le2A$. The ordered data determine the oriented boundary up to translation. Sorting the $x_a$ and retaining $|v|$ gives the congruence class, since axis permutations and a half-turn realize these operations.
+
+For two tiles of the same area put
+$D_{ij}=\sum_r\ell_{i,r}(t_{j,r}-t_{i,r})$. The matrix sending $t$ to $\ell$ is symmetric. Polarization gives
+$D_{ij}=-Q(z_i-z_j)=D_{ji}$. In coordinates
+$Y=(P,w_0+w_1-2w_2,w_0-w_1,h)$ the form $12Q$ is
+$P^2-Y_2^2-3Y_3^2-3Y_4^2$. Both points are on the positive sheet. Their sum is timelike by the triangle inequality and their difference is orthogonal to the sum. Cauchy--Schwarz on that complement proves $D_{ij}\ge0$, with equality precisely for translates.
+
+\section{Exchanging the two indices}
+A complete centre $C$ has six interior junctions of three obtuse angles, six sides whole on both tiles and, at each corner, the two neighbours' outgoing sides end together. Let $N_r$ be the neighbour on side $r$. Put $B_{rm}=t_m(N_r)-t_m(C)$. Its entries, in cyclic order from the diagonal, are
+\[
+ w_r(N_r),\ d_{r,r+1},\ -\ell_{r+1}(C),\ -w_r(C),\
+ -\ell_{r-1}(C),\ d_{r,r-1}.
+\]
+Indeed $e_{r+2}=e_{r+1}-e_r$ supports the neighbour at the junction. Along its outgoing edge $e_{r+1}$ increases at unit speed until the endpoint, giving the length $d_{r,r+1}$. Reflection supplies the other two entries. The opposite support is fixed by the common side. Hence $B$ is symmetric precisely when the outgoing lengths match, under the first two assumptions.
+
+\begin{theorem}
+At a complete centre, for each $a$,
+\[
+ D_{C,N_a}+D_{C,N_{a+3}}
+ =\sum_{r=0}^5\ell_r(C)\big(w_a(N_r)-w_a(C)\big).
+\]
+A local maximum of $w_a$ forces $C,N_a,N_{a+3}$ to be translates and all six neighbours to have this width. A local perimeter maximum forces seven translates.
+\end{theorem}
+\begin{proof}
+Transpose $B$ in the two row sums defining the left side. The right side at a maximum is nonpositive, and each length is positive. Summing over $a$ gives the perimeter statement.
+\end{proof}
+When at most one shape is lost to repetition, all three drifts are strictly positive for the same transition probabilities $\ell_r/P$. Each increasing path can be continued to an incomplete tile. Stopping the walk on such tiles therefore bounds all three widths by the same harmonic averages. Indeed a finite path of positive probability exits from each starting point, giving a geometric tail in blocks of the number of tiles.
+
+\section{A boundary estimate and its correction}
+Let $U$ consist of complete centres and $\partial U$ count the directed edges leaving $U$. Then
+\begin{equation}
+ 2\sum_{i\in U}h_i^2\le\sum_{i\in U,j\sim i}D_{ij}
+ =\sum_{(i,j)\in\partial U}\ell_{ij}(P_j-P_i)\le3A|\partial U|. \label{flux}
+\end{equation}
+For the first inequality a side slot is a linear functional on $Y$ of dual norm squared $-1/6$ in the displayed indefinite form. This follows by substituting $x_a=P/2-w_a$. Project its dual vector onto $(Y_i+Y_j)^\perp$ and use Cauchy--Schwarz there. Since the squared norms of the sum and difference are $12(4A+D)$ and $-12D$, respectively,
+\[
+ (\ell_{i,r}-\ell_{j,r})^2
+ \le D\left(2+\frac{(\ell_{i,r}+\ell_{j,r})^2}{4A+D}\right).
+\]
+Use the neighbour's common slot. The difference has magnitude $|h_i|$ and the sum is $2x_a(i)$. The three reciprocals $1/(2+x_a^2/A)$ sum to at least one. If the largest ratio is $t>1$, the other two are at most $1/t$ since $x_ax_b\le A$, and $1/(2+t)+2/(2+1/t)\ge1$. The case $t\le1$ is immediate.
+
+Interior edges cancel by the theorem. On an exiting edge put $X=x_a(j)$, $w=x_b(j)+x_c(j)$, $u=|v_j|$. As $P_i\ge2\ell$, the contribution is at most $2(X\pm u)(w\mp u)$. For the plus sign $(X+u)(w-u)\le A$ follows from $x_bx_c\ge u(w-u)$ and $X\ge u$. For the minus sign $(X-u)(w+u)\le3Xw/2$ since $w\ge2u$.
+
+Let $f_j$ count actual $j$-gons. Write $G$ for all complete centres.
+\begin{proposition}[Corrected junction estimate]
+The number outside $G$ is at most $6+13f_3+9f_4+5f_5$. Moreover
+\[
+ \sum_i h_i^2/A\le48+\tfrac{205}2f_3+\tfrac{141}2f_4+40f_5
+ \le11(6+10f_3+7f_4+4f_5).
+\]
+\end{proposition}
+\begin{proof}
+There are $3f_3+2f_4+f_5$ acute angles. At a flat incidence the counts of acute and obtuse angles are $(a,b)=(1,1)$ or $(3,0)$. A mismatch approaches along the through line, from either direction. Looking back to the first junction identifies at most one centre per approach. Thus at most $b+1+2\le4a$ hexagons are charged here. Other nonregular junctions charge at most $a$, with six extra outer corners. Add the nonhexagons.
+
+For the stronger weighted count, let $d_i$ count whole contacts with $G$ for $i\notin G$. Apply \eqref{flux} to $G$ and $h_i^2\le2A$ elsewhere. Each outside tile costs at most $2+3d_i/2$. A whole contact requires two obtuse ends, giving caps $0,1,3$ for triangles, quadrilaterals and pentagons. A hexagon turning at a bad corner loses two contacts. One through the flat incidence loses at least one. A centre lost solely by a mismatch loses both contacts beside that mismatch, since both neighbours there are incomplete. Thus a flat incidence costs at most $8b+19/2+16\le67a/2$. The other charges cost at most eight each. Adding the charges proves the bounds.
+\end{proof}
+This replaces equation (11) on p.~11 of \emph{Width}. Using its original count would leave one approach unaccounted for.
+
+\section{Local arithmetic}
+Take a rational $p$-tile dissection of outer side $p$, $p\ge11$ prime. Every tile has area $3p$. Let $m_i$ be the least denominator clearing its side slots. After scaling by $m_i$, $h$ is even since with shorter lengths $u_a$ the area is $\sum_{a<b}u_au_b+|h|\sum u_a+h^2/2$. Thus $Z_i=m_i z_i$ is integral. With $B_Q$ the polarization without a factor of two,
+\[
+ d_{ij}=B_Q(Z_i,Z_j)-6pm_im_j=m_im_j D_{ij}\in\Z_{\ge0}.
+\]
+Choose positive divisors $b_e$ of these integers on the directed edges out of $U$, allowing every positive divisor at zero. Sum $b_e/(m_im_j)$ over the occurrences of each undirected edge to give $W_e$. If
+$\sum_e W_e-\max_e W_e>9p|\partial U|$, there are at least two lost shapes. Indeed at most one zero edge could occur with loss at most one, contradicting \eqref{flux}. On any $R$ nonzero directed edges AM--GM equivalently bounds the mean of
+$\sum_q\nu_q(d_{ij})\log q-\log(m_im_j)$ by $\log(9p|\partial U|/R)$, with $q$ prime.
+
+Writing $s=x_0+x_1,t=x_0+x_2,u=x_0$ gives $Q=st-u^2-v^2$. Modulo $p$, $Z_i$ is a nonzero null vector by minimality and the area equation (divisibility of all coordinates would force $p\mid m_i$). Orthogonality gives $p\mid d_{ij}$. For $p\equiv3\bmod4$ two such orthogonal vectors are proportional, by normalizing $s=1$ and using anisotropy of $u^2+v^2$ or treating $s=0$ separately. For $p\equiv1\bmod4$ the form is a determinant, with off-diagonals $u\pm\sqrt{-1}\,v$. Rank-one matrices sum to a singular matrix precisely when a column or row direction agrees.
+
+\begin{proposition}
+For an edge out of $U$ put $M=m_im_j,g=\gcd(m_i,m_j)$ and $Rz=(x_0,x_1,x_2,-v)$. If $Z_i$ and $RZ_j$ are proportional modulo $p$ and $144g^2 M<p$, the tiles are congruent. For a $p$-unit edge, $60M<p$ suffices.
+\end{proposition}
+\begin{proof}
+Put $d'=-M Q(z_i-Rz_j)$. This is nonnegative, integral and a multiple of $p$. For a unit edge its common length in the aligned slot fixes the proportionality of the unscaled vectors to one. Hence $p^2\mid d'$. By \eqref{flux} on one centre,
+$d'/M=D_{ij}+4v_iv_j\le20A$. Thus $d'=0$. Otherwise the common length is $\ell\ge p/g$. Since $x_a\ge\ell/2$, the two remaining means sum to at most $2A/\ell$ and $|v|\le A/\ell$. Every difference coordinate has magnitude at most $2A/\ell$, giving $d'\le16MA^2/\ell^2\le144Mg^2<p$.
+\end{proof}
+
+For distinct $z_i'=|h_i|/2=a_i/b_i$ in lowest terms, each present at least $r$ times in $U$, write $N\ge2$ for their number and $G_b$ for the geometric mean of $b_i$. Put $E_q$ equal to the pair average of $\nu_q(a_ib_j-a_jb_i)\log q$. Factoring the determinants makes the mean log distance $\sum_q E_q-2\log G_b$. The sum of squared distances is at most $N\sum_i(z_i')^2\le9Np|\partial U|/(8r)$ by \eqref{flux}. Hence
+\[
+ G_b^4\ge\frac{4r(N-1)}{9p|\partial U|}\exp(2\textstyle\sum_q E_q).
+\]
+At a fixed residue level, distributing the points evenly over the allowed classes minimizes the number of equal pairs, by moving a point between any two classes differing in size by at least two. This gives the concentration refinement of \emph{Places}, pp.~10--11.
+
+\section{Consequences for integral sides}
+For integral outer side $L=pm$ and integral slots set $A=3pm^2$ and
+$H=(1+\lfloor\sqrt{A/2}\rfloor)\max_{A\le j\le2A}\lceil\tau(j)/2\rceil$, with $\tau$ the divisor count. The factorization
+$(a+b)(a+c)=A+v^2+a^2\le2A$ for sorted means $a\le b\le c$ shows at most $H$ shapes for fixed $|v|$, and at most $H$ nonhexagonal shapes in total since then $a=|v|$. Triangles are impossible by the odd $p$-valuation of $2A$. Sorting representatives of the $p-\Delta$ shapes by $|v|$ gives the $j$th at least $(j/H-1)_+$. Integrate its square from zero to $p-\Delta$ and use the corrected estimate to obtain
+\[
+ (p-\Delta-H)_+^3\le\tfrac{33}4 H^2 A\big(6+7(H+\Delta)\big).
+\]
+Thus $\Delta\le1$ implies $L\ge p^{11/10-o(1)}$ by the elementary divisor bound. With individual multipliers at most $M$, sum the bounds $H_m=H(3pm^2)$ instead. Put $H_*=\sum H_m$, $W=\sum\sqrt{3pm^2}H_m$, $d=\Delta+\#\{i:m_i>M\}$. At most $H_*+Wt$ good shapes have $|v|/\sqrt A\le t$. The same integration gives $(p-d-H_*)_+^3\le(33/4)W^2(6+7(H_*+d))$. This last estimate does not require a common denominator.
+
+\section*{Sources and contributions}
+\small\raggedright
+This article consolidates the project notes \file{Hexagon-Places}, \file{Hexagon-Width}, \file{Hexagon-Width-Erratum}. Numbered companion papers refer to the two volumes of \emph{Hexagon studies}. For the local energy viewpoint see P. Fili and C. Petsche, \emph{Energy integrals over local fields and global height bounds}. The determinant argument above proves the finite estimate directly.
+\par CazzoKenny directed the project, selected the questions and requested the comparisons and verification. GPT-6.3 Astra developed the project derivations, calculations and draft arguments. \AIcredit
+\end{document}

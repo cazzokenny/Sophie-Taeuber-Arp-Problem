@@ -1,0 +1,3 @@
+'Controls106.expected' depends on axioms: [propext, Quot.sound]
+'Controls106.malformed' depends on axioms: [propext]
+'Controls106.residues' depends on axioms: [propext]

@@ -1,0 +1,157 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[left=23mm,right=23mm,top=24mm,bottom=23mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor,fancyhdr,tikz}
+\usepackage[T1]{fontenc}
+\usepackage[expansion=false]{microtype}
+\usepackage[bookmarks=false,hidelinks]{hyperref}
+\hypersetup{pdftitle={Obstructions inside the two equal arms},pdfauthor={Hexagon Studies, private supplement}}
+\definecolor{fog}{HTML}{D6E5E4}\definecolor{clay}{HTML}{EB9D59}
+\definecolor{sand}{HTML}{F7E6C6}\definecolor{leaf}{HTML}{5AB887}
+\definecolor{water}{HTML}{5DA8E0}
+\definecolor{ink}{HTML}{183346}\definecolor{sea}{HTML}{006A61}
+\definecolor{warn}{HTML}{964A1F}\definecolor{shade}{HTML}{ECF5F1}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{sea} HEXAGON STUDIES \quad / \quad STUDIES 04 + 05}
+\fancyhead[R]{\small\sffamily\color{ink} SUPPLEMENT \quad / \quad 19 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{warn} Private review \quad / \quad 1185-module edition}
+\fancyfoot[R]{\small\sffamily\bfseries\color{sea}\thepage\quad / \quad 4}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\linespread{1.20}
+\newcommand{\head}[1]{\par{\Large\sffamily\bfseries\color{ink}#1\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\large\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\R}{\mathbb Z_{(p)}}
+\newcommand{\dx}{d_x}\newcommand{\dz}{d_z}
+\newcommand{\entry}[1]{\par\vfill{\color{sea}\hrule}\vspace{4pt}{\footnotesize\sffamily\color{sea} Lean 4.28.0 \quad #1\par}}
+\newcommand{\note}[1]{\par{\small\sffamily\color{warn}#1\par}}
+\newcommand{\tagline}[1]{\par{\small\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\Pp}{119\,989\,756\,886\,297}
+\newcommand{\tile}{\mathcal A}
+\newcommand{\code}[1]{\texttt{#1}}
+\begin{document}
+\color{ink}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\dd}{\mathcal D}
+\newcommand{\set}[1]{\left\{#1\right\}}
+\newcommand{\units}{\{1,2,3,6\}}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\Fq}{\mathbb F_q}
+\newcommand{\Dset}{\mathcal D}
+\newcommand{\sign}{\operatorname{sgn}}
+\tagline{ITEMS 04.02 AND 05.18 \qquad PARTIAL PROOFS}
+\head{Obstructions inside the two equal arms}
+Take a perfect partition of the regular hexagon into \(p\) tiles, with \(p\ge11\) prime. Use the three triangular-grid directions and unit outer side. Write \(A=3/p\) for ordinary area in lattice coordinates. A region of weight \(m\) has area \(mA\). A full Y consists of three unbroken interior rays from a common interior point to the boundary.
+
+\sub{What a full Y would force}
+The previously proved separation lemma gives two congruent parallelograms with spans \(3m/p,1\) for some \(1\le m\le p/3\). Each consists of whole tiles. We prove the additional bound
+\[
+                 \boxed{4\le m\le\lfloor p/3\rfloor.}
+\]
+In particular a perfect eleven-piece partition cannot contain a full Y. For thirteen and seventeen pieces, at least one of the following rectangular regions must itself have a perfect subdivision without a full cut in any of the three directions and without a full Y.
+\[
+\renewcommand{\arraystretch}{1.2}
+\begin{array}{c|c|c}
+ p &\text{weight}&\text{spans up to exchange}\\\hline
+ 13&4& 12/13,\ 1\\
+ 17&4& 12/17,\ 1\\
+ 17&4& 15/17,\ 4/5\\
+ 17&5& 15/17,\ 1
+\end{array}
+\]
+The pair in the third row may arise after removing one tile from the five-piece region. The two original arms are never assumed to carry matching subdivisions.
+
+\sub{Where the reduction stops}
+For a small coarsening with a supplied interface drawing, the previous theorem leaves either a full Y or a five-region four-cycle. These new results reduce only the first alternative. The remaining chordless layouts, the four-cycle tests and general extraction of the drawing data are still pending. The ten-piece problem also remains.
+\note{All statements concerning eleven, thirteen or seventeen pieces are necessary conditions. Existence of a perfect partition at these counts is not asserted.}
+\entry{Arm05.arms \quad noElevenY \quad thirteenY \quad seventeenY \quad study04 \quad study05}
+\newpage
+
+\tagline{THE THREE-PIECE TEST \quad / \quad NO LAYOUT LIST REQUIRED}
+\head{Pairwise separation forces a cut or a Y}
+Weight one would repeat a tile in the other arm. A bisecting line in a centrally symmetric region passes through its centre, so weight two also repeats a shape. Consider three tiles in the box \([0,w]\times[0,h]\).
+
+\sub{Choose a separating coordinate for each pair}
+For each pair there is a separating coordinate \(x,y\) or \(x+y\). If two pairs use the same coordinate, the common tile is either at one extreme or between the other two. In the latter case either extreme can be isolated. Thus there is a straight cut separating a single tile from two. A side-parallel cut would leave a centrally symmetric two-piece child. The diagonal case is treated on page 4.
+
+\begin{center}
+\begin{tikzpicture}[x=1.05cm,y=1.05cm,thick]
+\fill[fill=shade] (0,0) rectangle (4,2.55);
+\fill[sand] (0,0)--(1.25,0)--(1.25,.8)--(0,2.05)--cycle;
+\fill[fog] (1.25,0) rectangle (4,.8);
+\draw[ink] (0,0) rectangle (4,2.55);
+\draw[sea,very thick] (1.25,0)--(1.25,.8)--(4,.8) (1.25,.8)--(0,2.05);
+\fill[ink] (1.25,.8) circle (2pt);
+\node[anchor=west] at (1.32,1.12) {\small \((x,y)\)};
+\node at (2.75,.37) {\small \(iA\)};
+\node at (.54,.76) {\small \(jA\)};
+\node[anchor=west,align=left,text width=8cm] at (5,1.3) {Three different separating directions force the junction shown, after symmetries. The picture indicates incidence only.};
+\end{tikzpicture}
+\end{center}
+\sub{Three different coordinates}
+Label the tile incident to the two axis separations first. By a half-turn choose it to lie to the right of its horizontal neighbour. If it lies above the other neighbour as well, the two neighbours meet cells with the same diagonal reading at the lower left corner of the first tile. This contradicts their diagonal separation.
+
+Otherwise the first tile lies below its upper neighbour. Testing the two cells on opposite sides of the corner forces the diagonal separator to pass through that corner. Reflection and exchange of the two axes allow \(x+y\le h\). The two areas are now
+\[
+ (w-x)y=iA,\qquad x(x+2y)=2jA.
+\]
+Here \(i=j=1\). In a full Y inside a larger box the same equations hold for the positive integral weights of two sectors.
+\entry{Arm05.Trio.axis \quad Trio.joined \quad Trio.xyz \quad Trio.zz \quad noThree}
+\newpage
+
+\tagline{RATIONAL ROOTS \quad / \quad THE SMALLER BOXES}
+\head{Follow each side-parallel cut}
+In a perfect four-piece box neither child may have weight two. Thus a side-parallel cut leaves a three-piece child with one span multiplied by \(3/4\). At weight five the same reasoning gives a four-piece child and a factor \(4/5\). The three-piece inputs that have to be excluded are
+\[
+\renewcommand{\arraystretch}{1.16}
+\begin{array}{c|c}
+p & (w,h)\text{ up to exchange}\\ \hline
+11&(9/11,1)\\
+13&(9/13,1),\ (12/13,3/4)\\
+17&(9/17,1),\ (12/17,3/4),\ (15/17,3/5),\ (45/68,4/5).
+\end{array}
+\]
+The first pair at each prime is an original arm. The argument for such an arm holds for every prime at least eleven.
+
+\sub{A rational junction}
+Eliminating \(y\) from the sector areas gives
+\[
+ p x^2(w-x)=6\{jw-(i+j)x\}.
+\]
+For \(w=1\) or \(w=3m/p\) with \(3m<p\), Study 05.14 excludes this equation for \(0<x<w\). This handles both orientations of all original arms.
+
+For the remaining three-piece tests write \(w=a/b\). Choose \(T\in\{1,p\}\) with \(L=6Tb^2/p\) integral and set \(u=bx\). Then
+\[
+ T u^2(a-u)=L(a-2u).
+\]
+The square of the reduced denominator divides \(T\), so \(u\) is integral. Testing \(1\le u<a\) eliminates every extra case in the table. The largest numerator needed is 45.
+
+The remaining four-piece width \(4/5\) at \(p=17\) gives
+\[
+ 17u^2(4-u)=150\{4j-(i+j)u\},\qquad u=5x.
+\]
+For \(u=1,2,3\) the left side is respectively \(51,136,153\). None is divisible by 150. Thus neither orientation can support a full Y.
+\entry{Arm05.Third.absent \quad Fourth.noSide \quad fifthChild \quad Width.prohibit \quad noFork}
+\newpage
+
+\tagline{DIAGONAL CUTS \quad / \quad ACTUAL CONGRUENCE}
+\head{A forced repeat across the diagonal}
+Take \(w\le h\) and write \(x+y=t\) for the cut, using a half-turn to make \(2t\le w+h\). If \(t\le w\), the cut removes a triangle, requiring \(pt^2=6j\) with \(0<j<p\). The earlier denominator argument excludes it. Otherwise the smaller area has doubled value
+\[
+             2jA=w(2t-w)>w^2 .
+\]
+For the five-piece box \(w^2\ge4A\), whereas \(j\le2\). For any four-piece box \(w^2\ge2A\), so \(j=2\) and the cut is central.
+
+\sub{The central cut at weight four}
+Each half is a trapezoid. Separating its two tiles in the diagonal direction gives a triangle or exceeds the allowed area. Separation at \(x=a\) requires \(a(2t-a)=2A\), whence
+\[
+              4(t-a)^2=w^2+h^2 .
+\]
+Clearing the common denominator in the three four-piece boxes gives \(313,433,10249\). These lie strictly between consecutive squares starting with \(17^2,20^2,101^2\), respectively. Only a horizontal cut is left. Unless it leaves a triangle, it removes a full-width strip of height \(h/4\). Undoing the half-turn exhibits two congruent tiles.
+
+\sub{The remaining three-piece case}
+The area test excludes all secondary three-piece boxes. For an original three-piece arm, cutting the larger trapezoid parallel to its bases is excluded by Study 05.14. Cutting off a strip along its other axis either leaves a triangle or reproduces the first tile after a half-turn and translation. A second diagonal cut repeats an end piece by inclusion and equal area. This completes the three-piece test.
+
+A separate program checks eleven boxes, 44 junction cases and four possible trapezoid cuts. It also finds the rational junction in the positive control.
+\note{Internal work of CazzoKenny. GPT-6.3 Astra developed the proofs, code and draft. GPT-6.2 Sol contributed ideas and reading support. Earlier manuscript credits are unchanged.}
+\entry{Arm05.centered \quad Pair.xCase \quad Pair.yCase \quad repeated \quad Rigid.noSlant}
+\end{document}

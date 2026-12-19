@@ -1,0 +1,67 @@
+\input{common}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\deficit}{\Delta}
+\newcommand{\vpp}{v_p}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\setlength{\parskip}{2pt}
+\title[Hexagon studies \quad / \quad 22]{Equal-area rectangles with one shared tile and with a fixed network}
+\author{CazzoKenny}
+\date{Research manuscript \quad\textbullet\quad December 2026}
+\begin{document}
+\begin{abstract}
+A step in the boundary of a nine-piece example illustrates the difference between matching areas and matching heights. We prove a comparison principle at a seam, record the finite classifications at orders 23 and 24 and derive two local arithmetic tests for an unrelated fixed graph at order 22.
+\end{abstract}
+\maketitle
+
+\section{A seam comparison}
+Inside a unit-width column use levels $0<c<d<H$ and abscissae $0<a<b<1$. Place four area-one rectangles in
+\[
+[0,a]\times[0,d],\quad [a,1]\times[0,c],\quad
+[a,b]\times[c,d],\quad [b,1]\times[c,H].
+\]
+The remaining top corner has area $r$. Solving in order gives
+\[
+d=1/a,\quad c=1/(1-a),\quad b=a+1/(d-c),\; H=c+1/(1-b),
+\; r=H-4=\frac{(2-3a)(4a-1)}{(1-a)(1-3a)}.
+\]
+Transform to distances $(b(H-y),x/b)$ from the dividing line and the top edge. Two opposing copies with $r_1+r_2=1$ share one tile of height one. The rational parameters in \file{params.txt} of the Return archive give nine different widths and a stepped outline. The exact coordinates are reproduced in \file{nine.csv}. Their two total heights are approximately $1.41602,1.53317$. Equal heights require equal $b$. Since $b=a(2-3a)/(1-2a)$ is strictly increasing for $0<a<1/2$, the parameters coincide and corresponding widths agree. Moreover $r=1/2$ gives $27a^2-26a+5=0$, with irrational roots.
+
+This failure persists under a combinatorial symmetry. Split a rectangular layout along a vertical seam. Suppose the oriented horizontal-segment networks of its halves correspond, including both terminals and all pieces of crossing tiles matched to their other halves. For corresponding levels $z,z'$ sum the difference of width balances against $z-z'$. Terminal differences vanish, as do the height differences on crossing tiles. Each remaining summand is
+\[
+(h-h')(1/h-1/h')=-(h-h')^2/(hh').
+\]
+Thus all ordinary widths match. For a single marked partial tile of area $r$ in a fixed half, compare $r,r'$ with fixed total height. The same sum has one term $(h-h')(r/h-r'/h')$ and nonpositive other terms. Increasing $r$ cannot decrease $h$ and equality would force all levels unchanged, contradicting balance at the interior end. Opposite sides therefore match at most once.
+
+\section{One top tile across an interior line}
+Suppose precisely one tile crosses the dividing line, touches the top and misses the bottom. Let $a\le b$ now count the whole tiles on the two sides. At order 23 impose $a\ge2$, distinct widths on each side, uniqueness of the crossing width, absence of full-height tiles and at most one tile joining the bottom to the lower level of the crossing tile. The finite census yields three reflection-symmetric layouts up to frame symmetry. Each has $a=b=11$, with crossing height $11/207,25/253$ or $663/4807$. At order 24, all widths distinct is impossible for $a=2$ and $6\le a\le11$. In the latter application a full-height tile would leave a nontrivial proper rectangle or a second full-height tile, both excluded by Paper 21.
+
+Here are the details of the reduction underlying the census. Join the two networks at bottom, top and crossing level $s,t,c$, combining the partial tile currents and keeping other seam contacts separate. Parallel ordinary edges within one side violate distinction. Across sides they can occur only at $st,tc,sc$, excluded by the assumptions. After any two deletions the surviving marked vertices remain connected. If $t$ is deleted, two vertical paths below the partial tiles give internally disjoint paths from $s$ to $c$. A separated component without marks would give a smaller all-distinct network by Paper 21. Complete each side with an exterior triangle on the three marks. It remains 3-connected, since excursions across the seam can be shortcut on that triangle. If $sc$ already exists it can be placed on the outer face by the separation test. An order-two side would give at most five edges, impossible.
+
+Write $C_k$ for the number of simple polyhedral maps with $k+3$ edges and an ordered triangular face, modulo reflection. Enumerate the six orders and pair opposite rotations. For unequal sides the number of candidates is $C_a C_b+C_{a-1}C_b+C_a C_{b-1}$. The last terms allow exactly one pre-existing $sc$. At equality also divide out side exchange with fixed points retained. Apply the reciprocal lift of Paper 21 to the glued maps and filter the exact interval tables by the conditions above. The finite input, programs and counts are those of \file{Mondrian-Seam}, pp.~7--9. These restricted statements do not classify all order-24 seams.
+
+\section{Two arithmetic filters}
+Use the marked graph of Paper 21 and write $d_e$ for a signed potential difference. At prime $q$ contract edges of valuation above $t$ and discard those below $t$. On each component of the remaining layer, reduce the potentials relative to a base vertex after division by $q^t$. Conservation multiplied by $q^t$ descends to each contracted vertex. Pair with the reduced potential and sum. Each surviving edge contributes $c_e$ modulo $q$. Hence the number of ordinary edges per component is divisible by $q$ except in the component with the return, where it equals $n$ modulo $q$.
+
+If the minimum terms on a circuit of drops and on a cut of reciprocal currents are the same set $S$ of ordinary edges, and the poles lie on the same side of the cut, let $r,s$ count terms one level higher in the two sums. For $q=2$ every odd unit is its own inverse modulo four. The common edges exhaust the intersection, since an edge in both must have the two opposite extremal valuations. Exactly half the common signs agree by signed orthogonality of cycle and cut. Add the normalized sums modulo four and divide by two. This gives $r+s\equiv |S|/2\bmod 2$. Ignoring the leading units can thus lose a necessary test.
+
+\section{A fixed 22-edge calculation}
+Use return $AB$ and ordinary edges
+\[
+\begin{gathered}
+AC,AD,AE,AF,BC,BF,BG,BH,CD,DE,DI,\\
+ EJ,FG,GH,GJ,HI,HK,HL,IL,JK,JL,KL .
+\end{gathered}
+\]
+Keeping the reference odd parts, bound each height between $1/22$ and one and vary its power of two. Impose cycle and cut sums after division by their least power of two, using the same odd units on the two sides. At precisions $2,4,8$ the profile counts are $156,6,2$, with $102,2,0$ distinct-height possibilities. The two survivors identify $DI$ and $EJ$. Modulo 16 only the original profile survives and modulo 32 its directions are forced.
+
+Dropping the odd-part restriction gives a second finite proof. The factorial bound constrains both the drop and $1/(22|d|)$ to the factorial grid. Intersect the edge domains with the allowed binary profiles and lifted unit classes. Modulo eight, signs ignored, the nontrivial unit class is determined by the parity of the exponents at $3,5,11,13,19$. Apply the layer counts to the same 504 candidates separately at $13,17,19$. The survivor counts are $55,4,1$. In the last candidate $DI$ and $EJ$ have height $21/128$ and width $64/231$. The only remaining alternative values occur on five edges and require 17 in a nonzero layer, impossible. The final signed system gives the normalized potential of the reference layout. The files \file{profiles.txt}, \file{choices.txt} and \file{witness.txt} in the respective original packets specify the intermediate and final data. These two calculations concern one graph.
+
+\section*{Sources and contributions}
+\small\raggedright
+This article consolidates the project notes \file{Mondrian-Mod8}, \file{Mondrian-Prime-Link}, \file{Prime-Return}, \file{Mondrian-Seam}. Numbered companion papers refer to the two volumes of \emph{Hexagon studies}. 
+\par CazzoKenny directed the project, selected the questions and requested the comparisons and verification. GPT-6.3 Astra developed the project derivations, calculations and draft arguments. \AIcredit
+\end{document}

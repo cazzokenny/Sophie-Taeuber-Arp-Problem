@@ -1,0 +1,362 @@
+FaceCycles 312 221
+Supplementary modules 1
+Declarations 312, theorem entries 221, other entries 91
+Theorem dependencies #[propext, Quot.sound, Classical.choice]
+Other dependencies #[propext, Quot.sound, Classical.choice]
+Fan70.extract reaches Dual69.extract
+Fan70.extract reaches Face70.orbit
+Fan70.extract reaches Face70.bothFaces
+Fan70.extract reaches Face70.unique
+Fan70.extract reaches Fan70.exactCover
+Fan70.extract reaches Fan70.noRepeat
+Fan70.extract reaches Fan70.euler
+Fan70.extract reaches Fan70.triangleConnected
+Fan70.extract reaches Fan70.opening
+Fan70.extract reaches Fan70.spine
+Fan70.extract reaches Fan70.portBound
+Fan70.extract reaches Fan70.noPinch
+Fan70.extract reaches Fan70.walkAll
+Fan70.extract reaches Fan70.links
+Fan70.seven reaches Fan70.extract
+Fan70.eight reaches Fan70.extract
+Fan70.nine reaches Fan70.extract
+Face70.preceding (v : HalfNet.V) (d : HalfNet.D) : HalfNet.A v (Net45.prev d) = HalfNet.B v d
+'Face70.preceding' depends on axioms: [propext, Quot.sound]
+Face70.six {f : HalfNet.D → Prop} (move : ∀ (i : HalfNet.D), f i → f (Net45.prev i)) {i j : HalfNet.D} (a : f i) : f j
+'Face70.six' does not depend on any axioms
+Face70.orbit {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {v : HalfNet.V} {c : Net45.Graph}
+  (a : Net45.Atlas (Poly.hex s) ps [c]) (l : v ∈ c.nodes) (m : p ∈ ps) (n : q ∈ ps) (u : HalfNet.touch p v)
+  (t : HalfNet.touch q v) : Face70.Around ps v p q
+'Face70.orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Face70.endsOf {p q : Poly.Box} {v : HalfNet.V} (u : Dual69.Follows v p q) :
+  HalfNet.touch p v ∧ HalfNet.touch q v ∧ Dual69.Neighbors p q
+'Face70.endsOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+Face70.loop {s : Int} {ps : List Poly.Box} {v : HalfNet.V} {c : Net45.Graph} (a : Net45.Atlas (Poly.hex s) ps [c])
+  (l : v ∈ c.nodes) : Face70.Loop ps v
+'Face70.loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+Face70.oppositeEnd {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {c : Net45.Graph} {e : Net45.Edge}
+  (a : Net45.Atlas (Poly.hex s) ps [c]) (m : p ∈ ps) (n : q ∈ ps) (l : e ∈ c.edges) (h : Dual69.Labeled p q e) :
+  Dual69.Flanks q p e.b (HalfNet.rev e.dir)
+'Face70.oppositeEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Face70.mark {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {c : Net45.Graph} {t : Face70.Face}
+  (a : Net45.Atlas (Poly.hex s) ps [c]) (d : Face70.Dart s c p q t) :
+  ∃ v,
+    Weave.Stop s ps v ∧
+      Dual69.Follows v p q ∧ (t = none ∧ ¬Net45.Deep (Poly.hex s) v ∨ t = some v ∧ Net45.Deep (Poly.hex s) v)
+'Face70.mark' depends on axioms: [propext, Quot.sound]
+Face70.sameStop {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {v w : HalfNet.V} (g : Net45.Division (Poly.hex s) ps)
+  (m : p ∈ ps) (n : q ∈ ps) (f : Dual69.Follows v p q) (l : Dual69.Follows w p q) (x : Weave.Stop s ps v)
+  (y : Weave.Stop s ps w) : v = w
+'Face70.sameStop' depends on axioms: [propext, Classical.choice, Quot.sound]
+Face70.unique {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {c : Net45.Graph} {t u : Face70.Face}
+  (a : Net45.Atlas (Poly.hex s) ps [c]) (m : p ∈ ps) (n : q ∈ ps) (b : Face70.Dart s c p q t)
+  (d : Face70.Dart s c p q u) : t = u
+'Face70.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Face70.portDart {s : Int} {p q : Poly.Box} {v : HalfNet.V} {c : Net45.Graph}
+  (h : Net45.Deep (Poly.hex s) v ↔ v ∈ c.nodes) (l : Dual69.Follows v p q) : Face70.Dart s c p q (Face70.port c v)
+'Face70.portDart' depends on axioms: [propext, Quot.sound]
+Face70.endpoints {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {c : Net45.Graph} {e : Net45.Edge}
+  (a : Net45.Atlas (Poly.hex s) ps [c]) (m : p ∈ ps) (n : q ∈ ps) (l : e ∈ c.edges) (h : Dual69.Labeled p q e) :
+  Face70.Dart s c p q (Face70.port c e.a) ∧
+    Face70.Dart s c q p (Face70.port c e.b) ∧ Face70.port c e.a ≠ Face70.port c e.b
+'Face70.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+Face70.bothFaces {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {c : Net45.Graph} (a : Net45.Atlas (Poly.hex s) ps [c])
+  (m : p ∈ ps) (n : q ∈ ps) (h : Dual69.Neighbors p q) : ∃ t u, Face70.Dart s c p q t ∧ Face70.Dart s c q p u ∧ t ≠ u
+'Face70.bothFaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+Face70.twinFaces {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {c : Net45.Graph} {t u : Face70.Face}
+  (a : Net45.Atlas (Poly.hex s) ps [c]) (m : p ∈ ps) (n : q ∈ ps) (b : Face70.Dart s c p q t)
+  (d : Face70.Dart s c q p u) : t ≠ u
+'Face70.twinFaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.wingOf {s : Int} {ps : List Poly.Box} {p q b d : Poly.Box} {v : HalfNet.V} {c : Net45.Graph}
+  {f : HalfNet.V → Poly.Box} (a : Net45.Atlas (Poly.hex s) ps [c]) (g : Dual69.Fans ps c f) (l : v ∈ c.nodes)
+  (z : Fan70.Slice ps f v b d) (t : Fan70.Uses f v b d p q) : Fan70.Wing f v p q
+'Fan70.wingOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.Wing.ends {p q : Poly.Box} {v : HalfNet.V} {f : HalfNet.V → Poly.Box} (a : Fan70.Wing f v p q) :
+  HalfNet.touch p v ∧ HalfNet.touch q v
+'Fan70.Wing.ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.Wing.ne {p q : Poly.Box} {v : HalfNet.V} {f : HalfNet.V → Poly.Box} (a : Fan70.Wing f v p q) : p ≠ q
+'Fan70.Wing.ne' depends on axioms: [propext, Quot.sound]
+Fan70.Wing.notRev {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {v : HalfNet.V} {c : Net45.Graph}
+  {f : HalfNet.V → Poly.Box} (a : Net45.Atlas (Poly.hex s) ps [c]) (l : v ∈ c.nodes) (m : p ∈ ps) (n : q ∈ ps)
+  (t : Fan70.Wing f v p q) : ¬Dual69.Follows v q p
+'Fan70.Wing.notRev' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.fromWing {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {v : HalfNet.V} {c : Net45.Graph}
+  {f : HalfNet.V → Poly.Box} (a : Net45.Atlas (Poly.hex s) ps [c]) (l : v ∈ c.nodes) (m : p ∈ ps) (n : q ∈ ps)
+  (t : Fan70.Wing f v p q) : ∃ b d, Fan70.Slice ps f v b d ∧ Fan70.Uses f v b d p q
+'Fan70.fromWing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.uniqueSlice {s : Int} {ps : List Poly.Box} {p q b d : Poly.Box} {v : HalfNet.V} {c : Net45.Graph}
+  {f : HalfNet.V → Poly.Box} (a : Net45.Atlas (Poly.hex s) ps [c]) {b' d' : Poly.Box} (x : Fan70.Slice ps f v b d)
+  (y : Fan70.Slice ps f v b' d') (u : Fan70.Uses f v b d p q) (t : Fan70.Uses f v b' d' p q) : b = b' ∧ d = d'
+'Fan70.uniqueSlice' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.uniqueSite {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {v w : HalfNet.V} {c : Net45.Graph}
+  {f : HalfNet.V → Poly.Box} (a : Net45.Atlas (Poly.hex s) ps [c]) (m : p ∈ ps) (n : q ∈ ps) (i : v ∈ c.nodes)
+  (j : w ∈ c.nodes) (t : Fan70.Wing f v p q) (u : Fan70.Wing f w p q) : v = w
+'Fan70.uniqueSite' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.notOuter {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {v : HalfNet.V} {c : Net45.Graph}
+  {f : HalfNet.V → Poly.Box} (a : Net45.Atlas (Poly.hex s) ps [c]) (m : p ∈ ps) (n : q ∈ ps) (i : v ∈ c.nodes)
+  (x : Fan70.Wing f v p q) (y : Dual69.Next s p q) : False
+'Fan70.notOuter' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.uniqueClaim {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {t u : Fan70.Region} (a : Net45.Atlas (Poly.hex s) ps [c]) (g : Dual69.Fans ps c f) (m : p ∈ ps) (n : q ∈ ps)
+  (x : Fan70.Claim s ps c f p q t) (y : Fan70.Claim s ps c f p q u) : t = u
+'Fan70.uniqueClaim' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.claimOfWing {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {v : HalfNet.V} {c : Net45.Graph}
+  {f : HalfNet.V → Poly.Box} (a : Net45.Atlas (Poly.hex s) ps [c]) (m : p ∈ ps) (n : q ∈ ps) (i : v ∈ c.nodes)
+  (x : Fan70.Wing f v p q) : ∃ t, Fan70.Claim s ps c f p q t
+'Fan70.claimOfWing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.claimOf {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  (a : Net45.Atlas (Poly.hex s) ps [c]) (m : p ∈ ps) (n : q ∈ ps) (x : Dual69.Adj c f p q) :
+  ∃ t, Fan70.Claim s ps c f p q t
+'Fan70.claimOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.claimAdj {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {t : Fan70.Region} (a : Net45.Atlas (Poly.hex s) ps [c]) (g : Dual69.Fans ps c f) (x : Fan70.Claim s ps c f p q t) :
+  Dual69.Adj c f p q
+'Fan70.claimAdj' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.oppositeClaims {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {t u : Fan70.Region} (a : Net45.Atlas (Poly.hex s) ps [c]) (m : p ∈ ps) (n : q ∈ ps) (x : Fan70.Claim s ps c f p q t)
+  (y : Fan70.Claim s ps c f q p u) : t ≠ u
+'Fan70.oppositeClaims' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.exactCover {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  (a : Net45.Atlas (Poly.hex s) ps [c]) (g : Dual69.Fans ps c f) (m : p ∈ ps) (n : q ∈ ps) :
+  Dual69.Adj c f p q ↔ ∃ t, Fan70.Claim s ps c f p q t ∧ ∀ (u : Fan70.Region), Fan70.Claim s ps c f p q u → u = t
+'Fan70.exactCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.oneRow {s : Int} {ps : List Poly.Box} {p : Poly.Box} {v : HalfNet.V} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  (a : Net45.Atlas (Poly.hex s) ps [c]) (g : Dual69.Fans ps c f) (l : v ∈ c.nodes) (m : p ∈ ps) :
+  (Net45.tot ps fun q => Net45.tag (Fan70.Slice ps f v p q)) =
+    Net45.tag (HalfNet.touch p v) - Net45.tag (f v = p) - Net45.tag (Dual69.Follows v p (f v))
+'Fan70.oneRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.perJunction {s : Int} {ps : List Poly.Box} {v : HalfNet.V} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  (a : Net45.Atlas (Poly.hex s) ps [c]) (g : Dual69.Fans ps c f) (l : v ∈ c.nodes) :
+  Fan70.volume ps f v = Dual69.valence ps v - 2
+'Fan70.perJunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.triangleCensus {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  (g : Poly.Dissection s k ps) (a : Net45.Atlas (Poly.hex s) ps [c]) (u : Dual69.Fans ps c f) :
+  Net45.tot c.nodes (Fan70.volume ps f) = 2 * ↑k - c.r - 2
+'Fan70.triangleCensus' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.euler {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  (g : Poly.Dissection s k ps) (a : Net45.Atlas (Poly.hex s) ps [c]) (u : Dual69.Fans ps c f) :
+  2 * ↑ps.length - Net45.tot ps (Dual69.augDegree ps c f) + 2 * Net45.tot c.nodes (Fan70.volume ps f) = 2
+'Fan70.euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.firstSlice {s : Int} {ps : List Poly.Box} {v : HalfNet.V} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  (a : Net45.Atlas (Poly.hex s) ps [c]) (g : Dual69.Fans ps c f) (l : v ∈ c.nodes) :
+  ∃ p q, Dual69.Follows v (f v) p ∧ Fan70.Slice ps f v p q
+'Fan70.firstSlice' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.uniform {s : Int} {ps : List Poly.Box} {p q b d : Poly.Box} {v : HalfNet.V} {c : Net45.Graph}
+  {f : HalfNet.V → Poly.Box} {F : HalfNet.V → Poly.Box → Poly.Box → Prop} (a : Net45.Atlas (Poly.hex s) ps [c])
+  (g : Dual69.Fans ps c f) (l : v ∈ c.nodes) (u : Fan70.Glued ps c f F) (x : Dual69.Follows v (f v) p)
+  (b0 : Fan70.Slice ps f v p q) (b1 : Fan70.Slice ps f v b d) : F v b d ↔ F v p q
+'Fan70.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.painted {s : Int} {ps : List Poly.Box} {b d : Poly.Box} {v : HalfNet.V} {c : Net45.Graph}
+  {f : HalfNet.V → Poly.Box} {F : HalfNet.V → Poly.Box → Poly.Box → Prop} (a : Net45.Atlas (Poly.hex s) ps [c])
+  (g : Dual69.Fans ps c f) (l : v ∈ c.nodes) (u : Fan70.Glued ps c f F) (x : Fan70.Slice ps f v b d) :
+  Fan70.Painted ps f F v ↔ F v b d
+'Fan70.painted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.acrossTilePair {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {v w : HalfNet.V} {c : Net45.Graph}
+  {f : HalfNet.V → Poly.Box} {F : HalfNet.V → Poly.Box → Poly.Box → Prop} (a : Net45.Atlas (Poly.hex s) ps [c])
+  (g : Dual69.Fans ps c f) (l : v ∈ c.nodes) (j : w ∈ c.nodes) (u : Fan70.Glued ps c f F) (m : p ∈ ps) (n : q ∈ ps)
+  (x : Dual69.Follows v p q) (y : Dual69.Follows w q p) : Fan70.Painted ps f F v ↔ Fan70.Painted ps f F w
+'Fan70.acrossTilePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.crossing {s : Int} {ps : List Poly.Box} {v w : HalfNet.V} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {F : HalfNet.V → Poly.Box → Poly.Box → Prop} (a : Net45.Atlas (Poly.hex s) ps [c]) (g : Dual69.Fans ps c f)
+  (l : v ∈ c.nodes) (j : w ∈ c.nodes) (u : Fan70.Glued ps c f F) (x : c.adj v w) :
+  Fan70.Painted ps f F v ↔ Fan70.Painted ps f F w
+'Fan70.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.triangleConnected {s : Int} {ps : List Poly.Box} {p q b d : Poly.Box} {v w : HalfNet.V} {c : Net45.Graph}
+  {f : HalfNet.V → Poly.Box} {F : HalfNet.V → Poly.Box → Poly.Box → Prop} (a : Net45.Atlas (Poly.hex s) ps [c])
+  (g : Dual69.Fans ps c f) (u : Fan70.Glued ps c f F) (l : v ∈ c.nodes) (j : w ∈ c.nodes) (x : Fan70.Slice ps f v p q)
+  (y : Fan70.Slice ps f w b d) : F v p q ↔ F w b d
+'Fan70.triangleConnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.eachPair {p q : Poly.Box} (ps : List Poly.Box) (z : ps.Nodup) (m : p ∈ ps) (n : q ∈ ps) :
+  (Net45.tot ps fun b => Net45.tot ps fun d => Net45.tag (p = b ∧ q = d)) = 1
+'Fan70.eachPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.decrease {ps : List Poly.Box} {p q : Poly.Box} {E : Fan70.Edges} (z : ps.Nodup) (m : p ∈ ps) (n : q ∈ ps)
+  (h : p ≠ q) (x : E p q) (y : E q p) : Fan70.size ps E = Fan70.size ps (Fan70.cut E p q) + 2
+'Fan70.decrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.reduceOne {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {v : HalfNet.V} {c : Net45.Graph} {T : Fan70.Pieces}
+  (a : Net45.Atlas (Poly.hex s) ps [c]) (l : v ∈ c.nodes) (m : p ∈ ps) (n : q ∈ ps) (u : T v p q) :
+  Fan70.amount ps c T = Fan70.amount ps c (Fan70.pop T v p q) + 1
+'Fan70.reduceOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.nonnegative (ps : List Poly.Box) (c : Net45.Graph) (T : Fan70.Pieces) : 0 ≤ Fan70.amount ps c T
+'Fan70.nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.noneLive {ps : List Poly.Box} {c : Net45.Graph} {T : Fan70.Pieces}
+  (h : ¬∃ v, v ∈ c.nodes ∧ ∃ p, p ∈ ps ∧ ∃ q, q ∈ ps ∧ T v p q) : Fan70.amount ps c T = 0
+'Fan70.noneLive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.corners {ps : List Poly.Box} {p q b d : Poly.Box} {v : HalfNet.V} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  (g : Dual69.Fans ps c f) (i : v ∈ c.nodes) (t : Fan70.Slice ps f v b d) (l : Fan70.Uses f v b d p q) : p ∈ ps ∧ q ∈ ps
+'Fan70.corners' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.exterior {s : Int} {k : Nat} {ps : List Poly.Box} (j : 7 ≤ k) (z : Poly.Dissection s k ps) :
+  ∃ p, p ∈ ps ∧ ∃ q, q ∈ ps ∧ Dual69.Next s p q
+'Fan70.exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.reverseUsed {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  (a : Net45.Atlas (Poly.hex s) ps [c]) (m : p ∈ ps) (n : q ∈ ps) (y : Dual69.Next s p q) :
+  ∃ v, v ∈ c.nodes ∧ ∃ b d, Fan70.Slice ps f v b d ∧ Fan70.Uses f v b d q p
+'Fan70.reverseUsed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.opening {s : Int} {k : Nat} {ps : List Poly.Box} {p q : Poly.Box} {v : HalfNet.V} {c : Net45.Graph}
+  {f : HalfNet.V → Poly.Box} {T : Fan70.Pieces} (j : 7 ≤ k) (z : Poly.Dissection s k ps)
+  (a : Net45.Atlas (Poly.hex s) ps [c]) (g : Dual69.Fans ps c f) (h : Fan70.Inside ps c f T) (l : v ∈ c.nodes)
+  (b : T v p q) : ∃ x y, Fan70.Runs c f T x y ∧ ¬Fan70.Runs c f T y x
+'Fan70.opening' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.initial {s : Int} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  (a : Net45.Atlas (Poly.hex s) ps [c]) (g : Dual69.Fans ps c f) :
+  Fan70.Shell ps c f (Fan70.Slice ps f) (Dual69.Adj c f)
+'Fan70.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.repair {ps : List Poly.Box} {p q : Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {T : Fan70.Pieces}
+  {E : Fan70.Edges} (g : Dual69.Fans ps c f) (s0 : Fan70.Shell ps c f T E) (x : Fan70.Runs c f T p q) {H : Fan70.Edges}
+  (r : Fan70.Corner ps c f H) (t : Fan70.Balanced ps (Fan70.cut E p q) H) : Fan70.Balanced ps E H
+'Fan70.repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.remove {s : Int} {ps : List Poly.Box} {p q b d : Poly.Box} {v : HalfNet.V} {c : Net45.Graph}
+  {f : HalfNet.V → Poly.Box} {T : Fan70.Pieces} {E : Fan70.Edges} (a : Net45.Atlas (Poly.hex s) ps [c])
+  (g : Dual69.Fans ps c f) (s0 : Fan70.Shell ps c f T E) (i : v ∈ c.nodes) (y : T v b d) (z : Fan70.Uses f v b d p q)
+  (no : ¬Fan70.Runs c f T q p) : Fan70.Shell ps c f (Fan70.pop T v b d) (Fan70.cut E p q)
+'Fan70.remove' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.reduceAux {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} (j : 7 ≤ k)
+  (z : Poly.Dissection s k ps) (a : Net45.Atlas (Poly.hex s) ps [c]) (g : Dual69.Fans ps c f) (n : Nat)
+  {T : Fan70.Pieces} {E : Fan70.Edges} :
+  Fan70.Shell ps c f T E →
+    Fan70.amount ps c T ≤ ↑n →
+      Fan70.size ps E = 2 * (↑ps.length - 1) + 2 * Fan70.amount ps c T → ∃ R, Fan70.Spine ps c f R
+'Fan70.reduceAux' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.spine {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} (j : 7 ≤ k)
+  (z : Poly.Dissection s k ps) (a : Net45.Atlas (Poly.hex s) ps [c]) (g : Dual69.Fans ps c f) :
+  ∃ R, Fan70.Spine ps c f R
+'Fan70.spine' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.agreeSide {s : Int} {ps : List Poly.Box} {p q b d : Poly.Box} {v : HalfNet.V} {c : Net45.Graph}
+  {f : HalfNet.V → Poly.Box} {H : Fan70.Edges} (a : Net45.Atlas (Poly.hex s) ps [c]) (g : Dual69.Fans ps c f)
+  (u : Fan70.Corner ps c f H) (r : Fan70.Balanced ps (Dual69.Adj c f) H) (l : v ∈ c.nodes) (y : Fan70.Slice ps f v b d)
+  (x : Fan70.Uses f v b d p q) : H p q ↔ H b d
+'Fan70.agreeSide' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.triangleOf {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {H : Fan70.Edges} (a : Net45.Atlas (Poly.hex s) ps [c]) (g : Dual69.Fans ps c f) (u : Fan70.Corner ps c f H)
+  (r : Fan70.Balanced ps (Dual69.Adj c f) H) (m : p ∈ ps) (n : q ∈ ps) (x : Dual69.Adj c f p q) :
+  ∃ v, v ∈ c.nodes ∧ ∃ b d, Fan70.Slice ps f v b d ∧ (H p q ↔ H b d)
+'Fan70.triangleOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.constantOnDarts {s : Int} {ps : List Poly.Box} {p q b d : Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {H : Fan70.Edges} (a : Net45.Atlas (Poly.hex s) ps [c]) (g : Dual69.Fans ps c f) (u : Fan70.Corner ps c f H)
+  (r : Fan70.Balanced ps (Dual69.Adj c f) H) (m : p ∈ ps) (n : q ∈ ps) (x : Dual69.Adj c f p q) (m' : b ∈ ps)
+  (n' : d ∈ ps) (y : Dual69.Adj c f b d) : H p q ↔ H b d
+'Fan70.constantOnDarts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.hasNeighbor {s : Int} {k : Nat} {ps : List Poly.Box} {p : Poly.Box} {c : Net45.Graph} (j : 7 ≤ k)
+  (z : Poly.Dissection s k ps) (a : Net45.Atlas (Poly.hex s) ps [c]) (f : HalfNet.V → Poly.Box) (m : p ∈ ps) :
+  ∃ q, q ∈ ps ∧ Dual69.Adj c f p q
+'Fan70.hasNeighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.subsetLength {α : Type} {l r : List α} (u : l.Nodup) (h : l ⊆ r) : ↑l.length ≤ ↑r.length
+'Fan70.subsetLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.sizeMono {ps : List Poly.Box} {A B : Fan70.Edges}
+  (u : ∀ (p : Poly.Box), p ∈ ps → ∀ (q : Poly.Box), q ∈ ps → A p q → B p q) : Fan70.size ps A ≤ Fan70.size ps B
+'Fan70.sizeMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.growSize {s : Int} {ps : List Poly.Box} {b d : Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {E : Fan70.Edges} (a : Net45.Atlas (Poly.hex s) ps [c]) (e : Fan70.Spine ps c f E) {P : Fan70.Paint}
+  {l : List Fan70.Point} (m : b ∈ ps) (n : d ∈ ps) (x : E b d) (i : P b d ∈ l) (j : ¬P d b ∈ l) :
+  Fan70.size ps (Fan70.taken E P l) + 2 ≤ Fan70.size ps (Fan70.taken E P (P d b :: l))
+'Fan70.growSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.portBound {s : Int} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {E : Fan70.Edges}
+  (a : Net45.Atlas (Poly.hex s) ps [c]) (g : Dual69.Fans ps c f) (e : Fan70.Spine ps c f E) {P : Fan70.Paint}
+  (h : Fan70.consistent ps c f P) {ys : List Fan70.Point} (ny : ys.Nodup)
+  (ok : ∀ (x : Fan70.Point), x ∈ ys → Fan70.live ps c f P x) : ys.length ≤ ps.length
+'Fan70.portBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.splitConsistent {ps : List Poly.Box} {p : Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {U : Poly.Box → Prop} (coh : ∀ (q h : Poly.Box), Fan70.Turn ps c f p q h → (U q ↔ U h)) :
+  Fan70.consistent ps c f (Fan70.splitAt p U)
+'Fan70.splitConsistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.noPinch {s : Int} {k : Nat} {ps : List Poly.Box} {p q h : Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  (j : 7 ≤ k) (z : Poly.Dissection s k ps) (a : Net45.Atlas (Poly.hex s) ps [c]) (g : Dual69.Fans ps c f) (m : p ∈ ps)
+  {U : Poly.Box → Prop} (coh : ∀ (q h : Poly.Box), Fan70.Turn ps c f p q h → (U q ↔ U h)) (n : q ∈ ps) (l : h ∈ ps)
+  (x : Dual69.Adj c f p q) (y : Dual69.Adj c f p h) (b : U q) : U h
+'Fan70.noPinch' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.linkConnected {s : Int} {k : Nat} {ps : List Poly.Box} {p : Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  (j : 7 ≤ k) (z : Poly.Dissection s k ps) (a : Net45.Atlas (Poly.hex s) ps [c]) (g : Dual69.Fans ps c f) (m : p ∈ ps) :
+  Fan70.together ps c f p
+'Fan70.linkConnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.joinRing {s : Int} {ps : List Poly.Box} {p q h : Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} :
+  Fan70.JoinAt s ps c f p q h ↔ Fan70.Ring s ps c f p q h
+'Fan70.joinRing' depends on axioms: [propext, Quot.sound]
+Fan70.march {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {t : Fan70.Region} (g : Dual69.Fans ps c f) (y : Dual69.Cycle s ps) (m : p ∈ ps) (n : q ∈ ps)
+  (x : Fan70.Claim s ps c f q p t) : ∃ h, h ∈ ps ∧ Fan70.Claim s ps c f p h t
+'Fan70.march' depends on axioms: [propext, Quot.sound]
+Fan70.retreat {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {t : Fan70.Region} (g : Dual69.Fans ps c f) (y : Dual69.Cycle s ps) (m : p ∈ ps) (n : q ∈ ps)
+  (x : Fan70.Claim s ps c f p q t) : ∃ h, h ∈ ps ∧ Fan70.Claim s ps c f h p t
+'Fan70.retreat' depends on axioms: [propext, Quot.sound]
+Fan70.firstUnique {s : Int} {ps : List Poly.Box} {p q h : Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {t : Fan70.Region} (y : Dual69.Cycle s ps) (m : p ∈ ps) (n : q ∈ ps) (k : h ∈ ps) (x : Fan70.Claim s ps c f p q t)
+  (z : Fan70.Claim s ps c f p h t) : q = h
+'Fan70.firstUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.lastUnique {s : Int} {ps : List Poly.Box} {p q h : Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {t : Fan70.Region} (y : Dual69.Cycle s ps) (m : p ∈ ps) (n : q ∈ ps) (k : h ∈ ps) (x : Fan70.Claim s ps c f q p t)
+  (z : Fan70.Claim s ps c f h p t) : q = h
+'Fan70.lastUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.spinOut {s : Int} {ps : List Poly.Box} {p q h d : Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  (a : Net45.Atlas (Poly.hex s) ps [c]) (g : Dual69.Fans ps c f) (y : Dual69.Cycle s ps) (m : p ∈ ps) (n : q ∈ ps)
+  (i : h ∈ ps) (j : d ∈ ps) (x : Fan70.Ring s ps c f p q h) (z : Fan70.Ring s ps c f p q d) : h = d
+'Fan70.spinOut' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.spinIn {s : Int} {ps : List Poly.Box} {p q h d : Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  (a : Net45.Atlas (Poly.hex s) ps [c]) (g : Dual69.Fans ps c f) (y : Dual69.Cycle s ps) (m : p ∈ ps) (n : q ∈ ps)
+  (i : h ∈ ps) (j : d ∈ ps) (x : Fan70.Ring s ps c f p h q) (z : Fan70.Ring s ps c f p d q) : h = d
+'Fan70.spinIn' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.outIff {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  (a : Net45.Atlas (Poly.hex s) ps [c]) (g : Dual69.Fans ps c f) (y : Dual69.Cycle s ps) (m : p ∈ ps) (n : q ∈ ps) :
+  Dual69.Adj c f p q ↔ ∃ h, h ∈ ps ∧ Fan70.Ring s ps c f p q h
+'Fan70.outIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.inIff {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  (a : Net45.Atlas (Poly.hex s) ps [c]) (g : Dual69.Fans ps c f) (y : Dual69.Cycle s ps) (m : p ∈ ps) (n : q ∈ ps) :
+  Dual69.Adj c f p q ↔ ∃ h, h ∈ ps ∧ Fan70.Ring s ps c f p h q
+'Fan70.inIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.invariant {s : Int} {ps : List Poly.Box} {p q h : Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  (a : Net45.Atlas (Poly.hex s) ps [c]) (g : Dual69.Fans ps c f) (y : Dual69.Cycle s ps) (m : p ∈ ps)
+  (F : Poly.Box → Prop)
+  (step : ∀ (i : Poly.Box), i ∈ ps → ∀ (j : Poly.Box), j ∈ ps → Fan70.Ring s ps c f p i j → F i → F j) (n : q ∈ ps)
+  (l : h ∈ ps) (t : Fan70.Ring s ps c f p q h) : F q ↔ F h
+'Fan70.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.walkAll {s : Int} {k : Nat} {ps : List Poly.Box} {p q h : Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  (j : 7 ≤ k) (z : Poly.Dissection s k ps) (a : Net45.Atlas (Poly.hex s) ps [c]) (g : Dual69.Fans ps c f)
+  (y : Dual69.Cycle s ps) (m : p ∈ ps) (n : q ∈ ps) (l : h ∈ ps) (x : Dual69.Adj c f p q) (r : Dual69.Adj c f p h)
+  (start : ¬Dual69.Outer s p ∨ Dual69.Next s p q) : Fan70.Along ps c f p q h
+'Fan70.walkAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.exit {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  (a : Net45.Atlas (Poly.hex s) ps [c]) (g : Dual69.Fans ps c f) (m : p ∈ ps) (n : q ∈ ps) (x : Dual69.Next s q p) :
+  ¬∃ h, Fan70.Turn ps c f p q h
+'Fan70.exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.entry {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  (a : Net45.Atlas (Poly.hex s) ps [c]) (g : Dual69.Fans ps c f) (m : p ∈ ps) (n : q ∈ ps) (x : Dual69.Next s p q) :
+  ¬∃ h, Fan70.Turn ps c f p h q
+'Fan70.entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.notCopies {s : Int} {k : Nat} {ps : List Poly.Box} {b d : Poly.Box} {v w : HalfNet.V} {c : Net45.Graph}
+  {f : HalfNet.V → Poly.Box} (j : 7 ≤ k) (z : Poly.Dissection s k ps) (a : Net45.Atlas (Poly.hex s) ps [c])
+  (g : Dual69.Fans ps c f) {r t : Poly.Box} (i : v ∈ c.nodes) (l : w ∈ c.nodes) (x : Fan70.Slice ps f v b d)
+  (y : Fan70.Slice ps f w r t) (same : ∀ (p q : Poly.Box), Fan70.Uses f v b d p q ↔ Fan70.Uses f w r t q p) : False
+'Fan70.notCopies' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.third {ps : List Poly.Box} {p q h b d : Poly.Box} {v : HalfNet.V} {f : HalfNet.V → Poly.Box}
+  (x : Fan70.Slice ps f v b d) (u : Fan70.Uses f v b d q p) (t : Fan70.Uses f v b d p h) (r o : Poly.Box) :
+  Fan70.Uses f v b d r o ↔ r = q ∧ o = p ∨ r = p ∧ o = h ∨ r = h ∧ o = q
+'Fan70.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.noDouble {s : Int} {k : Nat} {ps : List Poly.Box} {p q h : Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  (j : 7 ≤ k) (z : Poly.Dissection s k ps) (a : Net45.Atlas (Poly.hex s) ps [c]) (g : Dual69.Fans ps c f)
+  (x : Fan70.Turn ps c f p q h) (y : Fan70.Turn ps c f p h q) : False
+'Fan70.noDouble' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.oriented {ps : List Poly.Box} {p q b d : Poly.Box} {v : HalfNet.V} {f : HalfNet.V → Poly.Box}
+  (t : Fan70.Slice ps f v b d) (u : Fan70.OnTriangle f v b d p) (x : Fan70.OnTriangle f v b d q) (l : p ≠ q) :
+  Fan70.Uses f v b d p q ∨ Fan70.Uses f v b d q p
+'Fan70.oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.noRepeat {s : Int} {k : Nat} {ps : List Poly.Box} {b d : Poly.Box} {v w : HalfNet.V} {c : Net45.Graph}
+  {f : HalfNet.V → Poly.Box} (j : 7 ≤ k) (z : Poly.Dissection s k ps) (a : Net45.Atlas (Poly.hex s) ps [c])
+  (g : Dual69.Fans ps c f) {r t : Poly.Box} (i : v ∈ c.nodes) (l : w ∈ c.nodes) (x : Fan70.Slice ps f v b d)
+  (y : Fan70.Slice ps f w r t) (same : ∀ (p : Poly.Box), Fan70.OnTriangle f v b d p ↔ Fan70.OnTriangle f w r t p) :
+  v = w ∧ b = r ∧ d = t
+'Fan70.noRepeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.links {s : Int} {k : Nat} {ps : List Poly.Box} {p : Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  (j : 7 ≤ k) (z : Poly.Dissection s k ps) (a : Net45.Atlas (Poly.hex s) ps [c]) (g : Dual69.Fans ps c f)
+  (y : Dual69.Cycle s ps) (m : p ∈ ps) : Fan70.Link s ps c f p
+'Fan70.links' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.complete {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} (j : 7 ≤ k)
+  (z : Poly.Dissection s k ps) (data : Dual69.Data s k ps c f) : Fan70.Complex s k ps c f
+'Fan70.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.extract {s : Int} {k : Nat} {ps : List Poly.Box} (j : Floor69.Range k) (z : Poly.Dissection s k ps) :
+  ∃ c f, Fan70.Complex s k ps c f
+'Fan70.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.seven {s : Int} {ps : List Poly.Box} (z : Poly.Dissection s 7 ps) : ∃ c f, Fan70.Complex s 7 ps c f
+'Fan70.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.eight {s : Int} {ps : List Poly.Box} (z : Poly.Dissection s 8 ps) : ∃ c f, Fan70.Complex s 8 ps c f
+'Fan70.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan70.nine {s : Int} {ps : List Poly.Box} (z : Poly.Dissection s 9 ps) : ∃ c f, Fan70.Complex s 9 ps c f
+'Fan70.nine' depends on axioms: [propext, Classical.choice, Quot.sound]

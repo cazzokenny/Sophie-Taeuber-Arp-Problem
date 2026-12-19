@@ -1,0 +1,92 @@
+\input{common}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\deficit}{\Delta}
+\newcommand{\vpp}{v_p}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\setlength{\parskip}{2pt}
+\title[Hexagon studies \quad / \quad 37]{Rational squares on paths of receiving groups}
+\author{CazzoKenny}
+\date{Research manuscript \quad\textbullet\quad December 2026}
+\begin{document}
+\begin{abstract}
+An induced path of $m$ disjoint receivers containing $n$ tiles satisfies $m\ll n^{45/46}\log(2n)^C$. If every member is formally quadrilateral, the exponent improves to $3/5$. Cliques obey a different repetition test based on a common linear functional. We apply it also to singleton groups.
+\end{abstract}
+\maketitle
+
+\section{A recurrence on an induced path}
+Use the notation of Paper 36 for a unit rational hexagonal dissection of prime order $p\ge11$. In a collection of disjoint receivers, adjacency means their union is a receiver. Suppose the induced graph is a path $R_1,\ldots,R_m$ in that order. Put $k_i=|R_i|$, $n=\sum k_i$, $B=n/m$. For an exchange $W_i$ on edge $i$ set
+\[
+ a_i=Q_{R_i}(W_i),\quad b_i=M_{R_i}(X,W_i)\ne0,\quad
+ \theta_i=b_i^2/a_i\quad(a_i\ne0).
+\]
+Both $a_i,b_i$ change sign on the other group. The ratio is independent of the exchange representative and scale.
+
+At an interior vertex $S=R_i$ the two exchange directions form a basis of $D_S$ since their neighbours are nonadjacent. Its matrix is $\diag(-a_{i-1},a_i)$ by total cancellation. The restricted form has rank at least one and the full form has positive index one. Both entries cannot be positive. A positive and a zero are also impossible, since after projecting $X$ off the positive direction its nonzero pairing with the null direction gives a second positive direction. Thus the $a_i$ are positive, possibly zero once, then negative, allowing empty parts.
+
+On consecutive edges of the same sign subtract the two orthogonal projections from an arbitrary support vector. The remaining form is nonpositive by the positive index, and vanishes on $V_0$ since the exchanges span the plane. It therefore equals $-\eta_i L^2$ for some $\eta_i\ge0$. At $X$ we obtain
+\begin{equation}
+ \theta_i-\theta_{i-1}=6k_i/p+\eta_i . \label{rec}
+\end{equation}
+If positive, $\eta_i\ge(648k_i^2)^{-1}$. Indeed choose two unit cycles mapping to a basis of $D_S$. Adjoining the unit frame $F$, the Schur complement is the quotient of the integral three-dimensional determinant by the two-dimensional one. The latter has magnitude at most $2(18k_i)^2$ by Paper 36.
+
+\begin{lemma}
+Each exchange may be scaled so $a_i$ is integral, $|a_i|\le10^8 s_i^5$ and $|b_i|\le10^8 s_i^3$, where $s_i=k_i+k_{i+1}$.
+\end{lemma}
+\begin{proof}
+For $H=S\cup T$ the quotient $Z_H/(N_S\oplus N_T)$ has dimension three. Pairing with $V$ has rank two by the radical formula, and its kernel is the one-dimensional image of $N_H$. Choose three cycle representatives and two independent pairing rows from the basis of $V$. Each entry has magnitude at most $18s_i$. Their cross product gives coefficients of magnitude at most $648s_i^2$. The resulting cycle combination represents a true exchange on $H$, even if it moves other groups. Its supports have magnitude at most $1944s_i^2$. Apply the unit-cycle pairing bound bilinearly to obtain $18k_i(1944s_i^2)^2$ for the quadratic value. Pairing with actual slots of length at most two gives $12k_i\cdot1944s_i^2$ for the mixed value.
+\end{proof}
+
+\begin{theorem}
+For an absolute constant $C$ we have $m\ll n^{45/46}(\log(2n))^C$.
+\end{theorem}
+\begin{proof}
+Take $m\ge16$. At least $3m/4$ edges have $a_i\ne0$ and $s_i\le16B$ by $\sum s_i\le2n$. For these marks $|a_i|\ll B^5$, $|\theta_i|\ll B^6/|a_i|$. For a fixed signed value $a$ consider the whole interval between its first and last marks. The sign is constant throughout. If $q$ positive corrections occur then convexity and \eqref{rec} give
+\[
+ q^3/(648n^2)\le\sum\eta_i\ll B^6/|a|.
+\]
+Cut at these corrections into $J_a\ll n^{2/3}B^2|a|^{-1/3}$ intervals. Within one interval $[u,v]$ the positions $t_j=\sum_{i=u+1}^j k_i$ are strictly increasing and every mark of value $a$ yields a rational square
+$a\theta_u+(6a/p)t_j=b_j^2$.
+Multiply by a common square denominator and reverse negative progressions. The theorem of Bombieri and Zannier [1] bounds the number of squares among $N$ consecutive terms of a nonconstant integral arithmetic progression by $O(N^{3/5}(\log(2N))^{D})$ for an absolute $D$. The lengths $1+t_v$ total at most $2n$ for this $a$. Concavity bounds the marks of that value by
+\[
+ O\big(n^{3/5}J_a^{2/5}(\log(2n))^D\big)
+ =O\big(n^{13/15}B^{4/5}|a|^{-2/15}(\log(2n))^D\big).
+\]
+Sum over both signs through $O(B^5)$. This gives $m\ll n^{13/15}B^{77/15}(\log(2n))^D$. Substitute $B=n/m$ to get $m^{92/15}\ll n^6(\log(2n))^D$.
+\end{proof}
+
+\section{Four formal slots}
+If every tile has four slots after resolution, its independent twice-area form is $2ab$ or $a^2-b^2$, both of determinant $-1$. On a group $S$ the orthogonal complement of the internal motions $N_S$ in this $2k$-dimensional sum has dimension $k+1$, already attained by $Z_S$. Thus $Z_S=\pi_S V=N_S^\perp$. Pairing a basis of $N_S$ with dual vectors shows that $D_S$ is nondegenerate of determinant a negative rational square, by splitting off $k-1$ hyperbolic planes. Every correction is zero and adjacent $a_i$ are nonzero of the same sign if $m\ge3$. Reverse the path if needed and rescale exchanges rationally to $a_i=-\delta<0$. Complete the endpoint bases using the same determinant test. Adjacent exchange coordinates agree by opposite mixed values. For rational $r_0,\ldots,r_m$,
+\[
+ \delta(r_{i-1}^2-r_i^2)=6k_i/p .
+\]
+The $m+1$ squares lie on a progression of length $n+1$. Hence $m\ll n^{3/5}(\log(2n))^D$ by [1]. Three consecutive groups cannot have equal size, by Fermat's four squares theorem [2]. Formal slots count inserted positions even at zero length.
+
+\section{Comparing groups in a clique}
+Suppose at least three groups form a clique. The common functional lines of all incident edges coincide by the collinearity test in Paper 36. Fix a generator $f$ and let $P_S=\pi_S(\ker f)$ on the fixed-frame space. It is generated by $N_S$ and any one incident exchange. Indeed a third group reads $f$ and stays fixed in this exchange. Its quadratic value on $S$ vanishes since the projections of two incident exchanges are proportional and orthogonal. Thus $Q_S|_{P_S}=0$.
+
+Choose a common unit cycle $U$ with $f(U)\ne0$. If two groups have identical triples $(P_S,\pi_S F,\pi_S U)$ after matching members and applying lattice symmetries separately, their corresponding actual tiles are congruent. Indeed after subtracting $F+U f(X-F)/f(U)$ the residual readings lie in $P_S$. The sum of determinants of the matched matrix differences is zero. Each term is nonpositive by equal area and positive definiteness, with equality only for equal matrices. This proves the claim.
+
+For size at most $K$, fix one reference group of this size range. With it record the support labels of a second group, renumbering newly encountered runs, and the readings of $F,U$. There are at most $12K$ labels. Only zero, one and minus one occur as readings. The labels determine the internal motions on the union by the closure and run equations of Paper 34, and their projection gives $P_S$. Thus apart from the reference there are at most
+$T(K)=\sum_{j=1}^K[9(12K+1)]^{6j}$
+records. With $\Delta$ lost shapes, a clique covering $n$ tiles has size at most $1+\Delta+T(K)+\lfloor n/K\rfloor$. Taking $K=\lfloor\log n/(24\log\log n)\rfloor$ for sufficiently large $n$ gives $O(n\log\log n/\log n)$ for bounded loss. Together with the path theorem this bounds all components. Summing the path terms in the tree of Paper 36 gives $O(p^{91/46}(\log(2p))^C)$, and for bounded loss $\log(1+N_2)=O(p\log\log p/\log p)$.
+
+\section{Singleton components}
+Here we spell out the extra geometric input used in applying the clique test. Internal supports of one tile can be prescribed independently. Delete those edges from the circulation graph. A component detached from the root cannot have a junction outside the tile, since an extreme separating coordinate has an increasing arm entirely outside, hence undeleted. If all its junctions are on the tile, a third arm at an obtuse corner goes outside on a nonsupporting line. Thus every remaining component reaches the root and a tree extends the prescribed flow.
+
+An internal frame-to-frame chord is impossible, since the smaller cap of depth $u$ would give $(1+u)^2=1+6k/p$ for $0<k<p$, of odd negative valuation. A tile with $l$ formal positions, $b$ exterior positions and exterior-normal rank $e$ has rank $l-b-2+e$ by subtracting the available translations. For rank two either there are four positions, or only two internal positions. Two opposite outer sides would require at least four internal positions by the chord prohibition. In the exceptional case three consecutive outer positions remain, since four would contain two complete outer sides and area at least $1/2$. The two interior positions are adjacent. Of the missing-slot choices the middle one has twice-area at least one by the support formula. The other two are reflections, with slot lengths $(1+u,d-u,u,1,d)$ and $A=d(1+u)-u^2/2$, $0\le u<d\le A$. The restricted quadratic is $2\dot d\dot u-\dot u^2$, nondegenerate as in the four-slot cases.
+
+An exchange between singletons is a nonzero signed vector on their common supports with equal sums in the three directions by closure. It exists exactly for a common parallel pair or one common run in each direction. The nondegenerate forms give a common functional by pairing, hence an edge. An exceptional tile can exchange only on the parallel pair. Indeed $\dot u,\dot d$ both nonzero require the other tile to touch the two separated outer runs, either producing a chord or using the same full outer edge. If $\dot u\ne0$, $\dot d=0$, the other tile must have positive quadratic value on three changing slots. For signs $\sigma_a$ and common magnitude $h$ that value is $h^2(\sum_{a<b}\sigma_a\sigma_b-1)/2$, positive only for equal signs. Those lines enclose it in a triangle of side $d-u$, impossible since $2A\le(d-u)^2\le A^2$.
+
+An induced three-vertex singleton path would use nonzero quadratic exchanges at the middle by nondegeneracy. Its members would all be four-slot tiles, contradicting [2]. Thus singleton components are cliques. With at least three members the zero quadratic exchange excludes the three-direction option by the sign formula. Collinearity propagates one common parallel pair of width $w$. A parallelogram has sides $w,A/w$, a trapezoid bases $A/w\pm w/2$, and an exceptional tile has $u=w-1$ with $d$ then determined. The last two types require respectively $w^2<2A$ and $w\ge1$, which cannot coincide. Hence at most two shapes occur, and within an actual type there is one. At $u=0$ the exceptional tile is counted as a parallelogram. A two-vertex component sharing only three directions consists of trapezoids in which the common intersection length is the long base of one and short base of the other, so these differ.
+
+Combine certified pairs from any resolutions on the original tile labels. If their graph, including isolated labels, has $c$ components, $\Delta\ge p-c$ by transitivity. No compatibility between the chosen resolutions is needed.
+
+\section*{Sources and contributions}
+\small\raggedright
+This article consolidates the project notes \file{Hexagon-Cross}, \file{Hexagon-Chain}. Numbered companion papers refer to the two volumes of \emph{Hexagon studies}. [1] E. Bombieri and U. Zannier, \emph{A note on squares in arithmetic progressions, II}, Rend. Lincei Mat. Appl. 13 (2002), \href{https://www.bdim.eu/item?fmt=pdf&id=RLIN_2002_9_13_2_69_0}{original article}. [2] A. van der Poorten, \emph{Fermat's Four Squares Theorem}, \href{https://arxiv.org/abs/0712.3850}{arXiv:0712.3850}.
+\par CazzoKenny directed the project, selected the questions and requested the comparisons and verification. GPT-6.3 Astra developed the project derivations, calculations and draft arguments. \AIcredit
+\end{document}

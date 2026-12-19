@@ -1,0 +1,13 @@
+\head{Accounting for four cuts}
+
+Count the cuts over disjoint subtrees rather than in the order in which they are drawn. Suppose a branch has produced two boxes of weight at least two and each requires at least two counted cuts in a perfect refinement. If the total budget is $b$, let $e$ include all counted steps in the common past and off the two subtrees. Then
+\[
+ b=b_1+b_2+e,\qquad b_1,b_2\ge2,\quad e\ge0.
+\]
+This rules out $b\le3$. At $b=4$ one has $b_1=b_2=2$ and $e=0$. This check is conditional on the two-box reduction. It explains the necessity of the stated allocation, without asserting that the two subproblems are feasible.
+
+The finite computations distinguish narrow initial intervals from the long branches. Checking a saved list of successful comparisons tests internal consistency. The accompanying run log specifies which loops were actually regenerated. No execution of a short verifier alone certifies that an omitted search branch is empty. As in Paper 15 the eight inputs are fixed. The global existence theorem in Paper 07 uses a different layout.
+
+\par\vfill{\small\textbf{Contributions and review.} CazzoKenny directed the investigation, set the research questions and requested an audit. GPT-6.3 Astra developed the project arguments and initial drafts. GPT-6.2 Sol in Chat mode suggested ideas and helped him interpret the drafts. The review here is a second AI-assisted derivation of the stated steps. It carries no claim of external peer review. See the accompanying ledger for the precise Lean statements.\par}
+
+\par The new branches were regenerated with the archived \texttt{--new} option. The two final filters left no survivors among 43 and 25 primes respectively. The program deliberately skips the earlier searches used as inputs. Those are separate dependencies.

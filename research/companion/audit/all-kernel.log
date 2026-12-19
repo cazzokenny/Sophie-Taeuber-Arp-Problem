@@ -1,0 +1,445 @@
+ℹ [2/45] Replayed Poly.Accounting
+info: Poly/Accounting.lean:49:0: 'Accounting.cornerSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Accounting.lean:50:0: 'Accounting.squareCross' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Accounting.lean:51:0: 'Accounting.threeHeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Accounting.lean:52:0: 'Accounting.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Accounting.lean:53:0: 'Accounting.sectorData' does not depend on any axioms
+info: Poly/Accounting.lean:54:0: 'Accounting.intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Accounting.lean:55:0: 'Accounting.guard' does not depend on any axioms
+info: Poly/Accounting.lean:56:0: 'Accounting.charge' depends on axioms: [propext, Quot.sound]
+ℹ [4/45] Replayed Poly.Drops
+info: Poly/Drops.lean:144:0: 'Mondrian.duplicates0' does not depend on any axioms
+info: Poly/Drops.lean:275:0: 'Mondrian.duplicates128' does not depend on any axioms
+info: Poly/Drops.lean:406:0: 'Mondrian.duplicates256' does not depend on any axioms
+info: Poly/Drops.lean:537:0: 'Mondrian.duplicates384' does not depend on any axioms
+info: Poly/Drops.lean:668:0: 'Mondrian.duplicates512' does not depend on any axioms
+info: Poly/Drops.lean:799:0: 'Mondrian.duplicates640' does not depend on any axioms
+info: Poly/Drops.lean:930:0: 'Mondrian.duplicates768' does not depend on any axioms
+info: Poly/Drops.lean:1061:0: 'Mondrian.duplicates896' does not depend on any axioms
+info: Poly/Drops.lean:1192:0: 'Mondrian.duplicates1024' does not depend on any axioms
+info: Poly/Drops.lean:1323:0: 'Mondrian.duplicates1152' does not depend on any axioms
+info: Poly/Drops.lean:1454:0: 'Mondrian.duplicates1280' does not depend on any axioms
+info: Poly/Drops.lean:1585:0: 'Mondrian.duplicates1408' does not depend on any axioms
+info: Poly/Drops.lean:1716:0: 'Mondrian.duplicates1536' does not depend on any axioms
+info: Poly/Drops.lean:1847:0: 'Mondrian.duplicates1664' does not depend on any axioms
+info: Poly/Drops.lean:1978:0: 'Mondrian.duplicates1792' does not depend on any axioms
+info: Poly/Drops.lean:2109:0: 'Mondrian.duplicates1920' does not depend on any axioms
+info: Poly/Drops.lean:2240:0: 'Mondrian.duplicates2048' does not depend on any axioms
+info: Poly/Drops.lean:2371:0: 'Mondrian.duplicates2176' does not depend on any axioms
+info: Poly/Drops.lean:2502:0: 'Mondrian.duplicates2304' does not depend on any axioms
+info: Poly/Drops.lean:2633:0: 'Mondrian.duplicates2432' does not depend on any axioms
+info: Poly/Drops.lean:2764:0: 'Mondrian.duplicates2560' does not depend on any axioms
+info: Poly/Drops.lean:2895:0: 'Mondrian.duplicates2688' does not depend on any axioms
+info: Poly/Drops.lean:3026:0: 'Mondrian.duplicates2816' does not depend on any axioms
+info: Poly/Drops.lean:3157:0: 'Mondrian.duplicates2944' does not depend on any axioms
+info: Poly/Drops.lean:3288:0: 'Mondrian.duplicates3072' does not depend on any axioms
+info: Poly/Drops.lean:3419:0: 'Mondrian.duplicates3200' does not depend on any axioms
+info: Poly/Drops.lean:3550:0: 'Mondrian.duplicates3328' does not depend on any axioms
+info: Poly/Drops.lean:3681:0: 'Mondrian.duplicates3456' does not depend on any axioms
+info: Poly/Drops.lean:3812:0: 'Mondrian.duplicates3584' does not depend on any axioms
+info: Poly/Drops.lean:3943:0: 'Mondrian.duplicates3712' does not depend on any axioms
+info: Poly/Drops.lean:4074:0: 'Mondrian.duplicates3840' does not depend on any axioms
+info: Poly/Drops.lean:4205:0: 'Mondrian.duplicates3968' does not depend on any axioms
+info: Poly/Drops.lean:4336:0: 'Mondrian.duplicates4096' does not depend on any axioms
+info: Poly/Drops.lean:4467:0: 'Mondrian.duplicates4224' does not depend on any axioms
+info: Poly/Drops.lean:4494:0: 'Mondrian.duplicates4352' does not depend on any axioms
+ℹ [5/45] Replayed Poly.Estimates
+info: Poly/Estimates.lean:41:0: 'Bounds.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Estimates.lean:42:0: 'Bounds.areaTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Estimates.lean:43:0: 'Bounds.threeSlots' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Estimates.lean:44:0: 'Bounds.roundTrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Estimates.lean:45:0: 'Bounds.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Estimates.lean:46:0: 'Bounds.linearCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6/45] Built Poly.Network (2.6s)
+info: Poly/Network.lean:64:0: 'Exact16.scale' does not depend on any axioms
+info: Poly/Network.lean:65:0: 'Exact16.currents' does not depend on any axioms
+info: Poly/Network.lean:81:0: 'Exact16.poles01' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:97:0: 'Exact16.poles02' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:113:0: 'Exact16.poles03' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:129:0: 'Exact16.poles04' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:145:0: 'Exact16.poles05' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:161:0: 'Exact16.poles06' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:177:0: 'Exact16.poles07' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:193:0: 'Exact16.poles12' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:209:0: 'Exact16.poles13' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:225:0: 'Exact16.poles14' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:241:0: 'Exact16.poles15' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:257:0: 'Exact16.poles16' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:273:0: 'Exact16.poles17' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:289:0: 'Exact16.poles23' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:305:0: 'Exact16.poles24' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:321:0: 'Exact16.poles25' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:337:0: 'Exact16.poles26' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:353:0: 'Exact16.poles27' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:369:0: 'Exact16.poles34' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:385:0: 'Exact16.poles35' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:401:0: 'Exact16.poles36' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:417:0: 'Exact16.poles37' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:433:0: 'Exact16.poles45' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:449:0: 'Exact16.poles46' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:465:0: 'Exact16.poles47' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:481:0: 'Exact16.poles56' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:497:0: 'Exact16.poles57' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:513:0: 'Exact16.poles67' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7/45] Replayed Poly.Orientations
+info: Poly/Orientations.lean:44:0: 'Orientation.geometry' does not depend on any axioms
+info: Poly/Orientations.lean:45:0: 'Orientation.corner0' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Orientations.lean:46:0: 'Orientation.corner1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Orientations.lean:47:0: 'Orientation.corner2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Orientations.lean:48:0: 'Orientation.forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8/45] Replayed Poly.Reality
+info: Poly/Reality.lean:74:0: 'Poly.Spectrum.perimeter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Reality.lean:75:0: 'Poly.Spectrum.missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Reality.lean:76:0: 'Poly.Spectrum.kernel_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Reality.lean:77:0: 'Poly.Spectrum.reality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Reality.lean:104:0: 'Poly.Spectrum.total_reality' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9/45] Replayed Poly.Rings
+info: Poly/Rings.lean:40:0: 'Rings.eight' depends on axioms: [propext]
+ℹ [10/45] Replayed Poly.Seams
+info: Poly/Seams.lean:21:0: 'Seam.parallelSame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Seams.lean:32:0: 'Seam.rationalY' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Seams.lean:33:0: 'Seam.finiteExceptions' does not depend on any axioms
+info: Poly/Seams.lean:34:0: 'Seam.seamIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Seams.lean:35:0: 'Seam.stripClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Seams.lean:36:0: 'Seam.mod4cut' depends on axioms: [propext, Quot.sound]
+ℹ [11/45] Replayed Poly.Suffix
+info: Poly/Suffix.lean:45:0: 'Suffix.noIntegerRoot' depends on axioms: [propext, Quot.sound]
+info: Poly/Suffix.lean:148:0: 'Suffix.validcase0' does not depend on any axioms
+info: Poly/Suffix.lean:251:0: 'Suffix.validcase100' does not depend on any axioms
+info: Poly/Suffix.lean:354:0: 'Suffix.validcase200' does not depend on any axioms
+info: Poly/Suffix.lean:457:0: 'Suffix.validcase300' does not depend on any axioms
+info: Poly/Suffix.lean:560:0: 'Suffix.validcase400' does not depend on any axioms
+info: Poly/Suffix.lean:663:0: 'Suffix.validcase500' does not depend on any axioms
+info: Poly/Suffix.lean:766:0: 'Suffix.validcase600' does not depend on any axioms
+info: Poly/Suffix.lean:869:0: 'Suffix.validcase700' does not depend on any axioms
+info: Poly/Suffix.lean:972:0: 'Suffix.validcase800' does not depend on any axioms
+info: Poly/Suffix.lean:1075:0: 'Suffix.validcase900' does not depend on any axioms
+info: Poly/Suffix.lean:1178:0: 'Suffix.validcase1000' does not depend on any axioms
+info: Poly/Suffix.lean:1281:0: 'Suffix.validcase1100' does not depend on any axioms
+info: Poly/Suffix.lean:1384:0: 'Suffix.validcase1200' does not depend on any axioms
+info: Poly/Suffix.lean:1487:0: 'Suffix.validcase1300' does not depend on any axioms
+info: Poly/Suffix.lean:1590:0: 'Suffix.validcase1400' does not depend on any axioms
+info: Poly/Suffix.lean:1693:0: 'Suffix.validcase1500' does not depend on any axioms
+info: Poly/Suffix.lean:1796:0: 'Suffix.validcase1600' does not depend on any axioms
+info: Poly/Suffix.lean:1899:0: 'Suffix.validcase1700' does not depend on any axioms
+info: Poly/Suffix.lean:2002:0: 'Suffix.validcase1800' does not depend on any axioms
+info: Poly/Suffix.lean:2105:0: 'Suffix.validcase1900' does not depend on any axioms
+info: Poly/Suffix.lean:2208:0: 'Suffix.validcase2000' does not depend on any axioms
+info: Poly/Suffix.lean:2311:0: 'Suffix.validcase2100' does not depend on any axioms
+info: Poly/Suffix.lean:2414:0: 'Suffix.validcase2200' does not depend on any axioms
+info: Poly/Suffix.lean:2517:0: 'Suffix.validcase2300' does not depend on any axioms
+info: Poly/Suffix.lean:2620:0: 'Suffix.validcase2400' does not depend on any axioms
+info: Poly/Suffix.lean:2723:0: 'Suffix.validcase2500' does not depend on any axioms
+info: Poly/Suffix.lean:2826:0: 'Suffix.validcase2600' does not depend on any axioms
+info: Poly/Suffix.lean:2929:0: 'Suffix.validcase2700' does not depend on any axioms
+info: Poly/Suffix.lean:3032:0: 'Suffix.validcase2800' does not depend on any axioms
+info: Poly/Suffix.lean:3135:0: 'Suffix.validcase2900' does not depend on any axioms
+info: Poly/Suffix.lean:3238:0: 'Suffix.validcase3000' does not depend on any axioms
+info: Poly/Suffix.lean:3341:0: 'Suffix.validcase3100' does not depend on any axioms
+info: Poly/Suffix.lean:3444:0: 'Suffix.validcase3200' does not depend on any axioms
+info: Poly/Suffix.lean:3469:0: 'Suffix.validcase3300' does not depend on any axioms
+info: Poly/Suffix.lean:3572:0: 'Suffix.validsq0' does not depend on any axioms
+info: Poly/Suffix.lean:3675:0: 'Suffix.validsq100' does not depend on any axioms
+info: Poly/Suffix.lean:3778:0: 'Suffix.validsq200' does not depend on any axioms
+info: Poly/Suffix.lean:3881:0: 'Suffix.validsq300' does not depend on any axioms
+info: Poly/Suffix.lean:3984:0: 'Suffix.validsq400' does not depend on any axioms
+info: Poly/Suffix.lean:4087:0: 'Suffix.validsq500' does not depend on any axioms
+info: Poly/Suffix.lean:4190:0: 'Suffix.validsq600' does not depend on any axioms
+info: Poly/Suffix.lean:4293:0: 'Suffix.validsq700' does not depend on any axioms
+info: Poly/Suffix.lean:4328:0: 'Suffix.validsq800' does not depend on any axioms
+ℹ [12/45] Replayed Poly.Tables
+info: Poly/Tables.lean:49:0: 'Mondrian.table_mixed23' does not depend on any axioms
+info: Poly/Tables.lean:77:0: 'Mondrian.table_unaligned23' does not depend on any axioms
+info: Poly/Tables.lean:106:0: 'Mondrian.table_solution24' does not depend on any axioms
+ℹ [13/45] Replayed Poly.Flux
+info: Poly/Flux.lean:45:0: 'Boundary.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Flux.lean:46:0: 'Boundary.polarization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Flux.lean:47:0: 'Boundary.halfTurn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Flux.lean:48:0: 'Boundary.massFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Flux.lean:49:0: 'Boundary.hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Flux.lean:50:0: 'Boundary.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Flux.lean:51:0: 'Boundary.junction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Flux.lean:52:0: 'Boundary.energy' depends on axioms: [propext, Quot.sound]
+info: Poly/Flux.lean:53:0: 'Boundary.rankCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Flux.lean:54:0: 'Boundary.allocation' depends on axioms: [propext, Quot.sound]
+info: Poly/Flux.lean:55:0: 'Boundary.residue' depends on axioms: [propext, Quot.sound]
+info: Poly/Flux.lean:56:0: 'Boundary.rankDiscriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Flux.lean:57:0: 'Boundary.traceStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [14/45] Replayed Poly.Transfer
+info: Poly/Transfer.lean:38:0: 'Transfer.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Transfer.lean:39:0: 'Transfer.twoCorners' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Transfer.lean:40:0: 'Transfer.quarticImpossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Transfer.lean:41:0: 'Transfer.rowLeading' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Transfer.lean:42:0: 'Transfer.threshold' does not depend on any axioms
+info: Poly/Transfer.lean:43:0: 'Transfer.crossings' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Transfer.lean:44:0: 'Transfer.cliqueCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Transfer.lean:45:0: 'Transfer.crossedLaws' depends on axioms: [propext, Quot.sound]
+info: Poly/Transfer.lean:46:0: 'Transfer.pathAllocation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Transfer.lean:47:0: 'Transfer.orderedSquares' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [15/45] Replayed Poly.Cube
+info: Poly/Cube.lean:26:0: 'Cube.class0' does not depend on any axioms
+info: Poly/Cube.lean:28:0: 'Cube.class1' does not depend on any axioms
+info: Poly/Cube.lean:30:0: 'Cube.class2' does not depend on any axioms
+info: Poly/Cube.lean:32:0: 'Cube.class3' does not depend on any axioms
+info: Poly/Cube.lean:34:0: 'Cube.class4' does not depend on any axioms
+info: Poly/Cube.lean:36:0: 'Cube.class5' does not depend on any axioms
+info: Poly/Cube.lean:38:0: 'Cube.class6' does not depend on any axioms
+info: Poly/Cube.lean:40:0: 'Cube.class7' does not depend on any axioms
+info: Poly/Cube.lean:42:0: 'Cube.class8' does not depend on any axioms
+info: Poly/Cube.lean:44:0: 'Cube.class9' does not depend on any axioms
+info: Poly/Cube.lean:46:0: 'Cube.class10' does not depend on any axioms
+info: Poly/Cube.lean:48:0: 'Cube.class11' does not depend on any axioms
+info: Poly/Cube.lean:50:0: 'Cube.class12' does not depend on any axioms
+info: Poly/Cube.lean:52:0: 'Cube.class13' does not depend on any axioms
+info: Poly/Cube.lean:54:0: 'Cube.class14' does not depend on any axioms
+info: Poly/Cube.lean:56:0: 'Cube.class15' does not depend on any axioms
+info: Poly/Cube.lean:58:0: 'Cube.class16' does not depend on any axioms
+info: Poly/Cube.lean:60:0: 'Cube.class17' does not depend on any axioms
+info: Poly/Cube.lean:62:0: 'Cube.class18' does not depend on any axioms
+info: Poly/Cube.lean:64:0: 'Cube.class19' does not depend on any axioms
+info: Poly/Cube.lean:66:0: 'Cube.class20' does not depend on any axioms
+info: Poly/Cube.lean:68:0: 'Cube.class21' does not depend on any axioms
+info: Poly/Cube.lean:70:0: 'Cube.class22' does not depend on any axioms
+info: Poly/Cube.lean:72:0: 'Cube.class23' does not depend on any axioms
+info: Poly/Cube.lean:74:0: 'Cube.class24' does not depend on any axioms
+info: Poly/Cube.lean:76:0: 'Cube.class25' does not depend on any axioms
+info: Poly/Cube.lean:78:0: 'Cube.class26' does not depend on any axioms
+info: Poly/Cube.lean:87:0: 'Cube.totals' does not depend on any axioms
+info: Poly/Cube.lean:102:0: 'Cube.model1' does not depend on any axioms
+info: Poly/Cube.lean:104:0: 'Cube.model2' does not depend on any axioms
+info: Poly/Cube.lean:106:0: 'Cube.model3' does not depend on any axioms
+info: Poly/Cube.lean:108:0: 'Cube.model4' does not depend on any axioms
+info: Poly/Cube.lean:110:0: 'Cube.model5' does not depend on any axioms
+info: Poly/Cube.lean:112:0: 'Cube.model6' does not depend on any axioms
+info: Poly/Cube.lean:114:0: 'Cube.model7' does not depend on any axioms
+info: Poly/Cube.lean:116:0: 'Cube.model8' does not depend on any axioms
+info: Poly/Cube.lean:118:0: 'Cube.model9' does not depend on any axioms
+info: Poly/Cube.lean:120:0: 'Cube.model10' does not depend on any axioms
+info: Poly/Cube.lean:122:0: 'Cube.model11' does not depend on any axioms
+info: Poly/Cube.lean:124:0: 'Cube.model12' does not depend on any axioms
+info: Poly/Cube.lean:126:0: 'Cube.model13' does not depend on any axioms
+info: Poly/Cube.lean:128:0: 'Cube.model14' does not depend on any axioms
+info: Poly/Cube.lean:130:0: 'Cube.model15' does not depend on any axioms
+info: Poly/Cube.lean:132:0: 'Cube.model16' does not depend on any axioms
+info: Poly/Cube.lean:134:0: 'Cube.model17' does not depend on any axioms
+info: Poly/Cube.lean:136:0: 'Cube.model18' does not depend on any axioms
+info: Poly/Cube.lean:138:0: 'Cube.model19' does not depend on any axioms
+info: Poly/Cube.lean:140:0: 'Cube.model20' does not depend on any axioms
+info: Poly/Cube.lean:142:0: 'Cube.model21' does not depend on any axioms
+info: Poly/Cube.lean:144:0: 'Cube.model22' does not depend on any axioms
+info: Poly/Cube.lean:146:0: 'Cube.model23' does not depend on any axioms
+info: Poly/Cube.lean:148:0: 'Cube.model24' does not depend on any axioms
+info: Poly/Cube.lean:150:0: 'Cube.model25' does not depend on any axioms
+info: Poly/Cube.lean:152:0: 'Cube.model26' does not depend on any axioms
+info: Poly/Cube.lean:154:0: 'Cube.model27' does not depend on any axioms
+info: Poly/Cube.lean:156:0: 'Cube.model28' does not depend on any axioms
+info: Poly/Cube.lean:158:0: 'Cube.model29' does not depend on any axioms
+info: Poly/Cube.lean:160:0: 'Cube.model30' does not depend on any axioms
+info: Poly/Cube.lean:162:0: 'Cube.model31' does not depend on any axioms
+ℹ [16/45] Replayed Poly.Geometry
+info: Poly/Geometry.lean:104:0: 'Poly.count_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Geometry.lean:105:0: 'Poly.Perfect.noRepetition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Geometry.lean:106:0: 'Poly.Perfect.equalCounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18/45] Replayed Poly.Gate00
+info: Poly/Gate00.lean:30:0: 'Poly.certGate00' depends on axioms: [propext]
+ℹ [19/45] Replayed Poly.Gate01
+info: Poly/Gate01.lean:30:0: 'Poly.certGate01' depends on axioms: [propext]
+ℹ [20/45] Replayed Poly.Gate10
+info: Poly/Gate10.lean:30:0: 'Poly.certGate10' depends on axioms: [propext]
+ℹ [21/45] Replayed Poly.Gate11
+info: Poly/Gate11.lean:30:0: 'Poly.certGate11' depends on axioms: [propext]
+ℹ [22/45] Replayed Poly.Lock67
+info: Poly/Lock67.lean:80:0: 'Poly.certLock67' depends on axioms: [propext]
+ℹ [23/45] Replayed Poly.Shift0
+info: Poly/Shift0.lean:153:0: 'Poly.certShift0' depends on axioms: [propext]
+ℹ [24/45] Replayed Poly.Shift1
+info: Poly/Shift1.lean:153:0: 'Poly.certShift1' depends on axioms: [propext]
+ℹ [25/45] Replayed Poly.Shift2
+info: Poly/Shift2.lean:152:0: 'Poly.certShift2' depends on axioms: [propext]
+ℹ [26/45] Replayed Poly.Strip11
+info: Poly/Strip11.lean:24:0: 'Poly.certStrip11' depends on axioms: [propext]
+ℹ [27/45] Replayed Poly.Strip13
+info: Poly/Strip13.lean:26:0: 'Poly.certStrip13' depends on axioms: [propext]
+ℹ [28/45] Replayed Poly.Strip17
+info: Poly/Strip17.lean:30:0: 'Poly.certStrip17' depends on axioms: [propext]
+ℹ [29/45] Replayed Poly.Strip19
+info: Poly/Strip19.lean:32:0: 'Poly.certStrip19' depends on axioms: [propext]
+ℹ [30/45] Replayed Poly.Strip23
+info: Poly/Strip23.lean:36:0: 'Poly.certStrip23' depends on axioms: [propext]
+ℹ [31/45] Replayed Poly.Strip29
+info: Poly/Strip29.lean:42:0: 'Poly.certStrip29' depends on axioms: [propext]
+ℹ [32/45] Replayed Poly.Strip31
+info: Poly/Strip31.lean:44:0: 'Poly.certStrip31' depends on axioms: [propext]
+ℹ [33/45] Replayed Poly.Strip37
+info: Poly/Strip37.lean:50:0: 'Poly.certStrip37' depends on axioms: [propext]
+ℹ [34/45] Replayed Poly.Strip41
+info: Poly/Strip41.lean:54:0: 'Poly.certStrip41' depends on axioms: [propext]
+ℹ [35/45] Replayed Poly.Strip43
+info: Poly/Strip43.lean:56:0: 'Poly.certStrip43' depends on axioms: [propext]
+ℹ [36/45] Replayed Poly.Strip47
+info: Poly/Strip47.lean:60:0: 'Poly.certStrip47' depends on axioms: [propext]
+ℹ [37/45] Replayed Poly.Strip53
+info: Poly/Strip53.lean:66:0: 'Poly.certStrip53' depends on axioms: [propext]
+ℹ [38/45] Replayed Poly.Strip59
+info: Poly/Strip59.lean:72:0: 'Poly.certStrip59' depends on axioms: [propext]
+ℹ [39/45] Replayed Poly.Strip61
+info: Poly/Strip61.lean:74:0: 'Poly.certStrip61' depends on axioms: [propext]
+ℹ [40/45] Replayed Poly.Strip71
+info: Poly/Strip71.lean:84:0: 'Poly.certStrip71' depends on axioms: [propext]
+ℹ [41/45] Replayed Poly.Widths
+info: Poly/Widths.lean:42:0: 'Poly.widthsComplete' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [42/45] Built Poly.Frames (1.5s)
+info: Poly/Frames.lean:41:0: 'Frames.counts' depends on axioms: [propext, Quot.sound]
+info: Poly/Frames.lean:42:0: 'Frames.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Frames.lean:43:0: 'Frames.discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Frames.lean:44:0: 'Frames.dualGap' depends on axioms: [propext, Quot.sound]
+info: Poly/Frames.lean:45:0: 'Frames.synchronous' depends on axioms: [propext, Quot.sound]
+info: Poly/Frames.lean:46:0: 'Frames.marked' depends on axioms: [propext, Quot.sound]
+info: Poly/Frames.lean:47:0: 'Frames.widthIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Frames.lean:48:0: 'Frames.skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Frames.lean:49:0: 'Frames.torsionPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Frames.lean:50:0: 'Frames.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Frames.lean:51:0: 'Frames.quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Frames.lean:52:0: 'Frames.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [43/45] Replayed Poly.Arms
+info: Poly/Arms.lean:70:0: 'Arms.junctionDenominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Arms.lean:71:0: 'Arms.noOffset' depends on axioms: [propext, Quot.sound]
+info: Poly/Arms.lean:72:0: 'Arms.cutBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Arms.lean:73:0: 'Arms.primePowerParity' depends on axioms: [propext, Quot.sound]
+info: Poly/Arms.lean:74:0: 'Arms.factorialTest' does not depend on any axioms
+info: Poly/Arms.lean:75:0: 'Arms.exceptionalCount' depends on axioms: [propext, Quot.sound]
+info: Poly/Arms.lean:76:0: 'Arms.oneException' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Arms.lean:77:0: 'Arms.fixedCore' does not depend on any axioms
+info: Poly/Arms.lean:78:0: 'Arms.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Arms.lean:79:0: 'Arms.truncation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Arms.lean:80:0: 'Arms.twoExceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Arms.lean:81:0: 'Arms.propagation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Arms.lean:82:0: 'Arms.matchedDescendants' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [44/45] Built Poly (478ms)
+Build completed successfully (45 jobs).
+Checking Poly.Accounting
+replaying Poly.Accounting
+Passed Poly.Accounting
+Checking Poly.Cells
+replaying Poly.Cells
+Passed Poly.Cells
+Checking Poly.Congruence
+replaying Poly.Congruence
+Passed Poly.Congruence
+Checking Poly.Drops
+replaying Poly.Drops
+Passed Poly.Drops
+Checking Poly.Estimates
+replaying Poly.Estimates
+Passed Poly.Estimates
+Checking Poly.Gate00
+replaying Poly.Gate00
+Passed Poly.Gate00
+Checking Poly.Gate01
+replaying Poly.Gate01
+Passed Poly.Gate01
+Checking Poly.Gate10
+replaying Poly.Gate10
+Passed Poly.Gate10
+Checking Poly.Gate11
+replaying Poly.Gate11
+Passed Poly.Gate11
+Checking Poly.Geometry
+replaying Poly.Geometry
+Passed Poly.Geometry
+Checking Poly.Lock67
+replaying Poly.Lock67
+Passed Poly.Lock67
+Checking Poly.Network
+replaying Poly.Network
+Passed Poly.Network
+Checking Poly.Orientations
+replaying Poly.Orientations
+Passed Poly.Orientations
+Checking Poly.Reality
+replaying Poly.Reality
+Passed Poly.Reality
+Checking Poly.Rings
+replaying Poly.Rings
+Passed Poly.Rings
+Checking Poly.Seams
+replaying Poly.Seams
+Passed Poly.Seams
+Checking Poly.Shift0
+replaying Poly.Shift0
+Passed Poly.Shift0
+Checking Poly.Shift1
+replaying Poly.Shift1
+Passed Poly.Shift1
+Checking Poly.Shift2
+replaying Poly.Shift2
+Passed Poly.Shift2
+Checking Poly.Strip11
+replaying Poly.Strip11
+Passed Poly.Strip11
+Checking Poly.Strip13
+replaying Poly.Strip13
+Passed Poly.Strip13
+Checking Poly.Strip17
+replaying Poly.Strip17
+Passed Poly.Strip17
+Checking Poly.Strip19
+replaying Poly.Strip19
+Passed Poly.Strip19
+Checking Poly.Strip23
+replaying Poly.Strip23
+Passed Poly.Strip23
+Checking Poly.Strip29
+replaying Poly.Strip29
+Passed Poly.Strip29
+Checking Poly.Strip31
+replaying Poly.Strip31
+Passed Poly.Strip31
+Checking Poly.Strip37
+replaying Poly.Strip37
+Passed Poly.Strip37
+Checking Poly.Strip41
+replaying Poly.Strip41
+Passed Poly.Strip41
+Checking Poly.Strip43
+replaying Poly.Strip43
+Passed Poly.Strip43
+Checking Poly.Strip47
+replaying Poly.Strip47
+Passed Poly.Strip47
+Checking Poly.Strip53
+replaying Poly.Strip53
+Passed Poly.Strip53
+Checking Poly.Strip59
+replaying Poly.Strip59
+Passed Poly.Strip59
+Checking Poly.Strip61
+replaying Poly.Strip61
+Passed Poly.Strip61
+Checking Poly.Strip71
+replaying Poly.Strip71
+Passed Poly.Strip71
+Checking Poly.Suffix
+replaying Poly.Suffix
+Passed Poly.Suffix
+Checking Poly.Tables
+replaying Poly.Tables
+Passed Poly.Tables
+Checking Poly.Widths
+replaying Poly.Widths
+Passed Poly.Widths
+Checking Poly.Flux
+replaying Poly.Flux
+Passed Poly.Flux
+Checking Poly.Transfer
+replaying Poly.Transfer
+Passed Poly.Transfer
+Checking Poly.Cube
+replaying Poly.Cube
+Passed Poly.Cube
+Checking Poly.Frames
+replaying Poly.Frames
+Passed Poly.Frames
+Checking Poly.Arms
+replaying Poly.Arms
+Passed Poly.Arms

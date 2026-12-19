@@ -1,0 +1,5 @@
+'Controls66.geometric' does not depend on any axioms
+'Controls66.integerBound' does not depend on any axioms
+'Controls66.altered' depends on axioms: [propext, Quot.sound]
+'Controls66.residues' does not depend on any axioms
+'Controls66.listIntegrity' depends on axioms: [propext, Quot.sound]

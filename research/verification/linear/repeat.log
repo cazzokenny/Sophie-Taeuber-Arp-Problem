@@ -1,0 +1,4 @@
+'Linear78.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window80.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+matches 92 record indices 42 multiplicities [(1, 18), (2, 21), (8, 2), (16, 1)] unmatched 0
+All per-disk counts, residual lists and rendered terminal data agree.

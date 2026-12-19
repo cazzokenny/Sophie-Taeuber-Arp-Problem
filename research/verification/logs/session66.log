@@ -1,0 +1,66 @@
+Private verification 1721   2026-12-19
+Lean 4.28.0   x86_64-unknown-linux-gnu   7e01a1bf5c70fc6167d49c345d3bf80596e9a79b
+The 221 new non-root modules have 52745 lines, including generated data and 777 public theorem headers, including auxiliary results.
+The 1500 previous non-root sources match by hash. All 3009 previously registered types and dependency reports agree byte for byte.
+Non-root source lines 265694. The two roots add 552 lines.
+The primary check compiled the additions directly with Lean against the previous modules and updated the Plus root.
+The independent directory reused previous prerequisites. Lake compiled every new module and the updated Plus root.
+lake build Plus succeeded with 1725 jobs. Warnings from previously existing sources: 25. No new warnings.
+The kernel replay covered every one of the 1721 non-root modules.
+replay66.log is a source-ordered inventory of successful verbose leanchecker processes, matched to SHA-256 digests.
+Both roots were replayed. A successful run leaves roots66.log empty.
+second66.log records the second compilation by source digest. Roots, AuditAll, Trace66 and Claims match byte for byte.
+Claims was checked as one file on the first pass, then as 31 ordered groups of command pairs on the second pass.
+3305 references, 3083 distinct names and 103 of 122 indexed statements with references.
+133624 declarations, including 100518 theorem entries and 33106 other entries.
+A separate second run of Controls66 matched the five regression reports covering twenty predicate checks.
+The global dependency set consists of propext, Classical.choice and Quot.sound.
+Both proof and auxiliary declarations are included. The environment counts include automatically generated entries.
+All 44 Python calculations succeeded. The separate full --grid run matches the earlier 214731-system calculation.
+529 weight identities reduce 170159 geometric inputs to 14870. All 480 batches were checked.
+14836 have no allowed rational height. The other 34 yield 39 incidences, all excluded in Lean.
+The exact calculation recovered two exterior positions and a boundary position. It compared all 14870 projections at 21 integer points.
+The proof uses the geometric cell constraints supplied by the dissection. The old Ring65.finiteReduction retains its original premise.
+04.02, 04.08 and 05.18 are now proved. The 17-tile result does not assert existence.
+84 proved, 18 partial, 1 conditional count and 19 open. Of 39 studies, 15 have all tracked items matched.
+SHA-256 for cross-checks
+50ca45458face7bb1f5f184f6802a98b1c18a6e16a473b83046591b2f80ca82e  README.md
+45907889c43eb69f0e63f2356ea089abfe631cdd8f38c73d80113ef95b584c30  说明.md
+7e4a28dc0718fae1020773792c7f6f95974f8ad4692b0fd02299630d6e0c69ee  verify.sh
+29784027e91e0fad1be2fd3bf042ad67381f50f9b1ecfe860b87edc12028413f  src/Plus.lean
+15782426e18772dd08e99d161665bfb8e185426f2941fab66d0a48c5d88bce9d  src/Poly.lean
+48a6f0d68af384be5a3e6a886c428d35bf8f4c68425e9ba0a1c867a783e2bbbd  audit/CLOSURE.md
+d1e9d85c3dec0045fdbad6528bd18117377ae5d7090cb0fde17658ea63f14df9  audit/Study04-05-Closure.pdf
+c4d6f944ca5fcdedab618af661787bae94a718b2240a6b30dc63b9f44fc72abb  audit/Study04-05-Closure.tex
+27b7b622f1966a8f6ae96eed22c5f0b67a3e8fd8e1599cf19b94d0a00d132d66  audit/gate_check.py
+13bdd07bfa3fd089525a6e5fe74951e8351c2b336779b259f561a298b81c9a4d  audit/gate_heights.csv
+cc5e0a287852f5c5b1f1d94ebc24be9f11ff871464093818913fca87f495268f  audit/gate_rows.csv
+ca53631f6cfc28c6ad601c387fd90989bba58256c73a5f39a170a9261a92bfaa  audit/ring_base.py
+dac3d30325d761052fe553fc2b199122b548a9345c2e846328f1b70fd648eb11  audit/ring_candidates.csv
+b1d12b3b6e76d731a88fb0dd96897d03c27dae4d3a9eff02806074e11c8be074  audit/ring_check.py
+32c1c08c4d363fc6c4cc96efc3d86da71be7027aef08c69dd94a6c2393e33fc2  audit/ring_resultant.py
+a9e95d5767e0d7a5a5053ff08e93c1c8c450fd54696a1e7de4de3d275e182a1b  audit/ring_roots.py
+5f6c5226ad0973009ff961919c2ae7575800d04a5b5d9cefaa984df9b8818e74  index/AuditAll.lean
+f865ebb63aba4bda835441c10f084b103fde39b62d3e4afa791e552484e23719  index/Claims.lean
+4d4cca8a68c1d93d4a3b1882c3e5e9ddc0fef6d5e19852c3e8716432ca541769  index/Claims.txt
+c5d439221d76b3e31807959e91d277ba50a79a396d4238ed6d787ad3cd7171fd  index/Controls66.lean
+6b5333ba0d73d00ab2ba2b598252fb1cbac6ad23e308540316469e69714222df  index/Roots.lean
+c7a2b19f10c52f3f8efb2661ea2027b4b689470c8af8319a71c99249bf501a91  index/Trace66.lean
+5d2a602556579c669597820af05c7c961f02abeba3e0a11deb349caa1b697060  index/declarations.csv
+fe36fc851dd8ffacb66296bd17da50874b69df5287294ef64255f538da87c8fa  index/edition.csv
+ded059cc6bac19e55de610b4bd53932c963c67146eb409567b89813d27fbc147  index/matched.tsv
+75cdb7d37b179c1a01ada57084542cf81178f24895bb582884e56afe79680f2d  index/outstanding-zh.csv
+f6fae4c72d110a1d1dc574e56d1dcdf43799a49011660a55ecda9eb580869740  index/papers-zh.csv
+0c69f8bbdbbc2c2b4d55cc10536797532e923b6dc354e3bbd811d8efb94d1931  index/release-zh.csv
+398643919ff10843b3421bbe6e53b3540b8cd63bb5346c35b49926060b9fe7e3  index/replay.csv
+fc3dca8d21391920d4d76df636be050105f5bbdcee7a8622c19d6fd10b413b9a  index/sites.csv
+3a2cf6868915032c99472602d989dcd4ecd64f617dce5a0c638e5870275fbd99  index/statements.csv
+c18869078854b2e05b5bff3ae1a89d3e266125d3dc69fc73c53db87d75a13496  logs/axioms66.log
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  logs/roots66.log
+99d17c8e0fec9e672cf519a6fb777449b9158545a8c77e39972e68a25af9ff50  logs/grid66.log
+5abdfddf7d6a28ba1799f7fcb75c4326b7be331d59e8ff0f7d8ab230b7b7e3c0  logs/gate66.log
+590a2dda702a68c43ac344e8f510905d1572062fad2fb798be32a37cec4c6551  logs/trace66.log
+6093bb9343439a63824d5bbfa1b65c1196a860423d53d7f67cacb0fa7112c374  logs/controls66.log
+795c36189d812d8bd656571695a58a0c69f9e772f760feb73fefb6096dc359c1  logs/replay66.log
+743319ddd80c3f91a1c85f3b50ed8cb4e97ca49bb5d49bc690e44d3bee268d87  logs/recheck66.log
+676af854e64dbd60a15571e2857600408d1ab95a58e6c8dc369b2c5bcbfecbf2  logs/second66.log

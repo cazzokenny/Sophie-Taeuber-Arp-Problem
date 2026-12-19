@@ -1,0 +1,19 @@
+13 OK, independent matrix inversion, determinants, three factorizations and linear obstruction
+03, 07, 19 OK, residual area identities
+08 OK, weighted Gram determinant
+35 OK, matched rows and threshold inequality identity
+04 and 05 OK, independent four-region polygon clipping 6041
+04 OK, direct U,V test against the prime factor criterion 305
+04, 05, 06 OK, six-normal cap tests 810 and clipped Y configurations 18495
+06 OK, both nested cubics via resultants and the nonnegative branch
+06 OK, zigzag elimination and possible residues of 8V: [0, 4, 5]
+05 and 30 OK, direct deleted-seam identities including ties 17301
+05 and 31 OK, four bridge formulas, two residuals and cyclic multiplier
+26 OK, all odd divisors through 10953983 tested. Eight clips in (0,1).
+26 OK, both switch orders and all four endpoint coefficients
+01 and 02 OK, eigenvalue multiplicities, translation kernel and support identities
+05 and 14 OK, section switch and all three areas 19481
+14 OK, no square among base-cut tests 517909 arms 1340 actual successful third-direction chains 261
+01 and 02 OK, admissible Y weight triples 12 central cap tests 11 rhombus and half-trapezoid eliminations
+39.01 direct secant, derivative, imaginary part, radial identity and 52 exact support systems OK
+08.04 symbolic elimination and 96 rank-one projection systems. Two open orthants occupied in each.

@@ -1,0 +1,51 @@
+Private verification 810   2026-12-18
+Lean 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b
+763 existing module hashes unchanged, excluding entry points.
+47 additional source modules, 3365 lines, 237 explicit theorem headers.
+20 Border, 4 Pinned, 13 Transfer and 10 Missing modules.
+The last two transfer modules apply Study 07 to Studies 19 and 20.
+
+Checks were run in stages. Development attempts on the numerical bound were
+superseded by explicit polynomial expansion and cast reduction. Two stale
+runs were stopped. Source checks below concern only the resulting files.
+lake build Plus
+Build completed successfully (814 jobs).
+25 existing linter warnings. No warnings in the additions.
+leanchecker --verbose run separately on each of 810 modules.
+All 810 succeeded. See index/replay.csv and logs/replay55.log for source mapping.
+index/Roots.lean replayed the Poly and Plus entry points.
+The second build compiled all 47 new modules and Plus from source in a separate directory.
+It reused compiled objects only for the 763 unchanged modules and Poly.
+The sources and entry points were compared byte for byte across both directories.
+The second build replayed the 47 new modules, then both entry points.
+The full index/Claims.lean transcript and index/AuditAll.lean output match byte for byte.
+928 checks of 911 distinct names, with all 674 earlier signatures and dependency sets retained.
+The census covers 66,915 declarations, 49,126 theorem entries and 17,789 others.
+Across both theorems and other declarations, all transitive axiom dependencies
+are limited to propext, Quot.sound and Classical.choice.
+30 audit programs completed successfully. Some share inputs with the manuscripts.
+The 39 frozen studies have 122 indexed items. Of these, 61 are proved in their
+specified models, 8 partial, 1 conditional count and 52 open.
+The 61 unfinished rows, unindexed statements, manuscript integration and provenance
+checks remain. No external peer review or publication is claimed.
+
+SHA-256 for cross-checks
+08ce2fd5c9faef8d7d2df25e4cab0a7ecbf30d0e6a123b307e3a9196afeb7d24  index/replay.csv
+da4c033480ad1e35ff7397efc34f6d6ac7b770196f43670f536e0e8182bd4b64  index/Claims.txt
+7cbe11618782aed7e48113fafbb70d421c3ce7993c6b9096f0d46416a81acad3  index/outstanding-zh.csv
+f52febfc4064927c50c24cf3e07f0bdbbc230c3be9b26f0381b0b599cb6ab127  index/release-zh.csv
+64ba8edc58dcd1c590a8b10ecc123274b2328b6793d2acba3af63de372e184b1  logs/replay55.log
+da461d211ca0d0499605a87d8428b51f5f8d52972f4b9e7a091f2d915938364e  logs/second55.log
+19fb645d7d75270f92e53ceb0d3079e7a682d201577595942b5a6cfbdbaacd5c  logs/recheck55.log
+17fbfb9dac6e7ca7235381c506212adbc8d2d0c00aaf3b1884bcd1ab95808c58  logs/axioms55.log
+73fa05a98b9141668c83daab6b95ef2e553a7b317931f15be7af696d0e7343de  audit/Study19-Boundary.pdf
+9667ee9fdef53ebfafe35faed2562fa43167a2404b7fb48e80b9e42da324e342  audit/Study19-Boundary.tex
+e35b5bff2863a131cd137ea9efb41a9618f7606697b52ef9b677e9f653d40820  audit/BOUNDARY.md
+d41f2a155a928d0f05dabb6283806f65a68a03844f1e4f9eba61c36c14c3cb19  audit/boundary.py
+2924b8d5377e2512be045eb39b4ebe7ee40eba870e04a30d4762f8ea378dae0f  audit/Study19-20-Layouts.pdf
+a309fb36a6837fcf7bd44fc6fa85e620b914b0c8f8cddc8a73c71911008faa48  audit/Study19-20-Layouts.tex
+1fe012aa00d0cf5207241eef48bead82e52dfba59bced1b5655dede5ec562185  audit/Study10-Counting.pdf
+71e3c076af8f35e9fc7b68f6388e01f698febe19427c26a16172f85baa3671e3  audit/Study10-Counting.tex
+4e7b01f3c5f2d4eedfd87799c1b3b9199476831bbadf4bb360d09d42330a7bf1  audit/board24.py
+391ae2afc10048dce38595951dc377fe5b7382ecb415d07b96395f173a30bee4  audit/missing.py
+bab6a30c14f73ca9d2816a19aa10ed7be5392af0f02d1bc9cdaff13b250a1b85  audit/MATCH810.md

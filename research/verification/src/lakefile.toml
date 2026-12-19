@@ -1,0 +1,7 @@
+name = "ResearchEdition"
+version = "0.2.0"
+defaultTargets = ["Plus"]
+[[lean_lib]]
+name = "Poly"
+[[lean_lib]]
+name = "Plus"

@@ -1,0 +1,10 @@
+Full hexagons with two disjoint pairs: 42
+Perfect arm verified at p=139, m = 18
+Perfect arm verified at p=139, m = 19
+Two-junction parameters checked (a <= b): 14495
+p=79 independent patch check Counter({'P': 41, 'PY': 2})
+Checking all 42 primes with alternate modular filters
+Arm records agree.
+Arm summary confirmed for 1,340 inputs and 8,569,731 cached box states.
+Clipped regions and counts confirmed for all 42 primes.
+All checks passed.

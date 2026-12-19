@@ -1,0 +1,12 @@
+import Plus.More67YP254744_1_0
+import Plus.More67YP254744_1_1
+namespace More67
+set_option maxHeartbeats 9000000
+set_option maxRecDepth 6000
+def all254744_1 : List Lot := lots254744_1_0 ++ lots254744_1_1
+theorem valid254744_1 : approved 127370 1 5303 2000000 all254744_1=true :=
+  (approvedJoin cert254744_1_0 cert254744_1_1)
+def bands254744_1 : List Band :=
+  [(230, 364), (277, 356), (333, 347), (400, 339), (481, 330), (578, 322), (694, 314), (834, 305), (1002, 297), (1203, 288), (1444, 280), (1734, 271), (2082, 263), (2499, 254), (3000, 246), (3601, 238), (4322, 229), (5187, 221), (6225, 212), (7471, 204), (8966, 195), (10760, 187), (12913, 179), (15496, 170), (18596, 162), (22316, 153), (26780, 145), (32137, 136)]
+theorem computed254744_1 : passes 127370 all254744_1 192 bands254744_1=true := by decide +kernel
+end More67

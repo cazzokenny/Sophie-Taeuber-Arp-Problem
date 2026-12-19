@@ -1,0 +1,5 @@
+Junction resultant in physical x -3*(2*R**2 - 3*R*x**2 - 4*R*x + 3*x**3)/2
+Clipped quadrilateral area b*w - d*w/2 - w*(d - w)/2
+328 frames. In each, 12 side histories, 10 layouts and 12 half-turn matches.
+All physical cubics irreducible over Q with exactly one root in (0,R/2).
+This finite audit is separate from the all-prime kernel proof.

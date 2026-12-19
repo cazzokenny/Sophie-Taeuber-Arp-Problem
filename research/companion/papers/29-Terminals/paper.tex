@@ -1,0 +1,84 @@
+\input{common}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\deficit}{\Delta}
+\newcommand{\vpp}{v_p}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\setlength{\parskip}{2pt}
+\title[Hexagon studies \quad / \quad 29]{Exact two-terminal subnetworks and the cost of changing a repeated pair}
+\author{CazzoKenny}
+\date{Research manuscript \quad\textbullet\quad December 2026}
+\begin{document}
+\begin{abstract}
+Exact balance distinguishes two-terminal selections from pairs of congruent parallelograms. We prove a straightening lemma, certify the exceptional 16-edge network by local conservation and compare three fixed 139-piece constructions. In the prescribed recursive model the least possible largest replacement has thirteen tiles.
+\end{abstract}
+\maketitle
+
+\section{Straightening}
+For ordinary tiles with edges parallel to a chosen line, let a vertex be a maximal continuous support at level $t_i$. A tile of area $A$ gives an edge $ij$ with width $A/|t_i-t_j|$. A connected selection is two-terminal if $\sum_j1/(t_i-t_j)$ vanishes except at precisely two vertices. Minima and maxima cannot balance, so each is unique. In the abstract test one may identify all supports with the same level. A negative answer after identification excludes a continuous network. Positive answers require attention to the convention.
+
+\begin{theorem}
+For continuous supports each such selection can be rearranged into a rectangle preserving its intervals of levels and the left-to-right order on each generic cross section.
+\end{theorem}
+\begin{proof}
+Delete gaps and concatenate the horizontal sections from zero. Across an internal event level, total width stays constant by the independent balances. For a continuing tile no support at that level can traverse the open section of the tile. Every support lies wholly to one side. The sum of widths to the left is consequently unchanged as well. Between events the order is constant. Taking closures gives actual rectangles. All data remain rational. Disconnected supports at equal level could cancel across the continuing tile, which explains the continuity condition.
+\end{proof}
+In particular distinct shapes imply distinct rectangle widths. A continuous selection with 2 through 23 tiles therefore costs at least one loss by Paper 21. The order-67 example in Lock has 65 shapes and no ordinary tile on a bridge in the three directional graphs. Merely comparing the total lengths on each bank does not locate either repeated pair.
+
+\section{An exceptional network}
+Index the following levels from zero. The entries in the second line are unordered endpoint pairs.
+\[
+\begin{gathered}
+ 0,\ 231,\ 28,\ 203,\ 99,\ 132,\ 63,\ 168,\\
+ 02,\ 04,\ 05,\ 06,\ 13,\ 14,\ 15,\ 17,\
+ 26,\ 27,\ 36,\ 37,\ 45,\ 46,\ 57,\ 67 .
+\end{gathered}
+\]
+Their nine spans are $28,33,35,36,63,99,105,132,140$. The full currents are $-16/231,16/231$ and six zeros. No proper subset of two or more edges is two-terminal.
+
+Here is a second proof of minimality. At each internal vertex the coefficients of selected incidences in the zero-current equation, up to a positive multiplier, are respectively
+\[
+ \begin{gathered}(5,-4,-1),\ (-5,1,4),\ (4,-3,-12,11),\ (3,-4,12,-11),
+\\ (20,36,-9,-35,-12),\ (-20,9,-36,35,12).\end{gathered}
+\]
+Each list has no proper nonempty zero subsum. At an extreme no nonempty subsum vanishes. Fix the two proposed terminals. At every other vertex the incident choices must all agree, and at an unselected extreme all must vanish. For terminals 0 and 1 these equalities propagate to all sixteen choices. For any other terminal pair they force every edge except a possible direct edge between the terminals to be absent. The 28 finite implications are proved individually in \file{Network.lean}, with common multiplier 13860 verified from the levels. A second enumeration finds sixteen singletons and the full set among $65\,535$ nonempty selections.
+
+The wider classification in Gate, pp.~9--12, takes a smallest counterexample without a two-edge selection. After merging equal levels it has no parallel edges and no internal vertex of degree two. Enumerating its simple graphs and testing rational potentials leaves just the displayed exception through size 16, up to relabelling, reflection and scaling. Thus through size 15 every network contains equal intervals or two adjacent equal spans. This classification uses the archived graph search. The proof above certifies the exceptional graph itself.
+
+\section{Two independent changes}
+In each ordinary arm of Paper 07 stop at weight two. The local axes here meet at $120^\circ$. Write the remaining dimensions as $a,b$ with $ab=6/p$. Since $p$ occurs to odd exponent they differ. Successive alternating strips permit either an ordinary bisection or the cut $r-s=(a-b)/2$. Central symmetry gives congruent halves in both cases. The second gives trapezoids with bases $(L+l)/2,(L-l)/2$ and legs $l$ for $L>l$ the sorted dimensions. Their shape recovers the frame.
+
+The no-network induction of Gate, pp.~3--8 takes account of possible equal levels in different arms. Its basic step is that two network-free families supported in consecutive closed intervals meeting only at one level can create only two adjacent equal spans. Indeed a crossing selection restricts to each side with the shared level as one terminal. Each such restriction has one edge and their currents must cancel. Adding the next full strip in the other projection precludes a partner spanning the entire old width. With the arm separation checks in Gate, the maximum number of pairwise tile-disjoint networks is two, one or zero according as zero, one or both final cuts are changed. All three counts hold with or without the upper size restriction 16 and the shape count stays $p-2$. The four position choices at 17 are included as certificates.
+
+A large grid of balanced points alone does not suffice. For $t\ge2$ put $D=2t$, $g(k)=3\lfloor k/2\rfloor+(k\bmod2)$ and $x_{ij}=1+Dg(i)+g(j)$ for $0\le i,j<t$. Join grid neighbours. The two classes of incident contributions have nonempty partial sums of magnitude at least $1/2$ and at most $1/D$, respectively, when both classes occur. Neither class has a nonempty zero subsum. Writing their full sums $a,b$, attach leaves at $x-1/(4-a)$ and $x+1/(4+b)$. This balances the vertex. One leaf cannot balance a grid subset and two require the entire star. Propagation to all other nonterminal neighbours then creates too many leaves for a two-terminal choice. Gate, pp.~13--16 realizes these edges in separate rows of an arm for all sufficiently large primes, ordering the cross-column edges in decreasing row order to maintain continuous main supports. That realization uses the additional row-filling lemma there.
+
+\section{An exact local cost at 139}
+Fix the two inputs \file{p139_0.csv} and \file{p139_1.csv}. Each has 136 shapes in 139 tiles. A move selects disjoint sets of whole tiles with convex unions and retiles each by chords or complete Y cuts recursively. Its cost is the largest selected cardinality. The target is 137 shapes. In the weight-18 arm after five strips the remaining frame has
+\[
+ w=4032/11815,\quad h=1105/1344,\quad
+ u=18/139,\quad v=85/834 .
+\]
+Then $wh=13A$ and $(w-u)v=uv+u^2/2=A$, $u+v<h$. Send the three rays down, right and upper left. Rotate the top region and alternate strips from the left and bottom of its clipped frame. This realizes \file{p139_2.csv}. Exact comparison preserves 126 tiles and all thirteen new shapes avoid the exterior.
+
+For the lower bound an improvement must involve at least one repeated tile. A convex region containing a final tile and an earlier strip contains the following strip. Indeed each interior point on the facing long edge has a neighbourhood in the convex hull of the strip and an interior point on the other side. The next strip meets it over a positive interval. Iterate to the final two tiles. In the diagonal case both final pieces also contact the preceding strip, by the explicit aspect ratio in Shift, p.~6. To leave the parent frame requires crossing one of the first four strips, so the region would have at least fifteen tiles. At cost below thirteen the only possibilities are suffixes of weights 2 through 12 in the three frames. The 33-state starting list is identical for both inputs.
+
+The finite elimination in Shift, pp.~7--9 tests a side split by following a nontrivial child, excluding weight two by central symmetry and consecutive parallel singleton strips by equality. For a diagonal or Y branch one tests the corresponding rational necessary equations before retaining it. No perfect suffix survives. Each affected suffix includes its original pair, so no collection of disjoint cheaper moves can increase the total. This last step uses a finite recursive exclusion, separately from the coordinate verification.
+
+\section{Larger tails}
+Let $p=3m+\rho$, $L_p=\lceil\log_2 p\rceil$. The valuation and height bounds in Shift, pp.~10--15 give
+\[
+ R=\left\lfloor(2m-70L_p-266)/16\right\rfloor,\qquad
+ T=\left\lceil(2m-80L_p-265)/11\right\rceil .
+\]
+Every recursive filling of an alternating tail of weight $2\le k\le R$ repeats. Retaining the immediately preceding strip forces a repetition in the combined region for $2\le k<T$. For clarity, the lower potential bound $2m-6k-16\log_2m-6\log_2p-3$ exceeds the upper bound $10k+48\log_2k+262$ in the first range. The second follows by tracking the first departure and then the smaller child. Put $K=\max(0,\min(m-2,T-1))$. In a recursive target with at most one loss, at least one arm is internally free of repetitions among its contained tiles. Two consecutive fixed strips lock in the convex tail. Recursion restricts to a convex union since a Y with exterior apex restricts to separate chords. Thus at least $\lfloor K/2\rfloor+1$ tiles must change position, including one of the final pair.
+
+Without a cutting order, the last part of Shift gives a useful budget. For $q$ disjoint frames of weight at least two, $f$ pentagons in them and $r$ exceptions globally, assume none is internally perfect with only ordinary tiles. At least two exceptions lie outside the frames by the exterior lemma there. Each internally perfect frame needs two exceptions and with exactly two needs a pentagon, since two trapezoids of the same imbalance would coincide in shape. If $g$ frames are internally perfect then $2g\le r-2$, $3g\le r-2+f$. Therefore $\Delta\ge q-\min(\lfloor(r-2)/2\rfloor,\lfloor(r-2+f)/3\rfloor)$.
+
+\section*{Sources and contributions}
+\small\raggedright
+This article consolidates the project notes \file{Hexagon-Lock}, \file{Hexagon-Switch}, \file{Hexagon-Rail}, \file{Hexagon-Gate}, \file{Hexagon-Shift}. Numbered companion papers refer to the two volumes of \emph{Hexagon studies}. 
+\par CazzoKenny directed the project, selected the questions and requested the comparisons and verification. GPT-6.3 Astra developed the project derivations, calculations and draft arguments. \AIcredit
+\end{document}

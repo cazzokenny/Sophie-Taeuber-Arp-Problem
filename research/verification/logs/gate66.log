@@ -1,0 +1,9 @@
+10 patterns=64 raw=8064 kept=671 exceptional=10 heights=11
+11 patterns=64 raw=13440 kept=1228 exceptional=0 heights=0
+13 patterns=65 raw=32175 kept=2864 exceptional=1 heights=2
+17 patterns=64 raw=116480 kept=10107 exceptional=23 heights=26
+Filter identities 529 strict 518 batches 480
+Modular factors 15767 maximum modulus 79 linear factors 664
+14870 projected polynomials agree at 21 integer values each (312270 exact evaluations).
+34 exceptional rows, 39 height incidences, 3 rational positions, 0 interior positions.
+Matched 257 sign/size rows and all 39 height records.

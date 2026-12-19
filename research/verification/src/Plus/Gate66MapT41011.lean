@@ -1,0 +1,417 @@
+import Plus.Gate66Position
+open Poly HalfNet Net45 Ring65 Ring65.Shape
+namespace Gate66
+
+set_option maxHeartbeats 4000000
+set_option maxRecDepth 8000
+variable {k : Nat} {s a b c d : Int} {w : Five}
+
+private def eT410110 (k : Nat) (w : Five) (x y : Int) : Conic :=
+  ⟨(1),
+    (0),
+    (-1),
+    ((((-2*(k:Int))*(x^2))+(((-8*(k:Int))*x)*y))+((12*(w.center:Int))*(y^2))),
+    (((-4*(k:Int))*(x^2))+(((-4*(k:Int))*x)*y)),
+    (((((-3*(k:Int)^2)*((x^2)^2))+(((-12*(w.center:Int)*(k:Int) + 8*(k:Int)^2 - 24*(k:Int)*(w.right:Int))*(x^2))*(y^2)))+(((-48*(w.center:Int)*(k:Int))*x)*((y^2)*y)))+((36*(w.center:Int)^2)*((y^2)^2)))⟩
+private def eT410111 (k : Nat) (w : Five) (x y : Int) : Conic :=
+  ⟨(0),
+    (2),
+    (2),
+    (((4*(k:Int))*x)*y),
+    ((((2*(k:Int))*(x^2))+(((8*(k:Int))*x)*y))+((12*(w.center:Int))*(y^2))),
+    (((((4*(k:Int)^2)*((x^2)*x))*y)+(((-24*(w.bottom:Int)*(k:Int) + 8*(k:Int)^2)*(x^2))*(y^2)))+(((24*(w.center:Int)*(k:Int))*x)*((y^2)*y)))⟩
+private def eT410112 (k : Nat) (w : Five) (x y : Int) : Line :=
+  ⟨((((-6*(k:Int))*(x^2))+(((-12*(k:Int))*x)*y))+((12*(w.center:Int))*(y^2))),
+    (((-4*(k:Int))*(x^2))+(((-4*(k:Int))*x)*y)),
+    ((((((-3*(k:Int)^2)*((x^2)^2))+(((-8*(k:Int)^2)*((x^2)*x))*y))+(((-36*(w.center:Int)*(k:Int) - 24*(w.bottom:Int)*(k:Int) + 28*(k:Int)^2 - 48*(k:Int)*(w.right:Int) - 24*(k:Int)*(w.top:Int))*(x^2))*(y^2)))+(((-48*(w.center:Int)*(k:Int))*x)*((y^2)*y)))+((36*(w.center:Int)^2)*((y^2)^2)))⟩
+
+def packetT41011 (k : Nat) (w : Five) : Packet :=
+  let p0 := plus (pc (-1)) (pc (2))
+  let p1 := prodP (pc (4)) p0
+  let p2 := sqP px
+  let p3 := sqP p2
+  let p4 := prodP (pc (-3*(k:Int)^2)) p3
+  let p5 := prodP (pc (-12*(w.center:Int)*(k:Int) + 8*(k:Int)^2 - 24*(k:Int)*(w.right:Int))) p2
+  let p6 := sqP py
+  let p7 := prodP p5 p6
+  let p8 := plus p4 p7
+  let p9 := prodP (pc (-48*(w.center:Int)*(k:Int))) px
+  let p10 := prodP p6 py
+  let p11 := prodP p9 p10
+  let p12 := plus p8 p11
+  let p13 := sqP p6
+  let p14 := prodP (pc (36*(w.center:Int)^2)) p13
+  let p15 := plus p12 p14
+  let p16 := prodP p2 px
+  let p17 := prodP (pc (4*(k:Int)^2)) p16
+  let p18 := prodP p17 py
+  let p19 := prodP (pc (-24*(w.bottom:Int)*(k:Int) + 8*(k:Int)^2)) p2
+  let p20 := prodP p19 p6
+  let p21 := plus p18 p20
+  let p22 := prodP (pc (24*(w.center:Int)*(k:Int))) px
+  let p23 := prodP p22 p10
+  let p24 := plus p21 p23
+  let p25 := plus p15 p24
+  let p26 := prodP p1 p25
+  let p27 := prodP (pc (-4*(k:Int))) p2
+  let p28 := prodP (pc (-4*(k:Int))) px
+  let p29 := prodP p28 py
+  let p30 := plus p27 p29
+  let p31 := prodP (pc (2*(k:Int))) p2
+  let p32 := prodP (pc (8*(k:Int))) px
+  let p33 := prodP p32 py
+  let p34 := plus p31 p33
+  let p35 := prodP (pc (12*(w.center:Int))) p6
+  let p36 := plus p34 p35
+  let p37 := plus p30 p36
+  let p38 := sqP p37
+  let p39 := minus p26 p38
+  let p40 := prodP (pc (-6*(k:Int))) p2
+  let p41 := prodP (pc (-12*(k:Int))) px
+  let p42 := prodP p41 py
+  let p43 := plus p40 p42
+  let p44 := plus p43 p35
+  let p45 := sqP p44
+  let p46 := prodP p39 p45
+  let p47 := prodP (pc (-2*(k:Int))) p2
+  let p48 := prodP (pc (-8*(k:Int))) px
+  let p49 := prodP p48 py
+  let p50 := plus p47 p49
+  let p51 := plus p50 p35
+  let p52 := prodP (pc (4*(k:Int))) px
+  let p53 := prodP p52 py
+  let p54 := plus p51 p53
+  let p55 := prodP p54 p37
+  let p56 := plus (pc (0)) (pc (2))
+  let p57 := prodP (pc (2)) p56
+  let p58 := prodP p57 p25
+  let p59 := minus p55 p58
+  let p60 := prodP (pc (2)) p59
+  let p61 := prodP p60 p44
+  let p62 := prodP p61 p30
+  let p63 := plus p46 p62
+  let p64 := plus (pc (1)) (pc (0))
+  let p65 := prodP (pc (4)) p64
+  let p66 := prodP p65 p25
+  let p67 := sqP p54
+  let p68 := minus p66 p67
+  let p69 := sqP p30
+  let p70 := prodP p68 p69
+  let p71 := plus p63 p70
+  let p72 := prodP p56 p37
+  let p73 := prodP (pc (2)) p0
+  let p74 := prodP p73 p54
+  let p75 := minus p72 p74
+  let p76 := prodP (pc (2)) p75
+  let p77 := prodP p76 p44
+  let p78 := prodP (pc (-8*(k:Int)^2)) p16
+  let p79 := prodP p78 py
+  let p80 := plus p4 p79
+  let p81 := prodP (pc (-36*(w.center:Int)*(k:Int) - 24*(w.bottom:Int)*(k:Int) + 28*(k:Int)^2 - 48*(k:Int)*(w.right:Int) - 24*(k:Int)*(w.top:Int))) p2
+  let p82 := prodP p81 p6
+  let p83 := plus p80 p82
+  let p84 := plus p83 p11
+  let p85 := plus p84 p14
+  let p86 := prodP p77 p85
+  let p87 := plus p71 p86
+  let p88 := prodP p56 p54
+  let p89 := prodP (pc (2)) p64
+  let p90 := prodP p89 p37
+  let p91 := minus p88 p90
+  let p92 := prodP (pc (2)) p91
+  let p93 := prodP p92 p30
+  let p94 := prodP p93 p85
+  let p95 := plus p87 p94
+  let p96 := prodP p65 p0
+  let p97 := sqP p56
+  let p98 := minus p96 p97
+  let p99 := sqP p85
+  let p100 := prodP p98 p99
+  let p101 := plus p95 p100
+  let p102 := prodP (pc (4)) (pc (-1))
+  let p103 := prodP p102 p15
+  let p104 := minus p103 p69
+  let p105 := prodP p104 p45
+  let p106 := prodP p51 p30
+  let p107 := prodP (pc (2)) (pc (0))
+  let p108 := prodP p107 p15
+  let p109 := minus p106 p108
+  let p110 := prodP (pc (2)) p109
+  let p111 := prodP p110 p44
+  let p112 := prodP p111 p30
+  let p113 := plus p105 p112
+  let p114 := prodP (pc (4)) (pc (1))
+  let p115 := prodP p114 p15
+  let p116 := sqP p51
+  let p117 := minus p115 p116
+  let p118 := prodP p117 p69
+  let p119 := plus p113 p118
+  let p120 := prodP (pc (0)) p30
+  let p121 := prodP (pc (2)) (pc (-1))
+  let p122 := prodP p121 p51
+  let p123 := minus p120 p122
+  let p124 := prodP (pc (2)) p123
+  let p125 := prodP p124 p44
+  let p126 := prodP p125 p85
+  let p127 := plus p119 p126
+  let p128 := prodP (pc (0)) p51
+  let p129 := prodP (pc (2)) (pc (1))
+  let p130 := prodP p129 p30
+  let p131 := minus p128 p130
+  let p132 := prodP (pc (2)) p131
+  let p133 := prodP p132 p30
+  let p134 := prodP p133 p85
+  let p135 := plus p127 p134
+  let p136 := prodP p114 (pc (-1))
+  let p137 := sqP (pc (0))
+  let p138 := minus p136 p137
+  let p139 := prodP p138 p99
+  let p140 := plus p135 p139
+  let p141 := minus p101 p140
+  let p142 := prodP (pc (4)) (pc (2))
+  let p143 := prodP p142 p24
+  let p144 := sqP p36
+  let p145 := minus p143 p144
+  let p146 := prodP p145 p45
+  let p147 := prodP p53 p36
+  let p148 := prodP (pc (2)) (pc (2))
+  let p149 := prodP p148 p24
+  let p150 := minus p147 p149
+  let p151 := prodP (pc (2)) p150
+  let p152 := prodP p151 p44
+  let p153 := prodP p152 p30
+  let p154 := plus p146 p153
+  let p155 := prodP (pc (4)) (pc (0))
+  let p156 := prodP p155 p24
+  let p157 := sqP p53
+  let p158 := minus p156 p157
+  let p159 := prodP p158 p69
+  let p160 := plus p154 p159
+  let p161 := prodP (pc (2)) p36
+  let p162 := prodP p148 p53
+  let p163 := minus p161 p162
+  let p164 := prodP (pc (2)) p163
+  let p165 := prodP p164 p44
+  let p166 := prodP p165 p85
+  let p167 := plus p160 p166
+  let p168 := prodP (pc (2)) p53
+  let p169 := prodP p107 p36
+  let p170 := minus p168 p169
+  let p171 := prodP (pc (2)) p170
+  let p172 := prodP p171 p30
+  let p173 := prodP p172 p85
+  let p174 := plus p167 p173
+  let p175 := prodP p155 (pc (2))
+  let p176 := sqP (pc (2))
+  let p177 := minus p175 p176
+  let p178 := prodP p177 p99
+  let p179 := plus p174 p178
+  let p180 := minus p141 p179
+  let p181 := sqP p180
+  let p182 := prodP (pc (4)) p140
+  let p183 := prodP p182 p179
+  let p184 := minus p181 p183
+  p184
+
+theorem projectT41011 (k : Nat) (w : Five) :
+    Projected k w T4 ⟨true,false,true,true⟩ 16 (packetT41011 k w) := by
+  intro x y X Y h
+  simp [Position,sideH,rightH,topH,Ring65.delta,axis,evaluateFive,sq] at h
+  obtain ⟨f0,f1,f2⟩ := h
+  have h0 : (eT410110 k w x y).at3 X Y 1=0 := by
+    simp [eT410110,Conic.at3] <;> grind
+  have h1 : (eT410111 k w x y).at3 X Y 1=0 := by
+    simp [eT410111,Conic.at3] <;> grind
+  have h2 : (eT410112 k w x y).at3 X Y 1=0 := by
+    simp [eT410112,Line.at3] <;> grind
+  have root := pencil (by decide : (1:Int)≠0) h2 h0 h1
+  have b0 := ta (tc x y (-1)) (tc x y (2))
+  have b1 := tm (tc x y (4)) b0
+  have b2 := tq (tx x y)
+  have b3 := tq b2
+  have b4 := tm (tc x y (-3*(k:Int)^2)) b3
+  have b5 := tm (tc x y (-12*(w.center:Int)*(k:Int) + 8*(k:Int)^2 - 24*(k:Int)*(w.right:Int))) b2
+  have b6 := tq (ty x y)
+  have b7 := tm b5 b6
+  have b8 := ta b4 b7
+  have b9 := tm (tc x y (-48*(w.center:Int)*(k:Int))) (tx x y)
+  have b10 := tm b6 (ty x y)
+  have b11 := tm b9 b10
+  have b12 := ta b8 b11
+  have b13 := tq b6
+  have b14 := tm (tc x y (36*(w.center:Int)^2)) b13
+  have b15 := ta b12 b14
+  have b16 := tm b2 (tx x y)
+  have b17 := tm (tc x y (4*(k:Int)^2)) b16
+  have b18 := tm b17 (ty x y)
+  have b19 := tm (tc x y (-24*(w.bottom:Int)*(k:Int) + 8*(k:Int)^2)) b2
+  have b20 := tm b19 b6
+  have b21 := ta b18 b20
+  have b22 := tm (tc x y (24*(w.center:Int)*(k:Int))) (tx x y)
+  have b23 := tm b22 b10
+  have b24 := ta b21 b23
+  have b25 := ta b15 b24
+  have b26 := tm b1 b25
+  have b27 := tm (tc x y (-4*(k:Int))) b2
+  have b28 := tm (tc x y (-4*(k:Int))) (tx x y)
+  have b29 := tm b28 (ty x y)
+  have b30 := ta b27 b29
+  have b31 := tm (tc x y (2*(k:Int))) b2
+  have b32 := tm (tc x y (8*(k:Int))) (tx x y)
+  have b33 := tm b32 (ty x y)
+  have b34 := ta b31 b33
+  have b35 := tm (tc x y (12*(w.center:Int))) b6
+  have b36 := ta b34 b35
+  have b37 := ta b30 b36
+  have b38 := tq b37
+  have b39 := ts b26 b38
+  have b40 := tm (tc x y (-6*(k:Int))) b2
+  have b41 := tm (tc x y (-12*(k:Int))) (tx x y)
+  have b42 := tm b41 (ty x y)
+  have b43 := ta b40 b42
+  have b44 := ta b43 b35
+  have b45 := tq b44
+  have b46 := tm b39 b45
+  have b47 := tm (tc x y (-2*(k:Int))) b2
+  have b48 := tm (tc x y (-8*(k:Int))) (tx x y)
+  have b49 := tm b48 (ty x y)
+  have b50 := ta b47 b49
+  have b51 := ta b50 b35
+  have b52 := tm (tc x y (4*(k:Int))) (tx x y)
+  have b53 := tm b52 (ty x y)
+  have b54 := ta b51 b53
+  have b55 := tm b54 b37
+  have b56 := ta (tc x y (0)) (tc x y (2))
+  have b57 := tm (tc x y (2)) b56
+  have b58 := tm b57 b25
+  have b59 := ts b55 b58
+  have b60 := tm (tc x y (2)) b59
+  have b61 := tm b60 b44
+  have b62 := tm b61 b30
+  have b63 := ta b46 b62
+  have b64 := ta (tc x y (1)) (tc x y (0))
+  have b65 := tm (tc x y (4)) b64
+  have b66 := tm b65 b25
+  have b67 := tq b54
+  have b68 := ts b66 b67
+  have b69 := tq b30
+  have b70 := tm b68 b69
+  have b71 := ta b63 b70
+  have b72 := tm b56 b37
+  have b73 := tm (tc x y (2)) b0
+  have b74 := tm b73 b54
+  have b75 := ts b72 b74
+  have b76 := tm (tc x y (2)) b75
+  have b77 := tm b76 b44
+  have b78 := tm (tc x y (-8*(k:Int)^2)) b16
+  have b79 := tm b78 (ty x y)
+  have b80 := ta b4 b79
+  have b81 := tm (tc x y (-36*(w.center:Int)*(k:Int) - 24*(w.bottom:Int)*(k:Int) + 28*(k:Int)^2 - 48*(k:Int)*(w.right:Int) - 24*(k:Int)*(w.top:Int))) b2
+  have b82 := tm b81 b6
+  have b83 := ta b80 b82
+  have b84 := ta b83 b11
+  have b85 := ta b84 b14
+  have b86 := tm b77 b85
+  have b87 := ta b71 b86
+  have b88 := tm b56 b54
+  have b89 := tm (tc x y (2)) b64
+  have b90 := tm b89 b37
+  have b91 := ts b88 b90
+  have b92 := tm (tc x y (2)) b91
+  have b93 := tm b92 b30
+  have b94 := tm b93 b85
+  have b95 := ta b87 b94
+  have b96 := tm b65 b0
+  have b97 := tq b56
+  have b98 := ts b96 b97
+  have b99 := tq b85
+  have b100 := tm b98 b99
+  have b101 := ta b95 b100
+  have b102 := tm (tc x y (4)) (tc x y (-1))
+  have b103 := tm b102 b15
+  have b104 := ts b103 b69
+  have b105 := tm b104 b45
+  have b106 := tm b51 b30
+  have b107 := tm (tc x y (2)) (tc x y (0))
+  have b108 := tm b107 b15
+  have b109 := ts b106 b108
+  have b110 := tm (tc x y (2)) b109
+  have b111 := tm b110 b44
+  have b112 := tm b111 b30
+  have b113 := ta b105 b112
+  have b114 := tm (tc x y (4)) (tc x y (1))
+  have b115 := tm b114 b15
+  have b116 := tq b51
+  have b117 := ts b115 b116
+  have b118 := tm b117 b69
+  have b119 := ta b113 b118
+  have b120 := tm (tc x y (0)) b30
+  have b121 := tm (tc x y (2)) (tc x y (-1))
+  have b122 := tm b121 b51
+  have b123 := ts b120 b122
+  have b124 := tm (tc x y (2)) b123
+  have b125 := tm b124 b44
+  have b126 := tm b125 b85
+  have b127 := ta b119 b126
+  have b128 := tm (tc x y (0)) b51
+  have b129 := tm (tc x y (2)) (tc x y (1))
+  have b130 := tm b129 b30
+  have b131 := ts b128 b130
+  have b132 := tm (tc x y (2)) b131
+  have b133 := tm b132 b30
+  have b134 := tm b133 b85
+  have b135 := ta b127 b134
+  have b136 := tm b114 (tc x y (-1))
+  have b137 := tq (tc x y (0))
+  have b138 := ts b136 b137
+  have b139 := tm b138 b99
+  have b140 := ta b135 b139
+  have b141 := ts b101 b140
+  have b142 := tm (tc x y (4)) (tc x y (2))
+  have b143 := tm b142 b24
+  have b144 := tq b36
+  have b145 := ts b143 b144
+  have b146 := tm b145 b45
+  have b147 := tm b53 b36
+  have b148 := tm (tc x y (2)) (tc x y (2))
+  have b149 := tm b148 b24
+  have b150 := ts b147 b149
+  have b151 := tm (tc x y (2)) b150
+  have b152 := tm b151 b44
+  have b153 := tm b152 b30
+  have b154 := ta b146 b153
+  have b155 := tm (tc x y (4)) (tc x y (0))
+  have b156 := tm b155 b24
+  have b157 := tq b53
+  have b158 := ts b156 b157
+  have b159 := tm b158 b69
+  have b160 := ta b154 b159
+  have b161 := tm (tc x y (2)) b36
+  have b162 := tm b148 b53
+  have b163 := ts b161 b162
+  have b164 := tm (tc x y (2)) b163
+  have b165 := tm b164 b44
+  have b166 := tm b165 b85
+  have b167 := ta b160 b166
+  have b168 := tm (tc x y (2)) b53
+  have b169 := tm b107 b36
+  have b170 := ts b168 b169
+  have b171 := tm (tc x y (2)) b170
+  have b172 := tm b171 b30
+  have b173 := tm b172 b85
+  have b174 := ta b167 b173
+  have b175 := tm b155 (tc x y (2))
+  have b176 := tq (tc x y (2))
+  have b177 := ts b175 b176
+  have b178 := tm b177 b99
+  have b179 := ta b174 b178
+  have b180 := ts b141 b179
+  have b181 := tq b180
+  have b182 := tm (tc x y (4)) b140
+  have b183 := tm b182 b179
+  have b184 := ts b181 b183
+  rw [← root]
+  exact b184
+#print axioms projectT41011
+
+end Gate66

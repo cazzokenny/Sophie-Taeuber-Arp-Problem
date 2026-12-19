@@ -1,0 +1,129 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=23mm,right=23mm,top=24mm,bottom=23mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor,fancyhdr,tikz}
+\usepackage[T1]{fontenc}
+\usepackage[expansion=false]{microtype}
+\usepackage[bookmarks=false,hidelinks]{hyperref}
+\hypersetup{pdftitle={Counting shapes with a missing edge},pdfauthor={Hexagon Studies, private supplement}}
+\definecolor{fog}{HTML}{D6E5E4}\definecolor{clay}{HTML}{EB9D59}
+\definecolor{sand}{HTML}{F7E6C6}\definecolor{leaf}{HTML}{5AB887}
+\definecolor{water}{HTML}{5DA8E0}
+\definecolor{ink}{HTML}{183346}\definecolor{sea}{HTML}{006A61}
+\definecolor{warn}{HTML}{964A1F}\definecolor{shade}{HTML}{ECF5F1}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{sea} HEXAGON STUDIES \quad / \quad STUDY 10}
+\fancyhead[R]{\small\sffamily\color{ink} PROOF SUPPLEMENT \quad / \quad 18 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{warn} Private review \quad / \quad 810-module edition}
+\fancyfoot[R]{\small\sffamily\bfseries\color{sea}\thepage\quad / \quad 4}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\linespread{1.22}
+\newcommand{\head}[1]{\par{\Large\sffamily\bfseries\color{ink}#1\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\large\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\R}{\mathbb Z_{(p)}}
+\newcommand{\dx}{d_x}\newcommand{\dz}{d_z}
+\newcommand{\entry}[1]{\par\vfill{\color{sea}\hrule}\vspace{4pt}{\footnotesize\sffamily\color{sea} Lean 4.28.0 \quad #1\par}}
+\newcommand{\note}[1]{\par{\small\sffamily\color{warn}#1\par}}
+\begin{document}\color{ink}
+\head{A uniform count for polygons with a missing side}
+\textbf{Study 10, Theorem 1.} Use a basis of unit vectors at $60^\circ$ and give its fundamental parallelogram determinant area one. Fix an integer $A\ge1$. The vertices are lattice points and each edge is parallel to one of the three lattice directions. Count convex polygons of area $A$ with at most five sides up to congruence, including reflection.
+
+Put $N=\lceil\sqrt A\rceil$ and $G(n)=1+\lfloor\log_2(2n)\rfloor$ for $n\ge1$. The number of classes is at most
+\[
+   \boxed{6N G(N)^2}.
+\]
+This gives the stated order $O(\sqrt A\,(1+\log(2+\sqrt A))^2)$, uniformly in the square factors of $A$. The argument below uses finite counting throughout.
+
+\sub{A single corner describes the shape}
+Use tight bounds on the three coordinates $s,t,s+t$. A missing side means one of the six bounding lines meets the polygon only at a vertex. Rotate that line to the lower diagonal. Translate the lower corner to the origin and reflect if needed to put the shorter width first. The polygon becomes
+\[
+  0\le s\le m,\quad 0\le t\le n,\quad s+t\le m+n-x,
+  \qquad 0\le x\le m\le n,\quad m>0 .
+\]
+Only the upper triangle, with legs $x$, is removed. Additional missing sides are allowed. Write $D=2A$. Then $2mn=D+x^2$ and $m^2\le 2mn-x^2=D$. In particular $m\le X=2N$. The pair $(m,x)$ determines $n$ and hence the shape. It satisfies $m\mid D+x^2$.
+\begin{center}
+\begin{tikzpicture}[x={(.415cm,0cm)},y={(.2075cm,.35940cm)},line join=round]
+\fill[fill=shade] (0,0)--(11,0)--(11,4)--(3,12)--(0,12)--cycle;
+\fill[sand] (11,4)--(11,12)--(3,12)--cycle;
+\draw[warn,dashed,thick] (11,4)--(11,12)--(3,12);
+\draw[sea,very thick] (0,0)--(11,0)--(11,4)--(3,12)--(0,12)--cycle;
+\node[below] at (5.5,0) {$m=11$};
+\node[left] at (0,6) {$n=12$};
+\node[above] at (7,12) {$x=8$};
+\node at (4.25,5.1) {$A=100$};
+\node at (8.3,9.5) {\small $32$};
+\end{tikzpicture}\\[6pt]
+{\small\sffamily\color{sea} The parallelogram has area 132. Cutting off a triangle of area 32 leaves a pentagon.}
+\end{center}
+\entry{Shapes10.normal, shortBound, rounded, scaleBound}
+\newpage
+\head{Compressing the prime powers}
+For fixed $D$, assign two positive integers $a,b$ to each pair $(m,x)$ with $0\le x\le m\le X$ and $m\mid D+x^2$. We will have $ab\le m$. If $(m,x)$ and $(m',x')$ have the same $a,b$, then
+\[
+      m=m',\qquad ab\mid 2(x-x').
+\]
+For every prime power $q^j$ exactly dividing $m$, $j>0$, put a power $q^e$ in either $a$ or $b$. We use $1\le e\le j$. Unused factors start at one. The following rules specify the exponent and the choice of factor.
+
+\sub{When $q$ does not divide $D$}
+Choose a reference root $y$ of $D+y^2\equiv0\pmod{q^j}$, fixed for the triple $(q,D,j)$. Set $e=j$ and put $q^e$ in $a$ if $q^j\mid 2(x-y)$, in $b$ otherwise. In the latter case $q^j\mid 2(x+y)$.
+
+Indeed $q^j$ divides $(x-y)(x+y)$ and $q$ does not divide $y$. If one factor is a unit, the other is divisible by $q^j$. If both are divisible by $q$, then $q\mid2y$ forces $q=2$. On dividing both factors by two, their difference is the odd integer $y$, up to sign. At least one quotient is odd, so cancellation proves the assertion. The two signs need not be disjoint. Choosing the first whenever possible is sufficient.
+
+\sub{When $q$ divides $D$}
+Here $q\mid x$. At exponent $j=1$ put $q$ in $a$. At $j=2$ put $q$ in $b$. For $j\ge3$, the input gives $q^2\mid D$. Apply the same rule to
+\[
+         (D/q^2,\ x/q,\ j-2).
+\]
+Keep the chosen factor and increase the returned exponent by one.
+
+\sub{Reading the record}
+For known $D$, the first case reads $j=e$. In the second case $e=1$ distinguishes $j=1,2$ using the chosen factor. For $e>1$ read recursively and add two. The congruence of twice the roots holds at exponent $e$ by induction, since each return multiplies the roots by $q$. Reading all primes proves the two assertions above.
+\entry{Shapes10.signed, sameSign, digitExists, digitRead, encode, Pair.decode}
+\newpage
+\head{Counting without an infinite product}
+Set $i=\lfloor\log_2 a\rfloor$, $j=\lfloor\log_2 b\rfloor$ and $U=2^i$, $V=2^j$. Then $UV\le ab\le m\le X$. Retain the record $(i,j,w)$ where
+\[
+ k=\left\lfloor\frac{2x}{UV}\right\rfloor,\qquad
+ w=\big(kU+(a-U)\big)V+(b-V).
+\]
+Both remainders lie in their respective ranges $[0,U)$ and $[0,V)$. Thus
+\[
+ 0\le w<(k+1)UV\le 2x+UV\le3X .
+\]
+Given the record, division first by $V$ and then by $U$ recovers $a,b,k$. Page 2 recovers $m$ and the residue of $2x$ modulo $ab$. The integer $2x$ lies in the half-open interval $[kUV,(k+1)UV)$ whose length is at most $ab$. Two values in this interval with the same residue coincide.
+
+Each of $i$ and $j$ has at most $1+\lfloor\log_2 X\rfloor$ possibilities. Hence the number of pairs is bounded by
+\[
+    3X(1+\lfloor\log_2 X\rfloor)^2 = 6N G(N)^2 .
+\]
+Each polygon has at least one such record. A common record forces congruence, so any list of pairwise incongruent polygons obeys the same bound.
+
+\sub{Example with a square factor}
+The same area $100$ permits $m=4$, $n=27$, $x=4$. Indeed $2mn=216$ and $D=200$. For $q=2$ the exponent of $m$ is two, so the record has $a=1,b=2$. Here $(i,j)=(0,1)$ and $k=4$, giving $w=8$. In the parallelogram $m=4$, $n=25$, $x=0$, the same two factors give $k=w=0$. This illustrates why the interval index is retained.
+
+\sub{Finite cross-check}
+A separate script computed the signed areas of 11,460 directed boundaries by summing determinants. The inputs represent 1,695 shapes over 493 integral areas. A separate pass checked 96,693 admissible triples, including inputs with large square factors. The proof above applies for all positive integral areas.
+\entry{Shapes10.labelExists, readLabel, tagShape, oneShape, missing}
+\newpage
+\head{The side estimate under the stated hypothesis}
+\textbf{Study 10, Corollary.} Take $p$ pieces and outer side $L=pM$ with $M$ a positive integer. Thus $A=3pM^2$. Write $F$ for the number of nonhexagons, $k$ for the number of tiles having a nonintegral side, $s$ for the number of shapes and $\Delta=p-s$. Put $G=G(N)$ with $N$ as on page 1.
+
+\sub{Returning to integral polygons}
+Write the six cyclic lengths as $(u,i,l,v,k',j)$, starting at the lower diagonal. Closure gives $u+i=v+k'$ and $u+j=v+l$. For integral lengths set the two lower coordinate bounds to zero and the two upper bounds to $u+i,u+j$. The diagonal bounds are $u,u+i+l$. This gives an integral polygon with the original six lengths. The doubled area is
+\[
+ 2(u+i)(u+j)-u^2-v^2 .
+\]
+A turn cycles the six entries and reflection reverses their order up to a cycle. Removing all but one example of each shape removes at most $\Delta$ nonhexagons. Among representatives at most $k$ have nonintegral lengths. Page 3 therefore gives $F\le k+\Delta+6NG^2$.
+
+\sub{Using the neighbourhood estimate}
+Assume $s\le CG^{10}(1+F+k)$ with an absolute positive integer $C$. This is the hypothesis in the paper, since the two logarithmic scales are comparable up to absolute factors. Substitution, then addition of $\Delta$, gives
+\[
+     p\le(1+8C)G^{10}(1+\Delta+k+NG^2).
+\]
+When $k=0$ and $\Delta\le1$, if $N\le p$ use monotonicity of $G$ to obtain $p\le 3(1+8C)N G(p)^{12}$. For $N>p$ this bound holds directly. Since $N^2p\le4Ap=12L^2$, we conclude
+\[
+    p^3\le 12\big(3(1+8C)\big)^2G(p)^{24}L^2 .
+\]
+\note{The neighbourhood estimate remains a hypothesis. This proof does not establish the local estimates of Study 35.}
+{\footnotesize CazzoKenny directed the project. GPT-6.3 Astra supplied the finite encoding, Lean proofs and computational checks. The original study records additional contributions.}
+\entry{Shapes10.integralTile, nonhex, totalBound, sideBound, corollary}
+\end{document}

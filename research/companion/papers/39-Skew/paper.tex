@@ -1,0 +1,128 @@
+\input{common}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\deficit}{\Delta}
+\newcommand{\vpp}{v_p}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\setlength{\parskip}{2pt}
+\title[Hexagon studies \quad / \quad 39]{Skew pairings, congruence tests and denominator levels across a frame}
+\author{CazzoKenny}
+\date{Research manuscript \quad\textbullet\quad December 2026}
+\begin{document}
+\begin{abstract}
+Area cancellation permits independent choices of width on different parallelograms. We derive an equivalent system for the full dissection, prove uniqueness in sign chambers, and give a rank test for congruence. In a quadrilateral frame with $t$ trapezoid faces the spread of prime-denominator exponents is at most $\frac12\log_p(6^t)$. Equal exponents alone do not imply equal shapes.
+\end{abstract}
+\maketitle
+
+\section{One elimination across all levels}
+Work at unit outer side with the rational support space $V$ of Paper 36, prime order $p\ge11$, common area $A=3/p$. On each parallelogram choose either ordered pair of adjacent lengths $(w,z)$. On a trapezoid choose leg and mean base, so the bases are $z\pm w/2$. For a tile with five or six formal slots take
+$w=x_0+x_1,z=x_0+x_2,r=(x_0,v)$ with means and signed half-difference as in Paper 32. For four slots $r$ is empty. Use $W,Z,J,l$ for the resulting width, second factor, residual and frame maps. Total area gives
+\[
+ (Wq)^\top Zq-\|Jq\|^2=3(lq)^2 .
+\]
+All squares here are bilinear under complexification. Thus
+$\Omega(q',q)=(Wq')^\top Zq-(Jq')^\top Jq-3(lq')(lq)$
+is skew by polarization. On the real kernel of $W$, both $J,l$ vanish and $Z$ maps into $U^\perp$, $U=WV$. This map is injective by recovery of all slots. Since $\dim V=p$, it is onto. Consequently $J,l,\Omega$ descend to $R,\lambda,\omega$ on $U$ over the rationals.
+
+\begin{theorem}
+The equal-area system with nonzero widths and unit side is equivalent to $\lambda(u)=1$ and, for $v\in U_0=\ker\lambda$,
+\[
+ v^\top B(u)-(Rv)^\top Ru-\omega(v,u)=0,\qquad
+ B_i(u)=(A+\|R_i u\|^2)/u_i .
+\]
+Every pole-free complex solution is real, the Jacobian is nonsingular, and every nonempty bounded sign chamber contains exactly one solution. Each other chamber contains at most one.
+\end{theorem}
+\begin{proof}
+Substitute $u=Wq$ to obtain necessity. Testing with $u$ gives $pA=3$ for the left expression. Extending linearly to all $v$ gives $3\lambda(v)$. For any lift $q$, $B(u)-Zq\in U^\perp$ and the kernel isomorphism gives precisely one correction.
+
+Subtract the equations for $u,u'$ and test by their difference. Skew terms cancel. The contribution at one position, writing $w,w',r,r'$ for its readings, is
+\begin{align*}
+ &(w-w')\left(\frac{A+\|r\|^2}{w}-\frac{A+\|r'\|^2}{w'}\right)-\|r-r'\|^2\\
+ &\hspace{12mm}=-A\frac{(w-w')^2}{ww'}-ww'\left\|\frac r w-\frac{r'}{w'}\right\|^2.
+\end{align*}
+For real solutions with the same signs every term is nonpositive. With $u'=\bar u$ every term is nonnegative because the differences are purely imaginary. In either case equality forces identical widths. Infinitesimally the first term gives a strictly negative quadratic form on nonzero directions, proving nonsingularity.
+
+Multiply every residual quadratic and skew term by $t\in[0,1]$. At zero the equations are stationarity of $A\sum\log|u_i|$ on the chamber, strictly concave with a maximum inside a bounded chamber. The Jacobian argument persists. If solutions approached a boundary, test with $u-u_*$ for one fixed interior point. Each term $(1-u_{*,i}/u_i)(A+t\|R_i u\|^2)$ is bounded above, with one tending to minus infinity. Remaining terms are bounded. Thus the parameter set is closed as well as open. A zero-dimensional chamber is immediate.
+\end{proof}
+The equations are formal. Segment order, positivity and prescribed zero slots must still be checked for a geometric realization.
+
+\section{A quadrilateral frame}
+Take $k<p$ four-slot tiles filling a parallelogram or trapezoid frame with one run per side and no extra turns, as in Paper 38. Include the frame as face zero. With $n=k+1$ the $k+3$ support readings modulo translation give $n$ parameters since there are no three-obtuse junctions. Give the second outer factor a negative sign, $y_0=-z_0$, $y_i=z_i$ otherwise. The space $\mathcal L=\{(Wq,Yq)\}$ is maximal isotropic of dimension $n$ for $w^\top y$, and actual products are $a_i A$ with $a_0=-k$, $a_i=1$ otherwise. Hence $W^\top Y=-Y^\top W$ and $Y\ker W=(\im W)^\perp$. Holding $w_0$ fixed in a sign chamber gives uniqueness by the preceding reciprocal difference argument with only the inner terms. This works at any height span.
+
+For comparison the earlier level equations can be recovered directly. Join both opposite pairs of each internal parallelogram, and the bases of each trapezoid, in the contact graph. Call this multiset of links $D$. For each trapezoid write $l,s,u,v$ for its long base, short base and two legs as support labels. Internal positions satisfy
+\[
+ F_i(q)+\tfrac p6(Cq)_i=0,\quad F_i(q)=\sum_{ij\in D}\frac1{q_i-q_j},
+\quad C=\sum_T(e_l+e_s+2e_u+2e_v)(e_l-e_s)^\top .
+\]
+Indeed a trapezoid with signed separation $d=q_l-q_s$ contributes $A/d+d/2,-A/d+d/2,d,d$ on the four runs. Given $b\in\Z$, form a component containing an edge among the links of valuation at least $b$. If at most one frame label occurs, take it as root $r$ or take any member if absent. Multiply by $q_i-q_r$ and sum on the component. Internal links give a positive integer at most $k$, since each face supplies at most one link in that level. Crossing ratios vanish modulo $p$. If $m$ is the smallest link valuation this forces $1+b+m\le0$. In the common-direction specialization, every permutation preserving the equations, face types and order (or reversing order with both endpoints exchanged) fixes the normalized solution by uniqueness. Its $o$ face orbits thus contribute at least $k-o$ losses.
+
+\section{A rank criterion and an algorithm}
+For a set of $k$ four-slot tiles, possibly scattered, let $D_S$ be the map from factor variations to signed sums on support runs. Its columns for parallelograms are differences of unit vectors on opposite supports. For the trapezoid just described they are
+\[
+ D_w=\sigma((e_l+e_s)/2+e_u+e_v),\qquad D_z=\sigma(e_l-e_s)
+\]
+with $\sigma$ the sign of the long base. In particular $w=D_z^\top q,z=D_w^\top q$. The kernel $N_S$ is totally isotropic by internal area cancellation and the actual readings are orthogonal to it.
+
+\begin{theorem}
+For $c$ groups of the same type within each group, put $b=k-c$. Take in each group the two factor-column differences from each nonreference tile to one reference tile, forming $D_F$. Then $\rank D_F\ge b$. Equality forces congruence within each group.
+\end{theorem}
+\begin{proof}
+The space $F$ of zero factor sums within groups is hyperbolic of dimension $2b$. The kernel in it has dimension at most $b$. At equality it is its own orthogonal complement in $F$. Subtracting the group means from the actual vector gives a vector in $F$ orthogonal to the kernel, hence isotropic. Yet in a group $C$ its contribution is
+\[
+ \frac1{|C|}\sum_{i<j,\ i,j\in C}(w_i-w_j)(z_i-z_j)
+ =-\frac A{|C|}\sum_{i<j,\ i,j\in C}\frac{(w_i-w_j)^2}{w_i w_j}.
+\]
+All terms vanish, determining identical factors and thus shapes.
+\end{proof}
+Mixed grouping gives at most one shape per represented type in each group. A single forced pair at rank equality would itself be a receiver, since it supports a nonzero internal variation. Thus within a minimal frame of at least three tiles every nontrivial equality grouping of like types loses at least two shapes.
+
+On the entire frame, equality is equivalent to preservation of $\mathcal L$ by class averaging $P$ fixing face zero. At equality every projection onto $F$ of an element of $\mathcal L$ belongs to the maximal isotropic kernel by orthogonality. Conversely splitting $\mathcal L$ between $F$ and its complement forces the maximal possible dimensions in both. The same rank condition agrees with the perimeter test. In the full space perimeter differences have rank $b$ by the independent perimeter argument in \emph{Polar}. For a frame, projecting all global motions onto its tiles already gives the full frame space on internal lengths. Indeed $r(S)=k+1$ for this receiver, and the frame image has that dimension. Hence the class-difference rank is exactly $\rank D_F$.
+
+To include both choices on each parallelogram, start with singleton exterior coordinates, one colour for all parallelogram factors, and distinct colours for legs and mean bases. Let $\Pi$ be the ordinary orthogonal projector onto $\mathcal L$. Split each colour using the partner's current colour and the sums of the corresponding row of $\Pi$ over each colour class. At stability the partner involution permutes classes and the class-constant space is preserved by $\Pi$, equivalently class averaging preserves $\mathcal L$ by symmetry. No admissible finer colouring can be split by a step, since each current row sum is a sum of its finer row sums. This proves coarseness after at most $2n$ rounds. A class paired with itself would consist of both factors of $m$ parallelograms and contribute $m(A-\mu^2)\le0$ at mean $\mu$. Equality requires all factors $\sqrt A$, irrational. The other classes contribute nonpositively by the covariance formula. Thus self-pairing is impossible.
+
+The same averaging suffices for five- and six-slot tiles if aligned six-slot tables, with true missing slots zero, are preserved as a space under class averaging. The total area of the residual table must be $3(lq)^2\ge0$, whereas each class contributes the average sum of pairwise difference areas, nonpositive by Paper 32. Equality forces identical aligned slots.
+
+\paragraph{Finite-field test.}
+Double the leg-difference columns of $D_F$ and let the resulting rank modulo $p$ be $r_p$. Write $b_T=\sum_{C\ {\rm trapezoid}}(|C|-1)$. Equality follows if
+\[
+ r_p\le b,\qquad p^{b+1-r_p}>6^{b_T}\min(2^{b+1},\prod_C |C|^2).
+\]
+Indeed in each minor of order $b+1$ subtract integer combinations of independent rows modulo $p$, gaining the stated divisibility. Expand columns as differences. Each reference column occurs at most once per factor in a nonzero term. Thus the number of terms is at most the stated minimum. Ordinary columns are incidence differences, with minors zero or signed units by sparse expansion or row dependence. Each doubled special column has absolute sum at most six. This bounds all the minors strictly below their required divisor.
+
+\section{The spread of denominator exponents}
+For each actual pair, including the signed outside pair, the valuations sum to $-1$. Write them as $m_i,-1-m_i$ with $m_i\ge0$, and put $e_i=1+m_i$. Let $t$ count trapezoids including the outside when applicable.
+\begin{theorem}
+In a frame, $p^{2(\max e_i-\min e_i)}\le6^t$. For scattered tiles with $a=k-\dim N_S$, sort distinct $m_i$ and remove the largest $a-1$ successive gaps, or all if fewer. The sum of the remaining gaps is at most $\lfloor\log_p(6^t)\rfloor$.
+\end{theorem}
+\begin{proof}
+Use the row space $\mathcal L$ for a frame and $N_S$ for scattered tiles. Divide each coordinate by its actual value $\xi_j$, then reduce the integral lattice at $p$ to $H$. Row basis dimensions are preserved. Pivot on a nonzero maximal minor of minimum valuation, and every replacement ratio is integral at $p$. The normalized form pairs partners with coefficients $a_i$ in the frame and one elsewhere. In the frame $H=H^\perp$ and $\mathbf1\in H$. In the scattered case $H$ is isotropic and $\mathbf1\in H^\perp$ for this form. No nonempty proper set of complete pairs can split off in the frame, as its truncated ones vector would have nonzero signed area modulo $p$. In the scattered case each split block has dimension at most its number of pairs minus one by the same argument at maximal dimension. Thus at most $a$ independent blocks occur.
+
+Let $\delta$ be the valuation spread of nonzero maximal minors before scaling. It is invariant under row basis change. For scattered tiles use complementary minors of $D_S$, as seen from bases $[I\ C]$ and $[-C^\top\ I]$. For the frame use the support matrix itself. The previous incidence expansion, doubling at most $t$ special columns by units at $p$, gives $\delta\le\lfloor\log_p(6^t)\rfloor$. For any column basis of $H$, the original minor valuation minus the sum of weights $\eta_j=\nu_p(\xi_j)$ on that basis is minimal. Thus the spread of basis weight sums is at most $\delta$.
+
+Write $r(J)$ for the projection dimension of $H$, $\lambda(J)=r(J)+r(J^c)-\dim H$. For successive distinct weights $\beta_j<\beta_{j+1}$ let $J_j$ be the upper level set beginning at $\beta_{j+1}$. Greedy selection of independent columns in decreasing and increasing order respectively gives the exact spread
+$\sum_j(\beta_{j+1}-\beta_j)\lambda(J_j)$, since the maximum number selected from $J$ is $r(J)$ and the minimum $\dim H-r(J^c)$. A zero $\lambda$ means coordinate projection splits the space. Each gap among the $m_i$ occurs twice, once on each side, up to complementation. If both coefficients vanish then their union splits off complete pairs. Nested split projections commute, so at most $a-1$ such gaps occur in the scattered case. In a frame the coefficients for partner sets are equal. Indeed ordinary duality preserves $\lambda$ by the projection dimension formula $r^\circ(J)=|J|-\dim H+r(J^c)$, and the ordinary dual is the partner swap followed by unit scalings. Thus both coefficients are at least one in the frame. Summing proves the theorem.
+\end{proof}
+
+\section{Which layers must carry a pole?}
+A maximal isotropic frame space admits coordinates choosing one factor per face. Choose a nonzero coordinate, set it to zero, and project away its pair. The kernel would pair nontrivially with that coordinate, so is zero. Induct on the remaining pairs. Make the choice on the reduced space and lift it. The partners then satisfy $b=Kx$ with $K^\top=-K$. In these coordinates $\rank K_{I,I^c}=|I|-\dim N_I$ for interior faces $I$, by setting the outside coordinates to zero and using the seam kernel. In particular a minimal frame has cross rank at least two on each split with at least two faces per side.
+
+The entries $X_{ij}=x_i K_{ij} x_j/A$ at the actual solution are integral at $p$ since the normalized partner matrix has entries $X_{ij}/a_i$ in the lifted pivot basis. Their row sums are $a_i$. The graph of unit entries is connected because a proper cut has nonzero signed sum modulo $p$. If $p^2>6^t$, all $m_i=m$ and each nonzero $K_{ij}$ is a unit. Swapping the chosen pair of columns at $i,j$ gives minor ratio $\pm K_{ij}^2$, with valuation of magnitude at most one. No two low coordinates can then be joined, by integrality of $X$. The unit graph runs between high and low choices, and connects the entire space of high readings through the corresponding block of $K$.
+
+A trapezoid is marked when its leg has a pole. Let $h$ count marked faces. In the high-coordinate support matrix $H_+$ only those rows use a mean base, all others are differences. Join rows sharing a support column. For a proper component $B$ with $h_B$ marks put $m_B=\min_{i\in B}m_i$ and $m_*=\min_i m_i$. Then
+\[
+ 6^{h_B}\ge p^{1+m_B+m_*}.
+\]
+Indeed truncate the actual high vector to $B$. Disjoint supports make it achievable. Solve for positions $q'$ by a full-rank minor of the component, doubling marked rows. Its determinant has valuation $\gamma$ with $p^\gamma\le6^{h_B}$. Cramer's rule gives positions of valuation at least $m_B-\gamma$. Pairing with the low matrix $G$ gives
+$(H_+q')^\top Gq=-(H_+q)^\top Gq'=A\sum_{i\in B}a_i$,
+of valuation $-1$. This proves the bound.
+
+Use the height lift of Paper 38. High rows use one height except for marked trapezoids, which use three consecutive heights. Each intermediate height has a trapezoid cycle. Its signed leg lengths sum to zero, so a cycle carrying a pole has at least two marks. They are in the same high-support component since consecutive rows share a base. If $h=0$ the component bound gives connectivity and height span $R\le2$. Otherwise every component contains a mark. If $s_B$ middle heights carry marks there, $2s_B\le h_B$ and at most $2s_B+1$ heights are covered by connectedness. Thus $R\ge3$ forces $h\ge2\lceil(R-1)/3\rceil$, and connectivity gives $h\ge R-2$. These conclusions bound denominator distribution. The strict rank example in Paper 09 illustrates why the separate congruence criterion matters.
+
+\section*{Sources and contributions}
+\small\raggedright
+This article consolidates the project notes \file{Hexagon-Skew}, \file{Hexagon-Scale}, \file{Hexagon-Core}. Numbered companion papers refer to the two volumes of \emph{Hexagon studies}. 
+\par CazzoKenny directed the project, selected the questions and requested the comparisons and verification. GPT-6.3 Astra developed the project derivations, calculations and draft arguments. \AIcredit
+\end{document}

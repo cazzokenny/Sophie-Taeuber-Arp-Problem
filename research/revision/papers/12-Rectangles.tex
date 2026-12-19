@@ -1,0 +1,385 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=182mm,paperheight=248mm,left=16mm,right=16mm,top=18mm,bottom=18mm]{geometry}
+\usepackage[no-math]{fontspec}\usepackage{amsmath,amssymb,graphicx,xcolor}
+\usepackage{fancyhdr}
+\setsansfont{Latin Modern Sans}
+\setmainfont{Latin Modern Roman}
+\definecolor{navy}{HTML}{173653}
+\definecolor{teal}{HTML}{056B62}
+\definecolor{ink}{HTML}{192D3F}
+\definecolor{muted}{HTML}{4F6473}
+\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}
+\setlength{\headheight}{20pt}\addtolength{\topmargin}{-6pt}\setlength{\headsep}{9pt}
+\setlength{\footskip}{24pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\bfseries\color{teal}\fontsize{8}{9}\selectfont MONDRIAN PARTITIONS  /  FIXED ENERGY}
+\fancyhead[R]{\sffamily\color{muted}\fontsize{8}{9}\selectfont SUPPLEMENT B\quad /\quad 17 DEC 2026}
+\fancyfoot[L]{\sffamily\color{muted}\fontsize{8.5}{10}\selectfont Rational rectangle tilings\quad /\quad Revised research draft}
+\fancyfoot[R]{\sffamily\bfseries\color{navy}\small\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{teal}\leaders\hrule height 0.6pt\hfill}}
+\newcommand{\head}[1]{\par{\sffamily\bfseries\color{navy}\fontsize{17}{20}\selectfont #1\par}\vspace{2pt}}
+\newcommand{\key}[1]{{\sffamily\bfseries\color{teal}#1}\enspace}
+\newcommand{\captext}[1]{{\sffamily\color{muted}\fontsize{9.3}{11.3}\selectfont #1\par}}
+\newcommand{\fin}{\hfill\ensuremath{\square}}
+\newcommand{\val}{\nu_2}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\RR}{\mathcal R}
+\emergencystretch=1.5em
+\raggedbottom
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\art}[2]{\par\centerline{\includegraphics[width=#1\linewidth]{#2.pdf}}}
+\newcommand{\base}{\mathcal{B}}
+\newcommand{\sect}[1]{\par\vspace{2pt}{\sffamily\color{navy}\bfseries\large #1\par}}
+\begin{document}\color{ink}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{3pt}
+\newcommand{\pg}[1]{\newpage\head{#1}}
+\newcommand{\Fp}{\mathbb F_q}
+\newcommand{\vnu}{\nu_q}
+\newcommand{\sm}[1]{{\sffamily\bfseries\color{teal}\small #1}}
+\head{Repeated rectangles in rational tilings}
+\key{Question.} A unit square is dissected into $n\ge2$ axis-parallel rectangles of area $1/n$ with rational coordinates. Can all their widths be different? A repeated width forces a translated copy, since the heights then agree too.
+
+\art{.93}{supp-seven}
+\centerline{\makebox[.47\linewidth]{\sm{Real lengths / seven shapes}}\makebox[.47\linewidth]{\sm{Rational lengths / four shapes}}}
+\captext{The same seven-edge network produces both squares. Letters mark equal widths. The right-hand realization allows a four-way junction. Section 5 gives the exact lengths.}
+\sect{Three results}
+\key{A. Finite, computer-assisted.} For $2\le n\le22$ the maximum number of different widths is exactly $n-1$. In particular, an integer perfect Mondrian square, if it exists, has at least 23 tiles regardless of the side length.
+
+\key{B. Location, computer-assisted.} Call two tiles aligned if their projections on at least one fixed coordinate axis are the very same interval. An aligned pair is unavoidable through 19 tiles. With all such pairs forbidden, the sharp maxima for the number of widths at $n=20,21,22$ are $10,11,18$ respectively.
+
+\key{C. All sizes, analytic.} On a wheel with a distinguished edge removed, an odd number of rim vertices precludes rationality. An even number forces a single rational solution with reflection symmetry for a removed spoke. Duality treats a removed rim edge.
+\vfill
+\captext{Research draft with reproducible code. A and B allow arbitrary junctions and arbitrary rational denominators. C is proved without the enumeration. Paper 07 uses the independent 24-rectangle square of platers and contributors.}
+
+\pg{1\quad From a dissection to two potentials}
+Normalize the outer rectangle to the unit square by scaling the two axes separately. We require rational coordinates after normalization. Integer lengths suffice, since tracing a horizontal or vertical generic cross-section expresses a cut position as a sum of lengths. The number of different widths and the alignment condition are invariant under this scaling.
+
+\sect{The horizontal segments}
+Take one vertex for each maximal connected horizontal segment in the union of the tile boundaries, including the outer bottom $s$ and top $t$. Associate one edge to each tile, joining its lower segment to its upper one. This gives a plane graph $G$. Draw a vertical arc inside each tile before contracting the segments. The poles $s,t$ are cofacial, so add a marked edge $e_0=st$ in the exterior to form $H$.
+
+Write $h_i$ for the level of a segment, with $h_s=0$ and $h_t=1$. A tile on an edge $ij$ has
+\[
+        \text{height}=|h_i-h_j|,\qquad
+        \text{width}=\frac{1}{n|h_i-h_j|}.
+\]
+Along an interior segment the widths above it and below it have the same sum. Counting only ordinary edges and keeping multiplicity gives
+\[
+        g_i=\sum_{j\sim i}\frac{1}{h_i-h_j}=0
+        \qquad(i\ne s,t).\tag{1}
+\]
+This is the unit-energy specialization of the enharmonic equation of Abrams and Kenyon [1]. The marked edge is excluded from (1).
+
+\sect{A slightly larger problem}
+Allow any connected plane $G$ with $n$ edges and the indicated exterior edge. A proper solution of (1) has unequal potentials at adjacent vertices. Nonadjacent vertices may share a level. At each interior vertex some neighbour is higher and another is lower. Following strict increases and decreases proves $0<h_i<1$ in the interior and places every edge on a simple $s$--$t$ path.
+
+Summing first $g_i$ and then $h_i g_i$ over all vertices gives
+\[
+              \sum_i g_i=0,\qquad \sum_i h_i g_i=n,
+              \qquad (g_s,g_t)=(-n,n).\tag{2}
+\]
+Each edge contributes one to the second sum. We prove the exclusions for these plane networks. Only the forward construction from tilings is needed.
+
+\pg{2\quad Why the dual keeps the arithmetic}
+Give each directed ordinary edge the antisymmetric current $1/[n(h_i-h_j)]$. On the marked edge put $+1$ from $s$ to $t$, and $-1$ in reverse. By (2) this is a circulation on $H$.
+
+\key{Face potential.} When crossing a directed edge from one side to the other, add its signed current, with a consistent choice of side. Any closed dual walk has total increment zero. For a simple circuit this follows by summing divergences inside it, and general walks split into simple circuits and retracings. Thus the face potential $h^*$ exists, up to an additive constant. Choose its two values across $e_0$ to be 0 and 1, interchanging the face names if necessary. For each ordinary edge $e=ij$,
+\[
+                |\Delta h^*(e^*)|=\frac{1}{n|h_i-h_j|}.\tag{3}
+\]
+No edge of $H$ is a bridge, by the path property in §1. The dual with $e_0^*$ deleted is connected since $e_0$ is not a loop.
+
+On a face away from $e_0$, summing reciprocal dual differences gives, up to a global sign, $n$ times the sum of successive primal differences around its boundary. This telescopes. The dual therefore solves (1) with the same $n$. Applying the construction twice recovers the original differences up to a sign. Rationality is preserved.
+
+\sect{Reading both projections}
+For a tile, the two endpoint levels of $e$ give its vertical projection. The two face levels at $e$ give its horizontal projection, up to a common reflection. To see the latter, assign each side of a tile arc the abscissa of the corresponding vertical tile side. These labels agree in each successive corner at a contracted horizontal segment. Consecutive tiles above or below meet at a common abscissa, and the two extreme ends match across the segment. At the top and bottom the exterior edge supplies 0 and 1. These labels have the prescribed increments, so uniqueness gives the claim.
+
+Put $d=n-\#\{|\Delta h(e)|:e\ne e_0\}$. We call $d$ the width deficit. Equation (3) preserves it in the dual and interchanges the two projection tests. Thus both tests can be carried out on the smaller of the primal and dual vertex sets. If $V,F$ refer to $H$, we may require
+\[
+                        V\le F,\qquad V+F=n+3.\tag{4}
+\]
+
+\pg{3\quad A wheel at every size}
+Let $H$ be a cycle with $k\ge3$ vertices joined to a hub. Mark one spoke. The hub has potential 0 and the marked rim vertex has potential $x_0=x_k=1$. The ordinary network has $2k-1$ edges.
+\art{.94}{supp-network}
+\captext{From left to right, $k=4,5,6$. The dashed spoke is the marked edge. The equations use only solid edges. The terminals are $s$ at the hub and $t$ on the rim.}
+
+\key{Theorem C.} More generally, assign energy $a>0$ to each rim edge and $b>0$ to each ordinary spoke. Suppose $a,b$ are rational with $\val(a)=\val(b)$, where $\val$ denotes the exponent of 2. If $k$ is odd there is no proper rational solution. If $k$ is even there is exactly one, symmetric under $i\mapsto k-i$. With $a=b=1$ it has exactly $k$ distinct absolute drops, one single and $k-1$ pairs. The unit case has the same counts for a marked rim edge by duality.
+
+\sect{Eliminate the interior levels}
+For $1\le i<k$, write
+\[
+ \frac{a}{x_i-x_{i-1}}+\frac{b}{x_i}+\frac{a}{x_i-x_{i+1}}=0,
+ \qquad r_i=\frac{x_i}{x_i-x_{i-1}},\quad D_0=1+b/a.
+\]
+Define $r_k$ by the same fraction. The positive weights retain the maximum principle. Multiplying the equation by $x_i/a$ gives
+\[
+ r_{i+1}=r_i+D_0,\qquad
+ \frac{x_i}{x_{i-1}}=\frac{r_i}{r_i-1}.
+\]
+Thus $r_i=r+(i-1)D_0$, $r=r_1$, and the closure condition is
+\[
+               \prod_{i=1}^k\frac{r_i}{r_i-1}=1.\tag{5}
+\]
+No factor has zero numerator or denominator. We have $D_0>1$ and $\val(D_0)\ge1$. These two facts will do the work.
+
+\pg{4\quad Why rationality forces reflection}
+An element is integral at 2 if its reduced denominator is odd. If $r$ is integral at 2 then all $r_i$ have the same parity. In the cleared equation (5) exactly one side is even, which is impossible. Write $\val(r)=-e<0$. Each factor in (5) is $1+1/(r_i-1)\equiv1+2^e\pmod{2^{e+1}}$. Hence $k$ is even.
+
+Put $k=2l$, $z=r+(k-1)D_0/2-1/2$. Pair terms equidistant from the middle. Equation (5) becomes
+\[
+ \prod_{j=1}^l(1+U_j)=1,\qquad
+ U_j=\frac{2z}{(z-1/2)^2-((2j-1)D_0/2)^2}.\tag{6}
+\]
+Suppose $z\ne0$. The valuation of $z-1/2$ is $-e$ and each denominator in (6) has valuation $-2e$. Thus $B=\val(U_j)=1+\val(z)+2e\ge3$. Indeed $\val(z)\ge-e$ for $e\ge2$, while $z$ is integral at 2 for $e=1$.
+
+For $u\ge0$, subtraction of the two denominators at $j$ and $j+2^u$ has valuation at least $u+2$, since the two odd squares differ by a multiple of $2^{u+2}$ and $D_0/2$ is integral at 2. Consequently
+\[
+                  \val(U_{j+2^u}-U_j)\ge B+u+2.
+\]
+A product of $2^u$ consecutive factors differs from 1 by a number of valuation exactly $B+u$. This holds at $u=0$. To double a block, write its two half products as $P,Q$. Then $P\equiv Q\pmod{2^{B+u+2}}$ and $\val(P^2-1)=B+u+1$ since $\val(P+1)=1$. This proves the induction. Writing $l$ as an odd multiple of $2^u$ gives the same leading valuation $B+u$ for the full product minus 1. This contradicts (6).
+
+Therefore $z=0$ and
+\[
+                      r=\tfrac12-(k-1)D_0/2.\tag{7}
+\]
+Now $r_{k+1-i}=1-r_i$. The first half are negative and the second half exceed 1. Ratios come in reciprocal pairs, so the reconstructed $x_i$ are positive, decreasing then increasing, with $x_{k-i}=x_i$ and $x_k=1$. This proves existence and uniqueness.\fin
+
+\pg{5\quad Counting the pairs and seeing the split}
+For unit energies, $D_0=2$ and $r=3/2-k$. The $l$ different ordinary spoke drops $x_1,\ldots,x_l$ are units at 2, because each ratio is a quotient of odd integers. The rim drops $\Delta_i=x_i-x_{i-1}=x_i/r_i$ have valuation 1. They cannot match a spoke. For $1\le i<l$,
+\[
+                \left|\Delta_{i+1}/\Delta_i\right|
+                  =\left|r_i/(r_i+1)\right|>1.
+\]
+The rim therefore gives $l$ further values. Reflection pairs all edges except the middle spoke. The dual of a wheel is a wheel with spokes and rim interchanged. This proves the remaining assertions of C.\fin
+\art{.98}{supp-family}
+\centerline{\makebox[.32\linewidth]{\sm{7 tiles / 4 widths}}\makebox[.32\linewidth]{\sm{11 tiles / 6 widths}}\makebox[.32\linewidth]{\sm{15 tiles / 8 widths}}}
+\captext{The rational solutions. A common colour within a square denotes a common width.}
+
+\sect{The seven-tile example on page 1}
+At $k=4$ the cleared closure polynomial is $(2r+5)(2r^2+10r+3)$.
+
+The rational branch gives $(x_1,x_2,x_3)=(5/7,5/21,5/7)$. The other two roots $(-5\pm\sqrt{19})/2$ interchange under reflection. The plus sign gives
+\[
+            (x_1,x_2,x_3)=
+          ((8-\sqrt{19})/15,\ 3/5,\ (8+\sqrt{19})/15).
+\]
+For labels 1 through 7 on the left, the shorter sides, to within $0.00002$, are
+\[
+ .24274,\quad .23810,\quad .17339,\quad .18865,\quad .35726,\quad .22393,\quad .17607.
+\]
+Direct substitution using $4.35889<\sqrt{19}<4.35890$ gives disjoint bounds. All seven shapes differ even allowing a quarter-turn. On the right the widths of A, B, C, D are $1/5,1/2,3/10,3/5$. A four-way contact allows two equal-level vertices to be retained separately. Merging the segments there would change the network description.
+
+{\small\key{Drawing the squares.} Stand the ordinary spokes side by side on the base in index order, with heights $x_i$, widths $b_i=1/(nx_i)$, and right ends $S_i=\sum_{j\le i}b_j$, $S_0=0$. Equation (2) gives $S_{k-1}=1$. The signed rim widths satisfy
+\[
+ \frac1{n(x_{i-1}-x_i)}=T-S_{i-1},\qquad T=\frac1{n(1-x_1)},
+\]
+by subtracting consecutive terms using (1). Place rim tile $i$ between abscissas $S_{i-1},T$ and heights $x_{i-1},x_i$. In the examples the heights fall then rise. At each generic height above the minimum the two active rim tiles fill exactly the gap between the standing spokes, meeting at $T$.\par}
+\pg{6\quad A finite denominator bound}
+Let $q$ be any prime, $\vnu$ its additive valuation with $\vnu(0)=+\infty$. Congruences of rational numbers mean a lower bound on the valuation of their difference. For a proper rational solution on $n$ ordinary edges, we claim
+\[
+       -\vnu(n!)\ \le\ \vnu(h_i-h_j)\ \le\ \vnu((n-1)!)
+       \qquad(ij\in G).\tag{8}
+\]
+In particular each $n!h_i$ is integral. For $q>n$ every edge difference is a unit at $q$.
+
+\key{Counting edges in a class.} Fix a rational centre $r$. Let $B_t$ be the vertices with $\vnu(h_i-r)\ge t$, and $K_t$ the number of edges contained in $B_t$. Suppose $1\le a\le b$ and $K_a=K_b$. An edge leaving $B_b$ goes outside $B_a$, since no internal edge was lost. Take $r'$ equal to the potential of the unique pole in $B_b$ if there is one, and $r'=r$ otherwise. The class cannot contain both poles.
+
+Set $f_i=h_i-r'$ on $B_b$ and 0 elsewhere. By (1) and the choice of $r'$,
+\[
+       0=\sum_i f_i g_i=\sum_{ij\in G}\frac{f_i-f_j}{h_i-h_j}
+          \equiv K_b\pmod{q^{b-a+1}}.\tag{9}
+\]
+An internal edge contributes one. A crossing numerator has valuation at least $b$ and its denominator has valuation at most $a-1$.
+
+\key{Bound the run lengths.} If an edge difference has valuation $H>0$, centre the classes at one endpoint and take $t=1,\ldots,H$. Every $K_t$ lies between 1 and $n-1$, since the edge remains inside and at least one pole is outside. The counts decrease weakly. A run at value $j$ lasts at most $\vnu(j)$ steps by (9). Summing over the possible values gives the upper bound in (8).
+
+Apply the upper bound on the dual network to $1/[n(h_i-h_j)]$ to obtain the lower bound. Summing differences along a path from $s$ gives $n!h_i\in\Z$.\fin
+
+\sect{A quick check on a published example}
+For the twelve-edge graph in [1, Fig. 3] take $q=13$. Label the two interior rows $2,3,4$ and $5,6$ left to right, with top 1 and bottom 0. Among the $13^5$ assignments, 136,510 have no zero edge difference. Testing (1) at vertices 2 through 6 leaves $10,556$, $798$, $48$, $1$, then $0$. This rules out all rational branches of that graph.
+
+\pg{7\quad Reducing a large network to a core}
+Here is the reduction used for both finite theorems. Call an edge pair aligned when the two unordered endpoint levels are equal on the primal or on the dual. Take any one of the following conditions, where $b\ge0$ is fixed.
+\[
+              d=0 \qquad\text{or}\qquad
+              \text{no aligned pair and }d\le b.\tag{10}
+\]
+Both forbid parallel ordinary edges. Suppose a proper rational plane solution of the chosen kind exists, and minimize its order $n\ge2$. We show $H$ is simple and 3-connected.
+
+\sect{Finding a smaller piece}
+There is an interior vertex, since otherwise the ordinary edges would be parallel. The graph $H$ has no cut vertex. Indeed, the marked edge joins the two poles, and a component cut off from both would have only one boundary value. Strict ascent and descent from any vertex there are impossible.
+
+If an ordinary $st$ edge exists, take $u=s,v=t$ and a component $C$ after deleting $u,v$. Otherwise, if $H$ has a separating pair $u,v$, choose a component $C$ of $H-\{u,v\}$ containing neither pole. This is possible since any surviving poles are joined by the marked edge. In either case the component is adjacent to both $u$ and $v$ by absence of cut vertices.
+
+Keep $C$ and every edge from it to $u$ or $v$. Omit all other edges, in particular any $uv$ edge. The number $m$ of kept edges satisfies $2\le m<n$. The strict upper bound follows from the removed ordinary $st$ edge in the first case and from another component with ordinary edges in the second. Every omitted component attaches to both $u$ and $v$. A path through the omitted part supplies a place for a new marked $uv$ edge.
+
+The values at $u,v$ differ, by the same maximum argument applied inside $C$. Replacing each retained potential by
+\[
+                        \frac{h_i-h_u}{h_v-h_u}
+\]
+preserves properness and (1) in $C$. The width deficit cannot increase on restricting to fewer edges and scaling all their drops by a common factor. Indeed, deleting one item from a list lowers its number of distinct values by at most one. This suffices for the first condition in (10). The second also needs the dual positions.
+
+\pg{8\quad Keeping track of both projections}
+\key{The two attachment vertices.} At $u$ the kept edges occur in one cyclic block, as do the omitted edges. Otherwise two kept edges separated by omitted edges on both sides could be joined through $C$ to form a simple cycle through $u$ avoiding $v$. The two separated omitted edges each have a continuation to $v$ avoiding this cycle after leaving $u$. They would reach the same vertex from opposite sides of a Jordan curve, a contradiction. The same proof works at $v$.
+
+Replace the omitted block at each attachment by the new marked edge. On either side of every kept edge retain its original face label. At each corner between successive kept edges of the new map the two labels agree, since this was an original corner. The new edge is not a bridge. A face touching it has one boundary walk of ordinary edges after dropping that edge, so its retained labels also agree. Thus the retained labels consistently assign a value to every new face.
+
+\key{Scaling.} For the new graph the signed dual increment on every ordinary edge is the old one multiplied by
+\[
+                            \frac{n(h_v-h_u)}{m}.
+\]
+The dual after removal of the marked edge is connected. Hence its normalized potentials are the same affine transform of all the old retained face labels, up to an overall reflection. Neither projection acquires a new equality. This contradicts minimality for the second condition in (10) as well.
+
+\sect{Conclusion of the reduction}
+So $H$ is simple and has no separating pair. With three vertices the sole interior vertex would have to join both poles and there would be an ordinary $st$ edge, already excluded, or two equal drops along a path of length two. In the latter case the two dual intervals also coincide, since each has length 1. Consequently $H$ has at least four vertices, is 3-connected, and has at least six edges. Thus $n\ge5$.
+
+If necessary take the dual. It is another minimum solution for the same condition, so the argument applies there as well. This proves that it suffices to inspect simple 3-connected sphere maps satisfying (4), marked at one edge. A general tiling with a given order need not itself have this form. The reduction finds an obstruction of no larger order.\fin
+
+\pg{9\quad Listing the maps without guessing cuts}
+\key{Generation.} Use the basic Barnette--Grünbaum construction [3, Theorem 19]. Every simple 3-connected graph can be built from $K_4$ by the following operations while maintaining simplicity and 3-connectivity.
+
+\begin{enumerate}
+\item Add an edge between two nonadjacent vertices.
+\item Subdivide one edge and join the new vertex to an old vertex other than its endpoints.
+\item Subdivide two distinct edges and join the new vertices.
+\end{enumerate}
+Given a sphere embedding of the final graph, reverse its last operation by deleting the new joining edge and smoothing any new degree-two vertices. This yields an embedding of the predecessor, with the two joining sites on a common face. Iteration ends at the tetrahedron. Hence trying every eligible pair of sites on every face generates all required embeddings. The generator keeps both sides of the bound $V\le F$ for further expansion, imposing it only when outputting marked cases.
+
+\key{Removing duplicates.} For an oriented starting edge and one choice of cyclic sense, assign its endpoints the first two labels. Process vertices in queue order, starting each rotation at its discovery parent, or at the opposite endpoint for the initial two. Give each unseen neighbour the next label and append it to the queue. Record every cyclic neighbour list in this order, separated by exclamation marks. The word determines all rotations and the starting edge. Identical words thus decode to identical maps.
+
+Minimize over both senses and all directed starts with the lexicographically smallest ordered degree pair. This is an invariant choice of starts. For a marked edge minimize just over its two directions and both senses, deleting duplicates within the map. Exchanging poles amounts to replacing $h$ by $1-h$. No order of the real levels or pattern of junctions is prescribed.
+
+\sect{Size check}
+There are $1,645,576$ unmarked maps at 23 edges, of which $822,788$ satisfy (4). They give $18,851,577$ marked cases at $n=22$. For every edge count 6 through 23, the number of unmarked maps agrees with the sequence of polyhedra by number of edges [4]. This is a check on the implementation. The coverage argument uses the construction above.
+
+\pg{10\quad Exhaustive rational reconstruction}
+For each marked map select a prime $q>n$. Equation (8) shows that reduction of any rational solution gives a proper solution over $\Fp$. Include the pole equations (2). If an assigned vertex $i$ has just one unknown neighbour $j$, let $T$ be the sum of its known reciprocal terms minus its prescribed flux. When $T=0$ this branch fails. Otherwise
+\[
+                         h_j=h_i+T^{-1}\pmod q.
+\]
+If no equation forces a value, branch over all residues at one unassigned vertex. Reject equal adjacent values and check each completed equation. Choices of branching order affect only speed. A repeated residue of two drops never suffices to reject a branch.
+
+\sect{Unique lifting}
+Put $D=n!$, $x=Dh$, with poles fixed at $0,D$. Orient ordinary edges by increasing vertex index and put $y_e=(x_i-x_j)^{-1}$ modulo $M=q^a$. Write $\operatorname{div}$ for outgoing sum minus incoming sum. At a solution modulo $M$ put
+\[
+       \alpha_e=\frac{1-(x_i-x_j)y_e}{M},\qquad
+       \beta_i=\frac{(\operatorname{div}y)_i}{M}\quad(i\ne s,t).
+\]
+Seek new residues $x+Mu$, $y+Mv$ modulo $qM$ with $u_s=u_t=0$. Expanding and reducing the correction equation modulo $q$ gives
+\[
+   v_e=\alpha_e y_e-y_e^2(u_i-u_j),\qquad
+   L_{y^2}u=\beta+\operatorname{div}(\alpha y).
+\]
+The latter matrix is the interior minor of the Laplacian with weights $y_e^2$. It depends only on the original residues. When invertible it gives a unique lift at every step. If any branch has a singular minor the program abandons that prime for the whole map and starts over at a new prime. Failing to find a suitable prime would leave the map unresolved.
+
+\key{Stopping rule.} Each $x_i$ must be an integer in $[0,D]$. Its least nonnegative residue can only increase when the modulus grows by a factor of $q$. A residue above $D$ is conclusive. Once the modulus exceeds $D$ the remaining candidate is unique. Check all edge differences and (1) exactly over the rationals. Record every successful vector, testing its absolute drops over the integers. A vector with all drops distinct or an unresolved map would prevent certification.
+
+\pg{11\quad Enumeration results}
+One row per number of ordinary edges. A map has $n+1$ edges including the marked edge. “Empty” counts marked cases where the accepted field has no proper solution. “Lifts” counts proper residue vectors at the accepted primes, and “Exact” counts rational solution records. The final column is the largest accepted prime.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.11}
+\setlength{\tabcolsep}{7pt}
+\small\sffamily
+\begin{tabular}{rrrrrr}
+\hline
+\sm{$n$} & \sm{Marked} & \sm{Empty} & \sm{Lifts} & \sm{Exact} & \sm{Max $q$}\\
+\hline
+5 & 1 & 1 & 0 & 0 & 7\\
+6 & 0 & 0 & 0 & 0 & ---\\
+7 & 2 & 0 & 2 & 2 & 11\\
+8 & 2 & 1 & 2 & 0 & 11\\
+9 & 8 & 8 & 0 & 0 & 11\\
+10 & 11 & 7 & 4 & 2 & 11\\
+11 & 59 & 34 & 31 & 3 & 13\\
+12 & 94 & 52 & 59 & 4 & 19\\
+13 & 523 & 332 & 237 & 10 & 19\\
+14 & 951 & 662 & 356 & 8 & 29\\
+15 & 5,294 & 3,691 & 1,949 & 20 & 23\\
+16 & 10,523 & 7,258 & 3,954 & 33 & 23\\
+17 & 58,577 & 43,577 & 17,467 & 86 & 29\\
+18 & 123,379 & 96,651 & 31,396 & 96 & 29\\
+19 & 682,060 & 467,045 & 261,304 & 205 & 37\\
+20 & 1,503,677 & 1,034,222 & 567,669 & 354 & 37\\
+21 & 8,244,974 & 5,841,542 & 2,863,205 & 825 & 37\\
+22 & 18,851,577 & 13,590,394 & 6,275,328 & 1,046 & 41\\
+\hline
+All & 29,481,712 & 21,085,477 & 10,022,963 & 2,694 & 41\\
+\hline
+\end{tabular}
+\end{center}
+\key{No map was unresolved.} All $2,694$ exact vectors have a repeated absolute drop. The $8,396,235$ marked cases with nonempty successful fields required lift tests. The counts refer to marked representatives and vectors. Two records can give the same tiling up to reflection or duality. These are not counts of inequivalent geometric realizations.
+
+\sect{Checks on the computation}
+The exact checker reconstructs every recorded vector with fractions and tests the rotations, Euler relation, connectivity after deleting any two vertices, fluxes, drops and widths. A second routine integrates both coordinates, checks disjoint interiors and equal areas, and compares the two lists of intervals. It uses no tolerance. A separate Python solver checks all marked cases through 13 tiles and a deterministic sample above that, 1,112 cases altogether, by solving the residue equations again and using Newton steps that double the precision. Only the C++ search covers every case through 22.
+
+\pg{12\quad Sharpness and the alignment threshold}
+\key{Theorem A.} If any rational tiling with $2\le n\le22$ had all widths distinct, §§7--8 would give a marked case of no greater order with $d=0$. This contradicts §11.
+
+To attain $n-1$, begin with a square, and when $j$ unit shares of area $1/n$ remain, cut off a full strip of area $1/n$. Alternate directions until the final two shares are bisected. At the next cut the dimension spanned by the previous strip is shortened. Both the new strip and the remaining box have strictly smaller extent in that direction. Hence at each step before the bisection the strip differs in ordered dimensions from every later tile. The last two have the same width, so there are exactly $n-1$ widths. All cuts are rational. This includes $n=2$ by direct bisection.\fin
+
+\sect{Forbidding identical projection intervals}
+Among the exact records, only three have no aligned pair. Their orders and width deficits are $(20,10),(20,10),(22,4)$. This follows by reconstructing the face values of §2 as fractions, then comparing the two endpoint sets on each axis separately. The two examples below come directly from these records.
+\art{.94}{supp-offset}
+\centerline{\makebox[.47\linewidth]{\sm{20 tiles / 10 widths}}\makebox[.47\linewidth]{\sm{22 tiles / 18 widths}}}
+\captext{Same letter means equal width. In each square no two horizontal projection intervals coincide, and no two vertical ones coincide. The two J tiles on the left are shifted.}
+
+\key{Theorem B.} For any unaligned example, minimize the order under the second condition in (10) with $b$ equal to its deficit. The three records force order at least 20, deficit at least 10 through order 21, and at least 4 through order 22. For order 21 compress the left square vertically by $20/21$ and add a full top strip of height $1/21$. This adds a new width and no equal projection, since no old tile had width 1. These attain all bounds. In particular a unique repeated pair at any order through 22 must be aligned.\fin
+
+\pg{13\quad A single pair without network symmetry}
+Exactly one of the recorded vectors has width deficit one. It occurs at order 22. The other simple ways to obtain a single pair, such as sequential strip cuts, need not be 3-connected. No uniqueness among general tilings is asserted.
+\art{.615}{supp-near}
+\captext{Each tile is labelled by the two vertices defining its height. DI and EJ are the only congruent pair, even after allowing width and height to be interchanged. Complete rational coordinates are given in \texttt{data/near.log}.}
+
+The common horizontal projection of DI and EJ is $[6/11,190/231]$. Their vertical intervals are $[399/640,63/80]$ and $[21/160,189/640]$. Thus both measure
+\[
+                   \frac{64}{231}\times\frac{21}{128},\qquad
+                   \frac{64}{231}\cdot\frac{21}{128}=\frac1{22}.
+\]
+\key{No smaller box.} For each ordered pair of tiles use the lower left corner of the first and upper right of the second as a candidate box. Any rectangular union occurs on this list. Counting enclosed tiles and testing area equality rules out every proper union with at least two tiles.
+
+\key{No pole-preserving symmetry.} The abstract augmented graph has only the identity automorphism preserving the pole set, even allowing pole exchange. The check starts with both pole assignments and extends all degree- and adjacency-compatible partial bijections. Thus an automorphism swapping the two repeated tiles cannot explain the equality. Both tests are in \texttt{near.py}.
+
+\pg{14\quad Implications for the hexagon}
+\key{Local obstruction.} Any larger rational tiling with all widths distinct cannot contain a rectangular union of 2 through 22 whole tiles. Rescaling such a union to a square would contradict A. There is no restriction on the ambient denominator or on tiles outside the box.
+
+More generally a subnetwork meeting the remainder only at two vertices, with no global pole in its interior and with a path between the attachments through the omitted part, inherits (1) after affine normalization. It cannot be a wheel of §3 with its marked edge removed, at any size, if all the original absolute drops differ.
+
+\sect{Using the earlier two-pentagon reduction}
+We state explicitly the input from the project note [5]. Consider a convex triangular-grid dissection of a regular hexagon into $p\ge7$ equal-area tiles, $p$ prime. Suppose exactly two tiles are not parallelograms, both are pentagons, and their unpaired sides are parallel. Write $p=3m+\rho$, $\rho\in\{1,2\}$. Assume the normalized common absolute difference of opposite side lengths takes its minimum $c=\rho/p$.
+
+In this equality case [5, Theorem B], the outer arms, straightened in their respective lattice bases, are four rectangular regions of counts
+\[
+                       l,\quad m-l,\quad l,\quad m-l
+                       \qquad (0\le l\le m).
+\]
+The upper pair join to one rational rectangle and the lower pair to another. Matching ordered dimensions within either joined list yields congruent parallelograms back on the triangular grid, since the included angles are $60^\circ$ or $120^\circ$.
+
+\key{Consequences conditional on this geometry.} For $2\le m\le22$ each joined list contains a repeated pair. The pairs are disjoint, giving at most $p-2$ shapes. This covers primes from 7 through 67 in this equality case, without requiring $p+2$ prime. At larger orders a perfect tiling would require each of $l,m-l$ to be zero or at least 23. Counts 2 to 22 fail within one arm. A count of one gives two whole congruent arms, one above and one below. In particular both sides cannot be nonempty for $23\le m\le45$.
+
+For $p=119\,989\,756\,886\,297$, $m=39\,996\,585\,628\,765$. The tests above give necessary conditions on component sizes and internal structure. They leave the existence question undecided, even in this equality case.
+
+\pg{15\quad Reproduction and references}
+\key{Short audit.} In the source directory run \texttt{python3 check.py}, \texttt{python3 positions.py} and \texttt{python3 near.py}. These check the recorded rational outputs, not completeness of the search. The vector drawings are generated by \texttt{panels.py}. The wheel and strip checks in the program are examples only.
+
+\key{Full audit.} Run \texttt{bash run.sh 22} to generate all sphere maps, test all marked cases, compare hashes, verify every rational record and run the separate sample. For a smaller test use \texttt{bash run.sh 13}. Build requirements and data columns are given in the archive. The generated map and prime-witness streams are represented by their SHA-256 hashes, with source to regenerate them.
+
+\key{Arithmetic.} In this range (4) gives $V\le12$, and the largest successful prime is 41. Scaled coordinate and lift residues fit signed 128-bit arithmetic, since during updates $M\le22!$ and $q\le61$. Products in the lift use GMP whenever the modulus or the magnitude of the coordinate difference exceeds the signed 64-bit bound. Cleared reciprocal equations at the end are also checked with GMP. The geometric checks use Python fractions.
+
+\sect{Context}
+The planar conjugate function and the connection to rectangle tilings are developed in [1]. A seven-piece real construction and the real minimum are known from [2]. The algebraic argument here uses the unit-energy specialization, a denominator estimate and a direct wheel calculation. It assumes no transitivity conjecture about a Galois action. No claim of priority is made.
+
+\sect{References}
+{\small
+[1] A. Abrams and R. Kenyon. \emph{Fixed-Energy Harmonic Functions}. Discrete Analysis, 2017, paper 18. DOI 10.19086/da.2730. See §§1.6 and 2.4, and Fig. 3.
+
+[2] C. Dalfó, M. A. Fiol, N. López and A. Martínez-Pérez. \emph{Decompositions of a rectangle into non-congruent rectangles of equal area}. Discrete Mathematics 344 (2021), 112389. DOI 10.1016/j.disc.2021.112389.
+
+[3] J. M. Schmidt. \emph{Structure and Constructions of 3-Connected Graphs}. Doctoral thesis, Freie Universität Berlin, 2011. Theorem 19, attributed to Barnette and Grünbaum.
+
+[4] OEIS Foundation. A002840, number of polyhedral graphs by edge count.
+
+[5] \emph{Two exceptional tiles in a regular hexagon}. Revised research draft, 14 December 2026, Theorems B and C. This earlier result is used only in §14 for the hexagon application.\par}
+\captext{\textbf{Contributions.} CazzoKenny directed the hexagon investigation and its links with rectangle tilings. GPT-6.3 Astra developed the reductions, computations and draft. See Paper 07 for the external 24-rectangle input and its provenance. The finite exclusions here use conventional computation. GPT-6.2 Sol in Chat mode suggested ideas and helped him interpret the drafts. This AI-assisted revision awaits external review.}
+\end{document}

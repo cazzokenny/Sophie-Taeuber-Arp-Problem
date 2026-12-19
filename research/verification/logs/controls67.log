@@ -1,0 +1,6 @@
+'Controls67.rational' does not depend on any axioms
+'Controls67.wrongInverse' depends on axioms: [propext]
+'Controls67.endpoints' does not depend on any axioms
+'Controls67.denominators' does not depend on any axioms
+'Controls67.distinctions' depends on axioms: [propext]
+'Controls67.powerParity' depends on axioms: [propext, Quot.sound]

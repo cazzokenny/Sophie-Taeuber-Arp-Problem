@@ -1,0 +1,63 @@
+Private verification 2418   19 December 2026
+Lean 4.28.0   x86_64-unknown-linux-gnu   7e01a1bf5c70fc6167d49c345d3bf80596e9a79b
+The 204 new non-root modules have 11170 lines and 613 theorem headers including helpers and certificate batches.
+Of these, 137 table modules account for 5472 lines. No line count measures outstanding mathematical work.
+All 2214 prior non-root files match by SHA-256. The 3215 earlier indexed types and dependency reports agree byte for byte.
+Non-root source lines 302807. The two roots add 554 lines.
+The primary check compiled the additions with Lean and rebuilt the Plus root.
+A separate directory reused earlier prerequisites. Lake compiled every new module and the updated Plus root.
+The final lake build Plus succeeded with 2422 jobs. No warnings in the added modules.
+Verbose kernel replay covered every one of the 2418 non-root modules.
+replay68.log inventories successful leanchecker processes by source digest in index order.
+Both roots were replayed. Success leaves roots68.log empty.
+second68.log records the second build by source digest. Roots, AuditAll, Trace68, Controls68 and Claims matched byte for byte.
+The Claims transcript used 33 primary and 36 secondary batches of complete check/axiom pairs, reassembled in order.
+3889 references, 3581 distinct names and 122 of 122 indexed statements with references.
+140695 declarations including 105716 theorem entries and 34979 other entries. These include generated entries.
+The combined dependencies of theorems and other declarations are propext, Classical.choice and Quot.sound.
+Eight theorem dependency checks passed, including the 137 table proofs reached from the projection census.
+Five proof-level control groups include accepted and rejected cases.
+All 47 Python checks passed. The full-package grid check independently solved the signed rotation equations,
+compared all 4376 records with the packed coordinates, swept every slab and read the nine-tile example.
+Search completeness and reduction from arbitrary layouts remain open.
+29.01 is proved for continuous affine supports in the rational model.
+36.03 is proved in the finite receiver model under the preceding rank and block hypotheses.
+16 more items received partial proofs. The 14 two-pentagon examples certify lower bounds alone.
+87 proved, 34 partial, 1 conditional count and 0 wholly unmatched. Of 39 studies, 16 have all tracked items matched.
+SHA-256 for cross-checks
+4a599089bd9c303ef3c5178d852330db8bf52ab0280d7a65369eefa99e36f774  README.md
+bf55d6731b602ed98026d64e940d39da3033665c5204b6a7dea98ce9406a12eb  说明.md
+34a424d1c21896130f4c36d653e0970b669fe8e6754f7ef5f91b8f69548b4d33  verify.sh
+654ad41273954d26075fcbd1be11887ee015ec07c582f6283591f1ab68791dde  src/Plus.lean
+15782426e18772dd08e99d161665bfb8e185426f2941fab66d0a48c5d88bce9d  src/Poly.lean
+ac41cbcf6a5d2430275a17e8aeb74b5aa051aad001da34322b9897b14f15ebae  audit/CUTS.md
+a391eeae818b0e70b9f32fef1b2809982e6ded8f31fbce386d055f85cfe0a87c  audit/Study29-36-Cuts.pdf
+4b1395013725450a9d48ecfe6816f130867972462bee2e55448f96df5eccac39  audit/Study29-36-Cuts.tex
+49f84a74828b892d40d2b5e422f0fee3f89c15d651e23820438c96f0e9332911  audit/grid68.py
+38aebed399338515443ea205a717230444bb6fa561776b0f988a82a7c0e5a945  index/AuditAll.lean
+2361e92af0668772dca4768ef9d065fc5ae9df3e1d6b1ca3d28ecace9051632a  index/Claims.lean
+4a0c6b93d6ceef2110b723ff187ec02b16c789c98cee72ea2b61404f236095dc  index/Claims.txt
+c5d439221d76b3e31807959e91d277ba50a79a396d4238ed6d787ad3cd7171fd  index/Controls66.lean
+d6dfc534ac98e5ad7684a9b64be0ab9afcab175b99d3d0c27a91ae15b51deaf7  index/Controls67.lean
+92608a57cfe8e34231f68dd8f74cd14714f16dcaaed4b2f0fde61689f8c3fd63  index/Controls68.lean
+6b5333ba0d73d00ab2ba2b598252fb1cbac6ad23e308540316469e69714222df  index/Roots.lean
+c7a2b19f10c52f3f8efb2661ea2027b4b689470c8af8319a71c99249bf501a91  index/Trace66.lean
+890e18b338fda5784d03e3706f00b5e47de680b6aa927b346b437a3a531fcc80  index/Trace67.lean
+2ef8d539d72ce3b7ae00c35f9dcf453bbff4a4144719792ffe082969bbdc1dd4  index/Trace68.lean
+f2e4eca7e37845614cf3ceddef4060f0a89021a6154b19af45efab6988055938  index/declarations.csv
+fe36fc851dd8ffacb66296bd17da50874b69df5287294ef64255f538da87c8fa  index/edition.csv
+4dea4e41c0d514d31bbe0fe53383e4b9e40e31946da6d0f4fde3a68f01b2cfdf  index/matched.tsv
+bc9e3b20d2d1d17e10c7a99af684bb61f1376535a5e4d9d1f1730b55cf118768  index/outstanding-zh.csv
+03cdad02f546968f1cc187728b511ca8bb178fd742a254e7f94a29bf5ac4b131  index/papers-zh.csv
+fb5d093fb9c2554523743fbb9954db89e31cf70e1e244f5dccac17f92351cace  index/release-zh.csv
+d066946ce247311d41ed39ae2227beb06c5e47c065a211c646412422c3284dd7  index/replay.csv
+fc3dca8d21391920d4d76df636be050105f5bbdcee7a8622c19d6fd10b413b9a  index/sites.csv
+e4bc1141b0be85f89762422cd753c288ef1c275eec555b88bad219ad7a617d38  index/statements.csv
+90746b0e8b5e3d3e247dc1035fc71f42dfb3247c58af5ba63cb07ad28e7b57ed  logs/axioms68.log
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  logs/roots68.log
+bc7bd6e79c5c4600cca3ef84157d3c2dffbb6a3f51cf5d5a88328cc040d94567  logs/grid68.log
+82a515bbef020564eee44c17848a25728ba126d5fff394d3ca5368ffe86f22b7  logs/trace68.log
+3de2a94f7fe917183571a8cb280ef7a63d3f7fb9e07072850014663d96c828cc  logs/controls68.log
+ca63a337903184d877df987fdf69daf9f09258729dee23268bf5bccbc066d41d  logs/replay68.log
+dfc88e064cd26342bdf10d65a19a9353b4d1990a6bd942c40551a18990313c85  logs/recheck68.log
+fa93d54e775f0bb644fe0a37a87f8d9dbf954b5983cede53ed7235b6ec123946  logs/second68.log

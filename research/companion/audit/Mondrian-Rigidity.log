@@ -1,0 +1,142 @@
+Mondrian-Rigidity bash run.sh
+Reproduction files in [temporary directory]
+edges maps kept_maps roots
+6 1 1 1
+7 0 0 0
+8 1 1 2
+9 2 1 2
+10 2 2 8
+11 4 2 11
+12 12 10 59
+13 22 11 94
+14 58 50 523
+15 158 79 951
+16 448 372 5294
+17 1342 671 10523
+18 4199 3417 58577
+19 13384 6692 123379
+20 43708 34667 682060
+21 144810 72405 1503677
+22 485704 377049 8244974
+23 1645576 822788 18851577
+tiles roots empty_mod by_lifting unresolved trials max_prime lifted repeat_hits visits free_max seconds
+5 1 1 0 0 1 7 0 0 7 1 0.000483924
+6 0 0 0 0 0 0 0 0 0 0 0.000110849
+7 2 0 2 0 2 11 2 2 22 1 0.000196394
+8 2 1 1 0 2 11 2 0 22 1 4.5506e-05
+9 8 8 0 0 8 11 0 0 88 1 7.7124e-05
+10 11 7 4 0 11 11 4 2 220 2 8.8363e-05
+11 59 34 25 0 59 13 31 3 2015 2 0.000386747
+12 94 52 42 0 100 19 59 4 4757 2 0.000527724
+13 523 332 191 0 545 19 237 10 53704 2 0.00301909
+14 951 662 289 0 980 29 356 8 122772 3 0.00554161
+15 5294 3691 1603 0 5390 23 1949 20 773240 3 0.050491
+16 10523 7258 3265 0 10794 23 3954 33 1767200 3 0.104946
+17 58577 43577 15000 0 59457 29 17467 86 13427167 3 0.897133
+18 123379 96651 26728 0 125320 29 31396 96 31170841 4 2.35292
+19 682060 467045 215015 0 693632 37 261304 205 321370869 4 21.9783
+20 1048576 roots, remaining failures 0 elapsed 35.766
+20 1503677 1034222 469455 0 1529256 37 567669 354 886432200 4 52.9517
+21 1048576 roots, remaining failures 0 elapsed 53.4077
+21 2097152 roots, remaining failures 0 elapsed 116.623
+21 3145728 roots, remaining failures 0 elapsed 173.198
+21 4194304 roots, remaining failures 0 elapsed 232.239
+21 5242880 roots, remaining failures 0 elapsed 281.668
+21 6291456 roots, remaining failures 0 elapsed 344.928
+21 7340032 roots, remaining failures 0 elapsed 401.698
+21 8244974 5841542 2403432 0 8375187 37 2863205 825 6105505661 4 458.534
+22 1048576 roots, remaining failures 0 elapsed 62.242
+22 2097152 roots, remaining failures 0 elapsed 122.305
+22 3145728 roots, remaining failures 0 elapsed 189.58
+22 4194304 roots, remaining failures 0 elapsed 247.905
+22 5242880 roots, remaining failures 0 elapsed 295.447
+22 6291456 roots, remaining failures 0 elapsed 352.224
+22 7340032 roots, remaining failures 0 elapsed 409.652
+22 8388608 roots, remaining failures 0 elapsed 468.365
+22 9437184 roots, remaining failures 0 elapsed 516.396
+22 10485760 roots, remaining failures 0 elapsed 562.221
+22 11534336 roots, remaining failures 0 elapsed 605.63
+22 12582912 roots, remaining failures 0 elapsed 660.033
+22 13631488 roots, remaining failures 0 elapsed 709.942
+22 14680064 roots, remaining failures 0 elapsed 760.359
+22 15728640 roots, remaining failures 0 elapsed 833.653
+22 16777216 roots, remaining failures 0 elapsed 909.255
+22 17825792 roots, remaining failures 0 elapsed 1022.82
+22 18851577 13590394 5261183 0 19139537 41 6275328 1046 18132043996 5 1187.74
+roots-5.txt: OK
+witness-5.txt: OK
+roots-6.txt: OK
+witness-6.txt: OK
+roots-7.txt: OK
+witness-7.txt: OK
+roots-8.txt: OK
+witness-8.txt: OK
+roots-9.txt: OK
+witness-9.txt: OK
+roots-10.txt: OK
+witness-10.txt: OK
+roots-11.txt: OK
+witness-11.txt: OK
+roots-12.txt: OK
+witness-12.txt: OK
+roots-13.txt: OK
+witness-13.txt: OK
+roots-14.txt: OK
+witness-14.txt: OK
+roots-15.txt: OK
+witness-15.txt: OK
+roots-16.txt: OK
+witness-16.txt: OK
+roots-17.txt: OK
+witness-17.txt: OK
+roots-18.txt: OK
+witness-18.txt: OK
+roots-19.txt: OK
+witness-19.txt: OK
+roots-20.txt: OK
+witness-20.txt: OK
+roots-21.txt: OK
+witness-21.txt: OK
+roots-22.txt: OK
+witness-22.txt: OK
+AK Fig. 3 counts at 13 [136510, 10556, 798, 48, 1, 0]
+100 even wheels, and alternating strips at 2 through 200 passed
+5 0 defect counts {}
+6 0 defect counts {}
+7 2 defect counts {3: 2}
+8 0 defect counts {}
+9 0 defect counts {}
+10 2 defect counts {4: 1, 7: 1}
+11 3 defect counts {5: 2, 7: 1}
+12 4 defect counts {5: 2, 7: 1, 8: 1}
+13 10 defect counts {5: 2, 7: 8}
+14 8 defect counts {6: 3, 7: 3, 9: 2}
+15 20 defect counts {6: 8, 7: 4, 8: 3, 9: 5}
+16 33 defect counts {6: 2, 7: 9, 8: 8, 9: 7, 10: 1, 11: 4, 12: 1, 13: 1}
+17 86 defect counts {6: 3, 7: 17, 8: 10, 9: 40, 10: 4, 11: 10, 12: 2}
+18 96 defect counts {6: 1, 7: 8, 8: 14, 9: 36, 10: 9, 11: 12, 12: 5, 13: 6, 14: 4, 15: 1}
+19 205 defect counts {3: 2, 6: 2, 7: 3, 8: 42, 9: 40, 10: 20, 11: 72, 12: 13, 13: 11}
+20 354 defect counts {2: 1, 4: 3, 5: 4, 6: 4, 7: 8, 8: 43, 9: 59, 10: 79, 11: 77, 12: 19, 13: 29, 14: 19, 15: 7, 16: 2}
+21 825 defect counts {4: 1, 5: 1, 7: 3, 8: 21, 9: 113, 10: 217, 11: 208, 12: 78, 13: 123, 14: 48, 15: 12}
+22 1046 defect counts {1: 1, 3: 1, 4: 1, 6: 3, 7: 10, 8: 14, 9: 114, 10: 139, 11: 282, 12: 168, 13: 171, 14: 46, 15: 59, 16: 20, 17: 15, 18: 1, 19: 1}
+Verified 2694 rational records, minimum width deficit 1
+tiles sampled_networks modular_solutions rational_records
+5 1 0 0
+6 0 0 0
+7 2 2 2
+8 2 2 0
+9 8 0 0
+10 11 4 2
+11 59 31 3
+12 94 59 4
+13 523 237 10
+14 56 10 1
+15 47 13 0
+16 48 17 0
+17 41 15 0
+18 40 10 0
+19 46 16 0
+20 46 20 0
+21 43 24 0
+22 45 13 0
+All comparisons through 22 passed.

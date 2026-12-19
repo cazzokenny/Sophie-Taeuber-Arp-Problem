@@ -1,0 +1,287 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[left=23mm,right=23mm,top=24mm,bottom=23mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor,fancyhdr,tikz}
+\usepackage[T1]{fontenc}
+\usepackage[expansion=false]{microtype}
+\usepackage[bookmarks=false,hidelinks]{hyperref}
+\hypersetup{pdftitle={Torsors and a minimal frame},pdfauthor={Hexagon Studies, private supplement}}
+\definecolor{fog}{HTML}{D6E5E4}\definecolor{clay}{HTML}{EB9D59}
+\definecolor{sand}{HTML}{F7E6C6}\definecolor{leaf}{HTML}{5AB887}
+\definecolor{water}{HTML}{5DA8E0}
+\definecolor{ink}{HTML}{183346}\definecolor{sea}{HTML}{006A61}
+\definecolor{warn}{HTML}{964A1F}\definecolor{shade}{HTML}{ECF5F1}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{sea} HEXAGON STUDIES \quad / \quad STUDIES 05 + 09}
+\fancyhead[R]{\small\sffamily\color{ink} SUPPLEMENT \quad / \quad 19 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{warn} Private review \quad / \quad 1160-module edition}
+\fancyfoot[R]{\small\sffamily\bfseries\color{sea}\thepage\quad / \quad 8}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\linespread{1.20}
+\newcommand{\head}[1]{\par{\Large\sffamily\bfseries\color{ink}#1\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\large\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\R}{\mathbb Z_{(p)}}
+\newcommand{\dx}{d_x}\newcommand{\dz}{d_z}
+\newcommand{\entry}[1]{\par\vfill{\color{sea}\hrule}\vspace{4pt}{\footnotesize\sffamily\color{sea} Lean 4.28.0 \quad #1\par}}
+\newcommand{\note}[1]{\par{\small\sffamily\color{warn}#1\par}}
+\newcommand{\tagline}[1]{\par{\small\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\Pp}{119\,989\,756\,886\,297}
+\newcommand{\tile}{\mathcal A}
+\newcommand{\code}[1]{\texttt{#1}}
+\begin{document}
+\color{ink}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\dd}{\mathcal D}
+\newcommand{\set}[1]{\left\{#1\right\}}
+\newcommand{\units}{\{1,2,3,6\}}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\Fq}{\mathbb F_q}
+\newcommand{\Dset}{\mathcal D}
+\newcommand{\sign}{\operatorname{sgn}}
+\tagline{STUDY 05 \qquad PROPOSITION 05.08 \quad AND \quad COROLLARY 05.09}
+\head{Which group does the table count?}
+For a prime \(p\ge 11\) and \(i,j\in\{1,2\}\), put \(D=6p\), \(A=Di\) and \(B=D(i+j)\). The curve is
+\[
+ E_{ij}\colon\quad Y^2=X(X+A)(X+B).
+\]
+The earlier supplement counted locally soluble coverings. The additional argument identifies each such class with one element of the two-Selmer group. Thus the following table gives \emph{exact orders} unconditionally.
+\[
+\renewcommand{\arraystretch}{1.12}
+\begin{array}{c|rrrr}
+ p\bmod24 &(1,1)&(2,2)&(1,2)&(2,1)\\ \hline
+ 1&32&16&16&16\\
+ 5&8&8&16&4\\
+ 7&4&8&8&8\\
+11&4&4&8&8\\
+13&8&8&4&4\\
+17&8&4&4&4\\
+19&4&4&8&8\\
+23&16&8&8&8
+\end{array}
+\]
+\sub{The conditional step is separate}
+Write \(g(p)\) for the minimum number of pieces in the rational recursive parallelogram model of Study 05. Assume for these curves that Selmer order eight implies positive rank. Order four already forces rank zero by the earlier argument. Substituting in the minimum formula gives
+\[
+\begin{array}{c|cccc}
+p\bmod24&5,13,17&7,11,19&23&1\\ \hline
+g(p)&3&4&3\ \text{or}\ 4&\text{undetermined}.
+\end{array}
+\]
+The original containment clauses also follow with their original thresholds. The displayed implication is the only part of the cited rank criterion used here. It is an explicit hypothesis of the corollary.
+\note{The next three pages give the comparison. Pages 5--8 treat the 24-tile example independently. Both arguments use the Lean standard library.}
+\entry{Sel05.selmerExact \quad Sel05.chart \quad Sel05.chartAtEight}
+\newpage
+
+\tagline{05.08 \quad / \quad THE GLOBAL OBJECT}
+\head{Two characters determine the torsor}
+Over any field \(K\) of characteristic zero the marked two-torsion is the constant group \(G\) with generators \((-A,0)\) and \((0,0)\). We use the torsor definition of \(H^1(K,G)\). On a commutative \(K\)-algebra \(R\), write \(P,Q\) for the commuting involutions. Require \(R^G=K\) and a finite family \(a_i,b_i\in R\) with
+\[
+ \sum_i a_i g(b_i)=
+ \begin{cases}1&g=1,\\0&g\ne 1.\end{cases}
+\]
+This is the Galois algebra condition. The formalization assumes no basis or splitting field for \(R\).
+
+\sub{Finding units in character spaces}
+For a character \(\chi\) set \(T_\chi(b)=\sum_g\chi(g)g(b)\). Multiplying the displayed equations by \(\chi(g)\) and adding gives \(\sum_i a_iT_\chi(b_i)=1\). Projecting this identity to the invariants gives
+\[
+ \sum_i T_\chi(a_i)T_\chi(b_i)=4 .
+\]
+Each product belongs to \(K\), so at least one is a nonzero scalar. Its two factors are units. Take \(x,y\) in this way for the two coordinate characters. Then \(x^2=a\) and \(y^2=b\) for \(a,b\in K^\times\).
+
+\sub{Classifying every algebra}
+The four projectors \(T_\chi/4\) decompose any element uniquely. Dividing the corresponding components by \(1,x,y,xy\) gives scalars. We obtain the equivariant presentation
+\[
+ R\simeq K[x,y]/(x^2-a,\ y^2-b).
+\]
+Conversely these presentations satisfy the torsor identities. An equivariant isomorphism rescales each of \(x,y\) by a nonzero scalar. Thus two such objects agree precisely when the two squareclasses agree. Scalar extension of the presentation satisfies the algebra universal property and respects both involutions.
+\entry{Sel05.Torsor.normal \quad Torsor.sameClass \quad Pair.isoIff \quad Pair.baseChange}
+\newpage
+
+\tagline{05.08 \quad / \quad THE KUMMER MAP}
+\head{Recovering the fibre of doubling}
+Fix a finite point \((X,Y)\). Work over any commutative \(K\)-algebra, allowing zero divisors. A triple of roots satisfies
+\[
+ r^2=X,\qquad s^2=X+A,\qquad t^2=X+B,\qquad rst=Y .
+\]
+The differences of the three squares are units. Each pairwise sum is consequently a unit. Set
+\[
+ U=(r+s)(r+t),\qquad V=U(s+t),\qquad m=r+s+t .
+\]
+Substitution gives \(V^2=U(U+A)(U+B)\), the tangent equation \(2Vm=3U^2+2(A+B)U+AB\), and
+\[
+ m^2=X+A+B+2U,\qquad m(U-X)-V=Y .
+\]
+These are the equations for a half of the given finite point.
+
+\sub{The inverse works in families}
+In the finite fibre \(V\) is invertible. Put \(a=V/U,\ b=V/(U+A),\ c=V/(U+B)\). Then \(bc=U,\ ac=U+A,\ ab=U+B\), and \(a+b+c=2m\). The inverse triple is \((m-a,m-b,m-c)\). Both constructions commute with algebra maps.
+
+\sub{The branch points matter}
+Keep two invertible coordinates. The product condition recovers the third root in the ordinary case. At a vanishing root the other two determine the triple.
+\[
+\begin{array}{c|c|c}
+\text{condition}&\text{coordinates}&\text{squares}\\ \hline
+ X(X+A)\ne0 &(r,s)&(X,X+A)\\
+ X=0 &(st,s)&(AB,A)\\
+ X=-A &(r,rt)&(-A,(-A)(B-A))
+\end{array}
+\]
+Changing signs of \(r,t\) translates the half by \((-A,0)\). Changing signs of \(s,t\) translates by \((0,0)\). The chord formulas prove these identities in each row. At infinity the fibre is the split kernel, giving the trivial class.
+\entry{Sel05.FinitePt.forward \quad backward \quad action \quad natural \quad Curve.kernelIff}
+\newpage
+
+\tagline{05.08 \quad / \quad LOCAL CONDITIONS}
+\head{From all completions to the 32 entries}
+Choose signed squarefree integers \(d,e,f\) with
+\[
+ def=D b^2,\qquad b\in\ZZ_{>0}.
+\]
+Represent the two characters by \(Dd,De\). Their product has class \(Df\). Removing square factors gives representatives for every rational class pair. Uniqueness of signed squarefree representatives fixes all three integers, including the third.
+
+\sub{A projective test}
+The class restricts into the local Kummer image exactly when a nonzero quadruple satisfies
+\[
+ e y^2=d x^2+i t^2,\qquad f z^2=d x^2+(i+j)t^2.
+\]
+At \(t\ne0\) use \(X=Dd(x/t)^2\) and the three squareclasses, handling the branch points by the previous table. At \(t=0\) the three classes agree. Their product is trivial, hence so is each class. Conversely the trivial class gives a point at \(t=0\).
+
+\sub{Every prime, at every precision}
+For a prime \(q\) construct the integer ring from compatible residues modulo \(q^n\), then pass to its fraction field. Clearing denominators and removing the largest common power of \(q\) gives primitive integral coordinates. In reverse, from primitive solutions at unbounded precisions choose a residue prefix that occurs at unbounded precisions. Repeat with its finitely many extensions. The resulting compatible limit solves both quadrics and is primitive.
+
+At the real place the test is \(de>0,\ f>0\). For sufficiency take \(t=2\) and \(dx^2=1\) if \(d>0\), or \(dx^2=-4i-2j\) otherwise. Positive rational square roots are obtained in the Cauchy completion. Necessity follows from the ordered three values and \(def>0\).
+
+The local equivalences and global uniqueness give a bijection with the previously counted set. The proof takes no rank input.
+\entry{Sel05.fullLocal \quad localPoint \quad Arch.realIff \quad comparison \quad bijective}
+\newpage
+\tagline{STUDY 09 \quad / \quad THEOREM 09.01}
+\head{A marked frame inside the hexagon}
+Let \(p\ge73\) be prime. In the construction of Study 07 write \(m=\lfloor p/3\rfloor\) and \(W=3m/p\). Arm \(U\) starts with spans \(1,W\). Remove strips alternately until the remaining weight is 24. Insert the following equal-area template, with independent rescalings in the two lattice directions.
+\begin{center}
+\begin{tikzpicture}[x=7.25cm,y=7.25cm,line join=round]
+\draw[ink,line width=.35pt,fill=sand] (0.00000000,0.00000000) rectangle (0.04761905,0.87500000);
+\node[inner sep=0pt,rotate=0,font=\scriptsize\sffamily\bfseries,text=ink] at (0.02380952,0.43750000) {1};
+\draw[ink,line width=.35pt,fill=fog] (0.04761905,0.00000000) rectangle (0.12698413,0.52500000);
+\node[inner sep=0pt,rotate=0,font=\scriptsize\sffamily\bfseries,text=ink] at (0.08730159,0.26250000) {2};
+\draw[ink,line width=.35pt,fill=shade] (0.12698413,0.00000000) rectangle (1.00000000,0.04772727);
+\node[inner sep=0pt,rotate=0,font=\scriptsize\sffamily\bfseries,text=ink] at (0.56349206,0.02386364) {3};
+\draw[ink,line width=.35pt,fill=shade] (0.12698413,0.04772727) rectangle (0.21428571,0.52500000);
+\node[inner sep=0pt,rotate=0,font=\scriptsize\sffamily\bfseries,text=ink] at (0.17063492,0.28636364) {4};
+\draw[ink,line width=.35pt,fill=sand] (0.21428571,0.04772727) rectangle (1.00000000,0.10075758);
+\node[inner sep=0pt,rotate=0,font=\scriptsize\sffamily\bfseries,text=ink] at (0.60714286,0.07424242) {5};
+\draw[ink,line width=.35pt,fill=fog] (0.21428571,0.10075758) rectangle (0.31250000,0.52500000);
+\node[inner sep=0pt,rotate=0,font=\scriptsize\sffamily\bfseries,text=ink] at (0.26339286,0.31287879) {6};
+\draw[ink,line width=.35pt,fill=shade] (0.31250000,0.10075758) rectangle (1.00000000,0.16136364);
+\node[inner sep=0pt,rotate=0,font=\scriptsize\sffamily\bfseries,text=ink] at (0.65625000,0.13106061) {7};
+\draw[ink,line width=.35pt,fill=shade] (0.31250000,0.16136364) rectangle (0.42708333,0.52500000);
+\node[inner sep=0pt,rotate=0,font=\scriptsize\sffamily\bfseries,text=ink] at (0.36979167,0.34318182) {8};
+\draw[ink,line width=.35pt,fill=sand] (0.42708333,0.16136364) rectangle (0.90451389,0.24863636);
+\node[inner sep=0pt,rotate=0,font=\scriptsize\sffamily\bfseries,text=ink] at (0.66579861,0.20500000) {9};
+\draw[ink,line width=.35pt,fill=fog] (0.90451389,0.16136364) rectangle (1.00000000,0.59772727);
+\node[inner sep=0pt,rotate=0,font=\scriptsize\sffamily\bfseries,text=ink] at (0.95225694,0.37954545) {10};
+\draw[ink,line width=.35pt,fill=shade] (0.42708333,0.24863636) rectangle (0.78515625,0.36500000);
+\node[inner sep=0pt,rotate=0,font=\scriptsize\sffamily\bfseries,text=ink] at (0.60611979,0.30681818) {11};
+\draw[ink,line width=.35pt,fill=shade] (0.78515625,0.24863636) rectangle (0.90451389,0.59772727);
+\node[inner sep=0pt,rotate=0,font=\scriptsize\sffamily\bfseries,text=ink] at (0.84483507,0.42318182) {12};
+\draw[ink,line width=.35pt,fill=sand] (0.42708333,0.36500000) rectangle (0.68750000,0.52500000);
+\node[inner sep=0pt,rotate=0,font=\scriptsize\sffamily\bfseries,text=ink] at (0.55729167,0.44500000) {13};
+\draw[ink,line width=.35pt,fill=fog] (0.68750000,0.36500000) rectangle (0.78515625,0.79166667);
+\node[inner sep=0pt,rotate=0,font=\scriptsize\sffamily\bfseries,text=ink] at (0.73632812,0.57833333) {14};
+\draw[ink,line width=.35pt,fill=shade] (0.04761905,0.52500000) rectangle (0.16666667,0.87500000);
+\node[inner sep=0pt,rotate=0,font=\scriptsize\sffamily\bfseries,text=ink] at (0.10714286,0.70000000) {15};
+\draw[ink,line width=.35pt,fill=shade] (0.16666667,0.52500000) rectangle (0.58333333,0.62500000);
+\node[inner sep=0pt,rotate=0,font=\scriptsize\sffamily\bfseries,text=ink] at (0.37500000,0.57500000) {16};
+\draw[ink,line width=.35pt,fill=sand] (0.58333333,0.52500000) rectangle (0.68750000,0.92500000);
+\node[inner sep=0pt,rotate=0,font=\scriptsize\sffamily\bfseries,text=ink] at (0.63541667,0.72500000) {17};
+\draw[ink,line width=.35pt,fill=fog] (0.78515625,0.59772727) rectangle (1.00000000,0.79166667);
+\node[inner sep=0pt,rotate=0,font=\scriptsize\sffamily\bfseries,text=ink] at (0.89257812,0.69469697) {18};
+\draw[ink,line width=.35pt,fill=shade] (0.16666667,0.62500000) rectangle (0.33333333,0.87500000);
+\node[inner sep=0pt,rotate=0,font=\scriptsize\sffamily\bfseries,text=ink] at (0.25000000,0.75000000) {19};
+\draw[ink,line width=.35pt,fill=shade] (0.33333333,0.62500000) rectangle (0.44444444,1.00000000);
+\node[inner sep=0pt,rotate=0,font=\scriptsize\sffamily\bfseries,text=ink] at (0.38888889,0.81250000) {20};
+\draw[ink,line width=.35pt,fill=sand] (0.44444444,0.62500000) rectangle (0.58333333,0.92500000);
+\node[inner sep=0pt,rotate=0,font=\scriptsize\sffamily\bfseries,text=ink] at (0.51388889,0.77500000) {21};
+\draw[ink,line width=.35pt,fill=fog] (0.68750000,0.79166667) rectangle (1.00000000,0.92500000);
+\node[inner sep=0pt,rotate=0,font=\scriptsize\sffamily\bfseries,text=ink] at (0.84375000,0.85833333) {22};
+\draw[ink,line width=.35pt,fill=shade] (0.00000000,0.87500000) rectangle (0.33333333,1.00000000);
+\node[inner sep=0pt,rotate=0,font=\scriptsize\sffamily\bfseries,text=ink] at (0.16666667,0.93750000) {23};
+\draw[ink,line width=.35pt,fill=shade] (0.44444444,0.92500000) rectangle (1.00000000,1.00000000);
+\node[inner sep=0pt,rotate=0,font=\scriptsize\sffamily\bfseries,text=ink] at (0.72222222,0.96250000) {24};
+\end{tikzpicture}
+
+{\footnotesize\sffamily\color{sea}The template of platers and contributors, indexed in the original order.}
+\end{center}
+\sub{One common motion}
+In the integer realization the dissection list contains this board as a consecutive block after scaling and one common composition of translations, turns and reflections. The proof keeps the marked block through the strip cuts and the three-arm assembly. The scale of each lattice direction is determined by the final arm spans and the common integer dilation.
+
+For valuations return to unit hexagon scale. The two spans are \(u_{24},Wu_{25}\) or \(Wu_{24},u_{25}\). The recurrence for \(u_k\) uses only ratios of positive integers at most \(m\). Hence each \(u_k\) is a \(p\)-unit, while \(W\) has valuation \(-1\). Each tile span is the corresponding outer span times a \(p\)-unit, checked using \(24wh=4\,435\,200^2\) in template coordinates. All 25 pairs have the same orientation of valuations \(0,-1\).
+\entry{Frame09.Marked.connected \quad Marked.Motion.congruent \quad allSpans}
+\newpage
+
+\tagline{09.01 \quad / \quad RECEIVING AREA VARIATIONS}
+\head{Twenty-three free area derivatives}
+Number the exterior face 0 and negate its second span. Let \(X,Y\) be the two incidence matrices of size \(25\times14\) and \(25\times13\). A support reading gives span differences by applying \(X\) or \(Y\). The corners give the integer identity \(X^\top Y=0\). Put
+\[
+ \dd(w,y)=(Y^\top w,X^\top y),\qquad L=\ker\dd.
+\]
+The checked identity \(I=XR+S Y^\top\) with integral \(R,S\), and its transpose, show that either span in the kernel comes from support readings. In particular \(L\) is totally isotropic for
+\[
+ \langle(w,y),(u,v)\rangle=w^\top v+u^\top y .
+\]
+
+\sub{A square system}
+To realize any prescribed area derivatives \(a_i\) summing to zero on the internal faces, solve for the 50 span variations. Keep 25 seam equations after removing the two redundant sums, fix the exterior spans, and set 23 derivatives \(\dot w_i y_i+w_i\dot y_i=a_i\), omitting face 1. Isotropy gives the omitted equation.
+
+For the homogeneous problem all area derivatives vanish. Apply isotropy to the variation itself and use the fixed exterior to obtain
+\[
+ 0=\sum_{i=1}^{24}\dot w_i\dot y_i
+   =-\sum_{i=1}^{24}\frac{y_i}{w_i}\dot w_i^2.
+\]
+Positivity forces every variation to vanish. Linear elimination gives a solution over the rationals. Solving for the loads \(e_i-e_1\) extends the construction to real loads by linear combination.
+
+\sub{Which supports may move?}
+In the specified trivalent resolution of arm \(U\), T-junctions continue straight and the Y readings satisfy \(d_z=d_x+d_y\). With no strips the two lower readings can be varied using this relation. With at least two strips the two cut supports are free. The proof treats both parities. For a fixed frame, the exterior readings may all stay zero, leaving outside shapes fixed.
+\entry{Frame09.derivatives \quad force \quad receiverInArm \quad fullResponse}
+\newpage
+
+\tagline{09.01 \quad / \quad A DIFFERENT MINIMALITY ARGUMENT}
+\head{Fifty corners rule out every smaller set}
+Give each internal face a mark \(m_i\in\{0,1\}\) and set \(m_0=0\). The boundary map on support readings has the off-diagonal blocks
+\[
+ M=X^\top\mathrm{diag}(m)Y,\qquad M^\top.
+\]
+Every support response is attainable in the chosen resolution. Boundary rank two therefore forces \(\operatorname{rank}M\le1\). In Lean a nonzero entry together with a nonzero two-row minor would give a nonzero three-row minor of the full map.
+
+\sub{A corner with a change of mark}
+Exactly 50 positions \((a,b)\) can carry a nonzero entry of \(M\). At each position exactly two faces \(i,j\), possibly including the exterior, contribute opposite signs. Thus \(M_{ab}=\pm(m_i-m_j)\). The graph of these pairs is connected. A nonempty set of marked faces therefore has a corner with \(M_{ab}\ne0\).
+
+Fix this corner. At any other candidate \((c,d)\) for which either cross position \((a,d)\) or \((c,b)\) is absent, the minor equation reads
+\[
+ M_{ab}M_{cd}=M_{ad}M_{cb}=0 .
+\]
+The two faces at \((c,d)\) must have equal marks.
+
+\sub{A certificate with one tree per corner}
+For each of the 50 choices of \((a,b)\), the forced equalities connect all 23 faces outside the chosen pair. The Lean proof checks a tree for each choice. A second program reconstructs the contact graph from the rectangles and computes its components from scratch.
+
+The chosen pair contributes one mark of each kind. The other 23 marks coincide, so there are either one or 24 marked faces. This excludes all proper subsets of size at least two. For all 24 internal faces, \(X^\top Y=0\) leaves the negative exterior outer product in \(M\), which has rank one. Boundary rank is exactly two. Together with the preceding page this proves minimality.
+\entry{Frame09.minimalRank \quad fullRank \quad minimal \quad realReceiver}
+\newpage
+
+\tagline{09.01 \quad / \quad THE UNIFORM RANK BOUND}
+\head{Why averaging cannot preserve the seams}
+Take any partition into \(c<24\) classes and swap coordinates independently. Let \(F\) impose zero sums in both aligned slots of each class and zero exterior entries. Put \(b=24-c\). Over characteristic zero or characteristic greater than 24, the pairing on \(F\) is nondegenerate of dimension \(2b\). Let \(P\) average in aligned classes and undo the swaps, fixing the exterior.
+
+If \(\operatorname{rank}(\dd|_F)\le b\), the isotropic subspace \(L\cap F\) has dimension at least \(b\), hence equals its orthogonal complement in \(F\). For \(z\in L\), \((1-P)z\) lies in that complement. Thus \(PL\subseteq L\).
+
+\sub{The singular characteristics are included}
+Let \(J\) exchange the two slots globally. The checked integral table \(T\) gives \(z_h=(Te_h,0)\in L\) and \((296350 e_h,0)-z_h\in JL\). A second certificate writes every \(5e_i\) as an integral combination of columns of \(X,Y\) and \(e_0\). Thus an element of \(L\cap JL\) vanishing at the exterior is zero. For a singleton face \(h\), \(Pz_h-z_h\) is such an element since \(PJ=JP\). This works even if \(296350\) vanishes.
+
+\sub{Forcing singletons}
+Start with \(h=0\). Put \(\alpha_i=T_{i0}\), using row 25 of zeros for an exchanged slot. If \(f_h=\prod_{1\le r\le25,\ r\ne h}(\alpha_h-\alpha_r)\ne0\), face \(h\) must be a singleton. Every merge therefore forces all integers
+\[
+ \alpha_i-\alpha_j,\qquad f_h(T_{ih}-T_{jh})\quad(1\le h\le24)
+\]
+to vanish in the field for some \(1\le i<j\le25\). Each of the 300 gcds divides \(2^8 3^4 5^5 7^2 11\), a unit. This contradiction yields the bound \(25-c\).
+\note{Private research of CazzoKenny. GPT-6.3 Astra developed the proofs, Lean code and draft. GPT-6.2 Sol contributed ideas and reading support. The template credit and MIT license are preserved. Review is internal.}
+\entry{Frame09.Grouping.invariant \quad Grouping.bound \quad Frame09.verified}
+\end{document}

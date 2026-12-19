@@ -1,0 +1,43 @@
+Private verification 798   2026-12-18
+Lean 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b
+763 existing module hashes unchanged, excluding entry points.
+35 additional source modules, 2376 lines, 170 explicit theorem headers.
+20 Border, 4 Pinned and 11 Transfer modules for Study 19.
+
+Checks were run in stages. Development attempts on the numerical bound were
+superseded by explicit polynomial expansion and cast reduction. Two stale
+runs were stopped. Source checks below concern only the resulting files.
+lake build Plus
+Build completed successfully (802 jobs).
+25 existing linter warnings. No warnings in the additions.
+leanchecker --verbose run separately on each of 798 modules.
+All 798 succeeded. See index/replay.csv and logs/replay53.log for source mapping.
+index/Roots.lean replayed the Poly and Plus entry points.
+The second build compiled all 35 new modules and Plus from source in a separate directory.
+It reused compiled objects only for the 763 unchanged modules and Poly.
+The sources and entry points were compared byte for byte across both directories.
+The second build replayed the 35 new modules, then both entry points.
+The full index/Claims.lean transcript and index/AuditAll.lean output match byte for byte.
+860 checks of 844 distinct names, with all 674 earlier signatures and dependency sets retained.
+The census covers 66,581 declarations, 48,882 theorem entries and 17,699 others.
+Across both theorems and other declarations, all transitive axiom dependencies
+are limited to propext, Quot.sound and Classical.choice.
+28 audit programs completed successfully. Some share inputs with the manuscripts.
+The 39 frozen studies have 122 indexed items. Of these, 59 are proved in their
+specified models, 8 partial, 2 conditional counts and 53 open.
+The 63 unfinished rows, unindexed statements, manuscript integration and provenance
+checks remain. No external peer review or publication is claimed.
+
+SHA-256 for cross-checks
+eae90ebd1721e58a9426aad54e405cab9f3fe38190d7b5737c358956312b46d7  index/replay.csv
+cee5adb7b566e11fc34b4b4bb4596c9c1e97c9f4f7cfb5e4a578b7661353fe35  index/Claims.txt
+cf6754bbeafc01805b7e83e10860b8db73afb4ca249153e370c30ac002a42a80  index/outstanding-zh.csv
+f134573fc777c435eccc32f4bc1a7f24b56f9d218e5e0ceadcbd0cfd4e20cc7a  index/release-zh.csv
+8a4b13e073f678dff6ec8f865b405ee0a3eb05f1fe470ebf6541d48754067ede  logs/replay53.log
+8592fa2b824a5f3ff2c8258aaba7f2a733a86d2b36ec9cecbc46ca543a714a8c  logs/second53.log
+17419571015aa572c037bbd9a0c20050a1262f35d87c26b5708c2e6c5f670e70  logs/recheck53.log
+b588bdd86ab143106699b6e36b936c06a6ce52cba8be59131ffd52cfe5f5da61  logs/axioms53.log
+73fa05a98b9141668c83daab6b95ef2e553a7b317931f15be7af696d0e7343de  audit/Study19-Boundary.pdf
+9667ee9fdef53ebfafe35faed2562fa43167a2404b7fb48e80b9e42da324e342  audit/Study19-Boundary.tex
+e35b5bff2863a131cd137ea9efb41a9618f7606697b52ef9b677e9f653d40820  audit/BOUNDARY.md
+d41f2a155a928d0f05dabb6283806f65a68a03844f1e4f9eba61c36c14c3cb19  audit/boundary.py

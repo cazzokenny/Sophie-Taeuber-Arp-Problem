@@ -1,0 +1,45 @@
+c11067e89e6006c3c87ddd2a5edf5019fdfc594d917509138528e138f9c9871d
+FivePieces.tex: OK
+README.md: OK
+figures/configurations.pdf: OK
+figures/example.pdf: OK
+figures/obstructions.pdf: OK
+figures/draw.py: OK
+verification/build_certificates.py: OK
+verification/check_certificates.py: OK
+verification/compact.py: OK
+verification/crosscheck_hex5.py: OK
+verification/verify_hex5.py: OK
+verification/certificates.jsonl: OK
+chart    cases   degree   factors   max_prime
+    1       32        8         0          23
+    2       32        8         0          23
+    3       32        8         4          31
+    4       32        8         4          31
+    5       32       16         0          41
+    6       32        8         0          23
+    7       16       10         2          17
+    8       16       14         0          23
+    9       16       14         0          37
+   10       16       16         0          19
+   11       16       16         0          59
+   12       16       16         0          23
+   13       16       16         0          47
+   14       16       14         0          23
+PASS: 320 polynomial identities, factorizations and modular obstructions.
+Direction census matches all 756 labelled configurations.
+Chart  1 checked. Cumulative cases: 32
+Chart  2 checked. Cumulative cases: 64
+Chart  3 checked. Cumulative cases: 96
+Chart  4 checked. Cumulative cases: 128
+Chart  5 checked. Cumulative cases: 160
+Chart  6 checked. Cumulative cases: 192
+Chart  7 checked. Cumulative cases: 208
+Chart  8 checked. Cumulative cases: 224
+Chart  9 checked. Cumulative cases: 240
+Chart 10 checked. Cumulative cases: 256
+Chart 11 checked. Cumulative cases: 272
+Chart 12 checked. Cumulative cases: 288
+Chart 13 checked. Cumulative cases: 304
+Chart 14 checked. Cumulative cases: 320
+PASS: all 320 primitive eliminants match. Root exclusions checked.

@@ -1,0 +1,4 @@
+Hermitian transformation, adjugate, positivity and perimeter identities passed.
+Compared 2007 positive-area boxes, both widths at most nine, with 102 Gaussian lines per box.
+Checked 19418 equal-area pairs against translated dihedral vertex sets.
+Noncongruent pairs attaining gap two: 802

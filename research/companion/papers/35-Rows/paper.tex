@@ -1,0 +1,116 @@
+\input{common}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\deficit}{\Delta}
+\newcommand{\vpp}{v_p}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\setlength{\parskip}{2pt}
+\title[Hexagon studies \quad / \quad 35]{Pentagon rows, lattice potentials and length bounds for nearly distinct shapes}
+\author{CazzoKenny}
+\date{Research manuscript \quad\textbullet\quad December 2026}
+\begin{document}
+\begin{abstract}
+Counting interruptions in pentagon rows gives a finite bound for classes of bounded prime depth. We separate this unconditional argument from two local regularity inputs proposed in the project. Under those inputs we derive the logarithmic and power estimates for the number of interrupted runs. The local estimates remain subject to independent review.
+\end{abstract}
+\maketitle
+
+\section{An unconditional row estimate}
+Use the resolution of Paper 34 for a prime $p\ge11$. Let $R$ count internal maximal straight runs passing through a branch junction on the through line. The six frame sides and these $R$ runs are selected. Mark the slot at every remaining acute angle on its through line, on the side from which the branch starts. If a side lists $l$ slots (including inserted zeros), it has $l-1$ marks. A double mark requires a trapezoid with both acute angles on its long base. Hence there are $6+2R+Z$ unmarked positions, where $Z$ counts such double marks.
+
+Let $P_5$ consist of the original pentagons retaining their acute angle, $q$ count quadrilaterals, $F$ count nonhexagons, and $t$ count resolved branch ends. Then
+\[
+ F\le f_5+2q\le 2t,\qquad t\le |P_5|+2q .
+\]
+Indeed a removed acute angle inserts a zero interval between successive branches or at an outer corner. On a through side each interval uses its own branch endpoint (at a corner take the adjacent branch), so the number removed is at most the number retained. Equivalently at an interior multiple junction with a chosen through line each side with one or two branches loses at most one acute angle per retained one. A boundary corner split loses one and keeps one.
+
+Only keep pentagon marks. A side with $b$ discarded marks has $1+b$ unmarked positions, so at most $2+b$ strings, and $\sum b\le2q$. Consecutive marks point the same way because exactly one at each intervening junction belongs there. Orient them to the left. Complete each pentagon to a parallelogram of base $B$ along the selected run and other length $D$. It loses a corner triangle of leg $c=|h|$. Thus $B,D>c>0$ and $BD=A+c^2/2$, with $A$ determinant area. At matched consecutive positions,
+\begin{equation}
+ D_{i+1}=D_i-c_i,\qquad
+ 2(B_{i+1}-B_i)D_{i+1}=c_i(2B_i-c_i)+c_{i+1}^2>0. \label{step}
+\end{equation}
+The first identity compares the two sides of the branch, the second subtracts the areas. At a mismatch the shorter side ends while the longer continues. The branch is therefore itself part of a selected internal run. The initial junction uses one of its two endpoints, which identifies that interruption uniquely. Cutting the strings there gives at most $K=12+6R+2q$ rows satisfying \eqref{step}.
+
+\begin{theorem}
+At integral outer side $L=p^e M$, $p\nmid M$, define depth as $\max(0,-\nu_p(c/L))$. For an integer $D\ge0$ put
+\[
+ A_D=3p^{2D-1}M^2,\quad H_D=6M^2p^{\max(0,2D-1)},\quad
+ V_D=\max_{j\le H_D}\tau(j).
+\]
+The number $s_{\le D}$ of shapes in $P_5$ at depth at most $D$ satisfies
+\[
+ s_{\le D}\le J_D(K):=\min\left\{
+ \lfloor\sqrt{A_D/2}\rfloor V_D,\
+ \min_{m\ge1}\big[(m-1)V_D+
+ K\lfloor A_D/(4m^2)+1/2\rfloor\big]\right\}.
+\]
+Here $m$ is integral. In particular $s_{\le D}\ll V_D(K A_D)^{1/3}$.
+\end{theorem}
+\begin{proof}
+Rescale to $p^D M$. Qualifying $c$ are positive even integers by the integral area identity at the original scale and oddness of $p$. The product $BD$ of the long sides (with $D$ here a side reading) lies in $\Z[1/p]$ with prime-free numerator at most $H_D$. As in Paper 34, each prime-free divisor allows at most two exponents for an ordered factor, hence at most $V_D$ unordered pairs overall. The bounds on the factors follow from area and the frame diameter. Since $c<\sqrt{2A_D}$ this gives the first term.
+
+Starting at the first $c_i\ge z$, the remaining sum of the $c$ is less than $D_i$ by telescoping \eqref{step}, including every intervening depth. Also $D_i<A_D/c_i+c_i/2\le A_D/z+z/2$ by monotonicity on the allowed range. There are at most $A_D/z^2+1/2$ positions above the threshold. Put $z=2m$ and count the smaller values by divisors. For $K\ge\sqrt{A_D}$ take the first term, otherwise $m=\lceil(KA_D)^{1/3}\rceil$.
+\end{proof}
+Write $s$ for all shapes and $\Delta=p-s$. For $\Delta\le1$ put $U=\tau(3M^2)$ and $K_*=14+6R+4U$. Paper 34 gives $q\le2U+\Delta$, so
+$s_{>D}\ge t-4U-2-J_D(K_*)$. This controls the number of distinct deep pentagons even when $e$ is unbounded. For example $M\le p^{1/4-\eta}$ and $1+R\le p^{2\eta-\xi}$ with $0<\xi\le2\eta\le1/2$ imply $s_{>1}\ge t-o(\sqrt p)$ by taking $D=1$.
+
+\section{A local potential and the precise analytic dependency}
+For rational tiles take any scale $L=pm_0$, $m_0$ a positive integer, and let $k$ count tiles with a nonintegral slot. Write $N=\sqrt{3L^2/p}$, $P=1+\log(2+N)$. The following argument records the scope of two proposed inputs so that the arithmetic estimates can be used independently.
+
+Normalize lengths by $N$. Keep integral hexagons with only three-obtuse interior junctions and no subdivisions on their sides, and remove two further layers of whole-edge neighbours of the complement. At most $B_0\ll1+F+k$ tiles are discarded. Exceptional junctions consume acute angles or one of the six corners, and whole-edge adjacency has bounded degree. The remainder $G$ consists of complete centres. For their unit-determinant Hermitian matrices the mixed excess is $D_{ij}=\tr(H_i^{-1}H_j)-2$. By Paper 32 the total directed excess out of $G$ is $O(B_0)$.
+
+For $h=\lceil c_h P^3\rceil$ follow all offsets of the square $[-4h,4h]^2$, first in one lattice direction, then the other. Fix the orientation first. A first failure is reversible from its exit and offset, up to the six possible incidences. The number of such origins is $O(h^2B_0)$. At a fixed offset the surviving maps are injective by reversal. Thus outside $O(h^2P^4B_0)$ origins all paths stay in $G$ and the sum of their incident excesses is at most $P^{-4}$. Three-obtuse junctions allow neighbouring steps to be exchanged across elementary triangles. On the resulting developed patch, oriented support values are opposite at the two ends of an edge and add to zero on a triangle by evaluation at its junction. They are differences of a potential $\phi$ on this simply connected square of indices.
+
+Let $S_x,S_y$ be shifts, $d_x=S_x-1$, $d_{-x}=S_x^{-1}-1$, $L_x=S_x+S_x^{-1}-2$, and similarly in $y$. Put $U=-d_xd_{-y}$ and $V=-d_{-x}d_y$ in the next display. Substitution of the supports gives the widths $L_x\phi,L_y\phi$ and the opposite slots $U\phi,V\phi$. In original length units $f=N\phi$ therefore satisfies
+\begin{equation}
+ (L_x f)(L_y f)-\big((Uf)^2+(Vf)^2\big)/2=A. \label{poly}
+\end{equation}
+
+\paragraph{Local input H.}
+On the low-excess squares just defined, the central tile and six neighbours are translates. The argument in \emph{Patch}, pp.~11--28, and \emph{Log}, pp.~4--12, for this implication has three distinct steps. We trace them here as dependencies. The uniform difference estimates and polynomial classification have yet to be fully checked in this review.
+
+For moderate aspect ratio $T\ll P$, the proposed interior estimate bounds normalized differences of order $m=\lfloor P\rfloor$ by $32^{-m}$ for the rescaled matrix entries. Restoring lengths costs $O(NT)$, and $NT32^{-m}=o(1)$. Integrality then forces these differences to vanish. Newton interpolation gives a polynomial of total degree at most $m+1$ since all mixed differences of order $m+2$ vanish. On a sufficiently long grid, \eqref{poly} follows identically by applying the univariate root bound twice.
+
+For large $T$, the proposed horizontal estimates are $l!(C/T)^l$ through $m$, giving row polynomials. With common degree $n\ge2$ and $a_j=n![x^n]f(x,j)$, comparison at degree $2n-2$ gives
+\[
+ a_j(a_{j+1}-2a_j+a_{j-1})=
+ \frac{n}{2(n-1)}\big((a_{j+1}-a_j)^2+(a_j-a_{j-1})^2\big).
+\]
+If the sequence is polynomial of degree $d>0$, this forces $d(d-1)=nd^2/(n-1)$, impossible. Passing from the recurrence to polynomiality uses the separate estimates in \emph{Log}, pp.~11--12. Constancy alone would not justify that passage.
+
+The classification proposed in \emph{Patch}, pp.~17--21, leaves quadratics or a quartic with leading term $a(ux+vy)^4$, $a>0$, $K_0=uv(u-v)\ne0$, and cubic term $b(ux+vy)^3$. The quartic exclusion can be checked directly. The half difference is $z=-K_0(12a(ux+vy)+3b)$. Comparing the quadratic coefficient of the determinant gives $12aK_0^2=u^2m_0+v^2m_1+(u-v)^2m_2$ for the three means in the corresponding orientation. At two adjacent real tiles $m_j\ge|z|$. Subtracting the two values of $z$ forces $u^2+v^2+(u-v)^2\le2|v(u-v)|$, impossible. A quadratic has constant second differences.
+
+\begin{proposition}[Assuming H]
+One has $s\ll P^{10}(1+F+k)$. In particular $p\ll P^{10}(1+\Delta+k+NP^2)$. If $k=0$ and $\Delta\le1$, then $L\gg p^{3/2}/(1+\log p)^{12}$.
+\end{proposition}
+\begin{proof}
+There are $b_0\ll P^{10}(1+F+k)$ exceptional origins. In the connected tile graph each good component has one shape and if the complement is nonempty it touches it along a whole edge. Each exceptional tile receives at most six, hence $s\le1+7b_0$. Use the proved estimate $F\le k+\Delta+O(NP^2)$ of Paper 10. For $L\ge p^{3/2}$ the conclusion is automatic, otherwise $P\ll1+\log p$.
+\end{proof}
+For $N\ll p^\alpha$ this implies the earlier $s\ll_{\alpha,\epsilon}p^\epsilon(1+F+k)$. In particular $N\ll p^{1-\eta}$ forces $\Delta+k\ge p^{1-o(1)}$. At polynomial integral scale with $\Delta\le1$, $F\ge p^{1-o(1)}$, hence $t\ge F/2$. Take depth $D=e$ in the row theorem. If $L\le p^\lambda$ for $3/2\le\lambda<2$, cubing yields $1+R\ge p^{4-2\lambda-o(1)}$. Conversely $1+R\le p^\rho$, $\rho<1$, forces $L\ge p^{2-\rho/2-o(1)}$.
+
+\section{Several rows and a second input}
+Put $d=1+R+Z+k+\Delta$. The marked-run argument of \emph{Bands}, pp.~5--9, removes $O(d)$ exceptional tiles and follows consecutive ordinary rows from a marked pentagon. In the scale of unit area let $w,C$ be the width and height of the completing box, $u,v$ its two corner cuts, $z_{i,j}$ the successive drops at row boundary $j$. With $\delta$ the forward column difference, matching gives
+\[
+ wC=1+(u^2+v^2)/2,\quad u_{i,j}=z_{i-1,j},\quad v_{i,j}=z_{i,j+1},
+\quad \delta C_{i,j}=z_{i,j}-z_{i,j+1}.
+\]
+The next width differs by $z_{i-1,j+1}-z_{i,j+1}$. In particular $|v^2-u^2|\le2$ and $v^2\le2(j+1)$ by tracing back to the zero bottom.
+
+\paragraph{Band input B.}
+Use the ordinary-row continuation and exclusion of a capped block in \emph{Bands}, pp.~5--17, for $m=\lfloor Q\rfloor$, $H_0=\lceil100Q^4\rceil$, $Q$ sufficiently large, $\log(2+N)\le Q^{1/10}$. In precise counting terms each ordinary start either reaches an exceptional tile by a reversible path with offsets $|i|\le4H_0$, $0\le j\le m$, or has a column of at least $m$ tiles, disjoint from the other such columns of the same orientation. This input still requires verification of the offsets and the weighted interior estimate. The latter is needed for a horizontal cap. In the slanted case, given the proposed bound $C\le10Q^{3/2}$, each column has total height at most $10Q^{5/2}$ and loses at least $1/(10Q^{3/2})$ at each step, excluding $2H_0$ columns directly.
+
+\begin{proposition}[Assuming B, then H]
+Under B, $F\ll Q^5d+p/Q$. With both inputs $p\ll P^{60}d$.
+\end{proposition}
+\begin{proof}
+There are at most twelve orientations. Reversal gives at most $12(8H_0+1)(m+1)$ starts per exceptional tile. Disjoint columns give at most $12p/m$ further starts. Under H take $Q=cP^{10}$ with $c$ a sufficiently large absolute constant. Substitution gives $p\ll c^5P^{60}d+p/c$. Absorb the last term.
+\end{proof}
+For an integral scale the leg count in Paper 34 gives $Z\le\tau(3M^2)+\Delta$. Thus $L\le p^C$ and $\Delta\le1$ imply $1+R\gg_C p/(1+\log p)^{60}$ under H and B. The conditional conclusions leave both local inputs visible. The finite row theorem does not require either.
+
+\section*{Sources and contributions}
+\small\raggedright
+This article consolidates the project notes \file{Hexagon-Patch}, \file{Hexagon-Rows}, \file{Hexagon-Bands}, \file{Hexagon-Log}. Numbered companion papers refer to the two volumes of \emph{Hexagon studies}. 
+\par CazzoKenny directed the project, selected the questions and requested the comparisons and verification. GPT-6.3 Astra developed the project derivations, calculations and draft arguments. \AIcredit
+\end{document}

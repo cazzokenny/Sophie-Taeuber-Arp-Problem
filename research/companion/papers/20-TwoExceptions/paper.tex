@@ -1,0 +1,402 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=182mm,paperheight=248mm,left=16mm,right=16mm,top=18mm,bottom=18mm]{geometry}
+\usepackage[no-math]{fontspec}\usepackage{amsmath,amssymb,graphicx,xcolor}
+\usepackage{fancyhdr}
+\setsansfont{Latin Modern Sans}
+\setmainfont{Latin Modern Roman}
+\definecolor{navy}{HTML}{173653}
+\definecolor{teal}{HTML}{056B62}
+\definecolor{ink}{HTML}{192D3F}
+\definecolor{muted}{HTML}{4F6473}
+\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}
+\setlength{\headheight}{20pt}\addtolength{\topmargin}{-6pt}\setlength{\headsep}{9pt}
+\setlength{\footskip}{24pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\bfseries\color{teal}\fontsize{8}{9}\selectfont HEXAGON PARTITIONS  /  TWO EXCEPTIONS}
+\fancyhead[R]{\sffamily\color{muted}\fontsize{8}{9}\selectfont STUDY 20\quad /\quad 14 DEC 2026}
+\fancyfoot[L]{\sffamily\color{muted}\fontsize{8.5}{10}\selectfont CazzoKenny\quad /\quad Sophie Taeuber-Arp problem}
+\fancyfoot[R]{\sffamily\bfseries\color{navy}\small\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{teal}\leaders\hrule height 0.6pt\hfill}}
+\newcommand{\head}[1]{\par{\sffamily\bfseries\color{navy}\fontsize{17}{20}\selectfont #1\par}\vspace{2pt}}
+\newcommand{\key}[1]{{\sffamily\bfseries\color{teal}#1}\enspace}
+\newcommand{\captext}[1]{{\sffamily\color{muted}\fontsize{9.3}{11.3}\selectfont #1\par}}
+\newcommand{\fin}{\hfill\ensuremath{\square}}
+\newcommand{\val}{\nu_2}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\RR}{\mathcal R}
+\emergencystretch=1.5em
+\raggedbottom
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\art}[2]{\par\centerline{\includegraphics[width=#1\linewidth]{#2.pdf}}}
+\newcommand{\base}{\mathcal{B}}
+\newcommand{\sect}[1]{\par\vspace{2pt}{\sffamily\color{navy}\bfseries\large #1\par}}
+\begin{document}\color{ink}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{3pt}
+\special{pdf:docinfo << /Title (Two exceptional tiles without a prescribed pentagon) /Subject (Prime partitions and rectangle tilings) >>}
+\newcommand{\pp}{119\,989\,756\,886\,297}
+\newcommand{\mm}{39\,996\,585\,628\,765}
+\newcommand{\llp}{39\,996\,585\,628\,697}
+\newcommand{\vq}{\nu_q}
+\newcommand{\pg}[1]{\newpage\head{#1}}
+\newcommand{\triple}[3]{\noindent\makebox[.333\linewidth][c]{#1}\makebox[.333\linewidth][c]{#2}\makebox[.333\linewidth][c]{#3}\par}
+\newcommand{\vp}{\nu_p}
+\newcommand{\sg}{\mathcal S}
+\newcommand{\Pp}{\mathcal P}
+{\sffamily\bfseries\color{navy}\fontsize{21}{25}\selectfont Two exceptional tiles in a regular hexagon\par}
+\vspace{3pt}
+We drop the fixed pentagon in the preceding note. An \emph{exceptional tile} means any tile other than a parallelogram. All tilings are convex, on a triangular grid, of equal area. Reflections count as congruences.
+
+\art{1}{variants}
+{\sffamily\bfseries\color{navy}\small\triple{2 and 9}{4 and 7}{8 and 3}}
+\captext{Three exact 29-tile examples. The numbers count the tiles on each side of the orange seam in the middle region. Each darker colour on the right marks a congruent pair. None of the orange pentagons is the former prescribed tile.}
+
+\sect{Results}
+\key{A denominator forced by the whole hexagon.} Let $p\ge7$ be prime. In any $p$-tile partition with exactly two exceptional tiles, their common absolute difference $c$ of opposite edge lengths, in units of the outer side, has reduced denominator divisible by $p$. Thus neither tile is centrally symmetric.
+
+\key{Two pentagons with parallel unpaired sides.} No position or length is prescribed. Write $p=3m+\rho$, $\rho\in\{1,2\}$. Then $c\ge\rho/p$. Equality forces both unpaired sides onto the outer boundary and recovers the two sets of $m$ parallelograms, possibly split on the left and right. For twin primes $p,p+2$ with $p\ge11$, perfection at equality is equivalent to two rational unit-square rectangle tilings with all $2m$ widths distinct across both.
+
+\key{The old pentagon is avoidable.} For $P=\pp$ we construct at least $19\,998\,292\,814\,382$ inequivalent partitions at equality, each having exactly two repeated pairs and no copy of the old pentagon. The construction works for every such twin-prime pair.
+
+\vfill
+\captext{Research draft. No perfect prime partition or general impossibility is asserted. The counts above are proved symbolically. The code checks constants and examples.}
+
+\linespread{1.09}\selectfont
+\setlength{\parskip}{5.5pt}
+\pg{1\quad Geometry and the cancellation identities}
+Take unit basis vectors at $60^\circ$. Set $z=x+y$, put $(f_1,f_2,f_3)=(x,y,-z)$ and let $H$ be given by $|f_i|\le1$. Determinant area gives $|H|=3$. A tile has rational vertices, sides along levels of the three forms, and area $A=3/p$. Clearing denominators gives a lattice dissection. T-junctions are allowed. A perfect partition has no congruent pair.
+
+\key{Opposite sides.} For a tile let $l_i^\pm$ be the lengths on the supporting levels $t_i^\pm$ of $f_i$, with zero length for a point. Closure of its boundary gives
+\[
+ l_1^+-l_1^-=l_2^+-l_2^-=l_3^+-l_3^- .
+\]
+Indeed the three consistently oriented positive side directions sum to zero, and this is their only linear relation up to scale. The signed differences sum to zero over all tiles by cancellation. Each parallelogram contributes zero. With exactly two exceptions $C,D$, name them so that their differences are $c,-c$, with $c\ge0$.
+
+Write $u_i$ for the shorter length in direction $i$ of $C$, and $v_i$ for $D$. For $\{i,j,k\}=\{1,2,3\}$ the width between the $i$ levels and the area of $C$ satisfy
+\[
+ H_i=c+u_j+u_k,\qquad
+ A=c^2/2+c\sum_i u_i+\sum_{i<j}u_i u_j. \tag{1}
+\]
+One way to see this is to start with the triangle of side $c$ on the three positive supports up to translation, then add segments of lengths $u_i$ in the three edge directions by Minkowski addition. This gives precisely the prescribed edge lengths in cyclic order. Each extrusion adds its length times the current transverse width. The same formulas hold for $D$ after a half-turn. In particular $c\le\sqrt{2A}<1$.
+
+\key{Counting.} Let $M_i$ count parallelograms with $i$ sides and let $J_i=t_i^+l_i^+-t_i^-l_i^-$. At each level the signed boundary lengths cancel internally. A parallelogram with $i$ sides contributes $A$ to $J_i$ and one without contributes zero. Hence
+\[
+ A M_i=2-J_i(C)-J_i(D),\qquad
+ n_{jk}=p-2-M_i, \tag{2}
+\]
+where $n_{jk}$ counts those bounded by $j$ and $k$ levels.
+
+\pg{2\quad Counting in residue classes}
+Fix a direction $i$. Use the intervals $[a,b]$ of the $M_i$ parallelograms between their two supporting levels. Put
+\[
+ g_t=\sum_{b=t}1/(b-a)-\sum_{a=t}1/(b-a).
+\]
+This is the outer signed length minus the signed lengths of $C,D$ at that level, divided by $A$. Indeed each parallelogram has transverse length $A/(b-a)$. More generally these statements apply to ordinary rectangle tilings with specified holes in a frame.
+
+Let $\nu=\nu_q$ be the exponent of a prime $q$ on rationals, with $\nu(0)=+\infty$. Congruences use this valuation. For an integer $d$ and rational $r$, write $B=\{t:\nu(t-r)\ge d\}$, and let $K(B)$ count intervals with both endpoints in $B$. Then
+\[
+ \boxed{\ \nu\Big(\sum_{t\in B}g_t\Big)\ge1-d,\qquad
+ K(B)\equiv\sum_{t\in B}(t-r)g_t\pmod q.\ } \tag{3}
+\]
+All sums have finite support. Each internal interval contributes zero to the first sum and one to the second. An interval crossing the boundary has $\nu(b-a)<d$, giving both bounds. Intervals outside have no effect.
+
+\sect{Every orientation actually occurs}
+For $p\ge7$, (2) gives $n_{jk}>0$ for every $i$. In fact
+\[
+ J_i(C)+J_i(D)=c(t_i^+(C)-t_i^-(D))+u_i H_i+v_i H'_i,
+\]
+where the prime on $H'_i$ refers to $D$. The difference of levels is at least $-2+H_i+H_i'$. Using (1) in (2) gives
+\[
+ A n_{jk}\ge(1-c)^2-u_j u_k-v_j v_k.
+\]
+Here $(u_j+c)(u_k+c)\le A+c^2/2$ and hence
+$\sqrt{u_j u_k}\le\sqrt{A+c^2/2}-c$, also for $v$. The bound is strictly positive because
+\[
+ (1+(\sqrt2-1)c)^2-(2A+c^2)
+ =1-2A+2(\sqrt2-1)c(1-c)>0.
+\]
+In particular $M_i\le p-3$. This estimate uses no hypothesis on which sides are present.
+
+\pg{3\quad The imbalance must have a prime denominator factor}
+\key{Theorem A.} If $p\ge7$ is prime and there are exactly two exceptional tiles, then $\vp(c)<0$.
+
+Suppose to the contrary that $c$ is integral at $p$, including $c=0$. Call a rational number with negative exponent a pole. Put
+\[
+ U_i=u_i+c/2,\quad V_i=v_i+c/2,\quad B_0=A+c^2/4.
+\]
+Then $H_i=U_j+U_k$ and $\sum_{i<j}U_iU_j=B_0$, with $\vp(B_0)=-1$. Thus some $U_i$ is a pole. The same holds for $V$.
+
+\key{Excluding several poles.} If at least two $U_i$ are poles, all three are, since otherwise the product of the two poles would have uniquely smallest exponent, less than $-1$. For every $i$,
+\[
+ U_i H_i=B_0-U_j U_k,\qquad
+ \vp(U_iH_i)<-1.
+\]
+Take (3) with $q=p$, $d=\vp(H_i)+1$, centred at one $i$ endpoint of $C$. That endpoint contributes to the first sum with exponent $1+\vp(U_i)<1-d$ and at most zero. The other endpoint is outside. Outer terms have exponent at least one. If both endpoints of $D$ are in the class, their combined term is $\pm c/A$ of exponent at least one. Thus exactly one endpoint of $D$ must lie there. Repeat for the other endpoint of $C$.
+
+The two matches imply $\vp(H'_i)=\vp(H_i)$. If upper matches lower, cancellation of the leading terms gives $V_i/U_i\equiv1$ and $H_i'/H_i\equiv-1$ modulo $p$. If upper matches upper the signs are reversed. Indeed the two side lengths of $C$ are $U_i\pm c/2$, which have the same leading term, and cancellation forces the corresponding pole in $D$. In either case the product ratio is $-1$ modulo $p$. Applying $V_iH'_i=B_0-V_jV_k$ now yields
+\[
+ \frac{V_jV_k}{U_jU_k}\equiv-1\pmod p
+ \qquad\text{for each pair }j,k.
+\]
+Multiplication gives $1\equiv-1$, since the three single ratios are signs. This excludes several poles in either tile.
+
+\pg{4\quad One pole in each tile is also impossible}
+There is exactly one pole in each triple. Suppose it is $U_i$ for $C$. Then
+\[
+ U_i H_i=B_0-U_j U_k,\quad
+ \vp(H_i)=-1-\vp(U_i)\ge0,\quad U_i H_i/A\equiv1\pmod p.
+\]
+Use (3) at $d=0$ for all classes meeting endpoints. The two levels of $C$ lie in the same class. Their combined contribution to the second sum is $-1$ modulo $p$. Indeed the common length $U_i$ contributes $-U_i H_i/A$, and the terms with $c/2$ vanish. In every other direction its two lengths are integral at $p$ and their contributions vanish separately. The outer boundary contributes zero modulo $p$ too.
+
+Let $K_i$ count all intervals in direction $i$ with $\vp(b-a)\ge0$. Summing (3) over these classes gives
+\[
+ K_i\equiv-\#\{\text{tiles among }C,D\text{ having their pole in direction }i\}
+ \pmod p.
+\]
+At least one such count must be $p-1$ or $p-2$. This is impossible since $0\le K_i\le M_i\le p-3$. This proves Theorem A.\fin
+
+\sect{Specializing to two pentagons}
+For the remainder of the geometric argument suppose both exceptions are pentagons with their unpaired sides parallel. Rotate or reflect so the unpaired sides are horizontal. By closure one is the top of $C$ at $y=T$ and the other the bottom of $D$ at $y=B$, each of length $c$. Their other horizontal supports are points. We make no assumption about their coordinates, their contact with the boundary or the cuts used.
+
+In the $(x,z)$ plane each pentagon is a rectangle with one corner clipped off by a triangle of leg $c$. The top clip of $C$ is at the upper left, the bottom clip of $D$ at the lower right. Both spans of each rectangle are strictly greater than $c$, since all four other sides are present. Their products are $A+c^2/2$.
+
+\key{Goal.} We will recover the outer regions from these conditions. The argument uses the arithmetic of the paths crossing the horizontal-sided tiles.
+
+\pg{5\quad Horizontal paths have integral steps at the prime}
+\key{Theorem B.} In the parallel pentagon case write $p=3m+\rho$ with $\rho=1$ or 2. Then $c\ge\rho/p$ and $\vp(c)=-1$. At equality, for some integer $0\le l\le m$, put $s=lA$. The region
+\[
+ G=H\cap\{s-1\le x,z\le s+c\}
+\]
+contains precisely the pentagons and the parallelograms with no horizontal side. Its complement consists of two arms of width $s$ on the left and two of width $1-c-s$ on the right, each of transverse length one. Zero-width arms are omitted. Each arm is tiled only in its own two directions.
+
+\art{1}{forced}
+{\sffamily\bfseries\color{navy}\small\triple{All arms on one side}{Split arms}{A filling of the split case}}
+\captext{Here $p=17$. The two short orange segments on the outer boundary in the first two drawings are forced at equality. The split case uses $l=2$.}
+
+\key{Arithmetic of a horizontal-sided tile.} Write $M=M_2$ and $\vp(c)=-h$ with $h\ge1$ by Theorem A. Equation (2) gives
+\[
+ pc(T-B)=2p-3M,\qquad \vp(T-B)\ge h-1.
+\]
+The difference cannot vanish since $3\nmid p$. Use (3) in $y$ at $d=h-1$ centred at $T$. The class contains $B$. The two exceptional contributions to its moment give $-c(T-B)/A\equiv M\bmod p$, and the outer terms vanish modulo $p$. Thus the class contains both ends of all $M<p$ intervals. Some tiles meet $y=1$ and some meet $y=-1$ since $c<1$. Consequently $h=1$.
+
+Now all $g_t$ are integral at $p$. In any class at $d=1$ the moment in (3) vanishes modulo $p$, so no interval is internal. Each horizontal-sided parallelogram therefore has height of exponent zero and horizontal length of exponent $-1$ at $p$.
+
+\pg{6\quad Through paths cannot change their rank}
+Follow a point of the outer top edge downwards. Inside each horizontal-sided parallelogram travel parallel to its other sides, stopping on the next horizontal edge. Continue into the tile below or stop on the top of $C$ or on the outer bottom. Start additional paths at the bottom of $D$. At each horizontal seam the interiors match except at finitely many endpoints.
+
+Formally subdivide the starting intervals whenever a transported interval meets a vertex. All maps between levels on a fixed itinerary are translations in $x$. The number of paths of tiles is finite since each step lowers $y$ in a new tile. Discard the finitely many endpoint labels throughout. The paths preserve order and length and cover the horizontal-sided tiles. Every step keeps $x$ fixed or increases it by the tile height, and keeps $z$ fixed or decreases it by that height.
+
+\key{Labels.} Label the outer top by $t=z$ and the outer bottom by $t'=x$, both ranging from zero to one. The top point has $x=t-1$. Measure rank by the length of the active paths to the left, ignoring the intervals outside those paths. On descent the only changes are removal of a contiguous interval of length $c$ at $T$ and insertion of one of length $c$ at $B$. For an outer-to-outer path,
+\[
+ t'-t\in\{-c,0,c\},\qquad 1+t'-t\text{ is integral at }p.
+\]
+The second assertion sums its $x$ steps. Hence $t'=t$.
+
+\art{1}{tracks}
+{\sffamily\bfseries\color{navy}\small\triple{Through paths}{A forbidden gap}{Two possible extensions}}
+\captext{Left, exact paths at equality. Centre, two limiting paths separating and meeting again. Right, schematic geometry for $c>\rho/p$ only, with illustrative lengths.}
+
+\key{Rank matching.} If removal comes first, the deleted and inserted intervals of ranks must be identical, say $[s,s+c]$. Otherwise a positive interval of survivors would be shifted. If insertion comes first, precisely the inserted interval must be removed for the same reason. In this second case all the original paths pass through. The next step rules it out.
+
+\pg{7\quad A gap between neighbouring paths}
+For removal first, split the through labels into $(0,s)$ and $(s+c,1)$. For insertion first, let $s$ be the rank at the start of the insertion and split them into $(0,s)$ and $(s,1)$. Within each open band there are never intervening inserted or deleted paths.
+
+\key{Gap lemma.} In each band every through path is a horizontal translate of the outer boundary path on that side. This applies up to one-sided limits. Within a group of paths going from an outer edge to one pentagon, or from one pentagon to an outer edge, the paths are likewise translates of one another.
+
+On each open interval of labels with fixed itinerary this follows from translation. At a breakpoint interior to a group take the two one-sided limits. They are ordered continuous polygonal paths, with the same start and finish since the endpoint map on the whole group is a translation. For a through band include its adjacent outer side of $H$ as a comparison path at the outermost label.
+
+If the limits separate, their open gap contains no active path at any intermediate height, since no other source intervenes within the group. In particular, away from seam levels it contains no interior of a horizontal-sided tile. Each separated boundary segment is in the closure of the horizontal-sided tiles on the active side, or lies on the outer boundary. Thus it is a union of tile edges or parts thereof. No tile interior can cross it. The gap, including all its components, is a union of whole tiles up to boundaries.
+
+Translate the common start to the origin. Both paths now have every vertex integral at $p$, since the step sizes in §5 are integral there. The outer comparison paths have unit steps. The determinant area between the two paths is integral at $p$ by the polygon area formula, as $p$ is odd. Yet a positive gap has area $3k/p$ with $0<k<p$, impossible. It is proper since the adjacent active band has positive area. This proves the lemma.\fin
+
+\key{Recovered paths.} Consequently a left through path has $x=t-1$ above $y=0$ and $z=t-1$ below it. A right through path has $z=t$ above and $x=t$ below. Each band covers its entire pair of outer parallelograms. A tile could still extend from a band into an adjacent group of paths. The lemma does not compare paths across an insertion or deletion.
+
+\pg{8\quad The order of the two pentagons}
+\key{Excluding insertion first.} Suppose $B>T$. The through paths fill everything outside the square $[s-1,s]^2$ in $(x,z)$. This square lies inside $H$. The two pentagons and all paths from $D$ to $C$ are in it.
+
+Every such inserted path stays strictly inside this square. Indeed the bottom side of $D$ is strictly to the right of $x=s-1$ and strictly below $z=s$, since the two spans of $D$ exceed $c$ and its clip is at the lower right. The top side of $C$ is strictly to the left of $x=s$ and strictly above $z=s-1$. Along the paths $x$ is nondecreasing and $z$ is nonincreasing. These inequalities apply uniformly to their limits.
+
+Thus no inserted path can share a tile with the through paths. At a generic height a horizontal-sided tile is filled by active paths, and a positive gap separates the two families. All the through bands are therefore unions of whole tiles. Together their area is $2$, but $2/A=2p/3$ is not integral. This contradiction proves $T>B$.
+
+\sect{Geometry when removal comes first}
+Put $a=s$, $b=1-c-s$. The through paths in §7 occupy the two outer pairs of widths $a,b$. Their complement is exactly
+\[
+ G=H\cap\{s-1\le x,z\le s+c\},
+\]
+a square of side $S=1+c$ in the $(x,z)$ chart, with upper-left and lower-right clips of leg $c$. It contains $C,D$. In addition to the through paths there is an upper band of width $c$ going down from the outer top to $C$, and a lower band of the same width from $D$ to the outer bottom. Either may have zero height.
+
+By §7 each such band consists of translates of one polygonal path. Its total $x$ increase and total $z$ decrease are each strictly less than one. For the upper band the left endpoint starts at $(s-1,s)$ and ends at the left end of the top edge of $C$. This end has $x<s$ and $z>s-1$, since both spans of $C$ exceed $c$. For the lower band use a half-turn. These bounds also apply if one through band is absent.
+
+\pg{9\quad A sharp lower bound and an adjacent case}
+If $c>A$ the claimed lower bound is strict. Assume $c\le A$. Each of the upper and lower bands in $G$ must be straight if present. Indeed, after the first change of direction its paths have advanced positively in both coordinates ($x$ increasing and $z$ decreasing). The bounds in §8 keep the band strictly inside the square away from the turn. A second straight stretch therefore consists of whole tiles. Its ends are turns or a terminal side, and its lateral edges cannot be crossed by a tile since no other active paths are adjacent. Its area would be $c$ times a positive length less than one, smaller than $A$.
+
+\key{Which arms can be extended?} A straight upper band has height $u<1$. If it keeps $x$ fixed it adjoins the upper left arm, and if it keeps $z$ fixed it adjoins the upper right arm. It cannot share a tile with the opposite arm. The lower band has the analogous alternatives. The two sets at $y>0$ and $y<0$ cannot share a tile, since through paths turn at zero and the extra bands end strictly before zero. Thus each arm together with its possible extension is tiled separately, in its own two directions. A positive extension of an absent arm alone would have area less than $A$ and is impossible.
+
+The two arms on one side have equal base area. Their added areas belong to $[0,A)$, so integrality of the two tile counts makes those added areas equal. Thus either there are no extensions, or both are on the same side with equal height $u\in(0,1)$.
+
+\key{No extensions.} Now $a/A,b/A$ are integers. Since $p=3m+\rho$ and $0<c/A\le1$, necessarily $c=\rho/p$ and $a=lA$, $b=(m-l)A$. The two unpaired sides are on the outer top and bottom. Everything remaining in $G$ apart from $C,D$ has no horizontal side.
+
+\key{Extensions.} After reflection let them be on the right. Write $a=lA$. The right count on either half is
+\[
+ (b+cu)/A=p/3-l-c(1-u)/A.
+\]
+It follows that $c(1-u)=\rho/p$, hence $c>\rho/p$. This finishes the necessity in Theorem B. Existence at equality is given in §10.\fin
+
+\pg{10\quad Attainment and the two L-shaped regions}
+At equality write $S=1+c$, $\delta=c^2/2$ and $\lambda=\delta/A$. The square surrounding $G$ has area
+\[
+ S^2=(m+\rho)A+2\delta.
+\]
+Cut across it to separate the two corners into rectangles of widths $(jA+\delta)/S$ and $((m+\rho-j)A+\delta)/S$, with $1\le j<m+\rho$. Both widths exceed $c$ since $cS<A$ for $p\ge7$. Each rectangle has one corner of area $\delta$ removed. In each part of weight $k$, peel $k-1$ strips of area $A$ from the side far from its clip, reducing its width and leaving a pentagon of width $(A+\delta)/S>c$. The arms of any allowed weights $l,m-l$ can be filled by strips. This proves sharpness for all primes $p\ge7$ when repetitions are allowed.
+
+\sect{What can happen just above the minimum?}
+In the extension case of §9 the two enlarged arms are congruent L-shaped regions. In their respective coordinate systems they have outer dimensions $1-lA$ and 1 and a corner of width $c$ and height $1-u$ missing. This corner has weight $\rho/3$. Both L shapes have $m-l$ tiles. Their normalized missing dimensions are
+\[
+ R=\frac{pc}{p-3l},\qquad T_0=\frac{\rho}{pc},\qquad
+ R T_0=\frac{\rho}{p-3l}.
+\]
+Both have exponent zero at 3. Indeed orient the frame as a unit square with hole at the origin. If $\nu_3(R)>0$, (3) in the width coordinate, centred at 0 with $d=1$, gives $K\equiv-\rho/3\bmod 3$ since the only nonzero level in the class with possible boundary term is $R$. This is impossible for an integer. Repeat for $T_0$ and use their product.
+
+In particular the endpoint $c=A$ is excluded. If $pc$ is an integer and $c\le A$, only $c=\rho/p$ is possible for $\rho=2$. For $\rho=1$ the extra candidate is $2/p$. In a perfect tiling, all the widths across the two normalized L shapes must be distinct, since their frames agree and equal widths imply equal heights.
+
+\pg{11\quad A rectangle criterion without fixed positions}
+Assume from now on that $p\ge11$ and $q=p+2$ are prime. Then $p=3m+2$ and $m$ is odd. Use the minimum $c=2/p$, and write
+\[
+ W=1-c=mA,\quad S=1+c=q/p,\quad
+ \lambda=\frac{2}{3p},\quad \delta=\lambda A.
+\]
+The factor $p+2$ comes from the frame of $G$. Primality of that factor is an extra arithmetic hypothesis. Nothing in Theorem B requires it.
+
+\key{Theorem C.} The following two existence statements are equivalent.
+\begin{enumerate}
+\item A perfect tiling as in Theorem B at equality exists.
+\item There are two axis-parallel tilings of the unit square, each by $m$ rational rectangles of area $1/m$, with all $2m$ widths mutually distinct across the two tilings.
+\end{enumerate}
+
+\key{Necessity.} Take the two upper arms in §9, of widths $lA$ and $(m-l)A$. Straighten each in its own grid coordinates, keeping the horizontal edge as width. Join them side by side. This gives a $W$ by 1 rectangle. Do the same with the lower arms. Divide all widths by $W$. Equal widths anywhere would force equal heights by area and hence congruent original grid parallelograms, whose angles are $60^\circ$ and $120^\circ$. No original pentagon location was used.
+
+\key{Full frame observation.} In any unit-square tiling of $m$ equal rectangles of rational dimensions, both sides of every rectangle have exponent zero at each prime $r>m$. Indeed the only nonzero boundary fluxes are $\pm m$ at 0 and 1. At threshold one, (3) forces the internal count to be zero in every class. Neither side can have positive exponent, and their product has exponent zero.
+
+\key{Placing the arms.} Given the two lists with their tilings, set $l=0$ and restore the factor $W$. For every arm tile, the exponents of its width and height at $p$ are $(-1,0)$, and at $q$ they are $(0,0)$. A congruence must therefore match widths to widths. Distinct widths prevent all matches within or across the arms. We fill $G$ next.
+
+\pg{12\quad Many choices for the middle region}
+Use coordinates $X=x+1$, $Z=z+1$ in the frame of $G$ with $l=0$. Pick any even $j$ in $[2,m-1]$, and put $k=m+2-j$, odd and at least 3. Cut by a line of constant $X$ into rectangles of widths $w_j,w_k$ with
+\[
+ w_r=\frac{(r+\lambda)A}{S},\qquad w_j+w_k=S.
+\]
+The left part has its upper-left clip and the right part its lower-right clip. These corners are separated by the cut. On each side, starting at weight $r=j$ or $k$, shorten the height first, then the width, and alternate. Each time remove one strip of area $A$ far from the clip. Stop with a pentagon at weight one.
+
+\art{1}{variants}
+\captext{The orange seam is the first cut within $G$ in each construction. The left and right parts both start by shortening the vertical dimension in the $(X,Z)$ chart.}
+
+When the remaining weight is $d$, the bounding area is $(d+\lambda)A$. A cut multiplies the shortened span by $(d-1+\lambda)/(d+\lambda)$. The retained spans exceed $c$ because the other span is at most $S$ and $(A+\delta)/S>c$. Every cut therefore preserves the corner.
+
+\key{The twin prime separates directions and regions.} For $1\le d\le m+1$,
+\[
+ 3p(d+\lambda)=3pd+2\equiv-2(3d-1)\pmod q,\qquad
+ 2\le3d-1\le p.
+\]
+Consequently $d+\lambda$ is a unit at $q$. Initial and retained frames have $q$ exponents $(-1,1)$ in width and height. So do the strips, since a strip shares a span with its current frame and has area $A$. The arm tiles have exponents $(0,0)$ there. Hence no strip can match an arm tile. Any congruence between strips must match their widths. The same ordering applies to the bounding dimensions of the two pentagons, because a congruence must match their unique unpaired sides, and hence the remaining two directions up to interchange.
+
+\pg{13\quad Separating the two sides of the cut}
+\key{A parity test.} Since $\nu_2(\lambda)=1$, $d+\lambda$ has positive exponent at 2 for even $d$ and zero for odd $d$. Both $S$ and $A$ are units at 2.
+
+On the left the initial width $w_j$ has positive exponent and the height $S$ has exponent zero. The first cut shortens the height at an even weight, giving a negative exponent for the retained height. Thereafter every shortening of the width is at an odd weight and increases its exponent, and every shortening of the height is at an even weight and decreases its exponent. Every strip on the left thus has width of positive exponent, whether it spans the current width or has width $A$ divided by the current height. The final pentagon frame has width of positive exponent too.
+
+On the right the initial width and height are both units at 2. Heights are shortened at odd weights, increasing their exponent. Widths are shortened at even weights, decreasing it. All strip widths and the last frame width have nonpositive exponent. Thus the two parts have no congruence across the cut, including between the pentagons.
+
+\key{Within either part.} A strip spans a full dimension. The next cut, if any, shortens precisely that dimension, giving both the next strip and the retained box a strictly smaller extent there. No later strip can match the first one in the ordered dimensions. This proves sufficiency in Theorem C.\fin
+
+\sect{A construction with just two repeated pairs}
+In each unit square peel alternating unit strips of area $1/m$ down to one tile. Start in opposite directions. The two sequences are transposes of each other. In the first square let $u_d$ be the full span of the strip taken at weight $d$, $m\ge d\ge2$. Then
+\[
+ u_m=1,\quad u_{m-1}=(m-1)/m,\quad
+ u_{d-1}u_d=(d-1)/m.
+\]
+The last equality holds for $3\le d\le m$. The last two tiles in each square are congruent with identical widths. We next exclude any other coincidences.
+
+\pg{14\quad Counting inequivalent partitions}
+By descending induction $(d-1)/d\le u_{d-1}/u_d<1$ for $3\le d\le m$. At the initial step the lower bound is attained. Subsequently the ratio equals $((d-1)/d)/(u_d/u_{d+1})$, proving both bounds. For $2\le d<m$ this yields
+\[
+ u_d^2\ge \frac{d^2}{m(d+1)}>\frac1m .
+\]
+Thus $u_d$ are strictly decreasing long sides, including $u_m$. Different weights have distinct dimensions, even after transposition. At the same weight the transposes have different widths because the rectangle is nonsquare. Hence the only equal widths among both lists are the two terminal pairs. The $p$ test in §11 and §§12--13 give exactly $p-2$ shapes in the hexagon.
+
+\key{Recognizing the split.} The two pentagons identify the direction of the unpaired sides. The pentagons together with all parallelograms lacking that direction recover $G$. Fill its two clipped corners back into their respective pentagons. In the resulting square there is exactly one full straight internal seam in the two coordinate directions.
+
+Indeed the first strip in each half spans its width, so no other vertical seam is possible. Within a half the only full horizontal seam is the first one, since either the remainder is one completed box, or the next strip spans the remaining height. The two first seams start at distances $A/w_j$ and $A/w_k$ from opposite ends and cannot agree, since
+\[
+ A/w_j+A/w_k=S\big(1/(j+\lambda)+1/(k+\lambda)\big)<S .
+\]
+Thus the unordered weights of the two sides of the seam are intrinsic. Exactly one is even, recovering $j$ under rotations and reflections. Both pentagon frames have spans strictly less than $S$, since the first widths are less than $S$ and the first strips shorten the heights. The earlier prescribed pentagon had a side of length $S$. Neither pentagon here is congruent to it.
+
+\key{Theorem D.} We get at least $(m-1)/2$ inequivalent examples with exactly two pairs, and as many perfect ones if the two lists exist. At $P=\pp$ this is $19\,998\,292\,814\,382$. All examples may be dilated to a common lattice scale since there are finitely many rational constructions.\fin
+
+\pg{15\quad What the twin prime says without a first seam}
+Here is an additional restriction at equality for arbitrary $l$ and arbitrary fillings of $G$. Complete the two clipped pentagons in their opposite corners. The square of side $S$ has $m$ ordinary rectangles of area $A$ and two corner rectangles of area $\alpha A$, with $\alpha=1+\lambda$. Use actual spans in the $(x,z)$ chart. The exponents of the ordered spans at $q=p+2$ obey one of three alternatives:
+\begin{enumerate}
+\item all rectangles including the corner boxes have exponents $(1,-1)$,
+\item all have exponents $(-1,1)$,
+\item all have exponents $(0,0)$.
+\end{enumerate}
+This is a list of necessary alternatives. We do not claim that the last one occurs.
+
+\key{Proof.} Translate the frame to $[0,S]^2$. In either coordinate use (3) with $r=0$, $d=1$ on the ordinary rectangles, treating the two corner boxes as holes. Both frame ends are in the class. Let $e$ count the corner spans in this direction with positive exponent. An included corner subtracts $\alpha$ from the moment. For a corner whose span has exponent at most zero, its transverse side is integral at $q$, so the single end in the class gives zero modulo $q$. The whole frame contributes $S^2/A\equiv0$.
+\[
+ K\equiv-e\alpha\equiv-2e/3\pmod q,\qquad 0\le K\le m.
+\]
+For $e=1$ the least residue is $(2q-2)/3=2m+2$, impossible. For $e=2$ it is $(q-4)/3=m$. In that case every ordinary span has positive exponent. In the perpendicular direction all spans have negative exponent since the areas are units. To see that the positive exponents are exactly one, use (3) in the first direction at threshold two. The following argument bounds those corners directly.
+
+\key{At threshold two.} The two frame ends are now in distinct classes. If a corner span has exponent at least two, use the class of its end with the end as centre. That hole contributes $-\alpha$. The other hole is either disjoint or contributes only its far endpoint, with transverse exponent at least $-1$. The moment is therefore $-\alpha$ modulo $q$, again impossible. Thus both positive corner spans have exponent one.
+
+\pg{16\quad When one copy forces a second}
+With both positive corner spans of exponent one, all fluxes have exponent at least $-1$. At threshold two (3) gives zero in every class, so no ordinary span in that direction can have exponent greater than one. This completes the first two cases.
+
+If neither direction has a positive corner span, both corner areas being units forces all their spans to be units. Every flux is then integral and threshold one in every class gives zero modulo $q$ in both coordinates. All ordinary spans must also be units.\fin
+
+\key{A full seam rules out the unit case.} If the completed frame has an internal seam from one side to the opposite side, each half contains one corner and has area $(d+\lambda)A$ with $1\le d\le m+1$. Its span perpendicular to the seam has exponent $-1$ at $q$ by §12. This span is a sum of tile spans along a generic section. It cannot be a sum of units at $q$. Thus either of the first two alternatives is forced, regardless of the location of the seam or any later cuts.
+
+\sect{The two terminal shapes from the original arms}
+Put
+\[
+ R_m=\prod_{\substack{3\le d\le m\\d\ {\rm odd}}}(d-1)/d,\qquad
+ F_1=\{W R_m,1/(m R_m)\},\qquad
+ F_2=\{W/(m R_m),R_m\}.
+\]
+These are the two unordered side pairs for the terminal parallelograms of §13. In the coordinate shortened at odd weights the retained relative span is $R_m$. Since $m$ is odd,
+\[
+ \nu_2(R_m)=\nu_2((m-1)!)>0.
+\]
+The two shapes are distinct. At $p$ the side multiplied by $W$ has exponent $-1$ and the other side has exponent zero. The two possible $W$ sides differ at 2.
+
+\key{Theorem E.} In any equality tiling of Theorem B with $q=p+2$ prime and $p\ge11$, suppose that the completed frame of $G$ has a full internal seam. Retaining a copy of $F_1$ or $F_2$ anywhere forces a second copy of that same shape. Retaining both forces two disjoint pairs. The same holds without a seam under either of the first two alternatives in §15.
+
+Indeed both sides of either shape are units at $q$, excluding $G$. In the joined arms of §11, the $p$ test identifies which side must be normalized by $W$. Thus one relative span still equals $R_m$. The lemma on the next page completes the proof. This argument permits moving, turning or reflecting the retained tiles. It does not force either terminal shape to be retained.
+
+\pg{17\quad An extremal span in a rectangle tiling}
+\key{Lemma.} In an axis-parallel rational tiling of a unit square by $m\ge3$ equal-area rectangles, a tile with a span of exponent $H=\nu_2((m-1)!)$ at 2 must have a mate with the identical projection interval in that direction.
+
+Centre the classes $B_d$ in (3) at one endpoint of the chosen span, $d=1,\ldots,H$. Each class misses at least one square boundary level, so the nonincreasing counts lie in $[1,m-1]$. If a count $k$ stays fixed from $d=i$ through $d=j$, every interval crossing $B_j$ has its other end outside $B_i$. Otherwise an interval internal to $B_i$ would have been lost. In (3) applied to $B_j$, use the single boundary level in the class as centre if one exists. The moment is zero and every crossing term has exponent at least $j-i+1$. Thus $j-i+1\le\nu_2(k)$.
+
+Summing over possible counts gives exactly $H$ as the upper bound. Equality forces the final count to be two, since every even $k$ up to $m-1$ must occur. A level incident to exactly one of the two internal intervals has nonzero flux. Its one internal reciprocal has exponent at most $-H$ and every crossing reciprocal has exponent at least $1-H$. Two distinct intervals would have at least two such levels but the class has at most one boundary level. The intervals are identical, and equal areas imply identical widths and heights.\fin
+
+\sect{Interpretation}
+Theorem A applies to exactly two exceptional tiles of any allowed type. The geometric classification in Theorem B assumes two pentagons with parallel unpaired sides. It does not force every $p$-tile partition into that class. The small-imbalance analysis stops at $c=A$. At the sharp minimum no corner position has been assumed. The equivalence in Theorem C needs the twin-prime hypothesis only for the constructive direction as proved here.
+
+The integer $p+2$ is the numerator of the completed middle span at the minimum when $p\equiv2\bmod3$. For example $p=23$ forces the same geometric formula but $25$ is composite. The geometric argument alone does not explain the primality of $P+2$ or imply any link to the independent six-junction cycle equations.
+
+\pg{18\quad Verification and scope}
+The accompanying code tests primality of $P$ and $P+2$ by trial division. For the twin-prime inputs from 11 through 107 it constructs every indicated even split with $l=0$. The 66 partitions have 5,154 tiles. It also checks 114 fillings with $l>0$ and 4,038 tiles. Checks use rational coordinates for area, convexity, containment, non-overlap, directional fluxes, valuations and the completed seam. Pair counts are tested on the 66 unsplit examples. The extra split-arm examples allow further repetitions. The general arguments do not enumerate the large tilings.
+
+\sect{Which assumptions are used?}
+\key{Exactly two exceptional tiles, otherwise unrestricted.} Theorem A proves the denominator obstruction for every prime $p\ge7$. All three orientations of parallelograms must occur. This part does not assume the existence of a full seam.
+
+\key{Two pentagons with parallel unpaired sides.} Theorem B gives the minimum imbalance and the equality geometry. For $\rho/p<c\le3/p$, two identical L shapes would be required. This is a necessary condition only.
+
+\key{At the minimum for twin primes.} Theorem C is an equivalence with a condition on two lists. Each list comes from its own unit-square tiling. The condition uses widths in a fixed direction. A perfect integer Mondrian square also forbids congruence after interchanging the two dimensions, so the list condition should not be confused with that stronger requirement on a single square of this same order.
+
+\key{What is still open here.} The count in Theorem D is a lower bound on the number of constructions. No lower bound of two on the number of repeated pairs in arbitrary partitions is claimed. Theorem E leaves open avoiding both terminal shapes or placing them in a core with all spans units at $q$ and no full seam.
+
+\vfill
+\captext{Project background. This develops the boundary method of \emph{Three boundary counts in a regular hexagon} and the two-list approach to the Mondrian problem. All proofs needed for the statements here are included. Independent review remains appropriate.}
+\clearpage\input{review}\end{document}

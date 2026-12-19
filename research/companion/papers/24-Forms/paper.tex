@@ -1,0 +1,74 @@
+\input{common}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\deficit}{\Delta}
+\newcommand{\vpp}{v_p}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\setlength{\parskip}{2pt}
+\title[Hexagon studies \quad / \quad 24]{Widths, Hermitian forms and a lower bound for the length of internal seams}
+\author{CazzoKenny}
+\date{Research manuscript \quad\textbullet\quad December 2026}
+\begin{document}
+\begin{abstract}
+An equal-area three-direction tile is determined by its three unordered widths. We identify shapes with binary Hermitian forms modulo Gaussian integral equivalence and conjugation. A gap in a mixed determinant gives an orientation-independent test for repetition, with refinements by residue classes and three-dimensional packing.
+\end{abstract}
+\maketitle
+
+\section{A shape dictionary}
+In triangular coordinates translate a tile to
+\[
+ 0\le x\le s,\quad 0\le y\le t,\quad a\le x+y\le s+t-d,
+ \quad 0\le a,d\le\min(s,t).
+\]
+All six supports are tight. Write $r=s+t-a-d$, $h=a-d$, $b=u+iv=(a+d+i(a-d))/2$ and
+\[
+ H=\begin{pmatrix}s&b\\\bar b&t\end{pmatrix},\qquad
+ A=2\det H=2st-a^2-d^2 .
+\]
+Here $A$ counts unit triangles. Knowing the ordered widths and $A$ fixes the sum and sum of squares of the cuts, hence their unordered pair. A half-turn exchanges the cuts. Permutations of $x,y,-x-y$ realize all width orders. Conversely every congruence permutes the three supporting directions, since two nonparallel edge directions determine the third. The Lean proof \file{Widths.lean} implements the sufficient direction for integral supports.
+
+\begin{theorem}
+Congruence is equivalence of $H$ under $H\mapsto U^*HU$ with $U\in {\rm GL}_2(\Z[i])$ and complex conjugation. Every positive definite form occurs over the reals.
+\end{theorem}
+\begin{proof}
+A change of sign of $h$ conjugates $H$. Swapping $s,t$ swaps the basis followed by conjugation. Swapping $t,r$ replaces $b$ by $s-b$, achieved by conjugation and the columns $(1,0),(1,-1)$. Conversely order $s\le t\le r$ and take $h\ge0$, so $0\le v\le u\le s/2$. On each complex line containing a nonzero Gaussian vector take the minimum nonzero integral value of the form. The three least such values counted by lines are $s,t,r$. Indeed the axes and $(-1,1)$ attain them. For $|\beta|^2\ge2$, completing the square and using $|b|^2\le su$ gives a lower bound $2(t-u)\ge r$. For unit $\beta$ normalize to one. If $\alpha=m+in\ne0$, the value is at least $t+(s-2u)(|m|+|n|)\ge r$. These invariants and the determinant recover the tile. Finally extend a shortest nonzero Gaussian vector to a basis by Euclidean division, reduce the second vector modulo the first by nearest Gaussian integer and use units and conjugation to reach the same inequalities. Then $a=u+v,d=u-v$ are valid cuts.
+\end{proof}
+\section{The determinant gap}
+For two equal-area integral tiles let $X,Y$ be their matrices. The entries of $X-Y$ are Gaussian integers since $2u,2v$ both have parity $A$. Put $D=-\det(X-Y)$. The two relative eigenvalues are positive reciprocals, so $D\ge0$ with equality only at equality of matrices. If $X\ne Y$ divide $X-Y$ by the positive gcd $g$ of the four coordinate differences in $s,t,u,v$ to obtain $W$. Then $D/g^2$ is a positive integer. The order-two characteristic identity gives
+\[
+ (X-Y)\adj(X)(X-Y)=DY .
+\]
+If $D/g^2=1$, then $W$ is unimodular and $Y=W^*\adj(X)W$. The adjugate is obtained by conjugating $X$ and changing basis by the quarter-turn matrix. Thus noncongruent tiles have $D\ge2g^2$. The bound two is attained by $(s,t,a,d)=(5,7,3,1),(4,8,2,0)$.
+
+For a regular hexagon of side $L$, count total internal lengths $x,y,z$ once along the two coordinate axes and the third direction. Summing positive coordinate increments around all boundaries counts one copy of every internal span. The two diagonal cuts gain the same total $z$. Thus
+\[
+ \sum_i H_i=\begin{pmatrix}2L+x+z&L+z\\ L+z&2L+y+z\end{pmatrix}.
+\]
+Polarizing the determinant and using $nA=6L^2$ gives
+\[
+ \sum_{i<j}D_{ij}=\det\Big(\sum_i H_i\Big)-n^2A/2
+ =2L(x+y+z)+xy+yz+zx-3(n-1)L^2=:E .
+\]
+There are at least $\binom n2-\lfloor E/2\rfloor$ congruent pairs. Hence perfection requires $E\ge n(n-1)$ and $x+y+z\ge3(\sqrt{nL^2+n(n-1)/3}-L)$. Independently sorting each width triple and taking $h\ge0$ only decreases $E$, since twice the mixed term is $(\sum w)(\sum w')-2w\cdot w'-hh'$ for $w=(s,t,r)$.
+
+\section{Two refinements}
+For pairwise different shapes record $(s,t,U,V)=(s,t,u-\epsilon/2,v-\epsilon/2)$ with $\epsilon=A\bmod2$. Let $N_m$ count pairs equal modulo $m$. The identity $\sum_{m\mid g}J_2(m)=g^2$ for $J_2(m)=m^2\prod_{\ell\mid m,\ \ell\ {\rm prime}}(1-\ell^{-2})$ follows by prime-power telescoping. Thus $E\ge2\sum_m J_2(m)N_m$. The possible residue classes satisfy
+\[
+ st-U(U+\epsilon)-V(V+\epsilon)=(A+\epsilon)/2\pmod m .
+\]
+If $C$ classes solve it and $n=kC+r_0$, balancing gives $N_m\ge C\binom k2+kr_0$. For odd prime $q$ let $\chi=(-1|q)$. There are $q^3-\chi q$ classes for $q\nmid A$ and $q^3+\chi q(q-1)$ otherwise. Indeed each nonzero right side in $st=A/2+u^2+v^2$ has $q-1$ representations, and zero has $2q-1$. The norm $u^2+v^2$ represents each nonzero value $q-\chi$ times by splitting or the quadratic field norm. At two direct substitution gives eight for even $A$, four for $A\equiv1$ and twelve for $A\equiv3\bmod4$.
+
+Set $\tau=(s+t)/\sqrt2$, $q=((s-t)/\sqrt2,a,d)$. The Lorentz square equals $A$. Rotate spatial coordinates so the total is $(T,R,0,0)$ and transform the first two coordinates by $(T\tau-Rq_1,Tq_1-R\tau)/\sqrt{T^2-R^2}$. This preserves the positive sheet and mixed products. Now $\sum\tau=\sqrt{n^2 A+2E}$ and $|q_i-q_j|^2=(\tau_i-\tau_j)^2+2D_{ij}\ge4$. In each disjoint unit ball centred at $q_i$, the mean of $f(r)=\sqrt{A-3/5+r^2}$ is at most $\tau_i$ by concavity of the square root and mean squared displacement $3/5$. The centred ball of equal total volume minimizes that mean by radial monotonicity. Its mean radius is $3n^{1/3}/4$. Convexity of $f$ gives
+\[
+ E\ge n^2(9n^{2/3}/32-3/10).
+\]
+Within a residue class of size $k$ divide the coordinates by $\min(m,\sqrt{5A/3})$ so the rescaled area remains at least $3/5$. Use the stronger of the rescaled ball estimate and the gcd estimate within each class, retaining the gcd contributions across classes. Different partitions must not be added together.
+
+\section*{Sources and contributions}
+\small\raggedright
+This article consolidates the project notes \file{Hexagon-Forms}. Numbered companion papers refer to the two volumes of \emph{Hexagon studies}. 
+\par CazzoKenny directed the project, selected the questions and requested the comparisons and verification. GPT-6.3 Astra developed the project derivations, calculations and draft arguments. \AIcredit
+\end{document}

@@ -1,0 +1,2 @@
+PASS 5422 records in the seven-tile table agree with the main table.
+PASS 16597 archive rows, 12005 matching records, 4375 remaining keys.

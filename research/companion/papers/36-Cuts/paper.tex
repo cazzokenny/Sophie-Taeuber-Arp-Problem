@@ -1,0 +1,109 @@
+\input{common}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\deficit}{\Delta}
+\newcommand{\vpp}{v_p}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\setlength{\parskip}{2pt}
+\title[Hexagon studies \quad / \quad 36]{Weighted area transfer and the tree of minimum-rank cuts}
+\author{CazzoKenny}
+\date{Research manuscript \quad\textbullet\quad December 2026}
+\begin{document}
+\begin{abstract}
+An integer colouring of a rational equal-area dissection with oscillation below half the prime order has boundary rank at least two unless the sum of the colours vanishes modulo that prime. For indicator colours we describe the orientation of every crossing pair and organize all minimum-rank cuts in one tree. We also give explicit thresholds on the dimension of the shape data of a small group.
+\end{abstract}
+\maketitle
+
+\section{Support coordinates and ranks}
+Use the trivalent resolution of Paper 34, a unit outer hexagon, prime order $p\ge11$, rational vertices, three directions and determinant area. Let $V$ be the space of formal support motions allowing common frame side $L$, and $V_0=\ker L$. The cycle basis of Paper 34 gives dimensions $p,p-1$. Let $F$ have outer side one and zero internal positions, and $X$ denote the actual point. Write $\pi_I$ for the list of oriented slot lengths on tiles in $I$. On each tile use the Hermitian encoding of Paper 33 and twice-area quadratic $Q_i=2\det H_i$. Let $M_i$ be its symmetric pairing, so $M_i(W,W)=Q_i(W)$. Write subscripts $w$ for integer-weighted sums and $I$ for indicator weights. Then
+\[
+ M_w(U,W)=\sum_s q_s(U)B_w(W)_s,\qquad \sum_i M_i=6L\otimes L .
+\]
+Here $q_s$ is the signed position of a maximal run, $B_w$ the difference of weighted lengths on its two sides, including all six outer runs. The first formula follows by the symmetric support-to-length matrix, with missing positions filled by the adjacent support sum. Interior contributions cancel in the second.
+
+Put $A=3/p$. Use coordinates $z_i=M_i(X,W)/(2A)$. Their mean is $L(W)$ and the traceless parts of $H_i(X)^{-1/2}H_i(W)H_i(X)^{-1/2}$ have half squared trace norms $D_i$ summing to $\sum_i(z_i-L)^2$. This is the coefficient comparison in Paper 33. Thus all $z_i=0$ force all slots zero. Prefix integration on the disk then gives $W=0$, so the $z_i$ are independent. Fixed-frame area loads are precisely zero-sum lists.
+
+Write $r(I)=\dim\pi_I V_0$, $h(I)=r(I)-|I|$, $J=I^c$, and $d_I=\dim\ker(\pi_J|_{V_0})$. For proper nonempty $I$, outgoing area exchanges supported on $I$ have rank $|I|-1-d_I=h(J)$. The boundary rank satisfies
+\begin{equation}
+ \rho_I=\rank(B_I|_{V_0})=1+h(I)+h(J). \label{rank}
+\end{equation}
+For clarity, let $V_I=\ker\pi_J$ on $V$ and $\chi_I=\dim L(V_I)$. Then $(V_I\cap V_0)\oplus V_J\subseteq\ker B_I\subseteq\operatorname{rad} M_I$ by cancellation. On coordinates supported in $I$, $Q_I/(2A)=p L^2+\sum_J D_j$ with kernel $V_I\cap V_0$. On those supported in $J$ it is $-\sum_I D_i$ with kernel $V_J$. The positive and negative dimensions $|I|-d_I,|J|-d_J-\chi_J$ exhaust the remaining dimension. Thus both inclusions are equalities. Restricting the kernel to $V_0$ gives \eqref{rank}. The same comparison for $M_I-6uL\otimes L$, $0<u<1$, gives inertia $(|I|-d_I,|J|-d_J,d_I+d_J)$.
+
+\section{The weighted obstruction}
+\begin{theorem}
+Let $D=\max w_i-\min w_i$ and $S=\sum w_i$. If $2D<p$ and $\rank(B_w|_{V_0})\le1$, then $p\mid S$.
+\end{theorem}
+\begin{proof}
+Use the forms $g=(x,y,-x-y)$ and their positive tangent directions $d=((0,1),(-1,0),(1,-1))$. For each omitted direction $c$ follow the other two through three-obtuse junctions, continuing straight through branch junctions and stopping at branch ends. Along each path $g_c$ is strictly monotone because the two arms at each turn change it with opposite signs. Give its runs positions $g_{a(s)}(d_c)$ and the other runs zero, defining $W_P\in V_0$. Their sum $U_c$ translates the internal supports.
+
+Put $K=M_w|_{V_0\times V_0}$. For distinct paths in this family
+\[
+ |K(W_{P'},W_P)|\le2D,\qquad |K(U_c,W_P)|\le2D.
+\]
+For the first, changes on the stationary path can only occur at an endpoint attached to the other path. Each costs at most $D$ as the endpoint speed is one. Contacts occur only at the two ends of the overlap of their projected intervals. At each level the positions are unique and the resolved incidence has only one through line. For the second use $\sum_s g_{a(s)}(u)B_w(W)_s=0$ by closure, leaving only outer endpoint terms. A nonzero $B_w|_{V_0}$ is detected by some path. If weights change across a branch, omit the through direction and move that branch. Monotonicity prevents a second contact with the same run. Otherwise weights on each bank are constant, and a changing run with nonzero difference has two three-obtuse ends. The path omitting its direction at one end moves just that end.
+
+If $K=0$, an outer weight change along a side of direction $a$ at a branch of direction $b$ gives a path using $a,b$. Pair it with arbitrary internal translations. The outer changes sum to zero as covectors, so the other end is on a parallel side. The $a$-coordinate moves monotonically inward on the $b$ segments, forcing it to cross to the opposite side. This consumes length two, already the maximum range of the omitted coordinate. The path starts at an actual corner. Therefore the positive-length part of each outer edge has constant weight, making $M_w(F,X)$ integral. Now $6S/p=2M_w(F,X)-M_w(F,F)$ is integral.
+
+Otherwise use a primitive integral functional $\lambda$ spanning the boundary row space on $V_0$, and a lattice vector $Z$ with $\lambda(Z)=1$. Then $K=a\lambda\otimes\lambda$, $a=M_w(Z,Z)\ne0$. The identity for $X$ becomes
+$6S/p=a t^2+2bt+c'$ with $t=\lambda(X-F)$ and integral $a,b,c'$. If $p\nmid S$, $t$ has negative valuation. Unless $p\mid a$ the right hand side has negative even valuation. Choose a detecting path. If $\lambda(U_c)\ne0$, its pairing is a nonzero multiple of $a$ bounded by $2D$. Otherwise another path of the same family has nonzero reading and gives the same contradiction.
+\end{proof}
+Indicator weights give $\rho_I\ge2$, the transfer theorem of Paper 08. We call $I$ a receiver if $h(I)=1,h(J)=0$, and $J$ a sender. This refers to area perturbations within a group. It does not describe motion of the pieces as rigid bodies.
+
+\section{Dimension bounds at small order}
+\begin{proposition}
+For $|I|=k<p$ put $N_k=\binom{2k+2}{k}$.
+If $p>(18k^2+2)^{N_k}$ then $\dim\pi_I V\ge k+1$. For two tiles it suffices that $p>209952$.
+\end{proposition}
+\begin{proof}
+The dimension is at least $k$ by the area coordinates. If equal, select $k$ basis images from $F$ and unit cycles. Each twice-area form $f_i$ on these coordinates has integral matrix entries of magnitude at most 18. With $d$ missing slots, setting their supports to zero first costs at most $6-d+2(6-2d)$ in absolute terms. Restoring each missing support adds at most four. At rational coordinates $r$ all $f_i(r)=6/p$ with invertible Jacobian by independence. For $z=\sqrt{p/6}\,r$ choose $z_j\ne0$.
+
+In $x_0,\ldots,x_k$ use $P_i=f_i(x)-x_0^2+t x_i^2$ for $i>0$, $P_0=x_j^2-Yx_0^2$. Index rows and columns by monomials $m$ of degree $k+2$. Each has a square divisor $x_i^2$, chosen with $i>0$ if possible. Enter the coefficients of $(m/x_i^2)P_i$ in its row. The determinant is nonzero since its leading $t$ coefficient is $(-Y)^d$ where $d$ rows chose zero. The sum of absolute coefficients is at most $(18k^2+2)^{N_k}$ by row expansion. At $x_0=1$ the implicit function theorem continues the common root of the positive-index equations through $z$ for small $t$. Taking $Y=x_j(t)^2$ kills the determinant by monomial evaluation. Remove its lowest power of $t$ and specialize at zero. The resulting nonzero integer polynomial vanishes at $z_j^2=pr_j^2/6$, whose valuation is odd. The rational root theorem forces a nonzero extreme coefficient divisible by $p$, after removing any zero roots.
+
+For two tiles use a primitive direction $(u,v)$ of $r$. The difference is a nonzero binary form with coefficients bounded by $36,72,36$. If both end coefficients are nonzero, divisibility bounds $|u|+|v|\le72$ unless a coordinate vanishes. A missing coefficient leaves a linear equation after removing a variable, giving at most 108. Axis directions have norm one. Thus $0<f_i(u,v)\le18\cdot108^2=209952$. Its valuation is odd since multiplying by a rational square gives $6/p$.
+\end{proof}
+
+\section{Uncrossing}
+Two cuts cross if all four regions are nonempty. Let $I=A\cup C$, $B=A\cup D$ and $E=(I\cup B)^c$. For rank-two cuts, submodularity of $r$ and its complement gives
+$4\ge\rho_A+\rho_E\ge4$ and likewise for $C,D$. Equality in the separate rank inequalities gives
+\[
+ h(I)+h(B)=1+h(A)-h(E),\qquad h(I)+1-h(B)=1+h(C)-h(D).
+\]
+Thus an odd number of regions receive. Three disjoint senders with a receiving complement are impossible. Their lengths depend only on their own area coordinates since the row space already contains these coordinates and has the same dimension. Their three restricted forms have rank at least one each, since restricting the second argument of the boundary pairing costs at most one rank. They occupy independent diagonal blocks, whereas the complement has rank at most two and cancels their sum. Consequently exactly three regions receive. For two receiving sides, intersection, both differences and union receive.
+
+For disjoint receivers join $S,T$ when $S\cup T$ receives. Every connected union receives, by adding edges of a spanning tree and applying uncrossing. The union cannot reach the entire set, since deleting a leaf would give complementary receivers. Let $Z_S=\pi_S V_0$, $N_S=\pi_S(V_S\cap V_0)$ and $D_S=Z_S/N_S$. This plane carries the form $K_S$ induced by $M_S$. Each edge gives a nonzero common functional $f_{ST}$ on the two groups by the row-rank formula, and an exchange $W_{ST}$ supported on their union, unique modulo their internal motions. Its projection $u_{ST}\in D_S$ is nonzero by its net area change.
+
+For neighbours $T,R$ of $S$ one has $f_{SR}(u_{ST})=0$ by reading from $R$, and $K_S(u_{SR},u_{ST})=0$ by total cancellation. The edge $TR$ exists precisely when the two vectors at $S$ are collinear. Necessity follows by adding the three exchanges with matching net loads so each group has zero total load and uses only its internal motions. Conversely a cancelling combination at $S$ gives an exchange on $T,R$ after subtracting an internal motion. Their common functionals are collinear by the kernel lines in $D_S$, bounding their joint row rank by $|T|+|R|+1$. The lower bound on the cut rank forces reception.
+
+A third neighbour supplies a functional killing both exchange vectors at $S$, so all neighbours of a degree-three or higher vertex form a clique. A maximal clique of size at least three therefore has no outgoing edge. A remaining cycle would have two nonadjacent vertices whose two intervening arcs are receivers. The intersection forces an edge, impossible. Each component is a path or clique.
+
+\section{One tree for all minimum cuts}
+Consider a nonsingleton crossing component of cuts, oriented by the receiving sides. Let $U$ be their union and call the classes of equal membership in $U$ its atoms.
+\begin{theorem}
+The outside is a nonempty sender. The atoms are receivers with a connected graph as above. The sides of this component are exactly the connected unions of at least two and fewer than all atoms.
+\end{theorem}
+\begin{proof}
+Add sides in crossing-connected order. Maintain that the current union and its atoms receive and that the atom graph is connected. Suppose a new side $D$ would cover the outside $O$. Its complement meets at least two old atoms, else $D$ crosses no old side. Remove each partially covered atom from $D$ by taking the receiving difference. Remove whole atoms successively using a graph edge from a contained to an excluded atom, taking the difference with this two-atom union. An excluded atom beyond the edge ensures crossing. This leaves $O$ receiving, a contradiction.
+
+With common outside, any split atom has both parts receiving and joined. An old edge $AB$ survives between the two refined sets since either $D\subseteq A\cup B$ meets both, or the intersection or difference with $D$ meets both and receives. If $D$ extends beyond $U$, the new atom $D\setminus U$ receives and the same boundary-edge removal inside $U$ reduces its connection to a single old part. This proves the induction. There are at least three atoms.
+
+A receiving union cannot skip an intermediate atom of a path. Intersect with the interval between successive chosen atoms across a gap to force the forbidden edge. Finally any proper union of at least two atoms crosses a member. Otherwise, if it contains a member, crossing connectivity propagates containment to all members. If it contains none, membership cannot distinguish its own atoms. Both are impossible. Thus each connected union of the prescribed size belongs to this component, and every member is such a union.
+\end{proof}
+
+Take the cuts crossing none, add all leaf cuts and orient away from a chosen leaf. The resulting laminar family gives the inclusion tree with the chosen leaf attached at the top. The atom and outside cuts are strong. For any such part $P$, suppose another minimum cut splits both $P$ and its complement. It crosses no member, since every member respects $P$ and the cut is consequently outside the crossing component. Give its two sides different colours. The side of each member avoiding $P$ must be monochromatic since the other side contains $P$. Chosen sides of crossing members intersect and hence have the same colour. By connectivity the entire complement of $P$ has this colour, as the chosen sides cover it by the definition of the parts. This is a contradiction. Rooting outside each family shows that no strong set lies strictly between an atom and the union, by the preceding crossing test. Hence each family occupies one node with exactly its atoms and the outside as branches. The unique sender distinguishes the outside, so two families at one node would coincide.
+
+If $s_0$ counts strong minimum cuts, the exact number is
+\[
+ N_2=s_0+\sum_{\rm path}\frac{(m+1)(m-2)}2+
+ \sum_{\rm clique}(2^m-m-2),\qquad
+ \sum_{\rm nodes}(m-1)\le p-2 .
+\]
+Here $m$ counts atoms at a crossing node. The sums count proper nonsingleton intervals or subsets. The inequality is the tree degree sum. This decomposition makes no global claim of repeated shapes. Paper 37 supplies the metric restrictions.
+
+\section*{Sources and contributions}
+\small\raggedright
+This article consolidates the project notes \file{Hexagon-Cuts}, \file{Hexagon-Cross}. Numbered companion papers refer to the two volumes of \emph{Hexagon studies}. The compatible split construction is classical. See C. Semple and M. Steel, \emph{Phylogenetics}, chapter 3, for the Buneman tree theorem. 
+\par CazzoKenny directed the project, selected the questions and requested the comparisons and verification. GPT-6.3 Astra developed the project derivations, calculations and draft arguments. \AIcredit
+\end{document}

@@ -1,0 +1,7 @@
+7 stored 5422 payloads removed 4417 external 0 stream 60192e0e57c900b85034ad52047a7feca5ab22721bb2e9484e7507e4df5a58f8
+7 18 disks 21866 tables d8790a1ca91a4fb6bbfe4d98b67c5a9116aa3675d320a3ad783aea80c87af1e4
+7 area and visits, all / retained 4388 4388 4459 4459 windows a2e0fb1d4f1cabedbf6f3216aee41fd1c4b9d97d382d9abe3e76caa65fd4dbbc
+8 stored 12005 payloads removed 10978 external 4375 stream e8ce8329a91b609649e9cb1bbe4698a88a7cbbc0c2a9173d468c3265f2d90b18
+8 180 disks 503953 tables 326fa837df83c7c8d316cd38af84116afc7e4158414267eaa55f4f60b7670a74
+8 area and visits, all / retained 35997 26766 36893 27469 windows fb9e4dba313754f03e8318278d5e8940e2490014c6a58d9ab80d6acc7571b88a
+PASS 198 complete disk blocks and all masked area tickets.

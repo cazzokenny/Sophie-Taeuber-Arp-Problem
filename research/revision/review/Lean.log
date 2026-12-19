@@ -1,0 +1,94 @@
+ℹ [3/57] Replayed Poly.Cycle
+info: Poly/Cycle.lean:20:0: 'Poly.Cycle.cycle4' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Cycle.lean:33:0: 'Poly.Cycle.cycle5' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/57] Replayed Poly.Reality
+info: Poly/Reality.lean:74:0: 'Poly.Spectrum.perimeter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Reality.lean:75:0: 'Poly.Spectrum.missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Reality.lean:76:0: 'Poly.Spectrum.kernel_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Reality.lean:77:0: 'Poly.Spectrum.reality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Reality.lean:104:0: 'Poly.Spectrum.total_reality' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7/57] Replayed Poly.Frame
+info: Poly/Frame.lean:85:0: 'Poly.Frame.seed' does not depend on any axioms
+info: Poly/Frame.lean:86:0: 'Poly.Frame.projection' depends on axioms: [propext]
+info: Poly/Frame.lean:87:0: 'Poly.Frame.noCollision' depends on axioms: [propext, Quot.sound]
+ℹ [8/57] Replayed Poly.Supports
+info: Poly/Supports.lean:79:0: 'Poly.Frame.incidence' depends on axioms: [propext]
+info: Poly/Supports.lean:80:0: 'Poly.Frame.passedX' depends on axioms: [propext, Quot.sound]
+info: Poly/Supports.lean:81:0: 'Poly.Frame.passedY' depends on axioms: [propext, Quot.sound]
+info: Poly/Supports.lean:82:0: 'Poly.Frame.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9/57] Replayed Poly.Side
+info: Poly/Side.lean:17:0: 'Poly.certSide111' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Side.lean:31:0: 'Poly.certSide112' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Side.lean:45:0: 'Poly.certSide113' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Side.lean:59:0: 'Poly.certSide121' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Side.lean:73:0: 'Poly.certSide122' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Side.lean:87:0: 'Poly.certSide123' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Side.lean:101:0: 'Poly.certSide211' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Side.lean:115:0: 'Poly.certSide212' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Side.lean:129:0: 'Poly.certSide213' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Side.lean:143:0: 'Poly.certSide221' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Side.lean:157:0: 'Poly.certSide222' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Side.lean:171:0: 'Poly.certSide223' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Side.lean:178:0: 'Poly.twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [10/57] Replayed Poly.Geometry
+info: Poly/Geometry.lean:104:0: 'Poly.count_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Geometry.lean:105:0: 'Poly.Perfect.noRepetition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Geometry.lean:106:0: 'Poly.Perfect.equalCounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [12/57] Replayed Poly.Candidates
+info: Poly/Candidates.lean:54:0: 'Poly.table' depends on axioms: [propext]
+info: Poly/Candidates.lean:55:0: 'Poly.table_bound' depends on axioms: [propext, Quot.sound]
+ℹ [13/57] Replayed Poly.Layouts
+info: Poly/Layouts.lean:61:0: 'Poly.inequivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Layouts.lean:62:0: 'Poly.table_classification' depends on axioms: [propext, Quot.sound]
+ℹ [14/57] Replayed Poly.Nine4788
+info: Poly/Nine4788.lean:17:0: 'Poly.certNine4788' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [15/57] Replayed Poly.Count12
+info: Poly/Count12.lean:20:0: 'Poly.certCount12' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [16/57] Replayed Poly.Count14
+info: Poly/Count14.lean:22:0: 'Poly.certCount14' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [17/57] Replayed Poly.Count16
+info: Poly/Count16.lean:24:0: 'Poly.certCount16' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18/57] Replayed Poly.Count18
+info: Poly/Count18.lean:26:0: 'Poly.certCount18' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [19/57] Replayed Poly.Count24
+info: Poly/Count24.lean:32:0: 'Poly.certCount24' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [20/57] Replayed Poly.Count27
+info: Poly/Count27.lean:35:0: 'Poly.certCount27' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [21/57] Replayed Poly.Count48
+info: Poly/Count48.lean:56:0: 'Poly.certCount48' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [22/57] Replayed Poly.Count75
+info: Poly/Count75.lean:83:0: 'Poly.certCount75' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [23/57] Replayed Poly.Prime73
+info: Poly/Prime73.lean:81:0: 'Poly.certPrime73' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Prime73.lean:85:0: 'Poly.primeWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [24/57] Replayed Poly.Gap11
+info: Poly/Gap11.lean:23:0: 'Poly.certGap11' depends on axioms: [propext]
+ℹ [25/57] Replayed Poly.Gap13
+info: Poly/Gap13.lean:25:0: 'Poly.certGap13' depends on axioms: [propext]
+ℹ [26/57] Replayed Poly.Gap17
+info: Poly/Gap17.lean:29:0: 'Poly.certGap17' depends on axioms: [propext]
+ℹ [27/57] Replayed Poly.Gap79
+info: Poly/Gap79.lean:91:0: 'Poly.certGap79' depends on axioms: [propext]
+ℹ [28/57] Replayed Poly.Gap139
+info: Poly/Gap139.lean:151:0: 'Poly.certGap139' depends on axioms: [propext]
+ℹ [29/57] Replayed Poly.Local
+info: Poly/Local.lean:13:0: 'Poly.certLocal11' does not depend on any axioms
+info: Poly/Local.lean:21:0: 'Poly.certLocal13' does not depend on any axioms
+info: Poly/Local.lean:29:0: 'Poly.certLocal17' does not depend on any axioms
+info: Poly/Local.lean:37:0: 'Poly.certLocal23' does not depend on any axioms
+info: Poly/Local.lean:46:0: 'Poly.certLocal47' does not depend on any axioms
+info: Poly/Local.lean:54:0: 'Poly.certLocal73' does not depend on any axioms
+info: Poly/Local.lean:62:0: 'Poly.certLocalY11' does not depend on any axioms
+info: Poly/Local.lean:85:0: 'Poly.certGaparm' does not depend on any axioms
+ℹ [54/57] Replayed Poly.Range
+info: Poly/Range.lean:78:0: 'Poly.Lengths.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [55/57] Replayed Poly.Tail
+info: Poly/Tail.lean:39:0: 'Poly.Lengths.extremal' does not depend on any axioms
+info: Poly/Tail.lean:40:0: 'Poly.Lengths.lastComparisons' does not depend on any axioms
+info: Poly/Tail.lean:41:0: 'Poly.Lengths.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [56/57] Built Poly (2.4s)
+info: Poly.lean:62:0: 'Poly.prime_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly.lean:63:0: 'Poly.exists_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly.lean:64:0: 'Poly.examples' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly.lean:65:0: 'Poly.layouts504' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (57 jobs).

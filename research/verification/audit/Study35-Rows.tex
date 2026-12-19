@@ -1,0 +1,133 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=23mm,right=23mm,top=24mm,bottom=23mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor,fancyhdr,tikz}
+\usepackage[T1]{fontenc}
+\usepackage[expansion=false]{microtype}
+\usepackage[bookmarks=false,hidelinks]{hyperref}
+\hypersetup{pdftitle={Pentagon rows at bounded prime depth},pdfauthor={Hexagon Studies, private supplement}}
+\definecolor{fog}{HTML}{D6E5E4}\definecolor{clay}{HTML}{EB9D59}
+\definecolor{sand}{HTML}{F7E6C6}\definecolor{leaf}{HTML}{5AB887}
+\definecolor{water}{HTML}{5DA8E0}
+\definecolor{ink}{HTML}{183346}\definecolor{sea}{HTML}{006A61}
+\definecolor{warn}{HTML}{964A1F}\definecolor{shade}{HTML}{ECF5F1}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{sea} HEXAGON STUDIES \quad / \quad STUDY 35}
+\fancyhead[R]{\small\sffamily\color{ink} PROOF SUPPLEMENT \quad / \quad 18 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{warn} Private review \quad / \quad 821-module edition}
+\fancyfoot[R]{\small\sffamily\bfseries\color{sea}\thepage\quad / \quad 4}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\linespread{1.22}
+\newcommand{\head}[1]{\par{\Large\sffamily\bfseries\color{ink}#1\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\large\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\R}{\mathbb Z_{(p)}}
+\newcommand{\dx}{d_x}\newcommand{\dz}{d_z}
+\newcommand{\entry}[1]{\par\vfill{\color{sea}\hrule}\vspace{4pt}{\footnotesize\sffamily\color{sea} Lean 4.28.0 \quad #1\par}}
+\newcommand{\note}[1]{\par{\small\sffamily\color{warn}#1\par}}
+\begin{document}\color{ink}
+\head{Pentagon rows at bounded prime depth}
+\textbf{Study 35, Section 1.} Take a regular hexagon of positive integral side $L=p^e M$ with $p\ge11$ prime and $p\nmid M$. There are $p$ equal-area convex lattice pieces in the three lattice directions. Use the lattice parallelogram as area unit. Congruence allows reflections. For a pentagon let $c$ be the absolute difference of opposite side lengths, with the missing side counted as zero. Its depth is
+\[
+       \max(0,-\nu_p(c/L))=\max(0,e-\nu_p(c)).
+\]
+For an integer $D\ge0$ define
+\[
+ A_D=3(p^D M)^2/p,\quad H_D=6M^2p^{\max(0,2D-1)},\quad
+ V_D=\max_{1\le j\le H_D}\tau(j)
+\]
+where $\tau$ counts positive divisors. Put $n=\lfloor\sqrt{A_D/2}\rfloor$.
+
+\sub{Two scopes for the count}
+\textbf{All pentagons.} There are at most $nV_D$ different shapes at depth at most $D$. This statement uses the original grid, with no incidence record.
+
+\textbf{Retained pentagons.} Use the resolved branch incidences of the paper, detailed on page 3. Let $s$ count the shapes at depth at most $D$ among the pentagons retaining an acute mark. For $q$ quadrilaterals and $R$ selected internal runs put $K=12+6R+2q$. Then
+\[
+ s\le\min\left\{nV_D,\ \min_{m\ge1}
+ \left((m-1)V_D+K\left\lfloor\frac{A_D}{4m^2}+\frac12\right\rfloor\right)\right\}.
+\]
+The inner minimum is attained at a positive integer. Optimizing with a threshold chosen from $s$ itself yields the following stronger explicit bound.
+\[
+              \boxed{\quad s^3\le4 V_D^2 K A_D.\quad}
+\]
+This saves one power of the divisor maximum relative to cubing the estimate printed in the paper. Neither bound uses the analytic hypotheses H or B.
+\note{The second statement starts with resolved incidences. Producing those records from bare grid coordinates is a separate problem. The source includes the exact hypotheses and a separate finite check.}
+\entry{Rows35.allPentagons, fromResolution, pentagonRows}
+\newpage
+\head{One divisor for the shorter side}
+\textbf{Geometry.} Move the vertex at the missing support to the origin and orient the adjacent sides along the coordinate axes. The completed parallelogram has side lengths $b,h$. Its upper corner loses a triangle with both legs $c$. In these coordinates the conditions are
+\[
+ 0<c<\min(b,h),\qquad b,h\le 2L,\qquad
+ bh=3L^2/p+c^2/2.
+\]
+The five positive edge lengths give the strict inequalities. The diameter bounds follow from the three strip widths of the containing hexagon. The grid proof checks invariance under translation, a sixth-turn and reflection. Since $c^2<bh$, we have $c^2<6L^2/p$.
+
+\sub{A half-cut with no denominator}
+The doubled area equation and oddness of $p$ imply that $c$ is even. At depth at most $D$, write $p^Dc=2p^eu$ with $u$ a positive integer. Then $2u^2<A_D$. Thus $u\le n$. For this value of $u$ put
+\[
+ j=\frac{3(p^DM)^2+2pu^2}{d},\qquad
+ d=\begin{cases}1&D=0,\\p&D\ge1.\end{cases}
+\]
+This is a positive integer at most $H_D$, including at depth zero. Let $a=\min(b,h)=p^i r$ with $p\nmid r$. Since $p^{2D}pbh=p^{2e}dj$, cancellation gives $r\mid j$.
+
+\sub{Why the label determines the shape}
+The longer side is at most $2L$ and $pbh\ge3L^2$, so $pa>L$. Also $a^2\le bh<6L^2/p<L^2$. Hence
+\[
+                       L/p<a<L .
+\]
+Two different powers of $p$ multiplying the same $r$ cannot both fall in this interval. Once $u$ and $r$ are given, the shorter side is unique. The product then fixes the longer side. Exchanging the two sides is a reflection, including when the two lengths coincide. Each fixed $u$ has at most $\tau(j)\le V_D$ labels. This proves the all-pentagon bound.
+\entry{Rows35.fromGrid, halfExists, divisorTag, shortRange, identify, countLabels}
+\newpage
+\head{How the resolved incidences give rows}
+\begin{center}
+\begin{tikzpicture}[x={(.228cm,0cm)},y={(.114cm,.19745cm)},line join=round]
+\fill[fill=shade] (0,0)--(5,0)--(5,15)--(1,19)--(0,19)--cycle;
+\fill[sand] (5,0)--(12,0)--(12,9)--(6,15)--(5,15)--cycle;
+\draw[ink,thick] (0,0)--(12,0)--(12,9)--(6,15)--(5,15)--(1,19)--(0,19)--cycle;
+\draw[warn,densely dashed,thick] (1,19)--(5,19)--(5,15);
+\draw[warn,densely dashed,thick] (6,15)--(12,15)--(12,9);
+\draw[sea,very thick] (5,0)--(5,15) node[midway,fill=white,inner sep=1.2pt] {\small $15$};
+\node[below] at (2.5,0) {$5$};\node[below] at (8.5,0) {$7$};
+\node[left] at (0,9.5) {$19$};
+\node[anchor=west,align=left,text width=7.8cm] at (18,9) {\textbf{One local match at $p=L=29$}\\[4pt]
+The triples $(b,h,c)$ are $(5,19,4)$ and $(7,15,6)$. Their areas agree, since $5\cdot19-4^2/2=7\cdot15-6^2/2=87$.\\[5pt]
+\small The dashed corners show the completion. This is a local example only.};
+\end{tikzpicture}
+\end{center}
+\sub{Incidences supplied by the resolution}
+Take one ordered bank for each frame side and two per selected internal run. Record each retained acute mark by its pentagon and its end of the slot. All other slots, including inserted zeros, are blank. A branch end between slots carries exactly one acute corner, either from an adjacent marked slot or from a quadrilateral. Each resolved occurrence has its own identifier even at a shared geometric position.
+
+For the two incident pentagon sides record the common initial segment and any subsequent segments. A continuation past a junction places the initial branch end in the endpoint register of a selected run. The quadrilateral register contains its two acute corners. The two registers have $2R$ and $2q$ places. Unique identifiers prevent charging the same place twice.
+
+\sub{Counting the interruptions}
+Adjacent marked slots point the same way. On an uninterrupted interval orient the marks leftwards. A common branch then gives $h_{i+1}=h_i-c_i$. Subtracting the two area equations gives
+\[
+ 2(b_{i+1}-b_i)h_{i+1}=c_i(2b_i-c_i)+c_{i+1}^2>0.
+\]
+With $b'$ discarded marks, a bank has at most $1+b'$ blank slots and hence at most $2+b'$ strings. Split again at each charged continuation. Summing over the $6+2R$ banks gives at most $2(6+2R)+2q+2R=K$ rows.
+\entry{Rows35.legal, noDouble, resolution, grow, splitRows, rising}
+\newpage
+\head{Summing the cuts and optimizing the threshold}
+Scale lengths by $p^{D-e}$. Write $A=A_D$ and $V=V_D$. All pieces still obey $bh=A+c^2/2$ and $c<\min(b,h)$. Only eligible cuts are required to be even integers at this scale.
+
+\sub{The first large cut pays for the row}
+Fix $m\ge1$ and put $z=2m$. Cuts below $z$ contribute at most $(m-1)V$ eligible shapes. In each row start at the first cut $c\ge z$, regardless of depth. From this point onward the cuts telescope against the heights. If $w$ cuts reach $z$ then $wz\le h$ at this first position. Since $z\le c<h$,
+\[
+ 2zh-z^2\le 2ch-c^2 < 2bh-c^2=2A.
+\]
+It follows that $w\le\lfloor A/(4m^2)+1/2\rfloor$. The intervening pieces have never been removed from the row. Adding the two contributions gives the threshold bound on page 1.
+
+\sub{An explicit cubic bound}
+If $s\le2K$, the first estimate gives $s^3\le 2K n^2 V^2\le KAV^2$. Otherwise take
+\[
+ m=\left\lfloor \frac{s}{2V}\right\rfloor+1.
+\]
+The contribution below the threshold is at most $s/2$. The large cuts give
+\[
+ \frac{s}{2}\le K\left(\frac{A}{4m^2}+\frac12\right),
+ \qquad 2m^2(s-K)\le KA.
+\]
+As $s>2K$ we have $m^2s\le KA$. Combining this with $s<2Vm$ gives $s^3\le4V^2KA$.
+
+\sub{Independent finite checks}
+The accompanying program checks 176 parameter cases at depths zero through two. It counts 1,765 distinct labels across these tests, optimizes 1,232 integer bounds and checks 9,840 bank and interruption patterns. It uses a directed graph of height drops to include cuts of every depth. The longest path tested has eleven pentagons.
+\entry{Rows35.pays, stops, byThreshold, optimum, cubic, estimate}
+\end{document}

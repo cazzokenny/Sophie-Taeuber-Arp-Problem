@@ -1,0 +1,87 @@
+import Plus.Gate66Slices
+import Plus.Gate66CaseT30101
+import Plus.Gate66MapT30101
+open Poly HalfNet Net45 Ring65 Ring65.Shape
+namespace Gate66
+
+set_option maxHeartbeats 8000000
+set_option maxRecDepth 16000
+variable {k : Nat} {s a b c d : Int} {w : Five}
+
+def exT30101k10 : List Five := []
+
+private def wsT30101k10b0 : List Five :=
+  []
+private def certT30101k10b0 : List Cert :=
+  []
+
+private theorem doneT30101k10b0 : Sift 10 T3 ⟨false,true,false,true⟩ exT30101k10 wsT30101k10b0 :=
+  stripValid (projectT30101 10) (cs:=certT30101k10b0) (by decide +kernel)
+
+private theorem partitionT30101k10 : passT30101 10 = wsT30101k10b0 := by
+  decide +kernel
+
+theorem sweepT30101k10 (m : w∈orders 10) (g : gets 10 T3 ⟨false,true,false,true⟩ w) :
+    w∈exT30101k10 :=
+  together (fun h => wallsT30101 h) doneT30101k10b0 partitionT30101k10 m g
+
+def exT30101k11 : List Five := []
+
+private def wsT30101k11b0 : List Five :=
+  []
+private def certT30101k11b0 : List Cert :=
+  []
+
+private theorem doneT30101k11b0 : Sift 11 T3 ⟨false,true,false,true⟩ exT30101k11 wsT30101k11b0 :=
+  stripValid (projectT30101 11) (cs:=certT30101k11b0) (by decide +kernel)
+
+private theorem partitionT30101k11 : passT30101 11 = wsT30101k11b0 := by
+  decide +kernel
+
+theorem sweepT30101k11 (m : w∈orders 11) (g : gets 11 T3 ⟨false,true,false,true⟩ w) :
+    w∈exT30101k11 :=
+  together (fun h => wallsT30101 h) doneT30101k11b0 partitionT30101k11 m g
+
+def exT30101k13 : List Five := []
+
+private def wsT30101k13b0 : List Five :=
+  [⟨1,1,3,1,7⟩]
+private def certT30101k13b0 : List Cert :=
+  [⟨0,-4,[⟨564736653,[-279936,-4852224,76220352,1100376576,-1483668576,-10607186304,8649184752,38100830976,-20565976392,-60915814752,20330519508,39077845664,-6651342802,-4517893224],5,2⟩]⟩]
+
+private theorem doneT30101k13b0 : Sift 13 T3 ⟨false,true,false,true⟩ exT30101k13 wsT30101k13b0 :=
+  stripValid (projectT30101 13) (cs:=certT30101k13b0) (by decide +kernel)
+
+private theorem partitionT30101k13 : passT30101 13 = wsT30101k13b0 := by
+  decide +kernel
+
+theorem sweepT30101k13 (m : w∈orders 13) (g : gets 13 T3 ⟨false,true,false,true⟩ w) :
+    w∈exT30101k13 :=
+  together (fun h => wallsT30101 h) doneT30101k13b0 partitionT30101k13 m g
+
+def exT30101k17 : List Five := []
+
+private def wsT30101k17b0 : List Five :=
+  [⟨1,1,3,1,11⟩,⟨1,1,3,2,10⟩,⟨1,1,4,1,10⟩,⟨1,1,3,3,9⟩,⟨1,1,4,2,9⟩,⟨1,1,5,1,9⟩,⟨1,2,4,1,9⟩,⟨1,2,4,2,8⟩,⟨1,2,5,1,8⟩]
+private def certT30101k17b0 : List Cert :=
+  [⟨0,-4,[⟨3693048057,[-279936,-6345216,108133056,2073475584,-2752898400,-25893475200,20835757872,120655104768,-64374645960,-250394621664,82652715684,207776193952,-34806374498,-29544384456],5,3⟩]⟩,
+   ⟨0,-4,[⟨17,[-6,0],5,3⟩,⟨217238121,[46656,1057536,-19476288,-366553728,667811952,4227852672,-4713178464,-13903239744,7790504796,14334876272,-2618216308,-1737904968],11,1⟩]⟩,
+   ⟨0,-4,[⟨3693048057,[-279936,-6345216,120823488,2361125376,-3076504416,-29153506176,23077029168,134510236416,-70724914632,-276565425888,90013254372,226313846944,-37123581122,-29544384456],13,4⟩]⟩,
+   ⟨0,-4,[⟨3693048057,[-279936,-6345216,127168704,2361125376,-6138776160,-38933599104,66781819440,199167517440,-217647039816,-407419447008,231635470980,300464458912,-56819837426,-29544384456],13,4⟩]⟩,
+   ⟨0,-4,[⟨3693048057,[-279936,-6345216,130341312,2504950272,-4805399520,-34858560384,43095656880,169148065536,-136681114248,-348535137504,158779768596,272657979424,-48130312586,-29544384456],5,3⟩]⟩,
+   ⟨0,-4,[⟨3693048057,[-279936,-6345216,133513920,2648775168,-3400110432,-32413537152,25318300464,148365368064,-77075183304,-302736230112,97373793060,244851499936,-39440787746,-29544384456],23,17⟩]⟩,
+   ⟨0,-4,[⟨3693048057,[-279936,-6345216,133513920,2361125376,-3400110432,-29153506176,25318300464,134510236416,-77075183304,-276565425888,97373793060,226313846944,-39440787746,-29544384456],13,4⟩]⟩,
+   ⟨0,-4,[⟨3693048057,[-279936,-6345216,143031744,2504950272,-5272830432,-34858560384,46559439792,169148065536,-146495165832,-348535137504,169411657812,272657979424,-50447519210,-29544384456],5,3⟩]⟩,
+   ⟨0,-4,[⟨17,[-6,0],5,3⟩,⟨217238121,[46656,1057536,-24235200,-438466176,551953008,4159935360,-3029395104,-12941077824,5320955868,13789651184,-2379680332,-1737904968],7,4⟩]⟩]
+
+private theorem doneT30101k17b0 : Sift 17 T3 ⟨false,true,false,true⟩ exT30101k17 wsT30101k17b0 :=
+  stripValid (projectT30101 17) (cs:=certT30101k17b0) (by decide +kernel)
+
+private theorem partitionT30101k17 : passT30101 17 = wsT30101k17b0 := by
+  decide +kernel
+
+theorem sweepT30101k17 (m : w∈orders 17) (g : gets 17 T3 ⟨false,true,false,true⟩ w) :
+    w∈exT30101k17 :=
+  together (fun h => wallsT30101 h) doneT30101k17b0 partitionT30101k17 m g
+#print axioms sweepT30101k17
+end Gate66

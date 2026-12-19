@@ -1,0 +1,87 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[no-math]{fontspec}
+\setmainfont{Latin Modern Roman}
+\setsansfont{Latin Modern Sans}
+\usepackage[margin=26mm,top=23mm,bottom=23mm]{geometry}
+\usepackage{amsmath,amssymb,graphicx,xcolor,tikz,booktabs}
+\input{colors}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\raggedright
+\newcommand{\topline}[2]{{\sffamily\small\bfseries\color{teal}#1\hfill\color{muted}#2\par}\vspace{-4pt}{\color{teal}\rule{\linewidth}{.85pt}}\par}
+\newcommand{\major}[1]{{\fontsize{24}{28}\selectfont\color{ink}#1\par}}
+\newcommand{\minor}[1]{\par\vspace{6pt}{\sffamily\large\bfseries\color{teal}#1\par}\vspace{-3pt}}
+\newcommand{\itemline}[3]{\noindent\begin{minipage}[t]{.09\linewidth}{\sffamily\color{teal}\bfseries\large #1}\end{minipage}\begin{minipage}[t]{.90\linewidth}\raggedright{\bfseries\color{ink}#2}\par\vspace{2pt}{\small #3}\end{minipage}\par\vspace{2pt}}
+\begin{document}
+\color{ink}
+\topline{DISCRETE GEOMETRY}{17 DECEMBER 2026}
+\vspace*{12mm}
+{\fontsize{30}{35}\selectfont Perfect partitions of regular\\hexagons on the triangular lattice\par}
+\vspace{5mm}
+{\sffamily\large\color{teal}The Sophie Taeuber-Arp problem\par}
+\vfill
+\begin{center}
+\resizebox{.73\linewidth}{!}{\input{unmarked}}
+\end{center}
+\vfill
+{\sffamily\small\bfseries\color{teal}THE COVER PARTITION\quad / \quad 73 PIECES}\par
+The first prime example in this collection consists of two pentagons and 71 parallelograms. All 73 pieces have equal area, and no two are congruent even after reflection. The two coloured arms each carry a copy of a square tiling by platers and contributors. The proof and coordinates are in Paper 07 and its companion files.
+\vspace{8mm}
+{\color{teal}\rule{\linewidth}{.85pt}}\par
+{\sffamily \textbf{Research direction}\quad CazzoKenny\hfill Draft for review\par}
+{\sffamily\small\color{muted}Ten manuscripts and two supplementary studies\hfill Contributions on the third page\par}
+\newpage
+\topline{CONTENTS}{READING GUIDE}
+\setlength{\parskip}{2pt}\major{From nine pieces to prime counts}
+Select a title to open a paper. Each paper has its own page and equation numbers. For the prime construction, start with 07. Read 08 and 09 together for the obstruction to an earlier approach.
+\minor{Minima and constructions}
+\itemline{01}{Nine pieces are necessary and sufficient}{Finite elimination excludes smaller counts at every side length. An integer example realizes nine pieces at side 4788.}
+\itemline{02}{Minimum side length for nine pieces}{A separate search reaches side 504. Three sets of shapes give twelve different layouts.}
+\itemline{03}{The quadratic family}{Alternating strips and a clipped corner give $3n^2$ pieces for every $n\ge2$.}
+\itemline{04}{Four additional counts and convex coarsenings}{Constructions at 14, 16, 18 and 24. Restrictions on small convex coarsenings at 10, 11 and 13 leave existence undecided.}
+\minor{Prime counts}
+\itemline{05}{Local cuts and elliptic curves}{Four curve families encode a local minimum. An external Selmer input is stated explicitly. A separate argument treats 17 pieces.}
+\itemline{06}{Restricted cuts at prime counts}{Why recursively cut arms force repetitions, and how one can change a local layout at 139.}
+\itemline{07}{Perfect partitions at counts coprime to six}{A general transfer from a rational square tiling, with the explicit threshold $N\ge73$. This includes every prime at least 73.}
+\minor{Area equations and shape constraints}
+\itemline{08}{Perimeters and the reality of complex solutions}{Signed realizations, real simple solutions, elimination and the rank of a cut.}
+\itemline{09}{Strict rank in a frame of 24 pieces}{A minimal receiving set for which no nontrivial grouping attains equality, over the rationals and in every prime characteristic above 24.}
+\itemline{10}{Counting integral shapes with a missing side}{An unconditional divisor estimate. The separate application to side length displays its additional geometric hypothesis.}
+\minor{Supplementary studies}
+\itemline{A}{A cycle of six junctions}{The large prime that survives one test of area compatibility.}
+\itemline{B}{Repeated rectangles in rational tilings}{The small rational networks, including a square with one repeated pair at 22.}
+\newpage
+\setlength{\parskip}{6pt}\topline{EDITORIAL NOTE}{SCOPE AND CREDIT}
+\major{What changed the argument}
+The first question was how few pieces a perfect partition can have. Fixing the number at nine led to a different optimization over side lengths. The quadratic family and four further constructions then raised a question about the set of attainable counts. Are prime counts possible?
+
+Two lines of evidence initially made primes look exceptional. Recursive strip cuts repeatedly lost two shapes, and a six-junction cycle imposed a striking arithmetic restriction. The cycle controls one coarse layout. The strip argument controls one cutting rule. Neither condition is imposed by the original problem.
+
+The decisive step was to stop cutting the two arms while each could still contain a whole rectangle tiling. An external table of 24 rectangles supplied the missing finite input. Distinct widths within one copy alone do not resolve the problem. Paper 07 separates pieces across both copies, all earlier strips and the clipped region. Paper 09 then uses one of those copies to test a proposed mechanism for forcing repeated shapes.
+\minor{Attribution}
+\textbf{CazzoKenny} selected the problems, set the sequence of research questions, supplied the lead $504$ for the nine-piece minimum, and pressed for arguments beyond particular layouts. He asked to combine the structural and arithmetic restrictions and directed the change from exploration to consolidation.
+
+\textbf{GPT-6.3 Astra} developed the project-specific mathematical constructions, proof arguments, searches, certificates and earlier research drafts. \textbf{GPT-6.2 Sol} in Chat mode contributed ideas and helped him read and interpret those drafts. The present AI-assisted revision includes new verification code, Lean proofs and editorial integration. Role descriptions reflect the available record and his account. No allocation of authorship or percentage of credit is inferred.
+
+\textbf{External work.} É. Roldán posed the problem and established the early exclusions. Agent 113 supplied the prior 32-piece example, and Agent 15 recorded related cutting reductions. The rectangle coordinates are due to platers and contributors. Paper 05 identifies the external number theory it invokes. References and limitations accompany the relevant papers.
+\minor{Status}
+These are research drafts for review. Computations reproduced here are distinct from a second derivation, and both are distinct from a proof checked by Lean. The following note identifies exactly which assertions enter the formal project. We make no claim of publication priority.
+\newpage
+\topline{VERIFICATION NOTE}{LEAN 4.28.0}
+\major{What the certificates establish}
+\minor{Integral supports}
+In a basis at $60^\circ$, a piece has tight bounds $[a,b],[c,d],[e,f]$ on $x,y,z=x+y$. A unit triangle is represented by the three lower strip indices $i,j,k$, where $k=i+j$ or $i+j+1$. Membership uses half-open integer intervals. Such a test includes a whole elementary triangle or excludes its interior because a grid line cannot cross that interior. Each positive convex region is the union of its included closed triangles. Their edge adjacency is connected by a generic segment argument. Any isometry between two such polygons sends an edge to an edge. Its linear part belongs to the twelve grid symmetries and its translation is integral because vertices are lattice points.
+
+\texttt{Poly.Cells} writes the indicator as four positive and four negative step functions. Cancelling their signed corner lists proves equality of the covering multiplicity at \emph{every} elementary triangle. \texttt{Poly.Geometry} identifies the two orientations in each column with a consecutive interval and telescopes its length to
+\[
+ 2(b-a)(d-c)-(e-a-c)^2-(b+d-f)^2.
+\]
+Translations, reflection and a sixth-turn preserve the sum of the three squared widths. Distinct values suffice to exclude congruence. A repeated value alone would be inconclusive. The formal conclusion uses the generated congruence relation itself.
+\minor{Theorem map}
+\textbf{Complete witnesses.} \texttt{Poly.examples} establishes the counts $9,12,14,16,18,24,27,48,73,75$. The theorem \texttt{Poly.exists\_prime} exhibits a prime count. The earlier side-4788 example and twelve side-504 examples are all included. \texttt{Poly.inequivalent} distinguishes the twelve layouts by a fourth-degree invariant of the six supports about the origin.
+
+\textbf{Finite reductions.} \texttt{Poly.table\_classification} classifies the retained 42 records. Generating every candidate in the first place is outside Lean. \texttt{Poly.Lengths.distinct} covers all 236 small parameters in 07. \texttt{Poly/Tail.lean} supplies the remaining numerical gaps, while the geometric recurrence and estimates for unbounded indices are proved on paper.
+
+\textbf{Structural results.} \texttt{Poly.Spectrum.total\_reality} proves the vanishing of the imaginary part from the projected equations and energy inequality over an ordered commutative ring. The 24-rectangle checks include support labels, connectivity after deletions, projection identities and the gcd obstruction. The graph-to-geometry argument, rank argument and elimination methods require the text.
+\end{document}

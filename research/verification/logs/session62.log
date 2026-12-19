@@ -1,0 +1,63 @@
+Private verification 1160   2026-12-19
+Lean 4.28.0, x86_64-unknown-linux-gnu
+All 1070 previous non-root module hashes and 2219 previously recorded signatures and axiom reports agree.
+90 additional modules contain 6128 lines and 472 explicit theorem headers.
+There are 148928 lines in non-root modules and 548 in the two root files.
+Lake build completed successfully (1164 jobs). All 25 warnings are from earlier sources.
+All 1160 non-root modules passed leanchecker --verbose during this run.
+The 1070 older modules reused compiled objects and received fresh kernel replays.
+In another directory the 90 additions and Plus were compiled again,
+reusing compiled dependencies and the Poly entry. All 90 were replayed again.
+Both root replays passed. The Claims and AuditAll outputs match byte for byte.
+2777 references to 2695 distinct declarations spanning 103 of 122 items.
+76655 environment entries include 56366 theorem entries and 20289 other entries.
+Only propext, Quot.sound and Classical.choice occur as dependencies.
+This edition reran all 39 calculation scripts, including all 38 older scripts.
+The new torsors_frame.py checked 12870 finite fibres including 2430 branch
+points, two translations for 10440 halves, 50 corner graphs, two cofactors
+and the 300 gcd bounds.
+05.08 gives the exact Selmer orders using the torsor definition.
+05.09 retains the rank hypothesis from the paper. 05.18 is still partial.
+09.01 uses the specified support resolution in the construction of Study 07.
+81 proved, 21 partial, 1 conditional count and 19 open. Total 122.
+The proof-to-text review is separate from kernel verification.
+
+SHA-256 for cross-checks
+c0e49770aed90784cb12a63074de59dffce9ab72390305cb3dc455c5cfd91ea4  index/replay.csv
+d829fbd12501db02d51abfff5f745bf90c818bbd0e9ffa2940a9cc48245d6bab  index/Claims.txt
+5eff78ea8e632889a5bdbceec4a3ce8882f55e0f931759474708973ec15289b0  index/declarations.csv
+b77c01530712974add595b6add332f381b4eb6f6b4991095ea31c5a6856ab3a0  index/statements.csv
+e72630876936316df73efa3ce4c5dd2bb1e101da24d5918350c6d88b60389674  index/outstanding-zh.csv
+84b1f36c955853fc564eeb42527f566493b83c49f4c381113e0ca7983fb0c167  index/release-zh.csv
+aa1f599bab7862dcd365e215a1d1e4ae6c31af21524eea8cb517a6568eddbfa2  logs/replay62.log
+396feca45d646fab21e0b4998b5bf8898d80356464cc7083d4fbd53a42c10b65  logs/second62.log
+0718dd7a0a727ca13446929c6bb24c69150a705943b8b3068fe00cebc1490575  logs/recheck62.log
+321fe09c64006e6e8fe8eb0842fe4a616bdfeccd7cc2139ed2f8e26c09b642b9  logs/axioms62.log
+5dc2e14367784bf3c8ecad01b917856cbaef82792869bbf987a183679aa3d222  audit/Study05-Descent.pdf
+98e5922701e9e92826156158054ceb4550f2e7761759c455e47b82a64e682049  audit/Study05-Descent.tex
+04df384c33f0e6a97606045d509af45001c0efc5923f835a5fb2be18c6278e37  audit/DESCENT.md
+08d5e91819a54e05d1f249b8b655fe3499eda6ccf4a2512672009b1356daee62  audit/descent.py
+dfd33cc08b9617eb5dd5f606f3eb0a8c871c984552976f35bd2563bef75a042f  audit/POINTS.md
+d6981987fede1be2811d966a64005ede979cd63cf2520a1a95b6f985d4db89ed  audit/Study05-Group.pdf
+63312a5da5e14f42c3c419081bab70e69c818e66309063a2fbe4e80421d9f18a  audit/Study05-Group.tex
+d1150d00cc4a67b411ab353de4300bdb938fcd2f3ce8b5ba2aec36714d0cc4c6  audit/coverings.py
+d08a5626457df3e146e275b5921cc0965269eb50c688db2370d231c5855583b6  audit/Study08-Perimeters.pdf
+d990dbceae2d145fc1e5133eddff711385be23c8473a3bb58993b4047d25b246  audit/Study08-Perimeters.tex
+72682d165122cd045097fb70cee1c4cbabc583b71e6284d4395d4b9300962f58  audit/PERIMETERS.md
+cf4fd4923d577d5b3b88d8e4e74ffaf943fae1503288f4bb2f0377e5c8648e74  audit/last_cut.py
+ce2e292eb6a165a52fca1602894a5d6c2ea278f2a3858575cd185c5533a3bb91  audit/last_cut.cpp
+644375657596359569eb752a3dc72ad25437d79e5aa0498f2bf113e8f0bc8831  audit/last_cut_small.py
+e01fc437601bd113e8c0ad8423a44f6bacabb7aed7e4189415d6bf899adfcd74  audit/perimeter.py
+7fe07c16b2fc7a357c9bc1639d55ddef7c1286a91916bf42861f90549c8c0001  audit/sector15/eight.txt
+fed89d0cc520b17c67a9e2ce876e9a2835daf779390d28c4253361b5c84a539d  audit/geometry.py
+b2a640d2576dba400cccaabeacf7838d0e729e5a128765431a0e2ea064405ddd  index/AuditAll.lean
+9a7782cd1d02bfab7fc2747c7c4d5eacb3c272fd8b17504824c1cae6e87c0879  index/Claims.lean
+38d801a6dc5e5efe428107650cec5b8278f2eb25cbdec7114f39fd55c1ca0305  index/papers-zh.csv
+b3ba5beb514b72b590e572e9a03ac7b44da37c3702899b3906cfd08e4d35152b  index/matched.tsv
+00e1db87b8b5be4ded6c95cf0445d2fa8f3e9cef71488fdd77b32155df5fe5c0  src/Plus.lean
+15782426e18772dd08e99d161665bfb8e185426f2941fab66d0a48c5d88bce9d  src/Poly.lean
+380f2fb054334128d465ca7444b25e17e2422cf3831b7380f95446d5f29c770f  verify.sh
+f9247479960d140e0d0a2ad42cae258022e0325aa86ad4a3c89ce22cf80f1db2  audit/Study05-09-Proofs.pdf
+448e1e472942acdc249aa7d9ef1e08b2a03b307adcf7ca13ab1bc564c9f04c69  audit/Study05-09-Proofs.tex
+d419628430dd7ecfca68e5b41dbaeedee7b2d5ea0da712d11baf9bd9773f135b  audit/BRIDGES.md
+8245ad2a84eb6c874b5957aca302e773a8e9bbeebf4d864b25a4a985f9d5ea12  audit/torsors_frame.py

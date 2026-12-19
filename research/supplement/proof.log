@@ -1,0 +1,848 @@
+'Trim107.parts' depends on axioms: [propext, Quot.sound]
+'Trim107.remove' depends on axioms: [propext, Quot.sound]
+replaying BranchTotals
+'Pack104.Brook000.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook000
+'Pack104.Brook001.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook001
+'Pack104.Brook002.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook002
+'Pack104.Brook003.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook003
+'Pack104.Brook004.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook004
+'Pack104.Brook005.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook005
+'Pack104.Brook006.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook006
+'Pack104.Brook007.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook007
+'Pack104.Brook008.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook008
+'Pack104.Brook009.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook009
+'Pack104.Brook010.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook010
+'Pack104.Brook011.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook011
+'Pack104.Brook012.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook012
+'Pack104.Brook013.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook013
+'Pack104.Brook014.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook014
+'Pack104.Brook015.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook015
+'Pack104.Brook016.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook016
+'Pack104.Brook017.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook017
+'Pack104.Brook018.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook018
+'Pack104.Brook019.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook019
+'Pack104.Brook020.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook020
+'Pack104.Brook021.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook021
+'Pack104.Brook022.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook022
+'Pack104.Brook023.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook023
+'Pack104.Brook024.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook024
+'Pack104.Brook025.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook025
+'Pack104.Brook026.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook026
+'Pack104.Brook027.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook027
+'Pack104.Brook028.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook028
+'Pack104.Brook029.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook029
+'Pack104.Brook030.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook030
+'Pack104.Brook031.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook031
+'Pack104.Brook032.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook032
+'Pack104.Brook033.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook033
+'Pack104.Brook034.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook034
+'Pack104.Brook035.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook035
+'Pack104.Brook036.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook036
+'Pack104.Brook037.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook037
+'Pack104.Brook038.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook038
+'Pack104.Brook039.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook039
+'Pack104.Brook040.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook040
+'Pack104.Brook041.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook041
+'Pack104.Brook042.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook042
+'Pack104.Brook043.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook043
+'Pack104.Brook044.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook044
+'Pack104.Brook045.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook045
+'Pack104.Brook046.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook046
+'Pack104.Brook047.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook047
+'Pack104.Brook048.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook048
+'Pack104.Brook049.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook049
+'Pack104.Brook050.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook050
+'Pack104.Brook051.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook051
+'Pack104.Brook052.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook052
+'Pack104.Brook053.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook053
+'Pack104.Brook054.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook054
+'Pack104.Brook055.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook055
+'Pack104.Brook056.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook056
+'Pack104.Brook057.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook057
+'Pack104.Brook058.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook058
+'Pack104.Brook059.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook059
+'Pack104.Brook060.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook060
+'Pack104.Brook061.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook061
+'Pack104.Brook062.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook062
+'Pack104.Brook063.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook063
+'Pack104.Brook064.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook064
+'Pack104.Brook065.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook065
+'Pack104.Brook066.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook066
+'Pack104.Brook067.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook067
+'Pack104.Brook068.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook068
+'Pack104.Brook069.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook069
+'Pack104.Brook070.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook070
+'Pack104.Brook071.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook071
+'Pack104.Brook072.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook072
+'Pack104.Brook073.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook073
+'Pack104.Brook074.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook074
+'Pack104.Brook075.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook075
+'Pack104.Brook076.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook076
+'Pack104.Brook077.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook077
+'Pack104.Brook078.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook078
+'Pack104.Brook079.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook079
+'Pack104.Brook080.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook080
+'Pack104.Brook081.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook081
+'Pack104.Brook082.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook082
+'Pack104.Brook083.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook083
+'Pack104.Brook084.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook084
+'Pack104.Brook085.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook085
+'Pack104.Brook086.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook086
+'Pack104.Brook087.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook087
+'Pack104.Brook088.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook088
+'Pack104.Brook089.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook089
+'Pack104.Brook090.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook090
+'Pack104.Brook091.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook091
+'Pack104.Brook092.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook092
+'Pack104.Brook093.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook093
+'Pack104.Brook094.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook094
+'Pack104.Brook095.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook095
+'Pack104.Brook096.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook096
+'Pack104.Brook097.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook097
+'Pack104.Brook098.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook098
+'Pack104.Brook099.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook099
+'Pack104.Brook100.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook100
+'Pack104.Brook101.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook101
+'Pack104.Brook102.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook102
+'Pack104.Brook103.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook103
+'Pack104.Brook104.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook104
+'Pack104.Brook105.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook105
+'Pack104.Brook106.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook106
+'Pack104.Brook107.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook107
+'Pack104.Brook108.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook108
+'Pack104.Brook109.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook109
+'Pack104.Brook110.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook110
+'Pack104.Brook111.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook111
+'Pack104.Brook112.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook112
+'Pack104.Brook113.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook113
+'Pack104.Brook114.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook114
+'Pack104.Brook115.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook115
+'Pack104.Brook116.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook116
+'Pack104.Brook117.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook117
+'Pack104.Brook118.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook118
+'Pack104.Brook119.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook119
+'Pack104.Brook120.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook120
+'Pack104.Brook121.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook121
+'Pack104.Brook122.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook122
+'Pack104.Brook123.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook123
+'Pack104.Brook124.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook124
+'Pack104.Brook125.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook125
+'Pack104.Brook126.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook126
+'Pack104.Brook127.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook127
+'Pack104.Brook128.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook128
+'Pack104.Brook129.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook129
+'Pack104.Brook130.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook130
+'Pack104.Brook131.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook131
+'Pack104.Brook132.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook132
+'Pack104.Brook133.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook133
+'Pack104.Brook134.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook134
+'Pack104.Brook135.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook135
+'Pack104.Brook136.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook136
+'Pack104.Brook137.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook137
+'Pack104.Brook138.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook138
+'Pack104.Brook139.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook139
+'Pack104.Brook140.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook140
+'Pack104.Brook141.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook141
+'Pack104.Brook142.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook142
+'Pack104.Brook143.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook143
+'Pack104.Brook144.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook144
+'Pack104.Brook145.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook145
+'Pack104.Brook146.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook146
+'Pack104.Brook147.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook147
+'Pack104.Brook148.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook148
+'Pack104.Brook149.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook149
+'Pack104.Brook150.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook150
+'Pack104.Brook151.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook151
+'Pack104.Brook152.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook152
+'Pack104.Brook153.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook153
+'Pack104.Brook154.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook154
+'Pack104.Brook155.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook155
+'Pack104.Brook156.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook156
+'Pack104.Brook157.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook157
+'Pack104.Brook158.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook158
+'Pack104.Brook159.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook159
+'Pack104.Brook160.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook160
+'Pack104.Brook161.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook161
+'Pack104.Brook162.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook162
+'Pack104.Brook163.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook163
+'Pack104.Brook164.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook164
+'Pack104.Brook165.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook165
+'Pack104.Brook166.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook166
+'Pack104.Brook167.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook167
+'Pack104.Brook168.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook168
+'Pack104.Brook169.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook169
+'Pack104.Brook170.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook170
+'Pack104.Brook171.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook171
+'Pack104.Brook172.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook172
+'Pack104.Brook173.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook173
+'Pack104.Brook174.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook174
+'Pack104.Brook175.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook175
+'Pack104.Brook176.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook176
+'Pack104.Brook177.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook177
+'Pack104.Brook178.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook178
+'Pack104.Brook179.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook179
+'Pack104.Brook180.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook180
+'Pack104.Brook181.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook181
+'Pack104.Brook182.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook182
+'Pack104.Brook183.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook183
+'Pack104.Brook184.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook184
+'Pack104.Brook185.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook185
+'Pack104.Brook186.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook186
+'Pack104.Brook187.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook187
+'Pack104.Brook188.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook188
+'Pack104.Brook189.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook189
+'Pack104.Brook190.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook190
+'Pack104.Brook191.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook191
+'Pack104.Brook192.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook192
+'Pack104.Brook193.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook193
+'Pack104.Brook194.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook194
+'Pack104.Brook195.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook195
+'Pack104.Brook196.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook196
+'Pack104.Brook197.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook197
+'Pack104.Brook198.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook198
+'Pack104.Brook199.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook199
+'Pack104.Brook200.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook200
+'Pack104.Brook201.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook201
+'Pack104.Brook202.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook202
+'Pack104.Brook203.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook203
+'Pack104.Brook204.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook204
+'Pack104.Brook205.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook205
+'Pack104.Brook206.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook206
+'Pack104.Brook207.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook207
+'Pack104.Brook208.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook208
+'Pack104.Brook209.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook209
+'Pack104.Brook210.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook210
+'Pack104.Brook211.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook211
+'Pack104.Brook212.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook212
+'Pack104.Brook213.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook213
+'Pack104.Brook214.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook214
+'Pack104.Brook215.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook215
+'Pack104.Brook216.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook216
+'Pack104.Brook217.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook217
+'Pack104.Brook218.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook218
+'Pack104.Brook219.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook219
+'Pack104.Brook220.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook220
+'Pack104.Brook221.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook221
+'Pack104.Brook222.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook222
+'Pack104.Brook223.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook223
+'Pack104.Brook224.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook224
+'Pack104.Brook225.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook225
+'Pack104.Brook226.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook226
+'Pack104.Brook227.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook227
+'Pack104.Brook228.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook228
+'Pack104.Brook229.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook229
+'Pack104.Brook230.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook230
+'Pack104.Brook231.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook231
+'Pack104.Brook232.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook232
+'Pack104.Brook233.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook233
+'Pack104.Brook234.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook234
+'Pack104.Brook235.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook235
+'Pack104.Brook236.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook236
+'Pack104.Brook237.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook237
+'Pack104.Brook238.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook238
+'Pack104.Brook239.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook239
+'Pack104.Brook240.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook240
+'Pack104.Brook241.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook241
+'Pack104.Brook242.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook242
+'Pack104.Brook243.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook243
+'Pack104.Brook244.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook244
+'Pack104.Brook245.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook245
+'Pack104.Brook246.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook246
+'Pack104.Brook247.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook247
+'Pack104.Brook248.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook248
+'Pack104.Brook249.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook249
+'Pack104.Brook250.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook250
+'Pack104.Brook251.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook251
+'Pack104.Brook252.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook252
+'Pack104.Brook253.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook253
+'Pack104.Brook254.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook254
+'Pack104.Brook255.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook255
+'Pack104.Brook256.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook256
+'Pack104.Brook257.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook257
+'Pack104.Brook258.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook258
+'Pack104.Brook259.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook259
+'Pack104.Brook260.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook260
+'Pack104.Brook261.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook261
+'Pack104.Brook262.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook262
+'Pack104.Brook263.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook263
+'Pack104.Brook264.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook264
+'Pack104.Brook265.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook265
+'Pack104.Brook266.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook266
+'Pack104.Brook267.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook267
+'Pack104.Brook268.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook268
+'Pack104.Brook269.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook269
+'Pack104.Brook270.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook270
+'Pack104.Brook271.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook271
+'Pack104.Brook272.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook272
+'Pack104.Brook273.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook273
+'Pack104.Brook274.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook274
+'Pack104.Brook275.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook275
+'Pack104.Brook276.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook276
+'Pack104.Brook277.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook277
+'Pack104.Brook278.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook278
+'Pack104.Brook279.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook279
+'Pack104.Brook280.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook280
+'Pack104.Brook281.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook281
+'Pack104.Brook282.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook282
+'Pack104.Brook283.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook283
+'Pack104.Brook284.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook284
+'Pack104.Brook285.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook285
+'Pack104.Brook286.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook286
+'Pack104.Brook287.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook287
+'Pack104.Brook288.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook288
+'Pack104.Brook289.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook289
+'Pack104.Brook290.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook290
+'Pack104.Brook291.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook291
+'Pack104.Brook292.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook292
+'Pack104.Brook293.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook293
+'Pack104.Brook294.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook294
+'Pack104.Brook295.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook295
+'Pack104.Brook296.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook296
+'Pack104.Brook297.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook297
+'Pack104.Brook298.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook298
+'Pack104.Brook299.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook299
+'Pack104.Brook300.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook300
+'Pack104.Brook301.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook301
+'Pack104.Brook302.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook302
+'Pack104.Brook303.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook303
+'Pack104.Brook304.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook304
+'Pack104.Brook305.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook305
+'Pack104.Brook306.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook306
+'Pack104.Brook307.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook307
+'Pack104.Brook308.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook308
+'Pack104.Brook309.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook309
+'Pack104.Brook310.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook310
+'Pack104.Brook311.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook311
+'Pack104.Brook312.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook312
+'Pack104.Brook313.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook313
+'Pack104.Brook314.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook314
+'Pack104.Brook315.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook315
+'Pack104.Brook316.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook316
+'Pack104.Brook317.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook317
+'Pack104.Brook318.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook318
+'Pack104.Brook319.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook319
+'Pack104.Brook320.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook320
+'Pack104.Brook321.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook321
+'Pack104.Brook322.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook322
+'Pack104.Brook323.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook323
+'Pack104.Brook324.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook324
+'Pack104.Brook325.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook325
+'Pack104.Brook326.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook326
+'Pack104.Brook327.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook327
+'Pack104.Brook328.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook328
+'Pack104.Brook329.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook329
+'Pack104.Brook330.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook330
+'Pack104.Brook331.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook331
+'Pack104.Brook332.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook332
+'Pack104.Brook333.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook333
+'Pack104.Brook334.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook334
+'Pack104.Brook335.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook335
+'Pack104.Brook336.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook336
+'Pack104.Brook337.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook337
+'Pack104.Brook338.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook338
+'Pack104.Brook339.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook339
+'Pack104.Brook340.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook340
+'Pack104.Brook341.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook341
+'Pack104.Brook342.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook342
+'Pack104.Brook343.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook343
+'Pack104.Brook344.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook344
+'Pack104.Brook345.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook345
+'Pack104.Brook346.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook346
+'Pack104.Brook347.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook347
+'Pack104.Brook348.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook348
+'Pack104.Brook349.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook349
+'Pack104.Brook350.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook350
+'Pack104.Brook351.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook351
+'Pack104.Brook352.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook352
+'Pack104.Brook353.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook353
+'Pack104.Brook354.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook354
+'Pack104.Brook355.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook355
+'Pack104.Brook356.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook356
+'Pack104.Brook357.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook357
+'Pack104.Brook358.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook358
+'Pack104.Brook359.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook359
+'Pack104.Brook360.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook360
+'Pack104.Brook361.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook361
+'Pack104.Brook362.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook362
+'Pack104.Brook363.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook363
+'Pack104.Brook364.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook364
+'Pack104.Brook365.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook365
+'Pack104.Brook366.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook366
+'Pack104.Brook367.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook367
+'Pack104.Brook368.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook368
+'Pack104.Brook370.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Brook370
+'Pack104.Hill000.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Hill000
+'Pack104.Hill001.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Hill001
+'Pack104.Hill002.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Hill002
+'Pack104.Hill003.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Hill003
+'Pack104.Hill004.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Hill004
+'Pack104.Hill005.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Hill005
+'Pack104.Intact000.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Intact000
+'Pack104.Intact001.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Intact001
+'Pack104.Intact002.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Intact002
+'Pack104.Intact003.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Intact003
+'Pack104.Intact004.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Intact004
+'Pack104.Intact005.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Intact005
+'Pack104.Intact006.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Intact006
+'Pack104.Intact007.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Intact007
+'Pack104.Intact008.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Intact008
+'Pack104.Intact009.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Intact009
+'Pack104.Intact010.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Intact010
+'Pack104.Intact011.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Intact011
+'Pack104.Intact012.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Intact012
+'Further107.Left107.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Left107
+replaying Rim7Disk27Root
+'Section107.Rim7Disk27P0.batch' depends on axioms: [propext]
+replaying Rim7Disk27P0
+'Section107.Rim7Disk27P1.batch' depends on axioms: [propext]
+replaying Rim7Disk27P1
+'Section107.Rim7Disk27P2.batch' depends on axioms: [propext]
+replaying Rim7Disk27P2
+'Section107.Rim7Disk27P3.batch' depends on axioms: [propext]
+replaying Rim7Disk27P3
+'Section107.Rim7Disk27P4.batch' depends on axioms: [propext]
+replaying Rim7Disk27P4
+'Section107.Rim7Disk27P5.batch' depends on axioms: [propext]
+replaying Rim7Disk27P5
+'Section107.Rim7Disk27P6.batch' depends on axioms: [propext]
+replaying Rim7Disk27P6
+'Section107.Rim7Disk27.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Rim7Disk27
+'Section107.Rim8Disk118.clear' depends on axioms: [propext]
+replaying Rim8Disk118
+'Section107.Rim8Disk181.clear' depends on axioms: [propext]
+replaying Rim8Disk181
+'Section107.Rim8Disk198.clear' depends on axioms: [propext]
+replaying Rim8Disk198
+'Section107.Rim8Disk199.clear' depends on axioms: [propext]
+replaying Rim8Disk199
+'Section107.Rim8Disk200.clear' depends on axioms: [propext]
+replaying Rim8Disk200
+'Section107.Rim8Disk201.clear' depends on axioms: [propext]
+replaying Rim8Disk201
+'Section107.Rim8Disk202.clear' depends on axioms: [propext]
+replaying Rim8Disk202
+'Section107.Rim8Disk203.clear' depends on axioms: [propext]
+replaying Rim8Disk203
+replaying Rim8Disk204Root
+'Section107.Rim8Disk204P0.batch' depends on axioms: [propext]
+replaying Rim8Disk204P0
+'Section107.Rim8Disk204P1.batch' depends on axioms: [propext]
+replaying Rim8Disk204P1
+'Section107.Rim8Disk204P2.batch' depends on axioms: [propext]
+replaying Rim8Disk204P2
+'Section107.Rim8Disk204P5.batch' depends on axioms: [propext]
+replaying Rim8Disk204P5
+replaying Rim8Disk205Root
+'Section107.Rim8Disk205P2.batch' depends on axioms: [propext]
+replaying Rim8Disk205P2
+'Section107.Rim8Disk205P4.batch' depends on axioms: [propext]
+replaying Rim8Disk205P4
+'Section107.Rim8Disk205P5.batch' depends on axioms: [propext]
+replaying Rim8Disk205P5
+'Section107.Rim8Disk205P6.batch' depends on axioms: [propext]
+replaying Rim8Disk205P6
+'Section107.Rim8Disk213.clear' depends on axioms: [propext]
+replaying Rim8Disk213
+'Pack104.Saddle000.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Saddle000
+'Pack104.Saddle001.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Saddle001
+'Pack104.Saddle002.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Saddle002
+'Pack104.Saddle003.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Saddle003
+'Pack104.Saddle004.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Saddle004
+'Pack104.Steep000.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Steep000

@@ -1,0 +1,64 @@
+\input{common}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\deficit}{\Delta}
+\newcommand{\vpp}{v_p}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\setlength{\parskip}{2pt}
+\title[Hexagon studies \quad / \quad 23]{A cubic obstruction to rational replacement in two three-tile frames}
+\author{CazzoKenny}
+\date{Research manuscript \quad\textbullet\quad December 2026}
+\begin{document}
+\begin{abstract}
+In the alternating construction with a prime number $p\ge11$ of equal pieces, retain all but the last three tiles in each of two ordinary arms. Neither arm admits an internally perfect rational replacement. Over the reals there are 16 simultaneous perfect replacements for $p=11$ and 20 for $p\ge13$, counting positions in fixed frames. We correct a double count in the local classification.
+\end{abstract}
+\maketitle
+
+\section{The frames}
+Use coordinates in unit vectors at $60^\circ$. The hexagon $\max(|x|,|y|,|x+y|)\le1$ has determinant area three. Put $p=3m+\rho$, $\rho=1,2$, $A=3/p$. Paper 07 constructs two parallelograms with sides $1,3m/p$ and outside pieces with no repetitions once the last three in each arm are removed. We use precisely that construction. The two arms shed alternating whole strips of area $A$ with opposite initial directions. With $k$ pieces left the changed dimension is multiplied by $(k-1)/k$.
+\begin{center}\includegraphics[page=1,width=.455\linewidth]{plots.pdf}\hfill\includegraphics[page=2,width=.455\linewidth]{plots.pdf}\\
+\small The two fixed three-piece frames in the 17-piece example before and after replacement.\end{center}
+Set $d=\lfloor m/2\rfloor$, $L=2\binom{2d}d/4^d$, $C=p/(3m)$ and $T=3/(mL^2)$. Even steps $4\le k\le m$ contribute $L$ and odd steps $3/(mL)$. Thus the two ratios, up to reciprocation, are $C/T=pL^2/9$ and $1/(CT)=m^2L^2/p$. Write $a<b$ for the sorted sides and $R=a/b$. Equality is impossible since $ab=9/p$.
+For even $m$ the two-step multiplier of $T$ is $m(m+2)/(m+1)^2$, and for odd $m$ its reciprocal. The two subsequences approach the same limit since consecutive ratios tend to one. Thus for $m\ge7$, $192/175\le T\le32/25$ and $T>C$. Check $m=6$ directly. In this range $CT\le64/45$. At $m=3,4,5$ the largest long-to-short ratios are $11/9,13/9,272/225$. Consequently $9/13\le R<1$. Since $L$ is dyadic and only $p=11,17$ reverse the first ratio (giving $9/11,16/17$), the odd part of the reduced denominator divides nine or is $p$. Also $v_2(R)$ is even by $R=pa^2/9$.
+
+\section{Classification by the final seams}
+Convexity puts each pairwise interface on a line. Without a through chord, every internal segment has an interior endpoint shared by all three pieces. Two triple points would give a common segment by convexity, impossible. A straight angle would give a chord. Thus the interior alternative is a single $120^\circ$ junction.
+\begin{enumerate}
+\item A chord parallel to a side removes one third. Every bisector of the remaining parallelogram passes through its centre, since the swept area is strictly increasing. The halves are exchanged by a half-turn. The count is $4\cdot3-2=10$, correcting for parallel strips. All coordinates are rational.
+\item A chord in the third direction removes a triangle of side $d_0=\sqrt{2A}$, since $a^2/2>A$. The two acute corners and three bisection directions give six cutting histories. The two histories with parallel cuts yield the very same seams
+\[
+x+y=d_0,\qquad x+y=a+b-d_0 .
+\]
+The other four give a triangle, a trapezoid and a pentagon, all distinct. Indeed the vertical bisector satisfies $(b-d_0)w+w^2/2=A$ with $0<w<d_0$, and the horizontal case interchanges the two dimensions. Hence this family has \emph{five} final layouts. The earlier note counted both parallel histories.
+\item The two choices of rays are interchanged by a half-turn. Each gives one solution as proved below.
+\end{enumerate}
+The corrected total is 17 final layouts. Ten are rational, six irrational and internally perfect, and one irrational with a repeated pair. A layout from the second family cannot coincide with one from the first since the latter is rational.
+
+\section{Degree of a junction}
+Take rays $(1,0),(0,-1),(-1,1)$ from $(u,v)$. If the diagonal meets the top, reflect by $(x,y)\mapsto(b-y,a-x)$ to interchange dimensions. In the left-exit case
+\[
+ (a-u)v=A,\quad uv+u^2/2=A,\quad
+ r=u/a,\quad v/b=\frac1{3(1-r)},\quad
+ R=f(r)=\frac{2(1-2r)}{3r^2(1-r)}.
+\]
+The inequality $u+v\le b$ is equivalent within $0<r<1/2$ to $r\ge1-1/\sqrt3$. The function decreases strictly from one to zero there. Thus the first dimension must be shorter and the unique solution has strict exit. The pieces have four, four and five sides, the first two distinguished by their numbers of parallel pairs.
+
+Suppose any root of the cubic is $M/N$ in lowest terms, $N>0$. Then
+\[
+ R=\frac{2(N-2M)N^2}{3M^2(N-M)}.
+\]
+If $M$ is even the valuation at two is odd. Otherwise $M^2$ divides the reduced denominator, whence $|M|=1$ or 3. On $(0,1/2)$ only $3/7$ survives the interval test and $f(3/7)=49/54$ has odd valuation at two. On $(1/2,1)$ the sign fails. Above one, $3/2,3$ give $32/27,5/27$. For $x>0$, $f(-x)$ decreases, $f(-1)=1$ and $f(-3/2)=64/135$, requiring $1<|M/N|<3/2$, impossible. The exceptional values $0,1,1/2$ are not roots. This proves irreducibility, including the possible roots outside the geometric interval.
+
+\section{Comparing the two arms}
+Each junction tile has an irrational side in the cubic field $\Q(r)$, either $a-u$ or $u$. Each internally perfect triangle construction has a quadratic irrational side on each tile, respectively $d_0,b-d_0,a-d_0$ up to interchanging axes. A cubic field cannot contain a quadratic subfield. All six therefore avoid each other and the unchanged rational exterior. There are $2\cdot4\cdot2=16$ mixed layouts. Two triangle constructions always repeat the same triangle. For two junctions, the frames coincide up to symmetry at $p=11$ and differ at all larger primes since $C,T>1$ there. Each junction tile determines its frame. For the parallelogram $(a-u)/v=3R(1-r)^2<1$, so its long side recovers $v$ and then $u$ from the area equation. The trapezoid bases are $v,v+u$. The pentagon sides are $a,a-u,b-v,b-u-v,u$, with $a$ the sole rational entry since rational $u+v$ would force $u$ quadratic or rational. This adds four layouts exactly when $p\ge13$.
+
+There are rational frames arbitrarily near each of these exceptional frames. Take nearby rational $u$ and set $v=A/u-u/2$, $a=u+A/v$, $b=3A/a$. Strict inequalities persist. This observation does not move a seam in a fixed dissection. In a rational one-at-a-time removal procedure, consecutive parallel strip cuts already repeat. While the cuts alternate, the remaining aspect ratio with $k\ge4$ tiles is at most (here $m\ge4$, so $C\le7/6$) $C(k+1)/k<k/2$ by the alternating sum of logarithms. A third-direction cut would therefore remove the irrational triangle above. The obstruction applies through the last three pieces of such a procedure.
+
+\section*{Sources and contributions}
+\small\raggedright
+This article consolidates the project notes \file{Prime-Gap}, \file{Hexagon-Three}. Numbered companion papers refer to the two volumes of \emph{Hexagon studies}. 
+\par CazzoKenny directed the project, selected the questions and requested the comparisons and verification. GPT-6.3 Astra developed the project derivations, calculations and draft arguments. \AIcredit
+\end{document}

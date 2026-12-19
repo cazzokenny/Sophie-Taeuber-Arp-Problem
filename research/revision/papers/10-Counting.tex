@@ -1,0 +1,69 @@
+\input{common}
+\title[Counting integral shapes]{Counting integral shapes with a missing side\\ in triangular-grid partitions}
+\date{Research manuscript 10 $\cdot$ 17 December 2026}
+\begin{document}
+\begin{abstract}
+We bound the number of incongruent convex lattice polygons of prescribed integral determinant area $A$ with edges in the three lattice directions and at most five sides. The bound is $O(\sqrt A\,(1+\log(2+A))^2)$, uniformly in the square factors of $A$. We separate this arithmetic estimate from the local geometric estimate needed to deduce a lower bound for the side of a nearly perfect hexagon partition.
+\end{abstract}
+\maketitle
+\section{Counting shapes before imposing adjacency}
+Take unit basis vectors at angle $60^\circ$ and normalize area so that their parallelogram has area one. A convex polygon with integral vertices and edges in the lattice directions has six possible directed edge slots in cyclic order. We insert zero lengths for absent edges. Reflections are allowed in congruences. Given an integer $A\ge1$, write $N=\sqrt A$ and $P=1+\log(2+N)$.
+\begin{theorem}\label{missing}
+Among polygons of area $A$ with an absent edge, there are at most $O(NP^2)$ congruence classes, with an absolute implicit constant.
+\end{theorem}
+This estimate is relevant to the problem of Rold\'an~\cite{R}. In an almost perfect partition many repeated copies of the same exceptional shape cannot accumulate. Bounding the number of shapes at a given scale therefore bounds the number of exceptions to a local analysis involving only hexagons.
+
+\begin{proof}
+Write the six lengths as $x_{j\bmod3}+(-1)^j v$ for $0\le j<6$. Indeed the closure relation makes the three opposite differences alternate in sign. The determinant area obtained by summing the determinants of consecutive vertices is
+\[
+ A=x_0x_1+x_1x_2+x_2x_0-v^2.
+\]
+Take directions $(1,0),(0,1),(-1,1),(-1,0),(0,-1),(1,-1)$. With $e_j$ the resulting directed edge vectors, twice the area is $\sum_{j<k}\det(e_j,e_k)$, giving the formula. Put $u_i=x_i-|v|$ and $c=2|v|$. Then
+\[
+ A=\sum_{i<j}u_i u_j+c\sum_i u_i+c^2/2.
+\]
+The $u_i$ are the shorter opposite lengths and hence integral. Since $A$ is integral, $c$ is even. At an absent edge the smallest mean is $d=|v|$. Call the other means $b,e$. They are integers at least $d$, and
+\[
+ 2d^2\le A,\qquad (b+d)(e+d)=A+2d^2\le2A .
+\]
+Each ordered triple of means and sign gives at most one shape up to translation after fixing a starting direction. We may therefore bound the number of shapes by an absolute constant times $\sum_{0\le d\le N/\sqrt2}\tau(A+2d^2)$, with $\tau$ the positive divisor function.
+
+Let $X=\sqrt2 N$. For $m\ge1$ let $\rho(m)$ count the roots of $A+2t^2=0$ modulo $m$, with $\rho(1)=1$. Pairing divisors about the square root and counting each residue class in the interval gives
+\[
+ \sum_{0\le d\le N/\sqrt2}\tau(A+2d^2)
+ \le 2\sum_{m\le X}\rho(m)(1+N/m)
+ \ll N\sum_{m\le X}\rho(m)/m.
+\]
+We bound the last sum uniformly in $A$. By the Chinese remainder theorem $\rho$ is multiplicative. Fix an odd prime $q$ and put $a=\nu_q(A)$. For $j\le a$, $\rho(q^j)=q^{\lfloor j/2\rfloor}$. For $j>a$ an odd $a$ gives no roots. If $a=2h$, division by $q^{2h}$ leaves a unit square-root problem with at most two roots modulo $q^{j-2h}$ and at most $q^h$ lifts of each. For $q=2$ an odd $A$ gives no roots. Otherwise divide the congruence by two, use at most four roots of a unit square modulo a power of two, and allow two lifts. The latter root bound follows by factoring a difference of two odd squares. At least one of the sum and difference of two odd numbers has valuation exactly one. Thus $\rho(2^j)\le 8\cdot 2^{\lfloor j/2\rfloor}$.
+
+For $\sigma>1$ and odd $q$ we obtain
+\[
+ \sum_{j\ge0}\rho(q^j)q^{-j\sigma}\le 1+2q^{-\sigma}+O(q^{-2\sigma}).
+\]
+If $a=0$ all positive terms have numerator at most two. If $a>0$, the first two positive terms sum to at most $q^{-\sigma}+q^{1-2\sigma}$. For $j\ge3$ sum $2q^{\lfloor j/2\rfloor-j\sigma}$ separately over each parity. The factor at two is absolutely bounded. Taking $\sigma=1+1/\log X$ yields
+\[
+ \sum_{m\le X}\rho(m)/m
+ \le \mathrm e\prod_q\sum_{j\ge0}\rho(q^j)q^{-j\sigma}
+ \ll \zeta(\sigma)^2 \ll (1+\log X)^2 .
+\]
+Indeed multiplying each odd local factor by $(1-q^{-\sigma})^2$ leaves an upper bound $1+O(q^{-2\sigma})$. The last inequality follows by comparison with the integral of $t^{-\sigma}$.
+\end{proof}
+\section{What a side bound additionally requires}
+Consider a regular hexagon of side $L$ divided into $p\ge11$ equal-area convex pieces in grid directions, with $p$ prime. Take $L$ a positive integer multiple of $p$, so $A=3L^2/p$ is integral. This divisibility is automatic for whole triangles since $p\mid6L^2$. Write $s$ for the number of shapes, $\Delta=p-s$, $F$ for the number of nonhexagons, and $k$ for the number of pieces having at least one nonintegral side. Any subset loses at most $\Delta$ shapes through repetition. Pieces with integral sides have integral vertices after translation, so Theorem~\ref{missing} gives
+\[
+ F\le k+\Delta+O(NP^2).
+\]
+\begin{corollary}
+Assume the neighbourhood estimate $s\ll P^{10}(1+F+k)$ with an absolute constant. Then $p\ll P^{10}(1+\Delta+k+NP^2)$. If $k=0$ and $s\ge p-1$, then $L\gg p^{3/2}/(1+\log p)^{12}$.
+\end{corollary}
+\begin{proof}
+Insert the bound for $F$ and add $\Delta$. For $k=0$ and $\Delta\le1$ this gives $p\ll NP^{12}$. If $N\ge p$ the conclusion already follows. Otherwise $P\ll1+\log p$. Use $L=N\sqrt{p/3}$.
+\end{proof}
+\noindent\textbf{Status and contributions.}
+The neighbourhood estimate is a separate input from the project notes~\cite{L,P}. Its local geometric proof is outside this paper and remains under review. CazzoKenny raised the question of uniform denominator bounds and directed attention to common mechanisms behind the local restrictions. GPT-6.3 Astra developed the shape count, the local estimates and the original proofs. \AIcredit
+\begin{thebibliography}{9}
+\bibitem{R}\rol
+\bibitem{L} Project research notes, \emph{Hexagon-Log}, pp.~2--13 (17 December 2026).
+\bibitem{P} Project research notes, \emph{Hexagon-Patch}, pp.~5--11 and 16--22 (17 December 2026).
+\end{thebibliography}
+\end{document}

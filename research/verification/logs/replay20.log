@@ -1,0 +1,675 @@
+ℹ [2/208] Replayed Poly.Cycle
+info: Poly/Cycle.lean:20:0: 'Poly.Cycle.cycle4' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Cycle.lean:33:0: 'Poly.Cycle.cycle5' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3/208] Replayed Poly.Reality
+info: Poly/Reality.lean:74:0: 'Poly.Spectrum.perimeter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Reality.lean:75:0: 'Poly.Spectrum.missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Reality.lean:76:0: 'Poly.Spectrum.kernel_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Reality.lean:77:0: 'Poly.Spectrum.reality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Reality.lean:104:0: 'Poly.Spectrum.total_reality' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6/208] Replayed Poly.Frame
+info: Poly/Frame.lean:85:0: 'Poly.Frame.seed' does not depend on any axioms
+info: Poly/Frame.lean:86:0: 'Poly.Frame.projection' depends on axioms: [propext]
+info: Poly/Frame.lean:87:0: 'Poly.Frame.noCollision' depends on axioms: [propext, Quot.sound]
+ℹ [7/208] Replayed Poly.Supports
+info: Poly/Supports.lean:79:0: 'Poly.Frame.incidence' depends on axioms: [propext]
+info: Poly/Supports.lean:80:0: 'Poly.Frame.passedX' depends on axioms: [propext, Quot.sound]
+info: Poly/Supports.lean:81:0: 'Poly.Frame.passedY' depends on axioms: [propext, Quot.sound]
+info: Poly/Supports.lean:82:0: 'Poly.Frame.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8/208] Replayed Poly.Side
+info: Poly/Side.lean:17:0: 'Poly.certSide111' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Side.lean:31:0: 'Poly.certSide112' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Side.lean:45:0: 'Poly.certSide113' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Side.lean:59:0: 'Poly.certSide121' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Side.lean:73:0: 'Poly.certSide122' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Side.lean:87:0: 'Poly.certSide123' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Side.lean:101:0: 'Poly.certSide211' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Side.lean:115:0: 'Poly.certSide212' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Side.lean:129:0: 'Poly.certSide213' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Side.lean:143:0: 'Poly.certSide221' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Side.lean:157:0: 'Poly.certSide222' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Side.lean:171:0: 'Poly.certSide223' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Side.lean:178:0: 'Poly.twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9/208] Replayed Poly.Geometry
+info: Poly/Geometry.lean:104:0: 'Poly.count_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Geometry.lean:105:0: 'Poly.Perfect.noRepetition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Geometry.lean:106:0: 'Poly.Perfect.equalCounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [11/208] Replayed Poly.Candidates
+info: Poly/Candidates.lean:54:0: 'Poly.table' depends on axioms: [propext]
+info: Poly/Candidates.lean:55:0: 'Poly.table_bound' depends on axioms: [propext, Quot.sound]
+ℹ [12/208] Replayed Poly.Layouts
+info: Poly/Layouts.lean:61:0: 'Poly.inequivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Layouts.lean:62:0: 'Poly.table_classification' depends on axioms: [propext, Quot.sound]
+ℹ [13/208] Replayed Poly.Nine4788
+info: Poly/Nine4788.lean:17:0: 'Poly.certNine4788' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [14/208] Replayed Poly.Count12
+info: Poly/Count12.lean:20:0: 'Poly.certCount12' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [15/208] Replayed Poly.Count14
+info: Poly/Count14.lean:22:0: 'Poly.certCount14' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [16/208] Replayed Poly.Count16
+info: Poly/Count16.lean:24:0: 'Poly.certCount16' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [17/208] Replayed Poly.Count18
+info: Poly/Count18.lean:26:0: 'Poly.certCount18' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18/208] Replayed Poly.Count24
+info: Poly/Count24.lean:32:0: 'Poly.certCount24' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [19/208] Replayed Poly.Count27
+info: Poly/Count27.lean:35:0: 'Poly.certCount27' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [20/208] Replayed Poly.Count48
+info: Poly/Count48.lean:56:0: 'Poly.certCount48' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [21/208] Replayed Poly.Count75
+info: Poly/Count75.lean:83:0: 'Poly.certCount75' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [22/208] Replayed Poly.Prime73
+info: Poly/Prime73.lean:81:0: 'Poly.certPrime73' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Prime73.lean:85:0: 'Poly.primeWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [23/208] Replayed Poly.Gap11
+info: Poly/Gap11.lean:23:0: 'Poly.certGap11' depends on axioms: [propext]
+ℹ [24/208] Replayed Poly.Gap13
+info: Poly/Gap13.lean:25:0: 'Poly.certGap13' depends on axioms: [propext]
+ℹ [25/208] Replayed Poly.Gap17
+info: Poly/Gap17.lean:29:0: 'Poly.certGap17' depends on axioms: [propext]
+ℹ [26/208] Replayed Poly.Gap79
+info: Poly/Gap79.lean:91:0: 'Poly.certGap79' depends on axioms: [propext]
+ℹ [27/208] Replayed Poly.Gap139
+info: Poly/Gap139.lean:151:0: 'Poly.certGap139' depends on axioms: [propext]
+ℹ [28/208] Replayed Poly.Local
+info: Poly/Local.lean:13:0: 'Poly.certLocal11' does not depend on any axioms
+info: Poly/Local.lean:21:0: 'Poly.certLocal13' does not depend on any axioms
+info: Poly/Local.lean:29:0: 'Poly.certLocal17' does not depend on any axioms
+info: Poly/Local.lean:37:0: 'Poly.certLocal23' does not depend on any axioms
+info: Poly/Local.lean:46:0: 'Poly.certLocal47' does not depend on any axioms
+info: Poly/Local.lean:54:0: 'Poly.certLocal73' does not depend on any axioms
+info: Poly/Local.lean:62:0: 'Poly.certLocalY11' does not depend on any axioms
+info: Poly/Local.lean:85:0: 'Poly.certGaparm' does not depend on any axioms
+ℹ [53/208] Replayed Poly.Tail
+info: Poly/Tail.lean:39:0: 'Poly.Lengths.extremal' does not depend on any axioms
+info: Poly/Tail.lean:40:0: 'Poly.Lengths.lastComparisons' does not depend on any axioms
+info: Poly/Tail.lean:41:0: 'Poly.Lengths.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [54/208] Replayed Poly.Widths
+info: Poly/Widths.lean:42:0: 'Poly.widthsComplete' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [55/208] Replayed Plus.Peeling
+info: Plus/Peeling.lean:146:0: 'Peel.armBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/Peeling.lean:147:0: 'Peel.interlace' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [56/208] Replayed Plus.Separation
+info: Plus/Separation.lean:101:0: 'Poly.Lengths.splitCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/Separation.lean:102:0: 'Poly.Lengths.widthGap' depends on axioms: [propext, Quot.sound]
+info: Plus/Separation.lean:103:0: 'Poly.Lengths.sameParity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/Separation.lean:174:0: 'Poly.Lengths.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/Separation.lean:175:0: 'Poly.Lengths.rejectFromTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/Separation.lean:247:0: 'Poly.Lengths.CutData.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [57/208] Replayed Plus.BandCounts
+info: Plus/BandCounts.lean:64:0: 'Band.B.stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/BandCounts.lean:65:0: 'Band.B.tall' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [58/208] Replayed Poly.Transfer
+info: Poly/Transfer.lean:38:0: 'Transfer.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Transfer.lean:39:0: 'Transfer.twoCorners' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Transfer.lean:40:0: 'Transfer.quarticImpossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Transfer.lean:41:0: 'Transfer.rowLeading' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Transfer.lean:42:0: 'Transfer.threshold' does not depend on any axioms
+info: Poly/Transfer.lean:43:0: 'Transfer.crossings' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Transfer.lean:44:0: 'Transfer.cliqueCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Transfer.lean:45:0: 'Transfer.crossedLaws' depends on axioms: [propext, Quot.sound]
+info: Poly/Transfer.lean:46:0: 'Transfer.pathAllocation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Transfer.lean:47:0: 'Transfer.orderedSquares' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [59/209] Replayed Poly.Range
+info: Poly/Range.lean:78:0: 'Poly.Lengths.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [61/209] Built Plus.BandEnergy (1.6s)
+info: Plus/BandEnergy.lean:56:0: 'Band.means' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/BandEnergy.lean:57:0: 'Band.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/BandEnergy.lean:58:0: 'Band.twoRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [62/209] Replayed Plus.BandLocal
+info: Plus/BandLocal.lean:57:0: 'Band.localCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [63/209] Replayed Plus.BandPower
+info: Plus/BandPower.lean:64:0: 'Band.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [64/209] Replayed Poly.Orientations
+info: Poly/Orientations.lean:44:0: 'Orientation.geometry' does not depend on any axioms
+info: Poly/Orientations.lean:45:0: 'Orientation.corner0' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Orientations.lean:46:0: 'Orientation.corner1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Orientations.lean:47:0: 'Orientation.corner2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Orientations.lean:48:0: 'Orientation.forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [65/219] Replayed Poly
+info: Poly.lean:62:0: 'Poly.prime_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly.lean:63:0: 'Poly.exists_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly.lean:64:0: 'Poly.examples' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly.lean:65:0: 'Poly.layouts504' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [66/219] Replayed Plus.Dilate
+info: Plus/Dilate.lean:128:0: 'Poly.equalAreaShape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/Dilate.lean:129:0: 'Poly.Perfect.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [67/219] Replayed Plus.Four
+info: Plus/Four.lean:133:0: 'Poly.fourConstructions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/Four.lean:134:0: 'Poly.nineMultiples' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/Four.lean:135:0: 'Poly.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [68/219] Replayed Plus.Rational
+info: Plus/Rational.lean:125:0: 'Peel.keyTile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/Rational.lean:126:0: 'Peel.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [69/219] Replayed Plus.Balance
+info: Plus/Balance.lean:130:0: 'Poly.Edge.valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [70/219] Replayed Plus.Counts
+info: Plus/Counts.lean:112:0: 'Poly.Edge.threeCounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [71/219] Replayed Plus.Prime
+info: Plus/Prime.lean:128:0: 'Poly.Edge.twoExceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [73/219] Replayed Plus.Sharp
+info: Plus/Sharp.lean:73:0: 'Poly.Edge.sharpPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [74/219] Replayed Plus.Assembly
+info: Plus/Assembly.lean:114:0: 'Peel.cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [75/219] Replayed Plus.Legal
+info: Plus/Legal.lean:110:0: 'Peel.Frame.fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [77/219] Replayed Plus.Distinct
+info: Plus/Distinct.lean:169:0: 'Peel.Frame.avoidAB' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/Distinct.lean:170:0: 'Peel.Frame.avoidAD' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/Distinct.lean:171:0: 'Peel.Frame.avoidBD' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [79/219] Replayed Plus.Roster
+info: Plus/Roster.lean:77:0: 'Peel.Frame.noCopies' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [80/219] Replayed Plus.Map
+info: Plus/Map.lean:54:0: 'Peel.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [81/219] Replayed Plus.SquareFree
+info: Plus/SquareFree.lean:80:0: 'Junction.offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/SquareFree.lean:81:0: 'Junction.central' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [82/219] Replayed Plus.Junction
+info: Plus/Junction.lean:105:0: 'Junction.chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/Junction.lean:106:0: 'Junction.fullY' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/Junction.lean:107:0: 'Junction.primeY' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [85/219] Replayed Plus.Potential
+info: Plus/Potential.lean:92:0: 'Contact.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [88/219] Replayed Plus.BandPatch
+info: Plus/BandPatch.lean:68:0: 'Band.neighbourhood' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/BandPatch.lean:69:0: 'Band.sixty' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [89/219] Built Plus.BandRatio (2.3s)
+info: Plus/BandRatio.lean:39:0: 'Band.rowGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/BandRatio.lean:40:0: 'Band.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [90/219] Replayed Plus.BandSide
+info: Plus/BandSide.lean:49:0: 'Band.shapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/BandSide.lean:50:0: 'Band.side' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/BandSide.lean:69:0: 'Band.patchSide' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [93/219] Replayed Plus.Symmetry
+info: Plus/Symmetry.lean:86:0: 'Junction.arbitraryY' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [94/219] Replayed Plus.Chord
+info: Plus/Chord.lean:47:0: 'Junction.centralLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [95/219] Replayed Plus.Cones
+info: Plus/Cones.lean:121:0: 'Orientation.Four.mapCheck' depends on axioms: [propext, Quot.sound]
+info: Plus/Cones.lean:122:0: 'Orientation.Four.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/Cones.lean:123:0: 'Orientation.Four.segments' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/Cones.lean:124:0: 'Orientation.Four.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [96/219] Replayed Plus.Elimination
+info: Plus/Elimination.lean:102:0: 'LinearProof.solvable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [98/219] Replayed Plus.MixedBound
+info: Plus/MixedBound.lean:94:0: 'Mixed.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/MixedBound.lean:95:0: 'Mixed.homothety' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [99/219] Replayed Plus.EqualMixed
+info: Plus/EqualMixed.lean:31:0: 'Mixed.equalScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [102/219] Replayed Plus.Nested
+info: Plus/Nested.lean:63:0: 'Junction.nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [104/219] Replayed Plus.Local
+info: Plus/Local.lean:25:0: 'Poly.arm139' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [105/219] Replayed Plus.MapRigidity
+info: Plus/MapRigidity.lean:96:0: 'Mixed.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [106/219] Replayed Plus.Paths
+info: Plus/Paths.lean:96:0: 'Orientation.Four.bases' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/Paths.lean:97:0: 'Orientation.Four.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [111/219] Replayed Plus.Simple
+info: Plus/Simple.lean:159:0: 'Poly.Spectrum.MatrixData.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/Simple.lean:160:0: 'Poly.Spectrum.MatrixData.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [112/219] Replayed Poly.Accounting
+info: Poly/Accounting.lean:49:0: 'Accounting.cornerSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Accounting.lean:50:0: 'Accounting.squareCross' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Accounting.lean:51:0: 'Accounting.threeHeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Accounting.lean:52:0: 'Accounting.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Accounting.lean:53:0: 'Accounting.sectorData' does not depend on any axioms
+info: Poly/Accounting.lean:54:0: 'Accounting.intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Accounting.lean:55:0: 'Accounting.guard' does not depend on any axioms
+info: Poly/Accounting.lean:56:0: 'Accounting.charge' depends on axioms: [propext, Quot.sound]
+ℹ [113/219] Replayed Poly.Drops
+info: Poly/Drops.lean:144:0: 'Mondrian.duplicates0' does not depend on any axioms
+info: Poly/Drops.lean:275:0: 'Mondrian.duplicates128' does not depend on any axioms
+info: Poly/Drops.lean:406:0: 'Mondrian.duplicates256' does not depend on any axioms
+info: Poly/Drops.lean:537:0: 'Mondrian.duplicates384' does not depend on any axioms
+info: Poly/Drops.lean:668:0: 'Mondrian.duplicates512' does not depend on any axioms
+info: Poly/Drops.lean:799:0: 'Mondrian.duplicates640' does not depend on any axioms
+info: Poly/Drops.lean:930:0: 'Mondrian.duplicates768' does not depend on any axioms
+info: Poly/Drops.lean:1061:0: 'Mondrian.duplicates896' does not depend on any axioms
+info: Poly/Drops.lean:1192:0: 'Mondrian.duplicates1024' does not depend on any axioms
+info: Poly/Drops.lean:1323:0: 'Mondrian.duplicates1152' does not depend on any axioms
+info: Poly/Drops.lean:1454:0: 'Mondrian.duplicates1280' does not depend on any axioms
+info: Poly/Drops.lean:1585:0: 'Mondrian.duplicates1408' does not depend on any axioms
+info: Poly/Drops.lean:1716:0: 'Mondrian.duplicates1536' does not depend on any axioms
+info: Poly/Drops.lean:1847:0: 'Mondrian.duplicates1664' does not depend on any axioms
+info: Poly/Drops.lean:1978:0: 'Mondrian.duplicates1792' does not depend on any axioms
+info: Poly/Drops.lean:2109:0: 'Mondrian.duplicates1920' does not depend on any axioms
+info: Poly/Drops.lean:2240:0: 'Mondrian.duplicates2048' does not depend on any axioms
+info: Poly/Drops.lean:2371:0: 'Mondrian.duplicates2176' does not depend on any axioms
+info: Poly/Drops.lean:2502:0: 'Mondrian.duplicates2304' does not depend on any axioms
+info: Poly/Drops.lean:2633:0: 'Mondrian.duplicates2432' does not depend on any axioms
+info: Poly/Drops.lean:2764:0: 'Mondrian.duplicates2560' does not depend on any axioms
+info: Poly/Drops.lean:2895:0: 'Mondrian.duplicates2688' does not depend on any axioms
+info: Poly/Drops.lean:3026:0: 'Mondrian.duplicates2816' does not depend on any axioms
+info: Poly/Drops.lean:3157:0: 'Mondrian.duplicates2944' does not depend on any axioms
+info: Poly/Drops.lean:3288:0: 'Mondrian.duplicates3072' does not depend on any axioms
+info: Poly/Drops.lean:3419:0: 'Mondrian.duplicates3200' does not depend on any axioms
+info: Poly/Drops.lean:3550:0: 'Mondrian.duplicates3328' does not depend on any axioms
+info: Poly/Drops.lean:3681:0: 'Mondrian.duplicates3456' does not depend on any axioms
+info: Poly/Drops.lean:3812:0: 'Mondrian.duplicates3584' does not depend on any axioms
+info: Poly/Drops.lean:3943:0: 'Mondrian.duplicates3712' does not depend on any axioms
+info: Poly/Drops.lean:4074:0: 'Mondrian.duplicates3840' does not depend on any axioms
+info: Poly/Drops.lean:4205:0: 'Mondrian.duplicates3968' does not depend on any axioms
+info: Poly/Drops.lean:4336:0: 'Mondrian.duplicates4096' does not depend on any axioms
+info: Poly/Drops.lean:4467:0: 'Mondrian.duplicates4224' does not depend on any axioms
+info: Poly/Drops.lean:4494:0: 'Mondrian.duplicates4352' does not depend on any axioms
+ℹ [114/219] Replayed Poly.Estimates
+info: Poly/Estimates.lean:41:0: 'Bounds.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Estimates.lean:42:0: 'Bounds.areaTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Estimates.lean:43:0: 'Bounds.threeSlots' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Estimates.lean:44:0: 'Bounds.roundTrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Estimates.lean:45:0: 'Bounds.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Estimates.lean:46:0: 'Bounds.linearCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [115/219] Replayed Poly.Gate00
+info: Poly/Gate00.lean:30:0: 'Poly.certGate00' depends on axioms: [propext]
+ℹ [116/219] Replayed Poly.Gate01
+info: Poly/Gate01.lean:30:0: 'Poly.certGate01' depends on axioms: [propext]
+ℹ [117/219] Replayed Poly.Gate10
+info: Poly/Gate10.lean:30:0: 'Poly.certGate10' depends on axioms: [propext]
+ℹ [118/219] Replayed Poly.Gate11
+info: Poly/Gate11.lean:30:0: 'Poly.certGate11' depends on axioms: [propext]
+ℹ [119/219] Replayed Poly.Lock67
+info: Poly/Lock67.lean:80:0: 'Poly.certLock67' depends on axioms: [propext]
+ℹ [120/219] Replayed Poly.Network
+info: Poly/Network.lean:64:0: 'Exact16.scale' does not depend on any axioms
+info: Poly/Network.lean:65:0: 'Exact16.currents' does not depend on any axioms
+info: Poly/Network.lean:81:0: 'Exact16.poles01' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:97:0: 'Exact16.poles02' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:113:0: 'Exact16.poles03' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:129:0: 'Exact16.poles04' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:145:0: 'Exact16.poles05' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:161:0: 'Exact16.poles06' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:177:0: 'Exact16.poles07' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:193:0: 'Exact16.poles12' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:209:0: 'Exact16.poles13' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:225:0: 'Exact16.poles14' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:241:0: 'Exact16.poles15' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:257:0: 'Exact16.poles16' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:273:0: 'Exact16.poles17' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:289:0: 'Exact16.poles23' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:305:0: 'Exact16.poles24' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:321:0: 'Exact16.poles25' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:337:0: 'Exact16.poles26' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:353:0: 'Exact16.poles27' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:369:0: 'Exact16.poles34' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:385:0: 'Exact16.poles35' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:401:0: 'Exact16.poles36' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:417:0: 'Exact16.poles37' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:433:0: 'Exact16.poles45' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:449:0: 'Exact16.poles46' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:465:0: 'Exact16.poles47' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:481:0: 'Exact16.poles56' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:497:0: 'Exact16.poles57' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Network.lean:513:0: 'Exact16.poles67' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [121/219] Replayed Poly.Rings
+info: Poly/Rings.lean:40:0: 'Rings.eight' depends on axioms: [propext]
+ℹ [123/245] Replayed Plus.Area
+info: Plus/Area.lean:118:0: 'Exact.remove' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/Area.lean:119:0: 'Exact.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [124/245] Replayed Plus.Template
+info: Plus/Template.lean:91:0: 'Exact.boardCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [125/245] Replayed Plus.Insert
+info: Plus/Insert.lean:60:0: 'Exact.fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [126/245] Replayed Plus.Fractions
+info: Plus/Fractions.lean:86:0: 'Exact.Names.bars' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [127/245] Replayed Plus.Seed
+info: Plus/Seed.lean:45:0: 'Exact.seedNames' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [128/245] Replayed Plus.Walk
+info: Plus/Walk.lean:97:0: 'Exact.walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [129/245] Replayed Plus.Parameters73
+info: Plus/Parameters73.lean:107:0: 'Exact.Data.firstE' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [130/245] Replayed Plus.Wings
+info: Plus/Wings.lean:71:0: 'Exact.Data.wing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/Wings.lean:72:0: 'Exact.Data.centre' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [131/245] Replayed Plus.Whole
+info: Plus/Whole.lean:71:0: 'Exact.Data.network' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [132/245] Replayed Plus.Finite73
+info: Plus/Finite73.lean:99:0: 'Exact.fromLengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/Finite73.lean:100:0: 'Exact.coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/Finite73.lean:101:0: 'Exact.primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [133/245] Replayed Plus.Run
+info: Plus/Run.lean:88:0: 'Exact.matchPeel' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [134/245] Replayed Plus.Tracks
+info: Plus/Tracks.lean:81:0: 'Exact.Data.goldMatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [135/245] Replayed Plus.Bands
+info: Plus/Bands.lean:99:0: 'Exact.Data.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [136/245] Replayed Plus.Window
+info: Plus/Window.lean:88:0: 'Exact.Data.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [137/245] Replayed Plus.Interleave
+info: Plus/Interleave.lean:82:0: 'Exact.Data.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [139/245] Replayed Plus.Arith
+info: Plus/Arith.lean:89:0: 'Exact.Data.indexParity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [140/245] Replayed Plus.Parity73
+info: Plus/Parity73.lean:83:0: 'Exact.Data.gParity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [141/245] Replayed Plus.Lengths73
+info: Plus/Lengths73.lean:109:0: 'Exact.Data.long' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [142/245] Replayed Plus.Distinct73
+info: Plus/Distinct73.lean:108:0: 'Exact.Data.lemma73' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [143/245] Replayed Plus.Factors
+info: Plus/Factors.lean:92:0: 'Exact.Data.shapeParts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/Factors.lean:93:0: 'Exact.Data.itemParity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [144/245] Replayed Plus.Last
+info: Plus/Last.lean:64:0: 'Exact.avoidFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [145/245] Replayed Plus.Collision
+info: Plus/Collision.lean:107:0: 'Exact.Data.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/Collision.lean:108:0: 'Exact.Data.inject' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [146/245] Replayed Plus.AllBars
+info: Plus/AllBars.lean:120:0: 'Exact.Data.noCollision' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [148/245] Replayed Plus.Residues
+info: Plus/Residues.lean:57:0: 'Contact.residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [149/245] Replayed Plus.Balls
+info: Plus/Balls.lean:81:0: 'Thin.allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [151/245] Replayed Plus.Contacts
+info: Plus/Contacts.lean:116:0: 'Contact.adjacency' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/Contacts.lean:117:0: 'Contact.refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [152/245] Replayed Plus.Reach
+info: Plus/Reach.lean:60:0: 'Contact.sparseWalk' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/Reach.lean:61:0: 'Contact.deepWalk' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [153/245] Replayed Plus.Pole
+info: Plus/Pole.lean:73:0: 'Contact.vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [160/245] Replayed Plus.DoubleY
+info: Plus/DoubleY.lean:46:0: 'Fork.doubleY' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [162/245] Replayed Plus.DoubleCount
+info: Plus/DoubleCount.lean:91:0: 'Fork.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [164/245] Replayed Plus.BoxDen
+info: Plus/BoxDen.lean:65:0: 'Trap.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [165/245] Replayed Plus.BoxY
+info: Plus/BoxY.lean:40:0: 'Trap.boxY' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [167/245] Replayed Plus.Bridge
+info: Plus/Bridge.lean:79:0: 'Contact.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [168/245] Replayed Plus.Exceptional
+info: Plus/Exceptional.lean:44:0: 'Thin.incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [171/245] Replayed Plus.Threshold
+info: Plus/Threshold.lean:120:0: 'Poly.hexagon73' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/Threshold.lean:121:0: 'Poly.prime73andAbove' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/Threshold.lean:122:0: 'Poly.infinitelyManySides' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [172/245] Replayed Plus.Twins
+info: Plus/Twins.lean:107:0: 'Exact.Data.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [173/245] Replayed Plus.CutTree
+info: Plus/CutTree.lean:88:0: 'Exact.Data.tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/CutTree.lean:89:0: 'Exact.twoLosses' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [174/245] Replayed Plus.DoubleWitness
+info: Plus/DoubleWitness.lean:18:0: 'Fork.witness14' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [177/245] Replayed Plus.InnerSym
+info: Plus/InnerSym.lean:44:0: 'Junction.Inner.nestedY' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [179/245] Replayed Plus.Means
+info: Plus/Means.lean:75:0: 'Thin.twoExceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [183/245] Replayed Plus.PrimeP
+info: Plus/PrimeP.lean:21:0: 'Thin.Cert.primeP' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [184/245] Replayed Plus.Quadratic
+info: Plus/Quadratic.lean:86:0: 'Poly.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/Quadratic.lean:87:0: 'Poly.quadratic_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [185/245] Replayed Plus.TwoPairs
+info: Plus/TwoPairs.lean:147:0: 'Exact.stripPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [186/245] Replayed Plus.Transfer73
+info: Plus/Transfer73.lean:22:0: 'Exact.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/Transfer73.lean:23:0: 'Exact.exists24' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/Transfer73.lean:24:0: 'Exact.alternating' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [187/245] Replayed Plus.Recursive
+info: Plus/Recursive.lean:53:0: 'Exact.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [189/245] Replayed Plus.Sector
+info: Plus/Sector.lean:58:0: 'Thin.exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/Sector.lean:59:0: 'Thin.eightSectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [190/245] Replayed Plus.TrapSign
+info: Plus/TrapSign.lean:44:0: 'Trap.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [191/245] Replayed Plus.TrapBase
+info: Plus/TrapBase.lean:49:0: 'Trap.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [192/245] Replayed Plus.TrapRational
+info: Plus/TrapRational.lean:42:0: 'Trap.baseCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/TrapRational.lean:43:0: 'Trap.localPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [193/245] Replayed Plus.TrapProduct
+info: Plus/TrapProduct.lean:51:0: 'Trap.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [194/245] Replayed Plus.TrapCongruence
+info: Plus/TrapCongruence.lean:42:0: 'Trap.residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [195/245] Replayed Plus.TrapFinal
+info: Plus/TrapFinal.lean:41:0: 'Trap.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [196/245] Replayed Plus.TrapScaled
+info: Plus/TrapScaled.lean:43:0: 'Trap.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [197/245] Replayed Plus.TrapY
+info: Plus/TrapY.lean:62:0: 'Trap.lemma3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/TrapY.lean:63:0: 'Trap.inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [198/245] Replayed Plus.TrapShape
+info: Plus/TrapShape.lean:57:0: 'Trap.noTriangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/TrapShape.lean:58:0: 'Trap.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [199/245] Replayed Plus.TrapBranch
+info: Plus/TrapBranch.lean:70:0: 'Trap.theorem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [200/245] Replayed Plus.TrapPeel
+info: Plus/TrapPeel.lean:53:0: 'Trap.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [201/245] Replayed Plus.SmallDen
+info: Plus/SmallDen.lean:54:0: 'Few.capSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/SmallDen.lean:55:0: 'Few.rootTest' depends on axioms: [propext, Quot.sound]
+ℹ [202/245] Replayed Plus.SmallY
+info: Plus/SmallY.lean:89:0: 'Few.fullY' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/SmallY.lean:90:0: 'Few.chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [203/245] Replayed Plus.SmallArms
+info: Plus/SmallArms.lean:86:0: 'Few.centralLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/SmallArms.lean:87:0: 'Few.arbitraryY' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [204/245] Replayed Plus.SmallInclusion
+info: Plus/SmallInclusion.lean:37:0: 'Few.included' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [205/245] Replayed Plus.SmallSeparation
+info: Plus/SmallSeparation.lean:76:0: 'Few.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/SmallSeparation.lean:77:0: 'Few.bisect' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [206/245] Replayed Plus.SmallWeight
+info: Plus/SmallWeight.lean:75:0: 'Few.areaSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [207/245] Replayed Plus.SmallPerfect
+info: Plus/SmallPerfect.lean:83:0: 'Few.fullYLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [208/245] Replayed Plus.SmallTrio
+info: Plus/SmallTrio.lean:85:0: 'Few.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [209/245] Replayed Plus.SmallBoard
+info: Plus/SmallBoard.lean:53:0: 'Few.Trio.noLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [210/245] Replayed Plus.SmallAxis
+info: Plus/SmallAxis.lean:79:0: 'Few.Trio.zz' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [211/245] Replayed Plus.SmallJoint
+info: Plus/SmallJoint.lean:68:0: 'Few.Trio.leftTrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [212/245] Replayed Plus.SmallRhombus
+info: Plus/SmallRhombus.lean:66:0: 'Few.noThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [213/245] Replayed Plus.SmallNine
+info: Plus/SmallNine.lean:41:0: 'Few.noY' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Plus/SmallNine.lean:42:0: 'Few.noChord9' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [216/245] Replayed Plus.ZigPath
+info: Plus/ZigPath.lean:72:0: 'Zig.noPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [217/245] Replayed Plus.ZigGeometry
+info: Plus/ZigGeometry.lean:100:0: 'Zig.zigzag' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [218/245] Replayed Poly.Seams
+info: Poly/Seams.lean:21:0: 'Seam.parallelSame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Seams.lean:32:0: 'Seam.rationalY' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Seams.lean:33:0: 'Seam.finiteExceptions' does not depend on any axioms
+info: Poly/Seams.lean:34:0: 'Seam.seamIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Seams.lean:35:0: 'Seam.stripClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Seams.lean:36:0: 'Seam.mod4cut' depends on axioms: [propext, Quot.sound]
+ℹ [219/245] Replayed Poly.Shift0
+info: Poly/Shift0.lean:153:0: 'Poly.certShift0' depends on axioms: [propext]
+ℹ [220/245] Replayed Poly.Shift1
+info: Poly/Shift1.lean:153:0: 'Poly.certShift1' depends on axioms: [propext]
+ℹ [221/245] Replayed Poly.Shift2
+info: Poly/Shift2.lean:152:0: 'Poly.certShift2' depends on axioms: [propext]
+ℹ [222/245] Replayed Poly.Strip11
+info: Poly/Strip11.lean:24:0: 'Poly.certStrip11' depends on axioms: [propext]
+ℹ [223/245] Replayed Poly.Strip13
+info: Poly/Strip13.lean:26:0: 'Poly.certStrip13' depends on axioms: [propext]
+ℹ [224/245] Replayed Poly.Strip17
+info: Poly/Strip17.lean:30:0: 'Poly.certStrip17' depends on axioms: [propext]
+ℹ [225/245] Replayed Poly.Strip19
+info: Poly/Strip19.lean:32:0: 'Poly.certStrip19' depends on axioms: [propext]
+ℹ [226/245] Replayed Poly.Strip23
+info: Poly/Strip23.lean:36:0: 'Poly.certStrip23' depends on axioms: [propext]
+ℹ [227/245] Replayed Poly.Strip29
+info: Poly/Strip29.lean:42:0: 'Poly.certStrip29' depends on axioms: [propext]
+ℹ [228/245] Replayed Poly.Strip31
+info: Poly/Strip31.lean:44:0: 'Poly.certStrip31' depends on axioms: [propext]
+ℹ [229/245] Replayed Poly.Strip37
+info: Poly/Strip37.lean:50:0: 'Poly.certStrip37' depends on axioms: [propext]
+ℹ [230/245] Replayed Poly.Strip41
+info: Poly/Strip41.lean:54:0: 'Poly.certStrip41' depends on axioms: [propext]
+ℹ [231/245] Replayed Poly.Strip43
+info: Poly/Strip43.lean:56:0: 'Poly.certStrip43' depends on axioms: [propext]
+ℹ [232/245] Replayed Poly.Strip47
+info: Poly/Strip47.lean:60:0: 'Poly.certStrip47' depends on axioms: [propext]
+ℹ [233/245] Replayed Poly.Strip53
+info: Poly/Strip53.lean:66:0: 'Poly.certStrip53' depends on axioms: [propext]
+ℹ [234/245] Replayed Poly.Strip59
+info: Poly/Strip59.lean:72:0: 'Poly.certStrip59' depends on axioms: [propext]
+ℹ [235/245] Replayed Poly.Strip61
+info: Poly/Strip61.lean:74:0: 'Poly.certStrip61' depends on axioms: [propext]
+ℹ [236/245] Replayed Poly.Strip71
+info: Poly/Strip71.lean:84:0: 'Poly.certStrip71' depends on axioms: [propext]
+ℹ [237/245] Replayed Poly.Suffix
+info: Poly/Suffix.lean:45:0: 'Suffix.noIntegerRoot' depends on axioms: [propext, Quot.sound]
+info: Poly/Suffix.lean:148:0: 'Suffix.validcase0' does not depend on any axioms
+info: Poly/Suffix.lean:251:0: 'Suffix.validcase100' does not depend on any axioms
+info: Poly/Suffix.lean:354:0: 'Suffix.validcase200' does not depend on any axioms
+info: Poly/Suffix.lean:457:0: 'Suffix.validcase300' does not depend on any axioms
+info: Poly/Suffix.lean:560:0: 'Suffix.validcase400' does not depend on any axioms
+info: Poly/Suffix.lean:663:0: 'Suffix.validcase500' does not depend on any axioms
+info: Poly/Suffix.lean:766:0: 'Suffix.validcase600' does not depend on any axioms
+info: Poly/Suffix.lean:869:0: 'Suffix.validcase700' does not depend on any axioms
+info: Poly/Suffix.lean:972:0: 'Suffix.validcase800' does not depend on any axioms
+info: Poly/Suffix.lean:1075:0: 'Suffix.validcase900' does not depend on any axioms
+info: Poly/Suffix.lean:1178:0: 'Suffix.validcase1000' does not depend on any axioms
+info: Poly/Suffix.lean:1281:0: 'Suffix.validcase1100' does not depend on any axioms
+info: Poly/Suffix.lean:1384:0: 'Suffix.validcase1200' does not depend on any axioms
+info: Poly/Suffix.lean:1487:0: 'Suffix.validcase1300' does not depend on any axioms
+info: Poly/Suffix.lean:1590:0: 'Suffix.validcase1400' does not depend on any axioms
+info: Poly/Suffix.lean:1693:0: 'Suffix.validcase1500' does not depend on any axioms
+info: Poly/Suffix.lean:1796:0: 'Suffix.validcase1600' does not depend on any axioms
+info: Poly/Suffix.lean:1899:0: 'Suffix.validcase1700' does not depend on any axioms
+info: Poly/Suffix.lean:2002:0: 'Suffix.validcase1800' does not depend on any axioms
+info: Poly/Suffix.lean:2105:0: 'Suffix.validcase1900' does not depend on any axioms
+info: Poly/Suffix.lean:2208:0: 'Suffix.validcase2000' does not depend on any axioms
+info: Poly/Suffix.lean:2311:0: 'Suffix.validcase2100' does not depend on any axioms
+info: Poly/Suffix.lean:2414:0: 'Suffix.validcase2200' does not depend on any axioms
+info: Poly/Suffix.lean:2517:0: 'Suffix.validcase2300' does not depend on any axioms
+info: Poly/Suffix.lean:2620:0: 'Suffix.validcase2400' does not depend on any axioms
+info: Poly/Suffix.lean:2723:0: 'Suffix.validcase2500' does not depend on any axioms
+info: Poly/Suffix.lean:2826:0: 'Suffix.validcase2600' does not depend on any axioms
+info: Poly/Suffix.lean:2929:0: 'Suffix.validcase2700' does not depend on any axioms
+info: Poly/Suffix.lean:3032:0: 'Suffix.validcase2800' does not depend on any axioms
+info: Poly/Suffix.lean:3135:0: 'Suffix.validcase2900' does not depend on any axioms
+info: Poly/Suffix.lean:3238:0: 'Suffix.validcase3000' does not depend on any axioms
+info: Poly/Suffix.lean:3341:0: 'Suffix.validcase3100' does not depend on any axioms
+info: Poly/Suffix.lean:3444:0: 'Suffix.validcase3200' does not depend on any axioms
+info: Poly/Suffix.lean:3469:0: 'Suffix.validcase3300' does not depend on any axioms
+info: Poly/Suffix.lean:3572:0: 'Suffix.validsq0' does not depend on any axioms
+info: Poly/Suffix.lean:3675:0: 'Suffix.validsq100' does not depend on any axioms
+info: Poly/Suffix.lean:3778:0: 'Suffix.validsq200' does not depend on any axioms
+info: Poly/Suffix.lean:3881:0: 'Suffix.validsq300' does not depend on any axioms
+info: Poly/Suffix.lean:3984:0: 'Suffix.validsq400' does not depend on any axioms
+info: Poly/Suffix.lean:4087:0: 'Suffix.validsq500' does not depend on any axioms
+info: Poly/Suffix.lean:4190:0: 'Suffix.validsq600' does not depend on any axioms
+info: Poly/Suffix.lean:4293:0: 'Suffix.validsq700' does not depend on any axioms
+info: Poly/Suffix.lean:4328:0: 'Suffix.validsq800' does not depend on any axioms
+ℹ [238/245] Replayed Poly.Tables
+info: Poly/Tables.lean:49:0: 'Mondrian.table_mixed23' does not depend on any axioms
+info: Poly/Tables.lean:77:0: 'Mondrian.table_unaligned23' does not depend on any axioms
+info: Poly/Tables.lean:106:0: 'Mondrian.table_solution24' does not depend on any axioms
+ℹ [239/245] Replayed Poly.Flux
+info: Poly/Flux.lean:45:0: 'Boundary.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Flux.lean:46:0: 'Boundary.polarization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Flux.lean:47:0: 'Boundary.halfTurn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Flux.lean:48:0: 'Boundary.massFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Flux.lean:49:0: 'Boundary.hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Flux.lean:50:0: 'Boundary.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Flux.lean:51:0: 'Boundary.junction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Flux.lean:52:0: 'Boundary.energy' depends on axioms: [propext, Quot.sound]
+info: Poly/Flux.lean:53:0: 'Boundary.rankCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Flux.lean:54:0: 'Boundary.allocation' depends on axioms: [propext, Quot.sound]
+info: Poly/Flux.lean:55:0: 'Boundary.residue' depends on axioms: [propext, Quot.sound]
+info: Poly/Flux.lean:56:0: 'Boundary.rankDiscriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Flux.lean:57:0: 'Boundary.traceStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [240/245] Replayed Poly.Cube
+info: Poly/Cube.lean:26:0: 'Cube.class0' does not depend on any axioms
+info: Poly/Cube.lean:28:0: 'Cube.class1' does not depend on any axioms
+info: Poly/Cube.lean:30:0: 'Cube.class2' does not depend on any axioms
+info: Poly/Cube.lean:32:0: 'Cube.class3' does not depend on any axioms
+info: Poly/Cube.lean:34:0: 'Cube.class4' does not depend on any axioms
+info: Poly/Cube.lean:36:0: 'Cube.class5' does not depend on any axioms
+info: Poly/Cube.lean:38:0: 'Cube.class6' does not depend on any axioms
+info: Poly/Cube.lean:40:0: 'Cube.class7' does not depend on any axioms
+info: Poly/Cube.lean:42:0: 'Cube.class8' does not depend on any axioms
+info: Poly/Cube.lean:44:0: 'Cube.class9' does not depend on any axioms
+info: Poly/Cube.lean:46:0: 'Cube.class10' does not depend on any axioms
+info: Poly/Cube.lean:48:0: 'Cube.class11' does not depend on any axioms
+info: Poly/Cube.lean:50:0: 'Cube.class12' does not depend on any axioms
+info: Poly/Cube.lean:52:0: 'Cube.class13' does not depend on any axioms
+info: Poly/Cube.lean:54:0: 'Cube.class14' does not depend on any axioms
+info: Poly/Cube.lean:56:0: 'Cube.class15' does not depend on any axioms
+info: Poly/Cube.lean:58:0: 'Cube.class16' does not depend on any axioms
+info: Poly/Cube.lean:60:0: 'Cube.class17' does not depend on any axioms
+info: Poly/Cube.lean:62:0: 'Cube.class18' does not depend on any axioms
+info: Poly/Cube.lean:64:0: 'Cube.class19' does not depend on any axioms
+info: Poly/Cube.lean:66:0: 'Cube.class20' does not depend on any axioms
+info: Poly/Cube.lean:68:0: 'Cube.class21' does not depend on any axioms
+info: Poly/Cube.lean:70:0: 'Cube.class22' does not depend on any axioms
+info: Poly/Cube.lean:72:0: 'Cube.class23' does not depend on any axioms
+info: Poly/Cube.lean:74:0: 'Cube.class24' does not depend on any axioms
+info: Poly/Cube.lean:76:0: 'Cube.class25' does not depend on any axioms
+info: Poly/Cube.lean:78:0: 'Cube.class26' does not depend on any axioms
+info: Poly/Cube.lean:87:0: 'Cube.totals' does not depend on any axioms
+info: Poly/Cube.lean:102:0: 'Cube.model1' does not depend on any axioms
+info: Poly/Cube.lean:104:0: 'Cube.model2' does not depend on any axioms
+info: Poly/Cube.lean:106:0: 'Cube.model3' does not depend on any axioms
+info: Poly/Cube.lean:108:0: 'Cube.model4' does not depend on any axioms
+info: Poly/Cube.lean:110:0: 'Cube.model5' does not depend on any axioms
+info: Poly/Cube.lean:112:0: 'Cube.model6' does not depend on any axioms
+info: Poly/Cube.lean:114:0: 'Cube.model7' does not depend on any axioms
+info: Poly/Cube.lean:116:0: 'Cube.model8' does not depend on any axioms
+info: Poly/Cube.lean:118:0: 'Cube.model9' does not depend on any axioms
+info: Poly/Cube.lean:120:0: 'Cube.model10' does not depend on any axioms
+info: Poly/Cube.lean:122:0: 'Cube.model11' does not depend on any axioms
+info: Poly/Cube.lean:124:0: 'Cube.model12' does not depend on any axioms
+info: Poly/Cube.lean:126:0: 'Cube.model13' does not depend on any axioms
+info: Poly/Cube.lean:128:0: 'Cube.model14' does not depend on any axioms
+info: Poly/Cube.lean:130:0: 'Cube.model15' does not depend on any axioms
+info: Poly/Cube.lean:132:0: 'Cube.model16' does not depend on any axioms
+info: Poly/Cube.lean:134:0: 'Cube.model17' does not depend on any axioms
+info: Poly/Cube.lean:136:0: 'Cube.model18' does not depend on any axioms
+info: Poly/Cube.lean:138:0: 'Cube.model19' does not depend on any axioms
+info: Poly/Cube.lean:140:0: 'Cube.model20' does not depend on any axioms
+info: Poly/Cube.lean:142:0: 'Cube.model21' does not depend on any axioms
+info: Poly/Cube.lean:144:0: 'Cube.model22' does not depend on any axioms
+info: Poly/Cube.lean:146:0: 'Cube.model23' does not depend on any axioms
+info: Poly/Cube.lean:148:0: 'Cube.model24' does not depend on any axioms
+info: Poly/Cube.lean:150:0: 'Cube.model25' does not depend on any axioms
+info: Poly/Cube.lean:152:0: 'Cube.model26' does not depend on any axioms
+info: Poly/Cube.lean:154:0: 'Cube.model27' does not depend on any axioms
+info: Poly/Cube.lean:156:0: 'Cube.model28' does not depend on any axioms
+info: Poly/Cube.lean:158:0: 'Cube.model29' does not depend on any axioms
+info: Poly/Cube.lean:160:0: 'Cube.model30' does not depend on any axioms
+info: Poly/Cube.lean:162:0: 'Cube.model31' does not depend on any axioms
+ℹ [241/245] Replayed Poly.Frames
+info: Poly/Frames.lean:41:0: 'Frames.counts' depends on axioms: [propext, Quot.sound]
+info: Poly/Frames.lean:42:0: 'Frames.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Frames.lean:43:0: 'Frames.discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Frames.lean:44:0: 'Frames.dualGap' depends on axioms: [propext, Quot.sound]
+info: Poly/Frames.lean:45:0: 'Frames.synchronous' depends on axioms: [propext, Quot.sound]
+info: Poly/Frames.lean:46:0: 'Frames.marked' depends on axioms: [propext, Quot.sound]
+info: Poly/Frames.lean:47:0: 'Frames.widthIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Frames.lean:48:0: 'Frames.skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Frames.lean:49:0: 'Frames.torsionPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Frames.lean:50:0: 'Frames.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Frames.lean:51:0: 'Frames.quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Frames.lean:52:0: 'Frames.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [242/245] Replayed Poly.Arms
+info: Poly/Arms.lean:70:0: 'Arms.junctionDenominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Arms.lean:71:0: 'Arms.noOffset' depends on axioms: [propext, Quot.sound]
+info: Poly/Arms.lean:72:0: 'Arms.cutBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Arms.lean:73:0: 'Arms.primePowerParity' depends on axioms: [propext, Quot.sound]
+info: Poly/Arms.lean:74:0: 'Arms.factorialTest' does not depend on any axioms
+info: Poly/Arms.lean:75:0: 'Arms.exceptionalCount' depends on axioms: [propext, Quot.sound]
+info: Poly/Arms.lean:76:0: 'Arms.oneException' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Arms.lean:77:0: 'Arms.fixedCore' does not depend on any axioms
+info: Poly/Arms.lean:78:0: 'Arms.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Arms.lean:79:0: 'Arms.truncation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Arms.lean:80:0: 'Arms.twoExceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Arms.lean:81:0: 'Arms.propagation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poly/Arms.lean:82:0: 'Arms.matchedDescendants' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [243/245] Built Plus.BandQuartic (1.4s)
+info: Plus/BandQuartic.lean:56:0: 'Band.excludeQuartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [244/245] Built Plus (384ms)
+Build completed successfully (245 jobs).
+replaying Plus.BandEnergy
+Passed Plus.BandEnergy
+replaying Plus.BandQuartic
+Passed Plus.BandQuartic
+replaying Plus.BandRatio
+Passed Plus.BandRatio

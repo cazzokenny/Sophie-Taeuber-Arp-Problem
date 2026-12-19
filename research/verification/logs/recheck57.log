@@ -1,0 +1,312 @@
+audit/geometry.py
+Studies 01-02 all 12 layouts at side 504 OK
+Count12 non-parallelograms 4
+Count14 non-parallelograms 8
+Count16 non-parallelograms 8
+Count18 non-parallelograms 6
+Count24 non-parallelograms 6
+Count27 non-parallelograms 6
+Count48 non-parallelograms 4
+Count75 non-parallelograms 4
+Prime73 non-parallelograms 2
+Study 06 arm at 139, exact scale and 18 shapes OK
+Study 03 uniform parameter n=2,4..18 and separate n=3 OK
+Study 19 construction for 5..500 excluding multiples of 3 OK
+Study 07 unmodified strips, exactly two pairs, 11..300 coprime to six OK
+Study 07 complete layouts with both exceptions, m=24..261,300,511,512,1000 OK
+Study 07 finite-range parallelograms 100064
+Passed audit/geometry.py
+audit/algebra.py
+13 OK, independent matrix inversion, determinants, three factorizations and linear obstruction
+03, 07, 19 OK, residual area identities
+08 OK, weighted Gram determinant
+35 OK, matched rows and threshold inequality identity
+04 and 05 OK, independent four-region polygon clipping 6041
+04 OK, direct U,V test against the prime factor criterion 305
+04, 05, 06 OK, six-normal cap tests 810 and clipped Y configurations 18495
+06 OK, both nested cubics via resultants and the nonnegative branch
+06 OK, zigzag elimination and possible residues of 8V: [0, 4, 5]
+05 and 30 OK, direct deleted-seam identities including ties 17301
+05 and 31 OK, four bridge formulas, two residuals and cyclic multiplier
+26 OK, all odd divisors through 10953983 tested. Eight clips in (0,1).
+26 OK, both switch orders and all four endpoint coefficients
+01 and 02 OK, eigenvalue multiplicities, translation kernel and support identities
+05 and 14 OK, section switch and all three areas 19481
+14 OK, no square among base-cut tests 517909 arms 1340 actual successful third-direction chains 261
+01 and 02 OK, admissible Y weight triples 12 central cap tests 11 rhombus and half-trapezoid eliminations
+39.01 direct secant, derivative, imaginary part, radial identity and 52 exact support systems OK
+08.04 symbolic elimination and 96 rank-one projection systems. Two open orthants occupied in each.
+Passed audit/algebra.py
+audit/orient.py
+13. Recovered forbidden signs from global intercept quadrics [(-1, 1, 1, -1), (-1, 1, 1, 1), (1, -1, -1, -1), (1, -1, -1, 1)]
+Passed audit/orient.py
+audit/rectangles.py
+18C 3 6 distinct sliced coordinate layouts checked
+18C 4 21 distinct sliced coordinate layouts checked
+18C 5 86 distinct sliced coordinate layouts checked
+18C 6 362 distinct sliced coordinate layouts checked
+18D 16240 corner side/prime tests including negative exponents
+18B minimum 139. Project exponents 134 -134 1
+18A construction only. 268 levels and 66 pairs after removing the four specified strips
+18E 8217924 component sizes checked for both orientations. Independent strip recursion through 250.
+18A 254744 y area, convexity, P projection, 5 positions, 132 residual widths pass
+18A 289779 x area, convexity, P projection, 5 positions, 132 residual widths pass
+18A 716677 y area, convexity, P projection, 5 positions, 132 residual widths pass
+18A 833152 x area, convexity, P projection, 5 positions, 132 residual widths pass
+18A 1198076 x area, convexity, P projection, 5 positions, 132 residual widths pass
+18A 1575863 y area, convexity, P projection, 5 positions, 132 residual widths pass
+18A 1657303 x area, convexity, P projection, 5 positions, 132 residual widths pass
+18A 1692338 x area, convexity, P projection, 5 positions, 132 residual widths pass
+18 section 6. Eight rescales and 24 signed boundary sums including the smallest formal test.
+Passed audit/rectangles.py
+audit/logbands.py
+35 OK, Patch Taylor correction through degree six, quartic and both shifts
+35 OK, Log Laurent symbols, recurrence and differentiated constraint
+35 OK, Bands mixed term, cutoff and shifted energy at both endpoints
+Passed audit/logbands.py
+audit/width.py
+32.01 OK, constraint rank 24 nullity 18 all six flux identities
+32.03 OK, six rotated charts, reflection and factor of two
+32.03 arithmetic cross-check, unit 1721 non-unit 49 zero distance 1612
+32.02 local incidence arithmetic OK, nonhexagonal caps [0, 1, 3] largest flat charge in half-units 67
+Passed audit/width.py
+audit/three.py
+Junction resultant in physical x -3*(2*R**2 - 3*R*x**2 - 4*R*x + 3*x**3)/2
+Clipped quadrilateral area b*w - d*w/2 - w*(d - w)/2
+328 frames. In each, 12 side histories, 10 layouts and 12 half-turn matches.
+All physical cubics irreducible over Q with exactly one root in (0,R/2).
+This finite audit is separate from the all-prime kernel proof.
+Passed audit/three.py
+audit/separator.py
+All 2 <= K < 24 cap equations give exactly the central cuts [(2, 1), (4, 2), (6, 3), (8, 4), (10, 5), (12, 6), (14, 7), (16, 8), (18, 9), (20, 10), (22, 11)]
+Whole Y with i < j, K 3 rational q []
+Whole Y with i < j, K 4 rational q []
+Whole Y with i < j, K 5 rational q [-3]
+Whole Y with i < j, K 6 rational q []
+Whole Y with i < j, K 7 rational q [-3]
+Whole Y with i < j, K 8 rational q [-3, 3/2]
+Whole Y with i < j, K 9 rational q [-3]
+Full Y count triples checked (including K=9) 11
+Half Y branches with positive third count, m 2 0
+Half Y branches with positive third count, m 3 2
+Half Y branches with positive third count, m 4 6
+Double Y elimination in a, degree 7 rational roots []
+Double Y elimination in a, degree 8 rational roots []
+Clipped double Ys 3718 below / at / above transition [715, 286, 2717]
+PASS. Symbolic rational-root checks and finite polygon tests are distinct.
+Passed audit/separator.py
+audit/group_rank.py
+equal rank all within-group factors identical True instances 87
+strict all within-group factors identical False instances 197
+strict all within-group factors identical True instances 66
+PASS. Exact support matrix instances 350
+These test the linear algebra only. They need not be geometrically realizable tilings.
+Passed audit/group_rank.py
+audit/gaps.py
+PASS. All bases listed at p = 11. {'frame': 48, 'scattered': 140}
+The examples are reduced spaces only. They do not test the lift or the minor bound.
+Passed audit/gaps.py
+audit/wheel.py
+PASS. All rational roots, orders 3 through 34. {'spoke': 160, 'rim': 32, 'paired': 16}
+Finite check via the original balance equations. The rim polynomial uses the hub directly.
+Passed audit/wheel.py
+audit/grid.py
+02 coordinate grid OK, raw 85008 distinct 51659 verified by direct reduction and totient sum
+02 boundary and sign cases OK 46700
+01 and 02 squared tangent lower bounds OK
+02 column totals only [1405, 8771834, 8603452, 168312, 28, 42]
+Passed audit/grid.py
+audit/flip504.py
+k 5 r 4 triangulations up to symmetry 2 disks 1 fb826785e9e0ece71b1f9578906be3f3a21d2745490a8bb45c1c0e39b2f7328c
+k 5 r 5 triangulations up to symmetry 1 disks 3 fb57a5d32874febafad8b17e388c689f6f5bf2f4fd2dc459bd7e75cd0dc017db
+Disk sets agree exactly at k 5 count 4
+k 9 r 4 triangulations up to symmetry 489 disks 298 8b42386db0bb85bef625d869c1b27e9e9d2b3e721cb097a835b7100c456fa766
+k 9 r 5 triangulations up to symmetry 396 disks 213 a6dcf277f0dd6b97d7ac9eb27816950a466c384ccb3dc4447399ab205eab3018
+k 9 r 6 triangulations up to symmetry 295 disks 190 411a8280b4a69b22073d6d81033901e331526d240bd563a280a3d80ab66534fc
+k 9 r 7 triangulations up to symmetry 178 disks 186 456a198e951c8e1d9d9ec4d38928108c4b3f03f04908f936bd1c14e8fa5ec471
+k 9 r 8 triangulations up to symmetry 91 disks 263 717574f836e4aea99eaee4edb70794f1fe4066c568e772287a758a66296b3f69
+k 9 r 9 triangulations up to symmetry 27 disks 255 a1720b8eec3b612d3c051087ba2b77648fda0b635bbf7a54e48994bc8b16e0a6
+Disk sets agree exactly at k 9 count 1405
+Passed audit/flip504.py
+audit/directions.py
+5 5 5 3 Counter({3: 1, 2: 1, 1: 1})
+5 4 5 1 Counter({4: 1})
+9 9 429 255 Counter({5: 89, 6: 74, 4: 51, 7: 27, 3: 13, 2: 1})
+9 8 1287 263 Counter({6: 91, 7: 89, 8: 39, 5: 37, 4: 7})
+9 7 2310 186 Counter({8: 76, 7: 60, 9: 34, 6: 16})
+9 6 3192 190 Counter({9: 77, 8: 59, 10: 40, 7: 14})
+9 5 3675 213 Counter({10: 88, 9: 70, 11: 39, 8: 16})
+9 4 3542 298 Counter({10: 108, 11: 104, 12: 41, 9: 38, 8: 7})
+r 4 identical angular words 8
+r 5 identical angular words 6
+Free bases and constraints verified. Angular lists agree on 4 disks, total 14
+r 4 identical angular words 103274
+r 5 identical angular words 763521
+r 6 identical angular words 2301142
+r 7 identical angular words 3296832
+r 8 identical angular words 2011473
+r 9 identical angular words 295592
+Free bases and constraints verified. Angular lists agree on 1405 disks, total 8771834
+Passed audit/directions.py
+audit/side504.py
+5 5 5 3 Counter({3: 1, 2: 1, 1: 1})
+5 4 5 1 Counter({4: 1})
+9 9 429 255 Counter({5: 89, 6: 74, 4: 51, 7: 27, 3: 13, 2: 1})
+9 8 1287 263 Counter({6: 91, 7: 89, 8: 39, 5: 37, 4: 7})
+9 7 2310 186 Counter({8: 76, 7: 60, 9: 34, 6: 16})
+9 6 3192 190 Counter({9: 77, 8: 59, 10: 40, 7: 14})
+9 5 3675 213 Counter({10: 88, 9: 70, 11: 39, 8: 16})
+9 4 3542 298 Counter({10: 108, 11: 104, 12: 41, 9: 38, 8: 7})
+k=5 disks=4 grid=51659
+r     maps    linear  fraction   lcm   unique   systems
+4 8 14 18 0 0 32
+5 6 18 12 0 0 30
+all 14 32 30 0 0 62
+Second arithmetic check passed at order 5
+k=9 disks=1405 grid=51659
+r     maps    linear  fraction   lcm   unique   systems
+4 103274 103274 0 0 0 103274
+5 763521 763412 109 0 0 763521
+6 2301142 2262762 38378 1 1 2301142
+7 3296832 3206010 90773 13 36 3296832
+8 2011473 1974964 36492 12 5 2011473
+9 295592 293030 2560 2 0 295592
+all 8771834 8603452 168312 28 42 8771834
+Second arithmetic check passed at order 9
+Passed audit/side504.py
+audit/five.py
+Checked 74 separation words against the actual Lean source.
+73 irrational obstructions, by degree {2: 20, 3: 6, 4: 27, 6: 5, 7: 3, 8: 9, 12: 2, 16: 1}
+Case 35: exact tangent rows and a reflected pair up to translation.
+370 area identities verified at 2922 integer evaluation points in total.
+All residual weights, exterior totals, perimeter floors, selected affine terms and projective tests pass.
+Passed audit/five.py
+audit/hermitian.py
+Hermitian transformation, adjugate, positivity and perimeter identities passed.
+Compared 2007 positive-area boxes, both widths at most nine, with 102 Gaussian lines per box.
+Checked 19418 equal-area pairs against translated dihedral vertex sets.
+Noncongruent pairs attaining gap two: 802
+Passed audit/hermitian.py
+audit/five_cover.py
+Distinct terminal images after relabelling and dihedral action [612, 175680, 100080]
+Star orbits 16 assignments per orbit representative 46656
+Full labelled assignments by first applicable family (geometry, area, residual) [46945296, 13420800, 100080]
+All 60466176 words covered. No branch of FiveTree used.
+131 independent weighted tangent contradictions. Smallest strict margin per unit side 43/100000
+Passed audit/five_cover.py
+audit/suffix.py
+Stored suffix exclusions checked by polynomial gcd, grouped by degree {3: 2844, 4: 478}
+Strict nonsquare intervals recomputed by integer square root 832
+The branch generation and the geometric reduction are outside this check.
+Passed audit/suffix.py
+audit/linked.py
+Doubled area comparison by clipping 33124 tests, including 7098 corner cases
+p between 11 and 199, a <= b, four weights and half-turn 14495 layouts including 6607 with odd m
+Intermediate-base square tests 121893
+Mixed and centered eliminations, pole identity, two scaled Y products and mod 8 OK
+Passed audit/linked.py
+audit/six.py
+Strict tangent contradictions 436 least normalized margin 109/125000
+Projective obstructions 382 by degree {2: 53, 3: 33, 4: 80, 5: 4, 6: 26, 7: 18, 8: 44, 9: 11, 10: 6, 11: 1, 12: 39, 13: 3, 14: 18, 15: 4, 16: 18, 17: 2, 18: 2, 20: 4, 21: 1, 24: 5, 25: 2, 26: 5, 28: 1, 29: 1, 30: 1}
+Number of selected perimeters [(1, 351), (2, 30), (3, 1)]
+Quadratic identities 2292 evaluations 33720
+Rational equality cases 16 with a dihedrally congruent pair
+Terminal patterns 840. Prefix keys 1860571.
+Five-vertex prefix orbits 42660. Suffixes per prefix 7776.
+Labelled assignments 470184984576. Directly covered 470017092816. Representatives left for transitivity 121864.
+Transitivity round 1 removed 60948 representatives. Remaining 60916.
+Transitivity round 2 removed 39866 representatives. Remaining 21050.
+Transitivity round 3 removed 15830 representatives. Remaining 5220.
+Transitivity round 4 removed 4332 representatives. Remaining 888.
+Transitivity round 5 removed 812 representatives. Remaining 76.
+Transitivity round 6 removed 76 representatives. Remaining 0.
+Total covered 470184984576 of 470184984576.
+Passed audit/six.py
+audit/orders.py
+9 9 429 255 Counter({5: 89, 6: 74, 4: 51, 7: 27, 3: 13, 2: 1})
+9 8 1287 263 Counter({6: 91, 7: 89, 8: 39, 5: 37, 4: 7})
+9 7 2310 186 Counter({8: 76, 7: 60, 9: 34, 6: 16})
+9 6 3192 190 Counter({9: 77, 8: 59, 10: 40, 7: 14})
+9 5 3675 213 Counter({10: 88, 9: 70, 11: 39, 8: 16})
+9 4 3542 298 Counter({10: 108, 11: 104, 12: 41, 9: 38, 8: 7})
+k=9 disks=1405 grid=51659
+r     maps    linear  fraction   lcm   unique   systems
+4 103274 103274 0 0 0 103274
+5 763521 763412 109 0 0 763521
+6 2301142 2262762 38378 1 1 2301142
+7 3296832 3206010 90773 13 36 3296832
+8 2011473 1974964 36492 12 5 2011473
+9 295592 293030 2560 2 0 295592
+all 8771834 8603452 168312 28 42 8771834
+Vertex orbits: 30 repeated-shape exclusions and 12 distinct surviving layouts at 504.
+42 junction orders and all weighted seams match. Internal contact counts: [(16, 5), (17, 36), (18, 1)]
+Dihedral vertex sets give three kits with four layouts each.
+Passed audit/orders.py
+audit/trident.py
+Exact half-plane clipping for 14016 paths at sides 2 through 9.
+All four areas agree, including both orientations and the middle equality.
+Oriented sign cases: [((False, False), 7554), ((False, True), 1428), ((True, False), 2682), ((True, True), 2352)] Middle signs: [(-1, 6090), (0, 1836), (1, 6090)]
+Passed audit/trident.py
+audit/two_exceptions.py
+Study 20.01: 159 rational tilings, 5085 polygons, 9534 directional intervals.
+Area, disjointness, endpoint flux, strict count and reduced denominator tested for primes [7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59]
+Study 20.02: exact imbalance order and 3222 unit horizontal step heights checked.
+Residue-class tests: 1008
+Passed audit/two_exceptions.py
+audit/rail.py
+Study 20.02. Rechecked 159 tilings and 5085 polygons with exact coordinates. Verified central membership, clips, four arm areas, direction and 212 zero-width arms.
+Tested 4512 ordered-interval inputs. Insertion first with unequal intervals and unchanged through ranks: 1240 of which 476 pass the residue test. All surviving unequal pairs are adjacent.
+This is a regression check on intervals. No nonaligned tiling is inferred.
+Passed audit/rail.py
+audit/stable.py
+Study 25.01: 12 exact isometries, 144 compositions, single-symmetry negative test
+17 models, 504 positive pairs. Energy and certificate matrices checked entry by entry.
+Longest strict refinement: 12 rounds. Includes nonzero rank-one forms.
+Passed audit/stable.py
+audit/cuts.py
+Exact equality examples: 33 including both terminal orientations and 198 rotations
+Two congruent occurrences of each terminal shape, completed frames, both half-frame tests, inverse maps and bad-cover controls passed.
+Area bounds at integer scales with rational k: 13120
+p 11 inequivalent layouts 1 common side bit length 22
+p 17 inequivalent layouts 2 common side bit length 40
+p 29 inequivalent layouts 4 common side bit length 81
+p 41 inequivalent layouts 6 common side bit length 124
+p 59 inequivalent layouts 9 common side bit length 193
+p 71 inequivalent layouts 11 common side bit length 239
+p 101 inequivalent layouts 16 common side bit length 362
+p 107 inequivalent layouts 17 common side bit length 387
+Alternating examples: 66 tiles: 5154 dihedral images compared: 792
+Exact areas, separation, two translated pairs, unique split, valuations and shared scales passed.
+Completed-frame tests with exact endpoint classes and both thresholds: 2748
+Passed audit/cuts.py
+audit/boundary.py
+Primes P, P+2, L, gap 68 and the two adjacent squared inequalities passed.
+Prescribed-pentagon examples: 65 polygons: 3461
+Exact areas, strict convexity, containment, disjoint interiors, arm counts, signs, and dihedral shape checks passed.
+Alternating scale and prime valuation states: 8995
+Passed audit/boundary.py
+audit/missing.py
+Doubled-area inputs 322 valid triples 96693 maximum compression 16
+Oriented inputs 11460 distinct shapes 1695 areas 493 label entries 1695
+At A=100 all canonical widths occur in the frame search.
+A=100 complete frame search 13 classes
+Passed audit/missing.py
+audit/board24.py
+platers and contributors, 24 rectangles, side 4435200 area 819624960000
+distinct axis lengths 48, coordinate counts 14 13 cells 156
+smaller paired-square instances 80 rectangles 11120
+P 119989756886297 m 39996585628765 L 39996585628697 family lower bound 19998292814382
+Large parameters checked by identities. The large family is not enumerated.
+Passed audit/board24.py
+audit/pentagon_rows.py
+Parameter cases 176 depths 0, 1, 2, largest divisor range 164616
+Oriented incidences over depth tests 54204 eligible 3530 distinct labels 1765
+Threshold tests 1322 with multiple large cuts 342 longest admissible path 11
+Optimized cubic tests 1232 bank and interruption patterns 9840
+The finite tests use local polygons and resolved incidences. They do not enumerate tilings.
+Passed audit/pentagon_rows.py
+audit/interfaces.py
+Labelled simple graphs 1098 survivors before the geometric K2,3 test [((1, 1), 1), ((1, 1, 2), 3), ((2, 2, 2, 2), 3), ((2, 2, 2, 3, 3), 10)]
+Horizontal double Y placements, scales 2 through 9 1950
+Triangle side 4 masks 262144 admissible 70848 multiple components 63553 shared boundary sites 60884
+Passed audit/interfaces.py

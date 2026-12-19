@@ -1,0 +1,8 @@
+More67.maximum prefix blocks, prime blocks, band lists, divisor blocks, unrestricted widths #[75, 153, 24, 0, 0]
+More67.lastWeight prefix blocks, prime blocks, band lists, divisor blocks, unrestricted widths #[75, 153, 24, 0, 0]
+More67.rationalDelay prefix blocks, prime blocks, band lists, divisor blocks, unrestricted widths #[75, 153, 24, 566, 144]
+More67.delay15 prefix blocks, prime blocks, band lists, divisor blocks, unrestricted widths #[75, 153, 24, 566, 144]
+More67.noEarlyJunction prefix blocks, prime blocks, band lists, divisor blocks, unrestricted widths #[75, 153, 24, 566, 144]
+More67.Scale.fromJunction checked arithmetic references 10
+More67.Scale.alternative checked arithmetic references 16
+More67.Scale.powerReduction checked arithmetic references 19

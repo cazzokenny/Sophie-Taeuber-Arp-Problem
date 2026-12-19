@@ -1,0 +1,16 @@
+Studies 01-02 all 12 layouts at side 504 OK
+Count12 non-parallelograms 4
+Count14 non-parallelograms 8
+Count16 non-parallelograms 8
+Count18 non-parallelograms 6
+Count24 non-parallelograms 6
+Count27 non-parallelograms 6
+Count48 non-parallelograms 4
+Count75 non-parallelograms 4
+Prime73 non-parallelograms 2
+Study 06 arm at 139, exact scale and 18 shapes OK
+Study 03 uniform parameter n=2,4..18 and separate n=3 OK
+Study 19 construction for 5..500 excluding multiples of 3 OK
+Study 07 unmodified strips, exactly two pairs, 11..300 coprime to six OK
+Study 07 complete layouts with both exceptions, m=24..261,300,511,512,1000 OK
+Study 07 finite-range parallelograms 100064

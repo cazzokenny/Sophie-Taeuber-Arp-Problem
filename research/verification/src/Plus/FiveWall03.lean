@@ -1,0 +1,146 @@
+import Plus.FiveBound
+open Poly Junction Peel Few HalfNet
+namespace Five
+set_option maxHeartbeats 2000000
+variable {s : Int} {a b c d e : Box}
+theorem wall30 (g : Table s a b c d e) (h0 : R 0 a b) (h2 : R 0 b c) (h4 : R 1 b d) (h5 : R 5 c d) (h6 : R 1 a e) (h8 : R 2 c e) : False := by
+  have pos := g.pos
+  have t0 := tangent g.first 2 1 0 2 1 0 2190890 (by decide) (by decide) (by decide)
+  have u0 := g.first.inside
+  have t1 := tangent g.second 2 2 0 2 2 0 3098386 (by decide) (by decide) (by decide)
+  have u1 := g.second.inside
+  have t2 := tangent g.third 1 1 1 2 0 2 2898275 (by decide) (by decide) (by decide)
+  have u2 := g.third.inside
+  have t3 := tangent g.fourth 2 0 2 0 2 0 2190890 (by decide) (by decide) (by decide)
+  have u3 := g.fourth.inside
+  have t4 := tangent g.fifth 0 1 1 0 1 1 1549193 (by decide) (by decide) (by decide)
+  have u4 := g.fifth.inside
+  simp only [R] at *
+  omega
+theorem wall31 (g : Table s a b c d e) (h0 : R 0 a b) (h2 : R 0 b c) (h4 : R 1 b d) (h5 : R 5 c d) (h6 : R 1 a e) (h8 : R 3 c e) : False := by
+  have pos := g.pos
+  have t0 := tangent g.first 2 1 0 2 1 0 2190890 (by decide) (by decide) (by decide)
+  have u0 := g.first.inside
+  have t1 := tangent g.second 1 2 0 2 1 1 2898275 (by decide) (by decide) (by decide)
+  have u1 := g.second.inside
+  have t2 := tangent g.third 0 2 0 2 0 2 2190890 (by decide) (by decide) (by decide)
+  have u2 := g.third.inside
+  have t3 := tangent g.fourth 2 0 2 0 2 0 2190890 (by decide) (by decide) (by decide)
+  have u3 := g.fourth.inside
+  have t4 := tangent g.fifth 1 0 1 0 1 0 1095445 (by decide) (by decide) (by decide)
+  have u4 := g.fifth.inside
+  simp only [R] at *
+  omega
+theorem wall32 (g : Table s a b c d e) (h0 : R 0 a b) (h2 : R 0 b c) (h4 : R 1 b d) (h5 : R 5 c d) (h6 : R 1 a e) (h8 : R 4 c e) : False := by
+  have pos := g.pos
+  have t0 := tangent g.first 2 1 0 2 1 0 2190890 (by decide) (by decide) (by decide)
+  have u0 := g.first.inside
+  have t1 := tangent g.second 2 1 0 2 1 0 2190890 (by decide) (by decide) (by decide)
+  have u1 := g.second.inside
+  have t2 := tangent g.third 1 2 0 2 1 1 2898275 (by decide) (by decide) (by decide)
+  have u2 := g.third.inside
+  have t3 := tangent g.fourth 1 0 1 0 1 0 1095445 (by decide) (by decide) (by decide)
+  have u3 := g.fourth.inside
+  have w4 := g.fifth.ok
+  have u4 := g.fifth.inside
+  simp only [R,Box.ok] at *
+  omega
+theorem wall33 (g : Table s a b c d e) (h0 : R 0 a b) (h2 : R 0 b c) (h4 : R 1 b d) (h5 : R 5 c d) (h6 : R 4 a e) (h7 : R 2 b e) : False := by
+  have pos := g.pos
+  have t0 := tangent g.first 2 0 1 1 1 0 1897366 (by decide) (by decide) (by decide)
+  have u0 := g.first.inside
+  have t1 := tangent g.second 2 1 1 2 1 1 3464101 (by decide) (by decide) (by decide)
+  have u1 := g.second.inside
+  have t2 := tangent g.third 1 1 0 2 0 1 1897366 (by decide) (by decide) (by decide)
+  have u2 := g.third.inside
+  have t3 := tangent g.fourth 1 0 1 0 1 0 1095445 (by decide) (by decide) (by decide)
+  have u3 := g.fourth.inside
+  have t4 := tangent g.fifth 0 1 0 1 0 1 1095445 (by decide) (by decide) (by decide)
+  have u4 := g.fifth.inside
+  simp only [R] at *
+  omega
+theorem wall34 (g : Table s a b c d e) (h0 : R 0 a b) (h2 : R 0 b c) (h4 : R 1 b d) (h5 : R 5 c d) (h6 : R 5 a e) (h7 : R 4 b e) : False := by
+  have pos := g.pos
+  have t0 := tangent g.first 1 0 1 1 0 1 1549193 (by decide) (by decide) (by decide)
+  have u0 := g.first.inside
+  have t1 := tangent g.second 1 1 0 1 1 0 1549193 (by decide) (by decide) (by decide)
+  have u1 := g.second.inside
+  have t2 := tangent g.third 0 1 0 1 0 1 1095445 (by decide) (by decide) (by decide)
+  have u2 := g.third.inside
+  have t3 := tangent g.fourth 1 0 1 0 1 0 1095445 (by decide) (by decide) (by decide)
+  have u3 := g.fourth.inside
+  have t4 := tangent g.fifth 0 1 1 0 1 1 1549193 (by decide) (by decide) (by decide)
+  have u4 := g.fifth.inside
+  simp only [R] at *
+  omega
+theorem wall35 (g : Table s a b c d e) (h2 : R 0 b c) (h3 : R 0 a d) (h5 : R 2 c d) (h6 : R 1 a e) (h7 : R 3 b e) (h8 : R 4 c e) : False := by
+  have pos := g.pos
+  have t0 := tangent g.first 1 2 0 1 2 0 2190890 (by decide) (by decide) (by decide)
+  have u0 := g.first.inside
+  have w1 := g.second.ok
+  have u1 := g.second.inside
+  have t2 := tangent g.third 2 1 1 1 2 0 2898275 (by decide) (by decide) (by decide)
+  have u2 := g.third.inside
+  have t3 := tangent g.fourth 0 1 0 1 0 1 1095445 (by decide) (by decide) (by decide)
+  have u3 := g.fourth.inside
+  have t4 := tangent g.fifth 1 2 0 1 2 0 2190890 (by decide) (by decide) (by decide)
+  have u4 := g.fifth.inside
+  simp only [R,Box.ok] at *
+  omega
+theorem wall36 (g : Table s a b c d e) (h0 : R 0 a b) (h2 : R 0 b c) (h3 : R 1 a d) (h5 : R 0 c d) (h7 : R 1 b e) (h8 : R 2 c e) : False := by
+  have pos := g.pos
+  have t0 := tangent g.first 2 1 0 2 1 0 2190890 (by decide) (by decide) (by decide)
+  have u0 := g.first.inside
+  have t1 := tangent g.second 2 1 0 2 1 0 2190890 (by decide) (by decide) (by decide)
+  have u1 := g.second.inside
+  have t2 := tangent g.third 2 0 1 2 0 1 2190890 (by decide) (by decide) (by decide)
+  have u2 := g.third.inside
+  have t3 := tangent g.fourth 2 1 0 2 1 0 2190890 (by decide) (by decide) (by decide)
+  have u3 := g.fourth.inside
+  have t4 := tangent g.fifth 0 1 1 0 1 1 1549193 (by decide) (by decide) (by decide)
+  have u4 := g.fifth.inside
+  simp only [R] at *
+  omega
+theorem wall37 (g : Table s a b c d e) (h0 : R 0 a b) (h2 : R 0 b c) (h3 : R 1 a d) (h5 : R 0 c d) (h7 : R 2 b e) (h8 : R 1 c e) : False := by
+  have pos := g.pos
+  have t0 := tangent g.first 1 1 0 1 1 0 1549193 (by decide) (by decide) (by decide)
+  have u0 := g.first.inside
+  have t1 := tangent g.second 2 0 1 1 1 0 1897366 (by decide) (by decide) (by decide)
+  have u1 := g.second.inside
+  have t2 := tangent g.third 1 1 0 2 0 1 1897366 (by decide) (by decide) (by decide)
+  have u2 := g.third.inside
+  have t3 := tangent g.fourth 1 1 0 1 1 0 1549193 (by decide) (by decide) (by decide)
+  have u3 := g.fourth.inside
+  have t4 := tangent g.fifth 0 1 1 0 1 1 1549193 (by decide) (by decide) (by decide)
+  have u4 := g.fifth.inside
+  simp only [R] at *
+  omega
+theorem wall38 (g : Table s a b c d e) (h0 : R 0 a b) (h2 : R 0 b c) (h3 : R 1 a d) (h7 : R 2 b e) (h8 : R 1 c e) (h9 : R 3 d e) : False := by
+  have pos := g.pos
+  have t0 := tangent g.first 1 1 0 1 1 0 1549193 (by decide) (by decide) (by decide)
+  have u0 := g.first.inside
+  have t1 := tangent g.second 2 0 1 1 1 0 1897366 (by decide) (by decide) (by decide)
+  have u1 := g.second.inside
+  have t2 := tangent g.third 0 2 0 2 0 2 2190890 (by decide) (by decide) (by decide)
+  have u2 := g.third.inside
+  have t3 := tangent g.fourth 1 1 0 1 1 0 1549193 (by decide) (by decide) (by decide)
+  have u3 := g.fourth.inside
+  have t4 := tangent g.fifth 1 1 2 0 2 1 2898275 (by decide) (by decide) (by decide)
+  have u4 := g.fifth.inside
+  simp only [R] at *
+  omega
+theorem wall39 (g : Table s a b c d e) (h0 : R 0 a b) (h2 : R 0 b c) (h3 : R 1 a d) (h5 : R 5 c d) (h7 : R 1 b e) (h8 : R 2 c e) : False := by
+  have pos := g.pos
+  have t0 := tangent g.first 2 2 0 2 2 0 3098386 (by decide) (by decide) (by decide)
+  have u0 := g.first.inside
+  have t1 := tangent g.second 2 1 0 2 1 0 2190890 (by decide) (by decide) (by decide)
+  have u1 := g.second.inside
+  have t2 := tangent g.third 1 1 1 2 0 2 2898275 (by decide) (by decide) (by decide)
+  have u2 := g.third.inside
+  have t3 := tangent g.fourth 2 0 2 0 2 0 2190890 (by decide) (by decide) (by decide)
+  have u3 := g.fourth.inside
+  have t4 := tangent g.fifth 0 1 1 0 1 1 1549193 (by decide) (by decide) (by decide)
+  have u4 := g.fifth.inside
+  simp only [R] at *
+  omega
+end Five

@@ -1,0 +1,77 @@
+\input{common}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\deficit}{\Delta}
+\newcommand{\vpp}{v_p}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\setlength{\parskip}{2pt}
+\title[Hexagon studies \quad / \quad 30]{Singular directions, support graphs and rational height in prime dissections}
+\author{CazzoKenny}
+\date{Research manuscript \quad\textbullet\quad December 2026}
+\begin{document}
+\begin{abstract}
+A signed area system records both missing real branches and congruence conditions on rational lengths. We compute the eight nonconstant six-junction cases, give a connectivity test using only a subset of contacts, and compare two opposing bounds for the arithmetic height of ordinary tiles.
+\end{abstract}
+\maketitle
+
+\section{Six junctions around a hexagon}
+Use successive supports $x,x+y,y,-x,-x-y,-y$ of the outer and central hexagons with readings $z$ and $z-X_i$. Put $t_i=1$ when $X_i<X_{i+1}$ and zero for the reverse inequality. Extend a compatible branch across ties. With cyclic indices define
+\[
+ l_i=z+X_i-X_{i-1}-X_{i+1},\quad
+ u_i=t_{i-1}(X_i-X_{i-1}),\quad w_i=(1-t_i)(X_i-X_{i+1}).
+\]
+Subtracting the two corner triangles from a trapezoid gives doubled areas $2l_iX_i+X_i^2-u_i^2-w_i^2$, with signed perimeters $2l_i+3X_i-u_i-w_i$. The centre contributes $\sum(z-X_i)l_i$ and $6z-\sum X_i$. Expansion gives total doubled area $6z^2$.
+
+For fixed $z=1$ and seven positive doubled areas summing to six, these are the counts of signed formal solutions. Let $b_i=e_i+e_{i+1}$, $U=(1,-1,-2,-2,0,0)$, $V=(-2,0,0,1,-1,-2)$, $D=(1,0,0,-2,-2,-1)$ and $W=(a,a,0,b,b,0)$ for $(a,b)\ne0$.
+\begin{center}\begin{tabular}{llll}\toprule
+word&zero directions at $z=0$&blocked&finite\\\midrule
+000001&$b_0,U$&5&59\\
+000011&$b_0,b_5,U$&9&55\\
+000101&$b_0$&4&60\\
+000111&$b_0,b_5$&8&56\\
+001001&$W,U,V$&15&49\\
+001011&$b_0,b_5,U,D$&10&54\\
+001101&$W$&13&51\\
+010101&none&0&64\\\bottomrule\end{tabular}\end{center}
+Cyclic shifts and reversal with complementation reduce 62 nonconstant words to these eight. The projective zero lists use the radical computation \file{radical.py} in Structure. To count signs, compute the seven perimeter readings of each direction and extend every zero by both signs. Identify opposite vectors, leaving 64 possible sign pairs. In $W$ the only walls are $a=0,b=0,a+b=0$. Testing the walls and one point in each projective chamber suffices. The six representatives in \file{Rings.lean} check the blocked counts by kernel reduction. The orthant theorem of Paper 08 then gives the final column. Positivity of lengths and the original inequalities still require separate tests. In particular the two words with a plane at infinity both have leading Jacobian $-256ab(a+b)^2$ on that plane. The alternate word also has exceptional reductions at 89 and $119989756886297$ as detailed in Paper 11. Neither reduction produces a tiling on its own.
+
+\section{A sparse contact graph}
+Work at side one with $p>3$ prime and $\mathcal O=\Z_{(p)}$. Subdivide contacts at all junctions. Retain an internal segment of length $l$ on a coordinate line of level $c$ only if $c,cl\notin\mathcal O$.
+\begin{theorem}The retained tile adjacency graph is connected.\end{theorem}
+\begin{proof}
+In $\Q/\mathcal O$ define $F(x,y)$ by $xy$ if $x$ is integral at $p$, $-xy$ if $y$ is, $(x+y)y$ if $x+y$ is, and zero otherwise. Multiple applicable rules agree in the quotient. On a line of integral level direct calculation gives $\det(A,B)=F(B)-F(A)$. If $v_p(c)=-d<0$ and $v_p(l)\ge d$, the determinant is integral. Each coordinate changes by at most a multiple of $p^d$ locally. Either none is integral at either end or the remaining valuations are at least $-d$ and the change in the applicable product is integral. Thus the same identity holds on every deleted segment and on the boundary. Summing around one component telescopes and gives $6k/p\in\mathcal O$ for its cardinality $k$. Hence $k=p$.
+\end{proof}
+
+\section{Poles and marks}
+An ordinary tile of sides $x,A/x$, $A=3/p$, has one side of negative valuation. Call the order of a pole the negative of the least valuation of the shape coordinates. The fixed-system lemma of Structure, pp.~11--15, gives order one away from finitely many primes for the indicated fixed rational system with weights summing to $p$. Support, pp.~6--8, strengthens finiteness to a bound depending only on the number of exceptional tiles. The essential reduction contracts the endpoints of ordinary edges whose leading difference vanishes. Remaining incidences on exceptional slots have bounded size. For each zero-scale real sign class, summing polarized area pairings gives zero with nonnegative summands, so nonzero components are collinear tile by tile. For a complex zero the real and imaginary components have equal norm and are orthogonal in the Lorentz form. Positive common norm is impossible. Summation forces both to be null and collinear. There are only finitely many projective directions per active slot. The reduction and successive lifting of these linear direction conditions use the finite-rank and specialization lemmas of Support. The exceptional set concerns these bounded systems, with no assertion of one uniform set for unboundedly many exceptions.
+
+For two exceptional pieces and $p\ge7$ the 680-case linear calculation in Support, pp.~9--12, gives order one without exceptions. In the same ordering of directions the leading width ratios of both pieces are $2:1:1$. This is a statement in the residue field. For arbitrary $r$ exceptional pieces the ordinary pole-edge graph has at most $3r$ components, and at most four in the two-exception case. Indeed each such component needs two external pole marks by the weighted support balance and the nonzero area of a proper ordinary component. There are at most six slots per exception. The stronger two-piece count uses the admissible marks in Support, pp.~14--15.
+
+\section{The cost of three equal residues}
+Let $x_1,x_2,x_3$ be the $p$-unit sides of three ordinary pieces, equal modulo $p$ and mutually different, with $\max x_i\le2\min x_i$. Put $x_j/x_i=a_{ij}/b_{ij}$ in lowest terms. Let $H$ be the lcm of these six integers and $g_{ij}=|x_i-x_j|/\sqrt{x_ix_j}$. At every prime the sum of the three absolute differences of valuations is twice their range. Consequently
+\[
+ \prod_{i<j}a_{ij}b_{ij}=H^2,\qquad
+ H\prod_{i<j}g_{ij}=\prod_{i<j}|a_{ij}-b_{ij}|\ge p^3.
+\]
+Normalize the outer values to $1,t$ with $t\le2$. For the middle $x$ the product of gaps is $(t-1)(t+1-x-t/x)/t$. Its maximum occurs at $x=\sqrt t$ and increases up to $t=2$. Thus $H\ge(6+4\sqrt2)p^3$. On the lattice scale $L=p^sK$, $p\nmid K$, both $Kx_i$ and $3K/x_i$ are integers, so $H\mid3K^2$. On a two-mark component a bridge carries the entire net terminal flow modulo $p$ by summing over one bank. Bridges oriented consistently therefore give the same residue of $3/x_i$.
+
+\section{What the outside fixes}
+Let $L_*$ clear all exceptional edge lengths, minimally, and let $M$ be the largest count of ordinary tiles using any one direction. Then the least lattice side satisfies $L_*\mid L\mid L_* M!$. To prove this fix a prime $q$ and list denominator exponents $e_j$ above $e_0=v_q(L_*)$ for lengths along the chosen supports. At threshold $e_j$ multiply each balance by its level relative to a base vertex in its retained component. All such displacements have valuation at least $v_q(A)+e_j$. Retained edges contribute $n_jA$ in total, and all omitted terms have valuation at least $v_q(A)+e_j-e_{j-1}$. Thus $q^{e_j-e_{j-1}}\mid n_j$. The positive integers $n_j$ decrease strictly and are at most $M$, proving the factorial assertion. Integrating the lengths from an outer vertex suffices.
+
+For three exterior loads on distinct levels $U,V,W$, let $m$ be the number of ordinary edges, $B_U$ the signed sum of reciprocal differences at $U$ and $\lambda=(t_U-t_V)B_U=a/b$ reduced. For $\lambda\notin\{0,\ldots,m\}$ the three-terminal lemma in Upper gives
+\[
+ H_E\mid b\left(\prod_{q\mid b,\ q\ {\rm prime}}q^{v_q(m!)}\right)
+              \prod_{j=1}^{m-1}|a-jb|
+\]
+for the height of ordinary spans. Its proof balances the two auxiliary edges with weights $-\lambda,\lambda-m$ and tests one constant potential on each valuation cluster. Across a gap of length $l$ the weight sum of crossing edges is divisible locally by $q^l$. A prime $q>m$ away from $b$ can therefore force only one index $j$. The corresponding region contains $V$ and exactly one of $U,W$, and counts $j$ or $m-j$ internal edges respectively.
+
+At 17 the values $57/308,14649/63448,2270595/6598592$ all reduce to three. The local product $257\cdot206\cdot155\cdot104=853425040$ attains the upper bound away from 3 and 17. The separate family of Upper, pp.~7--9 has $\log H=(p/4)\log p+O(p)$ for three comparable congruent residues. There are two other repeated pairs in that family, so these local hypotheses alone cannot yield a polynomial height bound.
+
+\section*{Sources and contributions}
+\small\raggedright
+This article consolidates the project notes \file{Hexagon-Structure}, \file{Hexagon-Support}, \file{Hexagon-Heights}, \file{Hexagon-Upper}. Numbered companion papers refer to the two volumes of \emph{Hexagon studies}. 
+\par CazzoKenny directed the project, selected the questions and requested the comparisons and verification. GPT-6.3 Astra developed the project derivations, calculations and draft arguments. \AIcredit
+\end{document}

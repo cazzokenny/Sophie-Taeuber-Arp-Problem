@@ -1,16 +1,33 @@
-# Sophie-Taeuber-Arp-Problem
+# Perfect partitions of regular hexagons
 
-**Nine pieces suffice, and fewer are impossible.** For nine pieces, the smallest hexagon has side length **504**. At that side length there are **12** partitions up to rotations and reflections of the hexagon.
+[**Browse the 39 papers**](./research/papers/) · [**Read both volumes**](./research/papers/Hexagon-Studies.pdf) · [Download the repository](https://github.com/cazzokenny/Sophie-Taeuber-Arp-Problem/archive/refs/heads/main.zip)
 
-[Minimum number of pieces](./Minimum-Nine.pdf) · [Minimum side length](./followups/Side-504.pdf) · [Download the repository](https://github.com/cazzokenny/Sophie-Taeuber-Arp-Problem/archive/refs/heads/main.zip) · [Checksums](./SHA256SUMS)
+How few convex pieces can tile a regular hexagon if all have the same area and every shape is different? The sides of each piece must follow the lines of the triangular lattice. Reflected copies count as the same shape.
 
-In [Érika Roldán’s formulation](https://arxiv.org/abs/2612.12915v1), the regular hexagon lies on the triangular lattice and its integer side length can vary. A perfect partition divides it into at least two convex unions of whole unit triangles. All pieces have equal area, and no two are congruent, even after reflection.
+[Study 01](./research/papers/01.pdf) reports a minimum of **nine pieces**. [Study 02](./research/papers/02.pdf) reports a minimum side length of **504** for nine pieces, with **twelve** layouts up to symmetries of the hexagon. Both minimum claims use computer-assisted lower bounds. The Lean results establish the unconditional bounds **7 ≤ m ≤ 9** and verify the twelve examples at 504. Formal proofs of the full search coverage for the two minima remain incomplete.
 
-[![Six regions at side 504 and one of the twelve perfect partitions obtained by bisecting U, M and L](./figures/Side-504.png)](./followups/Side-504.pdf)
+[![Six regions and a nine-piece layout at side 504](./figures/Side-504.png)](./research/papers/02.pdf)
 
-At side 504 the pieces A, B and C stay fixed. The three remaining regions U, M and L admit independent bisections, giving 2 × 2 × 3 = 12 layouts. Page 9 of the [side-length paper](./followups/Side-504.pdf) shows all twelve.
+At side 504 three pieces stay fixed. Three other regions can each be split into two equal-area pieces. The choices give 2 × 2 × 3 = 12 layouts, illustrated on page 9 of Study 02.
 
-## Papers and proof packages
+## Reading the collection
+
+| Question | Starting point |
+| --- | --- |
+| Which counts can be achieved? | [03 · A quadratic family](./research/papers/03.pdf) and [04 · Additional counts](./research/papers/04.pdf) |
+| Can the count be prime? | [07 · Every count at least 73 coprime to six](./research/papers/07.pdf), using the external square tiling credited to platers and contributors |
+| What connects the geometry to algebra? | [08 · Perimeters and total reality](./research/papers/08.pdf) and [24 · Widths and Hermitian forms](./research/papers/24.pdf) |
+| Where do the hypotheses matter? | [13 · Prescribed orientations](./research/papers/13.pdf), [35 · Conditional scale estimates](./research/papers/35.pdf) and [38 · Receiver geometry](./research/papers/38.pdf) |
+
+The [collection](./research/papers/Hexagon-Studies.pdf) includes a reading note and credits. The numbered manuscripts are research drafts awaiting external review. Later studies revisit several questions left open in earlier manuscripts. The problem follows [Érika Roldán’s formulation](https://arxiv.org/abs/2612.12915v1).
+
+## Proofs and verification
+
+The [verification guide](./research/README.md) links the 39 papers to [122 indexed entries](./research/verification/index/statements.csv). The current index lists **87 proved**, **34 partial** and **one conditional count**. The papers and the Lean development have different scopes.
+
+The [5,606 proof modules](./research/lean-modules.csv) comprise [5,181 in the integrated edition](./research/verification/) and [425 individually replayed additions](./research/supplement/). The latter cover another 679 arithmetic systems for eight pieces. The guide gives the reproduction commands, remaining gaps and links to the saved checks.
+
+## Earlier papers and proof packages
 
 Each package contains the paper, LaTeX source, verification code and data. Each follow-up has a single ZIP. The original nine-piece proof archive comes in four parts.
 
@@ -25,9 +42,9 @@ Each package contains the paper, LaTeX source, verification code and data. Each 
 
 [View the four perfect partitions](./figures/Four-Partitions.png) · [View the 17-piece example with its two repeated pairs](./figures/Prime-Pairs.png)
 
-## What remains open
+## Which cases remain undecided?
 
-**Does any prime number of pieces admit a perfect partition?** For every prime p ≥ 11, the last paper constructs a full hexagon with p equal-area pieces and exactly p − 2 distinct shapes. Two shapes occur twice each. The proof of optimality applies only to a restricted class of cuts. At the target tile area for 139 pieces, a separate construction covers one parallelogram with 18 distinct shapes. The full 139-piece hexagon has 137 shapes.
+The least attainable prime is still undetermined here. The earlier Prime-Gap construction gives exactly p − 2 shapes for each prime p ≥ 11. Its optimality proof concerns a restricted class of cuts. The full construction in Paper 07 removes both repetitions for p ≥ 73.
 
 For 10, 11, 13 and 17 pieces, the papers rule out grouping all tiles of a perfect partition into two through five convex regions. Existence at those counts remains undecided here.
 
@@ -56,7 +73,7 @@ python3 assemble.py
 sha256sum -c SHA256SUMS
 ```
 
-The [assembly script](./assemble.py) checks the [four parts](./proof/) and the SHA-256 digest of the reconstructed `Minimum-Nine-proof.zip` (39,068,879 bytes). It leaves any existing archive untouched. The root checksum list covers all papers, proof archives and preview images after assembly.
+The [assembly script](./assemble.py) checks the [four parts](./proof/) and the SHA-256 digest of the reconstructed `Minimum-Nine-proof.zip` (39,068,879 bytes). It leaves any existing archive untouched. The root checksum list covers the original release and its follow-ups after assembly.
 
 Extract `Minimum-Nine-proof.zip` and open its `Minimum-Nine` directory. Run `python3 nine.py` to check the construction with the Python standard library. The full check requires NumPy, SymPy, a C++17 compiler with OpenMP and the GMP development libraries with their C++ interface.
 
@@ -75,6 +92,8 @@ The [original nine-piece paper (v1.0.0)](./Minimum-Nine.pdf) incorporates the lo
 | Exclusion of five pieces | [Five pieces do not suffice](./earlier/FivePieces.pdf) | [ZIP](./earlier/FivePieces-source.zip?raw=1) |
 | Reduction to eight or nine pieces | [Eight or nine pieces](./earlier/Eight-or-Nine.pdf) | [ZIP](./earlier/Eight-or-Nine-source.zip?raw=1) |
 
-**Research drafts · 14 December 2026**
+## Contributions
 
-The manuscripts and code were prepared with ChatGPT in a user-directed investigation. They are available for independent review and have not undergone external peer review or formal verification in a proof assistant.
+CazzoKenny directed the research, set the questions and requested independent checks. GPT-6.3 Astra developed constructions, arguments, programs and drafts. GPT-6.2 Sol contributed ideas and reading assistance in Chat mode. The papers describe individual contributions and identify external results, including the earlier 32-piece construction by Agent 113 and the integer square tiling by platers and contributors.
+
+Original release, 14 December 2026 · Collected manuscripts, 17 December 2026 · Public proof snapshot, 20 December 2026

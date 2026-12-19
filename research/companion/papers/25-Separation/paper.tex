@@ -1,0 +1,112 @@
+\input{common}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\deficit}{\Delta}
+\newcommand{\vpp}{v_p}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\setlength{\parskip}{2pt}
+\title[Hexagon studies \quad / \quad 25]{Stable shape classes, algebraic separation and an effective lattice bound}
+\author{CazzoKenny}
+\date{Research manuscript \quad\textbullet\quad December 2026}
+\begin{document}
+\begin{abstract}
+For a fixed three-direction contact diagram we characterize the comparisons certified by positive semidefinite sums of shape differences. We then give two tests for repeated shapes, using respectively a rational polynomial invariant and an approximate positive solution. An explicit bound on a common lattice scale makes rational feasibility decidable for each fixed number of tiles.
+\end{abstract}
+\maketitle
+
+\section{The perimeter model}
+Use the trivalent resolution and linear perimeter parametrization of Paper 08. Missing slots and inserted zero segments are retained. In perimeter coordinates write
+\[
+ F_i(x)=x_i^2-\|A_i x\|_D^2,\quad D=\diag(1,3,3),\quad
+ \sum_i F_i(x)=(bx)^2.
+\]
+Here $bx$ is six times the side if $x$ records perimeters. In a side-one equal-area dissection of order $p$ the vector $y$ of perimeters divided by six satisfies $by=1$ and $F_i(y)=1/p$. We reserve primality for the local arithmetic tests. A shape symmetry $g$ acts on the three deviation coordinates, preserving $D$. For positive equal areas
+\[
+ d_{ijg}=(x_i-x_j)^2-\|A_i x-gA_j x\|_D^2\le0
+\]
+with equality exactly at equality of the aligned shape data. This follows from the reverse triangle inequality and the strictly subunit derivative of $\sqrt{q+t^2}$ on each bounded interval for $q>0$.
+
+\section{The precise scope of quadratic comparison}
+From one block of indices split each block by the signatures $(A_i{\bf1}_C)_C$ for current classes $C$, modulo a single symmetry acting on all columns at once. Stop at $\pi_*$. Restricting to a smaller space of block-constant vectors can only create more matches, so every stable refinement refines $\pi_*$. There are at most $p-1$ strict rounds.
+\begin{theorem}
+Assume a positive equal-area solution exists. In an everywhere nonnegative form
+\[
+ \sum_{i<j,g}\lambda_{ijg}d_{ijg}+\sum c_iF_i,\qquad
+ \lambda_{ijg}\ge0,\quad \sum c_i=0 ,
+\]
+a pair can occur with positive coefficient precisely when it belongs to one final class. Necessarily all $c_i=0$.
+\end{theorem}
+\begin{proof}
+Let $\Pi$ average in stable classes and orient each $A_i$ to agree with its class representative on $\im\Pi$. The sum of within-class variances of $g_i A_i x$ is at most $\sum\|A_i(x-\Pi x)\|_D^2\le\|x-\Pi x\|^2$, by least squares and the displayed energy identity. Expressing variances as pair sums divided by the class size gives the claimed certificate.
+
+At a positive solution $x$ each positive-weight comparison vanishes and has zero differential. The entire form attains its minimum there. Thus $J^Tc=0$ where $2J$ is the area Jacobian. For $Jv=0$ one has $|v_i|\le r\|A_i v\|_D$ with $r=\max_i\|A_ix\|_D/x_i<1$. Squaring and summing gives $v=0$. Hence $c=0$. On vectors constant on the connected components of the positive-weight graph, every remaining summand is nonpositive, so every aligned difference vanishes. Composition along paths proves stability of the component partition, giving necessity.
+\end{proof}
+The same argument starts with an isolated designated exception for certificates avoiding that index. There is also a simultaneous strict witness against comparisons crossing the final classes. For the successive partitions $\pi_0,\ldots,\pi_t$ put
+\[
+ B=\sum_{k=0}^t\epsilon^k\sum_{C\in\pi_k}{\bf1}_C{\bf1}_C^T+\epsilon^{t+1}I.
+\]
+Write $[f]_B$ for contraction of a symmetric matrix of $f$ with $B$. Each crossing $[d]_B$ has negative first nonzero coefficient, by the splitting rule. Solve $2Jv=-([F_i]_B)_i$ and form $H=B+xv^T+vx^T+Txx^T$. All $[F_i]_H$ coincide. For sufficiently large $T$, $H$ is positive definite by completing the square. The crossing signs persist because $d(x)<0$ or both $d(x)$ and its derivative vanish. Rational input permits rational choices.
+
+\section{A local branch count}
+In a stable class space choose a $p$-integral basis for the lattice on which the shape readings and outer linear form $\ell$ are integral at $p$. The reduced quadratics $f_C$ satisfy $\sum n_C f_C=(\ell Y)^2$ for class sizes $n_C$. Normalize a primitive solution by $Y_j=1$. From $p f_C=(\ell Y)^2$ all forms vanish modulo $p$, as does $\ell Y$. For a lift $V$ of the residue, the first test is
+\[
+ V_j=1,\quad Z_j=0,\quad
+ f_C(V)/p+df_C(V)Z=w^2,\quad
+ \ell V/p+\ell Z=w\pmod p .
+\]
+It follows by substituting $V+pZ$, and a change of lift translates $Z$. Assume $p$ odd, the omitted class size $n_r$ a unit, and the minor deleting equation $r$ and column $j$ invertible modulo $p$. Solving the retained equations with common value $s\in p\Z_p$ gives a unique analytic $Y(s)$ by successive linear solves with that minor. Write $\ell Y(s)=\beta+\gamma s+s^2R(s)$. Substitution $s=pw^2$ gives
+\[
+ \beta/p-w+\gamma w^2+p w^4R(pw^2)=0.
+\]
+The omitted equation follows from the summed identity. A simple residue lifts uniquely. A double residue has unit second derivative, so the derivative has a unique zero $c$ in that disc. Expanding at $c$ leaves a constant plus $h^2U(h)$ with $U(0)$ a unit. The change $h\mapsto h\sqrt{U(h)/U(0)}$ is bijective on $p\Z_p$ by successive lifting. Thus even this disc gives at most two solutions. This local count does not infer rationality.
+
+\section{One invariant for the whole diagram}
+Let $e_i$ be elementary symmetric functions of the width triple and $I=(e_1^3,e_1e_2,e_3)$. Positivity recovers $e_1$ and the monic cubic recovers the widths. For an odd prime choose a positive integer $d$ with $-d$ nonsquare modulo $p$. Combine a list of $2^j$ elements recursively by $u^2+dv^2$ on the two half-list outputs, with a singleton unchanged. Denote the result by $H_{2^j}$. Its valuation equals $2^j$ times the minimum input valuation by reduction at the minimum. It vanishes on real lists precisely when all inputs vanish.
+
+At $x=\sqrt p\,y$ each pair $a$ gives $D_a=H_4(I_i-I_j,0)$. It equals $p^6D_a(y)$, with valuation $2\bmod4$ when nonzero and $y$ rational. For each $a$ multiply all the other $D_b$ together, repeating the first retained factor if necessary to make the number of factors odd. Pad this list of products to the next power of two $h$ with zeros, and apply $H_h$ to obtain $\Theta$. Then
+\[
+ \Theta=0\quad\Longleftrightarrow\quad\text{at least two unordered pairs agree}
+ \quad\Longleftrightarrow\quad p-\#\text{shapes}\ge2 .
+\]
+Pairs may share a tile. A nonzero rational value has valuation in $2h+4h\Z$. Thus a nonzero integral annihilating polynomial with zero roots removed must have constant or leading coefficient divisible by $p^{2h}$. More precisely the least value of $v_p(c_j)+ja$ must repeat for a candidate valuation $a$, and the corresponding initial polynomial must vanish at a nonzero residue. This follows by dividing by the minimal power before reduction. These are filters on a specified diagram. The 73-piece example excludes an unrestricted two-loss theorem.
+
+\section{An effective denominator independent of the diagram}
+\begin{theorem}
+Put $m=3p+4$, $J=6^{\lceil m/2\rceil}$, $K=2mJ$, $H_p=(2+7p^2)K^2$, $N=\binom{2p+1}{p}$. Every rational realization has a homothetic integral copy of side at most
+\[
+ \mathcal{L}_p=2J(2H_p)^N .
+\]
+\end{theorem}
+\begin{proof}
+Choose $C$ clearing $A_i,b$ and put hats on the cleared matrices. Define
+\[
+ H=\max\left(pC+\|\widehat b\|_1,\ 
+ 2C^2+\max_i\sum_k D_{kk}\|\widehat A_{ik}\|_1^2\right).
+\]
+In $p+1$ homogeneous variables $X,W$ take
+\[
+ C^2(X_i^2-W^2)-t(\widehat A_iX)^TD(\widehat A_iX),
+ \qquad C\sum Z_jX_j-T\widehat bX .
+\]
+Multiply the quadrics and linear form by all monomials reaching degree $p+1$. There are $N$ columns. At $t=T=0$, $Z=e_1$ the ideal contains $X_1$, then $W^2$ and all $X_i^2$. Every monomial in these columns therefore belongs to the ideal in that degree. Choose a nonzero maximal minor $R$. Its coefficient norm is bounded by $H^N$ by expanding one row at a time. A common projective point forces the minor to vanish.
+
+In $R(1+s,T,Z)$ take the first nonzero coefficient $R_*(T,Z)$ of $s$. Its norm is at most $(2H)^N$ by the binomial theorem. The finite branch $x(t)$ of Paper 08 approaches $x=\sqrt p\,y$ with $bx\ne0$. Evaluate at $W=1$, $X=x(t)$ and $T=Z\cdot x(t)/(bx(t))$. Divide by the extracted power of $s$ and take the limit to get $R_*(Z\cdot y,Z)=0$. For rational $y$ of least common denominator $M$, the primitive linear polynomial $MT-Z\cdot My$ divides $R_*$ over the integers by Gauss's lemma. Hence $M$ divides every coefficient of the highest $T$ term and $M\le(2H)^N$. The same argument with a primitive product over a finite solution set controls joint denominators of specified linear readings.
+
+To bound the input, take independent rows of closure, perimeter and exterior equations on $3p+3$ segments and one side variable. Perimeter injectivity gives an invertible square matrix. A column meets at most two faces with at most three entries per face, or one face and a boundary equation. The scale column meets six rows. The squared column norms are at most six, including a unit replacement column. Hadamard's inequality bounds all Cramer determinants by $J$. With $C$ twice the absolute determinant, the deviations, which are half-integral combinations of at most $m$ segments with coefficient magnitude at most one, and the side functional have cleared coefficients bounded by $K$. Thus $H\le H_p$. Multiplying the side-one layout by $CM$ makes every segment integral. Integration from an outer vertex proves the claim.
+\end{proof}
+
+\section{Certification without listing all real branches}
+The map $T_i(z)=\min(1,\sqrt{1/p+\|A_i z\|_D^2})$ has Lipschitz constant $\alpha=\sqrt{1-1/p}$ by the scalar derivative bound, reverse triangle inequality and energy identity. Every geometric solution is a fixed point since each width is at most two. The converse requires verification. A residual at most $\varepsilon$ implies $\|z-y\|\le2p\varepsilon$. In the deviation normalization of the original note the length forms are $z_i-u\pm3v\pm3d$ and $z_i+2u\pm3d$, for $(u,v,d)=A_i z$. Each has squared dual norm eight. Summing the energy inequality bounds the error of any aligned length difference by $E=8\sqrt2p\varepsilon$.
+
+Any three matching slots in one alignment suffice. An opposite pair determines the signed edge imbalance, then the third slot determines another pair and the area fixes the remaining mean with positive coefficient. For three different directions with lengths $l_i$ all on the positive side the area $\sum_{i<j}l_il_j-d\sum l_i+d^2/2$ decreases strictly on the feasible interval. With one negative side the opposite positive length is the nonnegative square root of $2((l_1+l_2)(l_1+l_3)-A)-l_1^2$, now using determinant area $A$. Take the third least absolute difference per alignment, the minimum over twelve alignments, then the second smallest result over unordered tile pairs, counting ties. Each operation preserves the error bound. A value greater than $E$ excludes two losses. A value plus $E$ below $1/\mathcal{L}_p$ forces two losses for a rational realization.
+
+For a specified diagram take $B=(2H)^N$ and target residual $1/(8pB^2)$. Round the iteration with per-step norm error at most the target divided by $16p$. Its accumulated error is bounded by the geometric series, and rational square comparisons certify the residual. Each coordinate interval of radius $1/(4B^2)$ contains at most one fraction with denominator at most $B$. Test the recovered vector against the original equations, support order, zeros, contacts, containment and interior disjointness. The area sum then precludes gaps. This gives a finite test, although the scale bound is large.
+
+\section*{Sources and contributions}
+\small\raggedright
+This article consolidates the project notes \file{Hexagon-Polar}, \file{Hexagon-Stress}, \file{Hexagon-Period}, \file{Hexagon-Spectrum}. Numbered companion papers refer to the two volumes of \emph{Hexagon studies}. 
+\par CazzoKenny directed the project, selected the questions and requested the comparisons and verification. GPT-6.3 Astra developed the project derivations, calculations and draft arguments. \AIcredit
+\end{document}

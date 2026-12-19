@@ -1,0 +1,261 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=182mm,paperheight=248mm,left=16mm,right=16mm,top=18mm,bottom=18mm]{geometry}
+\usepackage[no-math]{fontspec}\usepackage{amsmath,amssymb,graphicx,xcolor}
+\usepackage{fancyhdr}
+\setsansfont{Latin Modern Sans}
+\setmainfont{Latin Modern Roman}
+\definecolor{navy}{HTML}{173653}
+\definecolor{teal}{HTML}{056B62}
+\definecolor{ink}{HTML}{192D3F}
+\definecolor{muted}{HTML}{4F6473}
+\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}
+\setlength{\headheight}{20pt}\addtolength{\topmargin}{-6pt}\setlength{\headsep}{9pt}
+\setlength{\footskip}{24pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\bfseries\color{teal}\fontsize{8}{9}\selectfont HEXAGON PARTITIONS  /  BOUNDARY COUNTS}
+\fancyhead[R]{\sffamily\color{muted}\fontsize{8}{9}\selectfont STUDY 18\quad /\quad 14 DEC 2026}
+\fancyfoot[L]{\sffamily\color{muted}\fontsize{8.5}{10}\selectfont CazzoKenny\quad /\quad Sophie Taeuber-Arp problem}
+\fancyfoot[R]{\sffamily\bfseries\color{navy}\small\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{teal}\leaders\hrule height 0.6pt\hfill}}
+\newcommand{\head}[1]{\par{\sffamily\bfseries\color{navy}\fontsize{17}{20}\selectfont #1\par}\vspace{2pt}}
+\newcommand{\key}[1]{{\sffamily\bfseries\color{teal}#1}\enspace}
+\newcommand{\captext}[1]{{\sffamily\color{muted}\fontsize{9.3}{11.3}\selectfont #1\par}}
+\newcommand{\fin}{\hfill\ensuremath{\square}}
+\newcommand{\val}{\nu_2}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\RR}{\mathcal R}
+\emergencystretch=1.5em
+\raggedbottom
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\art}[2]{\par\centerline{\includegraphics[width=#1\linewidth]{#2.pdf}}}
+\newcommand{\base}{\mathcal{B}}
+\newcommand{\sect}[1]{\par\vspace{2pt}{\sffamily\color{navy}\bfseries\large #1\par}}
+\begin{document}\color{ink}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{3pt}
+\special{pdf:docinfo << /Title (A forced twin and five fixed positions in rational hexagon patches) /Subject (Prime valuations, equal areas and congruent pairs) >>}
+\newcommand{\pp}{119\,989\,756\,886\,297}
+\newcommand{\vq}{\nu_q}
+\newcommand{\pg}[1]{\newpage\head{#1}}
+\newcommand{\join}[2]{\noindent\makebox[.5\linewidth][c]{#1}\makebox[.5\linewidth][c]{#2}\par}
+{\sffamily\bfseries\color{navy}\fontsize{21}{25}\selectfont A forced twin and five fixed positions\par}
+\vspace{2pt}
+Fix just the trapezoid $T$ and pentagon $G$ in any of the eight 139-piece parallelograms from our hexagon construction. Erase every other internal edge. Which tiles must return when we fill the space with 137 rational grid parallelograms of the original area?
+
+\art{1}{flowdiagram}
+{\sffamily\color{navy}\small\bfseries\join{The open corner}{Four more forced positions}}
+\captext{Left, $T$ and $G$ force the orange tile $J$, including the dashed seam. The 136 other tiles lie outside the three-tile corner. Right, in rescaled coordinates, four further strips are forced. Orange labels give the weight before each original cut. The grey region contains 132 tiles. Both drawings are schematic.}
+
+\sect{What the boundary forces}
+\key{Theorem A.} The five orange positions are compulsory, even with congruences allowed. The other 132 parallelograms have prescribed counts by the exponent of 2 in their relative widths. No ordering of cuts is assumed. Partial contacts and T-junctions are allowed.
+
+\key{Theorem B.} In one coordinate the corner-to-frame ratio has exponent 134 at 2. For a corner of area three units and this exponent, every rational parallelogram filling of the exterior needs a frame of area at least 139 units. The examples attain the bound.
+
+\key{Theorem C.} In a rational tiling of the unit square by $n\ge3$ equal-area axis-parallel rectangles, all vertex denominators divide $n!$. If there are no congruent pairs they divide $n!/2$. The same bound holds in coordinates relative to the two sides of any parallelogram tiled in its own directions.
+
+\key{Theorem E.} In each of the eight thin sectors, the standard near-perfect construction leaves two congruent tiles. Retaining even one of them forces a congruent mate in any rational retiling with at most one non-parallelogram. The retained tile may move, rotate or reflect. See §§8--9.
+
+\vfill
+\captext{A research draft for the prime $P=\pp$. These local results do not rule out perfect partitions of the entire hexagon. The examples on this page already have 139 distinct shapes.}
+
+\linespread{1.13}\selectfont
+\setlength{\parskip}{6pt}
+\pg{1\quad Counting tiles from the boundary}
+For a prime $q$, write $\vq(r)$ for the exponent of $q$ in a rational number, with $\vq(0)=+\infty$. A congruence modulo $q^d$ means that the difference has valuation at least $d$. All coordinates are rational. Independent rescaling of axes preserves the ratios of areas.
+
+Consider a region tiled by rectangles in coordinate axes, each of area $A$. In either coordinate, write $[u,v]$ for a tile's projection. Give the directed edge $u\to v$ weight $1/(v-u)$. Define the net inflow at a level $r$ by
+\[
+ g_r=\sum_{v=r}\frac1{v-u}-\sum_{u=r}\frac1{v-u}.
+\]
+Each weight is the transverse side length divided by $A$. Internal sides therefore cancel, even when a side meets several neighbours. Only the signed exposed boundary lengths matter. For the vertical coordinate, top sides are positive and bottom sides negative. For any function $f$ on the levels,
+\[
+ \sum_r g_r f(r)=\sum_{[u,v]}\frac{f(v)-f(u)}{v-u}. \tag{1}
+\]
+
+\key{Counting lemma.} Let $B_t=\{r:\vq(r-a)\ge t\}$, with $t$ an integer. Write $N_t$ for the number of tiles with both endpoints in $B_t$. If $N_t$ is constant for $i\le t\le j$, then, for any $c\in B_j$,
+\[
+ \boxed{\displaystyle N_j\equiv\sum_{r\in B_j}(r-c)g_r
+                  \pmod {q^{j-i+1}}.} \tag{2}
+\]
+
+\key{Proof.} Use $f(r)=(r-c)\mathbf{1}_{B_j}(r)$ in (1), where $\mathbf{1}$ denotes the indicator. An internal edge contributes one and an edge with neither endpoint in $B_j$ contributes zero. The counted sets are nested. Equal counts imply equal sets, so an edge crossing $B_j$ must have its other endpoint outside $B_i$. Its numerator has valuation at least $j$ and its denominator has valuation at most $i-1$. This gives (2).\fin
+
+\key{Why the length of a run matters.} A single level gives an ordinary congruence modulo $q$. If the boundary sum is a fixed integer $b$ on a run of $d$ levels with count $N\ne b$, then $d\le\vq(N-b)$. The counts decrease weakly as $t$ increases, so each distinct count can be charged only once.
+\pg{2\quad A forced pair and a denominator bound}
+Call a level with $g_r\ne0$ a boundary level.
+
+\key{Two-tile test.} Suppose $B_t$ contains at most one boundary level and exactly two tiles have both endpoints in $B_t$. Those tiles must have the same projection interval. In particular they are congruent.
+
+\key{Proof.} Regard the two internal edges as an undirected multigraph. If an endpoint has degree one, its one internal term in $g_r$ has valuation at most $-t$. Every incident edge going outside has valuation at least $1-t$, so the internal term cannot cancel. Each degree-one endpoint is therefore a boundary level. Two nonloop edges with different unordered endpoint pairs have at least two degree-one endpoints. This contradicts the hypothesis. Equal projections and equal areas give identical dimensions.\fin
+
+At $q=2$ a set with at most one boundary level has even count by (2), taking $c$ at that level if present. Thus in a tiling without a repeat, its count is zero or at least four.
+
+\sect{Proof of Theorem C}
+Normalize both sides of the frame to one. A tile with width $a$ and height $b$ satisfies $ab=1/n$. Suppose $H=\vq(a)>0$. Centre the sets $B_t$ at its left endpoint, for $1\le t\le H$. They all count this tile. Each misses at least one of the two outer levels 0 and 1, and some tile touches that missed side. Hence $1\le N_t\le n-1$.
+
+On every constant run $i,\ldots,j$, choose $c$ to be the unique boundary level in $B_j$ if there is one, and the centre otherwise. The sum in (2) is zero. Therefore
+\[
+ H\le\sum_{r=1}^{n-1}\vq(r)=\vq((n-1)!).
+\]
+If no two tiles are congruent we may omit $r=2$ at $q=2$, saving one power of 2. The argument for $b$ is identical. As $\vq(a)=-\vq(n)-\vq(b)$, the reduced denominator of either side divides $n!$, or $n!/2$ in the latter case.
+
+Every side coordinate is a sum of tile dimensions, by taking a transverse line through the side interior and avoiding the finitely many vertex levels. This proves the same denominator bound for every vertex. Undoing the normalization keeps equal pairs of ordered dimensions equal.\fin
+
+\pg{3\quad A parallelogram with a corner removed}
+Take a frame of area $M$ units with a lower-left corner of area $m$ units removed, $1\le m<M$. The frame and corner are parallelograms with the same directions. Normalize the frame to the unit square and let the corner be $[0,U]\times[0,V]$, with $0<U,V<1$ and $UV=m/M$. Tile the remaining L-shaped region by $M-m$ coordinate rectangles, each of area $1/M$.
+
+\key{Theorem D.} For either relative side $R=U,V$ and every prime $q$,
+\[
+  -\vq\!\left(\frac{M!}{m!}\right)
+     \ \le\ \vq(R)\ \le\
+   \vq\!\left(\frac{(M-1)!}{(m-1)!}\right). \tag{3}
+\]
+
+\key{Positive exponent.} Write $H=\vq(R)>0$. The nonzero levels other than the origin have flux $g_1=M$ and $g_R=-m/R$. Use centre zero and $1\le t\le H$. Each $B_t$ contains the corner level $R$ and misses the outer level 1. Its boundary sum in (2) is $-m$. At least one tile touches 1, so $0\le N_t\le M-m-1$. Each constant run has length at most $\vq(N_t+m)$. Consequently
+\[
+ H\le\sum_{j=m}^{M-1}\vq(j).
+\]
+
+\key{Negative exponent.} For $\vq(R)=-H<0$ take $1-H\le t\le0$. These sets include 1 and miss $R$. A tile touches the exposed corner side, so again $N_t\le M-m-1$. The boundary sum is $M$, and now
+\[
+ H\le\sum_{j=m+1}^{M}\vq(j)
+\]
+by using $M-N_t$. This proves (3).\fin
+
+\key{Equality fixes the counts.} Equality requires every contributing integer $j$ to occur for exactly $\vq(j)$ consecutive levels. In the positive case $N_t+m$ runs through those integers in decreasing order. In the negative case $M-N_t$ runs through them in increasing order.
+
+\key{Proof of Theorem B.} With $m=3$ and $\nu_2(U)=134$, (3) requires $134\le\nu_2((M-1)!/2)$. At $M=138$ the right side is 133. At $M=139$ it is 134. Monotonicity and the construction below give the sharp bound.\fin
+\pg{4\quad Why the corner closes at the prime $P$}
+Use unit basis vectors at $60^\circ$ and determinant area. The grid lines have $x,y$ or $x+y$ constant. The regular hexagon of side one has area 3, and
+\[
+ P=\pp,\qquad A=3/P.
+\]
+Inside a frame $[0,X]\times[0,Y]$, place the following two fixed tiles. Their vertices in boundary order are
+\[
+\begin{aligned}
+ T&:\ (0,0),(s,0),(s,t),(0,t+s),\\
+ G&:\ (s,t),(w,t),(w,h),(0,h),(0,t+s).
+\end{aligned}
+\]
+Here $0<s<w<X$, $0<t<t+s<h<Y$ and
+\[
+ t=A/s-s/2,\qquad w=s+A/t,\qquad h=3A/w.
+\]
+Thus $T,G$ and $J=[s,w]\times[0,t]$ each have area $A$. Only $T,G$ are fixed. In the eight inputs $XY=139A$ and
+\[
+ \nu_P(Y)=\nu_P(h)=0,\qquad \nu_P(t)=-1. \tag{4}
+\]
+
+\key{Reduction to two directions.} The region left after removing $T,G$ has no exposed edge in direction $x+y=\mathrm{constant}$. If a remaining parallelogram had a side in that direction, choose the largest level supporting such a side. Its relative interior, away from finitely many vertices, has to meet a parallelogram on the far side with a parallel side at a still larger level. This is impossible. All the remaining tiles are therefore coordinate rectangles in the oblique basis.
+
+\key{Exactly one exception.} Call a level integral at $P$ if its reduced denominator is coprime to $P$. In the $y$ coordinate the only possible boundary levels are $0,Y,h,t$. At $t$ the exposed top has length $w-s$, so $t g_t=t(w-s)/A=1$. Formula (1) with $f(y)=y$ gives $\sum y g_y=137$. Applying (2) to the levels integral at $P$, with centre zero and threshold zero, gives
+\[
+ N_0\equiv137-1=136\pmod P,\qquad 0\le N_0\le137.
+\]
+Hence exactly one tile has an endpoint outside this set. It must cover the full exposed segment at $t$ from below. Any extension beyond that segment would require a second tile with endpoint $t$ above the extension. Its width is exactly $w-s$, so its height is $t$. This forces $J$ in place.\fin
+
+\pg{5\quad The other four positions}
+In the original construction, the frame is reduced from weight 139 to 3 by removing alternating strips of area $A$. Call the coordinate shortened at odd steps the first coordinate, swapping axes if needed, and rescale both frame sides to one. The corner has relative sides
+\[
+ U=\prod_{j=139,137,\ldots,5}\frac{j-1}{j},\qquad
+ V=\prod_{j=138,136,\ldots,4}\frac{j-1}{j}.
+\]
+In particular $\nu_2(U)=134$, $\nu_2(V)=-134$, $\nu_{137}(V)=1$. Once $J$ is forced we have exactly the L-shaped region of §3. Every argument below uses only its boundary.
+
+\key{Outer strip 139.} In the first coordinate equality holds on the right of (3). At threshold one, $N_1+3$ is the largest even integer below 139, namely 138. Exactly one of 136 tiles has an endpoint outside $B_1$. It must cover the entire outer side at 1. Its width is $1/139$.
+
+\key{Outer strip 138.} Remove that strip. With $M=138$, use the second coordinate at $q=137$, centre zero and threshold one. The set contains $V$ and misses 1. Then $N_1\equiv -3\pmod{137}$ with $0\le N_1\le135$. Thus $N_1=134$. Again just one tile reaches the outer side. It spans the remaining frame and shortens the second coordinate by the fraction $1/138$.
+
+\key{Outer strip 137.} Normalize the remaining frame again. Its first corner ratio is $139U/138$, with exponent $133=\nu_2(136!/2)$. The first argument now gives $N_1+3=136$. Of the 134 tiles just one is outside the count. It is the full strip of relative width $1/137$.
+
+\key{Inner strip 4.} Return to the original frame. In the second coordinate equality holds on the left of (3). At the first threshold $-133$, $139-N_{-133}$ is the least even integer above 3, namely 4. Just one tile has an endpoint outside the set. It covers the exposed corner segment at $V$. Extension beyond the segment would require a second tile at $V$, as in §4. Its position is $[0,U]\times[V,4V/3]$.
+
+The numbering identifies simultaneous geometric positions. The proof does not prescribe a cutting order.\fin
+\pg{6\quad What is fixed beyond the five tiles?}
+\key{Width counts.} Write $N^x_t$ and $N^y_t$ for the two counts in the normalized frame of §5, with $q=2$ and centre zero. For $t=1,\ldots,134$, let $j_t$ run down the list $138,136,\ldots,4$, repeating each $j$ exactly $\nu_2(j)$ times. The two equality cases of (3) yield
+\[
+ N^x_t=j_t-3,\qquad N^y_{1-t}=139-j_t.
+\]
+A normalized tile of width $a$ and height $b$ has $ab=1/139$. Thus $\nu_2(a)+\nu_2(b)=0$. A tile counted on the first side has $\nu_2(a)\ge t$, and one counted on the second has $\nu_2(a)\le t-1$. Their counts sum to 136. Therefore $N^x_t$ counts exactly the widths with exponent at least $t$.
+
+Strip 139 has exponent zero and strip 4 has exponent 134. Each of the 67 drops between consecutive distinct $j_t$ values is two, so the other 134 tiles form 67 pairs by exponent. Strips 138 and 137 share exponent one. Consequently the 132 other tiles give exactly 66 pairs by exponent. Equal exponents alone do not imply congruence. The two-tile test in §2 also needs information on the endpoints and boundary levels.
+
+\sect{An extension to the entire thin sector}
+Use the original axes of §4. For any listed $k$ set $W=12k/P$ and take
+\[
+ 0\le x\le W,\qquad 0\le y\le 1/4+W/2-x.
+\]
+Keep only $T,G$ fixed at the corner, discard the 139-piece frame, and allow at most one further convex grid tile other than parallelograms. Then $J$ is still forced.
+
+Indeed the signed horizontal length (bottom minus top) adds under subdivision. It is $W$ on the sector, zero on parallelograms and zero on $T,G$ together. The additional tile must have a full-width horizontal bottom at some $b$ and no horizontal top. Its upper boundary is a single diagonal, apart from the vertical sides, by convexity and the three directions. At $x=0$ the two fixed tiles occupy $[0,h]$, so $b\ge h$. The full bottom separates a box of area $Wb=rA$ for an integer $r$, whence $b=r/(4k)$ is integral at $P$. Apply §4 below this line with $r-2<P$ remaining parallelograms. Coincident levels $b=h$ cause no change since their fluxes add.\fin
+
+\pg{7\quad Inputs, checks and context}
+\key{Geometry.} Each row gives the weight of the thin sector, the coordinate shortened at odd steps of the original patch, and the parameter $z$ with $s=12z/P$. The pair of fixed polygons is given explicitly in §4.
+
+\begin{center}
+\begingroup\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{rrr@{\qquad\quad}rrr}
+$k$ & axis & $z$ & $k$ & axis & $z$\\ \hline
+$254\,744$ & $y$ & $1229/2$ & $1\,198\,076$ & $x$ & $12\,864$\\
+$289\,779$ & $x$ & $8181$ & $1\,575\,863$ & $y$ & $25\,266$\\
+$716\,677$ & $y$ & $2532$ & $1\,657\,303$ & $x$ & $1\,657\,303/81$\\
+$833\,152$ & $x$ & $31\,632$ & $1\,692\,338$ & $x$ & $31\,452$
+\end{tabular}\endgroup
+\end{center}
+For each row $\nu_P(s)=-1$. The formulas of §4 give $\nu_P(t)=-1$, $\nu_P(w)=-1$, and $\nu_P(h)=0$. The frame sides follow from dividing the corresponding corner sides by the products in §5. All factors there are units at $P$, proving (4).
+
+\key{Reproducibility.} Run \texttt{python3 check\_flow.py} in the proof archive. The script reconstructs the eight examples, checks their exact areas, convexity, directions, separation and distinct side-length multisets, and verifies all the counts used in §§4--6 on these examples. The general conclusions about \emph{every} retiling follow from the proofs. The code does not enumerate retilings.
+
+\key{Context.} Monsky used a 2-adic colouring to rule out odd equal-area triangulations of a square. Stein asked the analogous question for balanced polygons. Rudenko used a graph flow for rational coordinates, and Krachun reports a proof in full generality. Here the edges represent tile intervals, and reciprocal lengths make their net inflow readable from a boundary. The triangulation theorems are motivation only. No priority claim is made.
+
+\vfill
+\captext{P. Monsky, On dividing a square into triangles, Amer. Math. Monthly 77 (1970), 161--164.}
+\captext{S. Stein, A generalized conjecture about cutting a polygon into triangles of equal areas, Discrete Comput. Geom. 24 (2000), 141--145.}
+\captext{D. Rudenko, A property of trivalent graphs related to equidissections, arXiv:1411.0285v3.}
+\captext{D. Krachun, A proof of Stein's equidissection conjecture, arXiv:2611.20240v1 (2026), preprint.}
+\captext{Project input: Prime-power dilations and local perfect partitions in eight hexagon cycles, §9, 14 December 2026. This research note has not undergone independent review.}
+\pg{8\quad Moving one of the last two tiles}
+\key{Extremal side lemma.} In a box tiled in its own directions by $m\ge3$ rational equal-area rectangles, suppose a tile has a side whose length relative to the corresponding frame side has
+\[
+ H=\nu_2((m-1)!)
+\]
+as its exponent at 2. Then this very tile has a congruent companion with the same projection interval in that coordinate.
+
+Indeed the proof of Theorem C at $q=2$ must attain equality. Each even $r$ between 2 and $m-1$ occurs as a count for exactly $\nu_2(r)$ levels. Counts are nonincreasing, so the last count is two. That set contains the chosen tile, and §2 forces identical intervals.\fin
+
+\sect{The terminal shape of an alternating dissection}
+In a box of weight $n\ge3$, peel one unit along a full side at each step, alternating the two directions, then bisect at weight two in the continuing alternation. In the coordinate shortened at odd weights, each final tile has relative side
+\[
+ R_n=\prod_{3\le j\le n,\ j\ \mathrm{odd}}\frac{j-1}{j},
+ \qquad \nu_2(R_n)=\sum_{\substack{2\le j<n\\ j\ \mathrm{even}}}\nu_2(j)
+                 =\nu_2((n-1)!).
+\]
+\art{.73}{flowpair}
+\captext{Example with seven tiles. The labels indicate the weight before a cut. Left, the final pair marked $F$. Right, the remaining six positions may be redesigned. One of them must reproduce $F$.}
+
+Any rational retiling by boxes of the same area retaining a tile with this relative side, at any location, forces an identical mate. For instance, at $n=7$ the ratio is $16/35$ and $\nu_2(6!)=4$. Keeping a tile of relative width $16/35$ forces another such tile even if all six others may be redesigned.
+
+\key{A stronger statement for the project.} Start in any of the eight sectors of §6. Leave a unit trapezoid at the top and use the preceding construction on the box of weight $n=k-1$ below it. Call either of the two final parallelograms $F$. Either starting direction is allowed.
+
+In any rational equal-area grid tiling of that sector with at most one tile other than a parallelogram, the presence of a tile congruent to $F$ forces another tile congruent to $F$. The copy may move or turn. The non-parallelogram may move too.
+
+\pg{9\quad Why changing the orientation cannot help}
+\key{The two boxes.} The horizontal boundary argument of §6, now with no $T,G$ prescribed, forces a single tile with full-width horizontal bottom and no horizontal top. By convexity and the three directions this tile lies between a horizontal bottom and a diagonal top, with its other sides on $x=0,W$. Its right side has length $A/W-W/2>0$ since $24k^2<P$.
+
+It leaves up to two parallelograms of width $W$, one below and one above. In the upper one the transverse direction is diagonal, with $x$ still ranging over $[0,W]$. The extreme-side argument of §4, applied in the corresponding two directions, makes each tiling a coordinate rectangle tiling. A nonempty component of weight $m$ containing the retained tile has dimensions
+\[
+ W=12k/P,\qquad H_m=mA/W=m/(4k),\qquad 1\le m\le n=k-1.
+\]
+
+\key{Matching the directions.} By the bound in §2, each normalized side length is a unit at $P$ since $P>m$ and the normalized product is $1/m$. For $m=1,2$ this follows directly, or by the same proof with the empty sum. The two actual side lengths thus have exponents $-1$ and 0 at $P$, respectively, in the $W$ and $H_m$ directions. This holds for the original $F$ as well. A congruence, even a reflection, must match the two lengths by their distinct exponents.
+
+\key{If odd steps shortened $W$.} The relative length in the new component is still $R_n$. Its exponent is $\nu_2((n-1)!)\ge\nu_2((m-1)!)$.
+
+\key{If odd steps shortened the other side.} The new relative length is $H_n R_n/H_m=nR_n/m$. Its exponent is
+\[
+ \nu_2(n!)-\nu_2(m)\ \ge\ \nu_2((m-1)!).
+\]
+In both cases the exponents are positive for these eight inputs even if $m\le2$, ruling out such small components. For $m\ge3$ the upper bound of §2 forces equality. The extremal side lemma now supplies the promised mate.\fin
+
+\key{Scope.} This excludes a whole class of repairs to the one-pair construction. It leaves open tilings that discard both copies or use further non-parallelograms. It does not establish a general prime-count obstruction.
+\clearpage\input{review}\end{document}

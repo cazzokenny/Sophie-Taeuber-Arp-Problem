@@ -1,0 +1,226 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[left=23mm,right=23mm,top=24mm,bottom=23mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor,fancyhdr,tikz}
+\usepackage[T1]{fontenc}
+\usepackage[expansion=false]{microtype}
+\usepackage[bookmarks=false,hidelinks]{hyperref}
+\hypersetup{pdftitle={Arithmetic exclusion at seven and eight tiles},pdfauthor={Hexagon Studies, private supplement}}
+\definecolor{fog}{HTML}{D6E5E4}\definecolor{clay}{HTML}{EB9D59}
+\definecolor{sand}{HTML}{F7E6C6}\definecolor{leaf}{HTML}{5AB887}
+\definecolor{water}{HTML}{5DA8E0}
+\definecolor{ink}{HTML}{183346}\definecolor{sea}{HTML}{006A61}
+\definecolor{warn}{HTML}{964A1F}\definecolor{shade}{HTML}{ECF5F1}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{sea} HEXAGON STUDIES \quad / \quad STUDY 01}
+\fancyhead[R]{\small\sffamily\color{ink} SUPPLEMENT \quad / \quad 19 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{warn} Private review \quad / \quad 3110-module edition}
+\fancyfoot[R]{\small\sffamily\bfseries\color{sea}\thepage\quad / \quad 8}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}\linespread{1.15}
+\newcommand{\head}[1]{\par{\Large\sffamily\bfseries\color{ink}#1\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\large\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\R}{\mathbb Z_{(p)}}
+\newcommand{\dx}{d_x}\newcommand{\dz}{d_z}
+\newcommand{\entry}[1]{\par\vfill{\color{sea}\hrule}\vspace{4pt}{\footnotesize\sffamily\color{sea} Lean 4.28.0 \quad #1\par}}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\newcommand{\boxx}{\mathcal{R}}
+\newcommand{\cf}[1]{{\color{sea}\bfseries #1}}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\raggedbottom
+\begin{document}
+\color{ink}
+\head{Arithmetic exclusion at seven and eight tiles}
+{\large\sffamily\color{sea}Study 01 \quad / \quad the minimum number of tiles}\par
+\smallskip
+A regular hexagon on the triangular lattice has positive integral side $s$. Each tile is a convex lattice polygon whose sides follow the three grid directions. We require equal areas and forbid every congruent pair, including reflected copies.
+
+\sub{The finite implication}
+The Lean kernel has checked the following implication. Take a finite array of algebra certificates and two lists of proof records, one list for each order. If every algebra entry passes and the records pass for all direction tables of the two fixed disk lists, then the minimum number of tiles is nine. The existing nine-tile constructions work at every positive multiple of either $504$ or $4788$.
+
+\sub{The two levels of verification}
+The compiled Lean programs accepted the full collection of $525{,}819$ tables and the entire archive of $16{,}597$ systems. They also linked every nonlinear branch to its exact input equations. The kernel separately checked all $1{,}005$ univariate system certificates, $35$ individual table exclusions and the general soundness proofs. The full computation remains to be certified in the kernel.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.20}
+\begin{tabular}{lrrr}
+\hline
+Disjoint disposition & Seven & Eight & Total\\
+\hline
+Linear certificate &17,363&467,687&485,050\\
+Contact symmetry &115&247&362\\
+Forced congruence &0&22&22\\
+Additional linear cut &0&4&4\\
+Area equations &4,388&35,993&40,381\\
+\hline
+All tables &21,866&503,953&525,819\\
+\hline
+\end{tabular}
+\end{center}
+
+The side remains a variable throughout. The separate task of classifying nine-tile dissections through side $504$ does not enter this exclusion.
+\entry{Check102.fromBoolean, Check102.minimum, Unary103.minimum}
+\newpage
+
+\head{1. Recovering coordinates from contacts}
+A disk records the cyclic tile labels at every interior junction. A direction table $X$ assigns gaps and oriented normals to its contacts. The preceding geometric reduction gives lists of $18$ disks for seven tiles and $180$ for eight, after reflection. An actual dissection must realize one of the resulting tables and must have no contact symmetry that moves tile labels.
+
+\sub{A certificate for a coordinate change}
+Write $P$ for the vector of the two coordinates at each junction. The proposed free coordinates are normal evaluations $u_i(P)$. A paired contact supplies a linear form $e_j(P)$ which must vanish. Let $E$ be the column of forms consisting of the $u_i$ followed by the $e_j$. The checker verifies one identity per coordinate
+\[
+                 M E(P) = P .
+\]
+It compares integer linear forms coefficient by coefficient. Substitution of the contact equations leaves only the first columns of $M$. They recover $P$ exactly from $u$. In particular, no independent assumption about the proposed rank or choice of coordinates is required.
+
+\sub{Forcing a sign}
+Let $L$ be a list of linear forms known to be nonnegative. A forced branch proves $f>0$ by a weighted linear contradiction under $f\le0$, with strict slack tracked separately. A free split takes both $f\le0$ and $f\ge0$. The overlap retains points on the cutting hyperplane. A direct contradiction can close a branch without any area equations.
+
+The Lean theorem for a tree is proved by induction. At a forced step it extends $L$ by the verified form. At a split it uses the sign of the actual coordinate evaluation. At each leaf it reconstructs the equations using that branch's $L$.
+\entry{Chart99.fill, exactForm, sign, seeds, walkSound, reject}
+\newpage
+
+\head{2. From a tile to an area equation}
+For each tile and each of six normals the reconstruction supplies two candidate bounds. A certificate names the smaller one. To justify the choice it writes the difference, in the appropriate order, as a sum of forms already known to be nonnegative. This verifies the minimum even in the equality case.
+
+\sub{The area polynomial}
+Let $b_0,\ldots,b_5$ denote the six selected support bounds divided by the side $s$. Use the coordinates
+\[
+\begin{aligned}
+ U&=b_4+b_1, & V&=b_0+b_3,\\
+ H&=b_1+b_3-b_2, & J&=b_4+b_0-b_5 .
+\end{aligned}
+\]
+The doubled coordinate area is the area of the enclosing parallelogram less the two corner contributions. Equal area for $k$ pieces gives the polynomial
+\[
+             k(2UV-H^2-J^2)-6=0 .
+\]
+The proof multiplies back by $s^2$ and uses $s>0$. Each normalized free coordinate is rational because the original junction coordinates are integral.
+
+\sub{Exact matching at a leaf}
+The stored variable order is checked as a permutation. Coefficients of each quadratic are read against the upper triangle of products of $(x_0,\ldots,x_{m-1},1)$. Substituting the selected bounds into the displayed identity must give every stored polynomial in order. If the certificate requires strict positivity, its designated affine expression must also coincide with a strict geometric constraint.
+
+An identifier directs a lookup. These polynomial identities are what allow the conclusion to transfer to $X$. The branch can use any subset of tiles whose equations suffice for a contradiction.
+\entry{Chart99.lesser, exactArea, encodeValue, vanishes, noLeaf}
+\newpage
+
+\head{3. Checking a polynomial consequence}
+Let $P$ be the list of area equations and suppose that $x$ is a common rational zero. A sequence of instructions builds a second list $B$. Each step selects an original row or combines two earlier rows after multiplication by monomials and integer coefficients. It may reduce the result by earlier rows. The invariant is that every member of $B$ vanishes at $x$.
+
+\sub{Division without a lost factor}
+During reduction a pair $(A,d)$ represents the value $A(x)/d$, where $d$ is a nonzero integer. Given $f\in B$, a monomial $m$ and integers $b\ne0,c$, one update is
+\[
+             (A,d)\longmapsto (bA+c\,m f,\ bd).
+\]
+It preserves the represented value. Removing common content is permitted only with the corresponding division of the denominator. The nonzero-denominator proof also covers a stop at the reduction limit.
+
+\sub{Evaluating the eliminant}
+Let $F(T)$ be the product of the supplied factors and let $H$ be a variable or an affine expression. Horner evaluation starts with zero and processes coefficients in descending degree. For coefficient $a$ it forms $(HA+ad,d)$ and reduces again. Thus the final pair represents $F(H(x))$.
+
+Acceptance requires a zero numerator and a separate exclusion proof for each factor. Neither the completeness of a computed basis nor a claim that an enumerated list contains all algebraic solutions is a premise. A poor choice of instructions may fail to reduce the numerator to zero. Such a failure provides no exclusion.
+
+The archive reaches degree $128$ and a coefficient with $1{,}050$ decimal digits. All coefficient operations in this check are exact.
+\entry{Sparse97.updateOk, chainZero, hornerOk, exclude, rejectEntry}
+\newpage
+
+\head{4. Rational roots and sign constraints}
+For an integer polynomial $G$ of degree $d$ let $G^*(a,b)$ be its homogenization. A rational root in lowest terms would give a primitive integer pair $(a,b)$ with $G^*(a,b)=0$. At any prime $p$ the two coordinates cannot both vanish modulo $p$.
+
+\sub{A projective test}
+The checker verifies primality and tests $G^*(j,1)$ for $0\le j<p$, together with $G^*(1,0)$. Multiplication by a nonzero residue scales the value by its $d$th power. This proves that these $p+1$ directions suffice, including rational candidates with denominator divisible by $p$.
+
+One seven-tile table gives $G(T)=7T^2+14T+1$. The following row is a complete calculation modulo five.
+\begin{center}
+\renewcommand{\arraystretch}{1.22}
+\begin{tabular}{lrrrrrr}
+\hline
+Direction $(a,b)$ & $(0,1)$ & $(1,1)$ & $(2,1)$ & $(3,1)$ & $(4,1)$ & $(1,0)$\\
+\hline
+$G^*(a,b)\bmod 5$ &1&2&2&1&4&2\\
+\hline
+\end{tabular}
+\end{center}
+All six residues are nonzero. This is the obstruction in the literal proof \id{ChartProof03}, on disk 33 with historical ordinal 874.
+
+\sub{An eight-tile example}
+In \id{ChartProof05} the projection is $T=1-x_0>0$. After 23 instructions the product has a linear factor $9+10T$ and factors of degrees four and five, checked at primes 17 and 23. The rational zero $-9/10$ of the first factor is forbidden by the strict inequality. A sign certificate is essential here. The argument only excludes zeros compatible with the geometry.
+
+Different factors may use different primes. There is no requirement to find a common prime for the product.
+\entry{Prime98.projective, noZero \quad / \quad Local102.ChartProof03 and ChartProof05}
+\newpage
+\head{5. Two reductions checked in the kernel}
+\sub{One decisive equation}
+In $996$ univariate records a single original row already supplies the contradiction. Across these records there are $31$ distinct combinations of variable count, selected row, projection and factor data. Let $A$ and $B$ be arbitrary lists of surrounding rows and let $q$ be decisive. Selecting row $|A|$ from
+\[
+                    A\mathbin{+\!\!+}[q]\mathbin{+\!\!+}B
+\]
+gives exactly $q$. The sole instruction selects that row without further reduction. The acceptance test therefore has the same value as it does on $[q]$. The proof holds for arbitrary $A$ and $B$.
+
+Each record preserves the other rows as signed coefficients packed in base $256$. The independent inventory decodes the complete records and compares them with the archive. The nine other univariate records require between seven and 29 instructions. Each was evaluated separately by the kernel.
+
+The resulting list has length $1{,}005$. An eight-stage partition by bits of the numeric key, followed by direct duplicate checks within each class, proves that its keys are distinct. The reuse theorem requires agreement of the key and the full entry.
+
+\sub{When equality forces congruence}
+At eight tiles, 22 tables on 13 canonical maps have a different obstruction. Two inequalities per free coordinate force $D u_i=s n_i$ with a common $D>0$. Homogeneity propagates the identities to every reconstructed support. Positive scaling commutes with taking a minimum, so tightening the supports preserves the identities.
+
+The certificate gives two different tile indices and one of the twelve dihedral actions. The reconstructed shapes at scale $D$ agree under that action up to translation. Scaling back gives a congruent pair in the proposed dissection, contradicting perfection. All 22 tables have individual kernel proofs.
+
+\entry{Unary103.invariant, result, distinct \quad / \quad Lock100.collision, rejected}
+\newpage
+
+\head{6. Matching the two enumerations}
+For each retained disk the Lean traversal produces a list of tables. A table is identified by the disk together with the digits for every gap and direction, in the specified order. The old enumerator used a different traversal. Among the $40{,}769$ residual tables after linear testing, just one has the same ordinal in both traversals.
+
+\sub{Independent accounting}
+After removing the $362$ applicable contact symmetries, the entries below remain. The column $r$ counts the tiles meeting the rim. Map numbers identify equivalence classes in the independent search. The last column counts distinct system identifiers after branching.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{ccrrrrr}
+\hline
+$k$ & $r$ & Tables & Equality & Extra cuts & Maps & Systems\\
+\hline
+7&5&678&0&0&348&362\\
+7&6&3,578&0&0&813&825\\
+7&7&132&0&0&106&117\\
+8&5&660&4&0&330&335\\
+8&6&18,782&18&4&7,641&7,874\\
+8&7&15,731&0&0&6,111&6,180\\
+8&8&846&0&0&591&667\\
+\hline
+\multicolumn{2}{c}{Total}&40,407&22&4&15,940&16,360\\
+\hline
+\end{tabular}
+\end{center}
+The $40{,}381$ area tables use $971$ binary splits. There are $41{,}352$ leaf visits, since the same system can serve several tables. The independent inventory checks the partition by full codes, the changes of ordinal, all the leaf references and the literal examples.
+
+A separate compiled pass through the original archive covered $366{,}205$ maps at orders five through eight. Its $16{,}597$ systems include 237 outside the reduced search. All $25$ rational candidates in the original 22 exceptional systems failed feasibility. The new checker uses the signed polynomial argument on page 5.
+\entry{RunCharts.lean, RunDisk.lean \quad / \quad counts.log, disks.log, original.log}
+\newpage
+
+\head{7. What remains to formalize}
+\sub{A complete compiled run}
+The combined pass constructs the direction list again from each disk. It checks a sequence of records against the actual list, in order. A missing record, an extra record or any rejected certificate fails the check. Each of the 198 blocks was accepted. An independent algebra pass checked every entry. Six deliberately spoiled inputs were rejected.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{lrrr}
+\hline
+Certificate type & Archive & Used entries & Leaf visits\\
+\hline
+Matrix elimination &15,570&15,352&38,951\\
+Direct or derived univariate &1,005&993&2,370\\
+Strict positivity &22&15&31\\
+\hline
+Total &16,597&16,360&41,352\\
+\hline
+\end{tabular}
+\end{center}
+
+\sub{The outstanding Lean goals}
+For a chosen database $B$, \id{Unary103.Other} asks for acceptance of the entries outside the checked unary list. It is enough to supply the entries actually used. At the table level, \id{Check102.Seven} and \id{Check102.Eight} ask for an accepted block on each fixed disk. The alternative \id{Check102.Left} permits direct use of 35 previously proved literal exclusions.
+
+The 35 consist of the 22 congruence cases, four extra linear cuts and nine nonlinear examples. The nine include split trees and a signed projection. They are already included in the counts on page 1. The kernel has checked the implications and these separate computations. A proof closing all three remaining hypotheses is still required.
+
+The new layer has 79 proof modules and 221 named results. The 144 dependency checks trace the proofs through the arithmetic and geometric reductions. The archive records an independent kernel replay for every new module.
+\entry{Unary103.minimum, pointwise \quad / \quad Remainder.lean, AuditArea.lean}
+\end{document}

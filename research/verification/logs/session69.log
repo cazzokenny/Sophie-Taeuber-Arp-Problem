@@ -1,0 +1,79 @@
+Private verification 2602   19 December 2026
+Lean 4.28.0   x86_64-unknown-linux-gnu   7e01a1bf5c70fc6167d49c345d3bf80596e9a79b
+The 184 new non-root modules have 8496 lines and 462 theorem headers, including helpers and certificates.
+All 2418 prior non-root sources have identical SHA-256 hashes.
+All 3581 earlier indexed types and dependency reports agree byte for byte.
+Non-root source lines 311303. The two roots add 555 lines.
+The primary check compiled the additions with Lean and rebuilt the Plus root.
+A separate directory reused earlier prerequisites. Lake compiled every new module and the updated Plus root.
+The final lake build Plus succeeded with 2606 jobs. No warnings in the added modules.
+Verbose kernel replay covered every one of the 2602 non-root modules.
+replay69.log inventories successful leanchecker processes by source digest in index order.
+Both roots were replayed. Success leaves roots69.log empty.
+second69.log records the second build by source digest. Roots, AuditAll, Trace69, Controls69 and Claims matched byte for byte.
+The Claims transcript used 35 primary and 38 secondary batches of complete check/axiom pairs, reassembled in order.
+4109 references, 3711 distinct names and 122 of 122 indexed statements with references.
+143173 declarations including 107976 theorem entries and 35197 other entries. These include generated entries.
+The combined dependencies of theorems and other declarations are propext, Classical.choice and Quot.sound.
+Eight proof dependency checks passed. Dual69.extract reaches all 20 Y, 42 Z and 68 ring row proofs.
+Five control groups include accepted and rejected cases.
+All 48 Python checks passed, including independent checks of the nine-piece polynomial identities.
+For k in {7,8,9} all disconnected cases have been excluded at every positive integral side.
+The disk generation, full coverage of the metric cases and final exclusions remain open in Lean.
+Items 01.01 and 02.01 remain partial. Construction at 504 and conditional classification are retained.
+87 proved, 34 partial, 1 conditional count and 0 wholly unmatched. Of 39 studies, 16 have all tracked items matched.
+FaceCycles is one supplementary module outside the 2602 core count.
+Its 1449 lines and the new core modules total 9945 lines excluding the roots.
+Two independent builds gave identical leanchecker, #print axioms and Audit transcripts.
+The supplemental audit checked 86 named theorems and 17 dependency paths.
+It inspected 312 declarations, including generated declarations. Both classes have only the same three standard dependencies.
+Fan70.extract constructs the oriented faces and proves the interior and boundary link conclusions.
+The added incidence proof leaves both parent entries partial.
+SHA-256 for cross-checks
+880612beea5326eb3061418c40c9e6334c0cad31ef9034b70f4d29db2271cecf  README.md
+f06173464d13741cf9b1e8e3520431fe3136f2e24fd3bc2701ba38ce7b2131ad  说明.md
+45cc186b8232bcf804fce39929364548e4315808e82c60a80bb6263f16775aed  verify.sh
+febc832df2adf75f1a94b239db93e30341b767132df06cb085c8a2bb4e709b04  src/Plus.lean
+15782426e18772dd08e99d161665bfb8e185426f2941fab66d0a48c5d88bce9d  src/Poly.lean
+8e7ebe10f3033b7c4adadf436344f64884f52a942808fec66c9b4fcf532b9944  audit/NETWORKS.md
+4ae9fb48e6093e8158211b09365e88adeeb30487f3837e8cfa5cff828b8e2407  audit/Study01-02-Networks.pdf
+fa884c25d2618779b20f422d26416eb7c44ffdfc5c281d1d57c6dbbf1edc0e8d  audit/Study01-02-Networks.tex
+d6daa5f87598f45892184815a06dc9e5b7893bbcfd1e9fdfe21c640cee1aea97  audit/network69.py
+0896d94265f0c425cc2b814f0df2055f8ac233820764872c6e94844bb39d3ce7  extension/Audit.lean
+d31d85d778c8dbb1f742a701648ec705950b00f63ecd20d4c2bcadc6e9cfabdf  extension/FaceCycles.lean
+323c440d65b1388080515daf800c271bb6ec9e9eb2108642a74c480af7c9dda4  extension/README.md
+6054f8d469a3ec27ea4dcf847871e3b010482e43e7283745aee960ae4850984b  extension/check.sh
+37df853515e038e4395cdb97abc834275b8fbf9b2e829f487b28b93c5002dad7  extension/claims.txt
+c0b8dfca3f7770acefd27743e3589501f711c537c853078fb45fd691fd323aaa  extension/face.log
+36494965e6541b463f539781253329985ab6c499565e3a1741ee7aabc8fcf39f  extension/references.csv
+23fd87dce3736eaf0ffcaf46c3057c14c3076c743ac4d2d52b435159a8142c1a  extension/replay.log
+8af344326d4f9f909e784987b1f6bafc7e11fa0772a21a75083707f658b4596c  extension/verification.log
+76c63f74fe5e94c2c38f1869f8bfa2ea23843faea43f8dac87d3dc5c70f8470b  index/AuditAll.lean
+cc04bb737c8145197184d7c5c83c249944858dd029c2fe32f3877aa12fd4de66  index/Claims.lean
+53b28b6c3104f2ceeda16f49748fcb019a7512959fea295458c10a75d27f8efc  index/Claims.txt
+c5d439221d76b3e31807959e91d277ba50a79a396d4238ed6d787ad3cd7171fd  index/Controls66.lean
+d6dfc534ac98e5ad7684a9b64be0ab9afcab175b99d3d0c27a91ae15b51deaf7  index/Controls67.lean
+92608a57cfe8e34231f68dd8f74cd14714f16dcaaed4b2f0fde61689f8c3fd63  index/Controls68.lean
+d01610e1100d78e6d90b4536f14157b036dcae2f52b09b9b20bf94a413bae425  index/Controls69.lean
+6b5333ba0d73d00ab2ba2b598252fb1cbac6ad23e308540316469e69714222df  index/Roots.lean
+c7a2b19f10c52f3f8efb2661ea2027b4b689470c8af8319a71c99249bf501a91  index/Trace66.lean
+890e18b338fda5784d03e3706f00b5e47de680b6aa927b346b437a3a531fcc80  index/Trace67.lean
+2ef8d539d72ce3b7ae00c35f9dcf453bbff4a4144719792ffe082969bbdc1dd4  index/Trace68.lean
+3d673f7daec5145b58c000efd8d4b769d29c9adf89d67493a5f03b9e6eb8939b  index/Trace69.lean
+49959661db1814decf0c70bfbe82e7616d57c1bc10bbcaf2288a4d1a75624cb1  index/declarations.csv
+fe36fc851dd8ffacb66296bd17da50874b69df5287294ef64255f538da87c8fa  index/edition.csv
+fdc8161e801183fd78e0d99f467336e0a1bb63e1cb44053c453b93b12c1b4c19  index/matched.tsv
+21504fe4e9ece5619b8fbf349da809f2e3da2353e4ebe7a0a2c8e6b1a1f5ce27  index/outstanding-zh.csv
+276c577a2d7755a8ab88826ea1ad33d368fd7530d66522ad9fc5e71f9734cf8c  index/papers-zh.csv
+5384f9ac85672f67953640d2b26be15c4d7a11840d6298c896a15dc4673444af  index/release-zh.csv
+53fe1e179dd382172e14f384704dca3cb8f97ec3d8958c65ffdd9214b1b1987b  index/replay.csv
+fc3dca8d21391920d4d76df636be050105f5bbdcee7a8622c19d6fd10b413b9a  index/sites.csv
+b5a96b1ea27518f0bf1c158893731b930fb208e96fddb62204689cbbd5aa7194  index/statements.csv
+4d8d621e864157303fe7be3a9238037fe5ffb6c0df9a2d3acdda3743782d1a9b  logs/axioms69.log
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  logs/roots69.log
+b0c9db7fe0b7a46fe548c844f2018eda2a86694c42bad5b76762725a16514f2e  logs/network69.log
+1b59eed753fbfb1a6d163c37b24abd8f65891a9650f1030e46dcb6594ab7f8f6  logs/trace69.log
+6e1f41feacbed81c8269278f18bebe2df2d17058c902c82eb0e5bfab3bac2698  logs/controls69.log
+8f64b61d54033e8f1d1eb03cb20fe0a7dc52526933bfca247607fd820a702783  logs/replay69.log
+7944ba6d128428438af42855ca14d623f962c06822072fa9477de23a1234b126  logs/recheck69.log
+7ff035f64428c3238df0ea389a815f8709fcf466d85f038fb16b2d594e927966  logs/second69.log

@@ -1,0 +1,321 @@
+% Compile twice with xelatex from the directory containing this file.
+\documentclass[11pt,a4paper,reqno]{amsart}
+\usepackage[no-math]{fontspec}
+\setmainfont{Latin Modern Roman}[SmallCapsFont=Latin Modern Roman Caps]
+\usepackage{amsmath,amssymb,mathtools,booktabs,graphicx}
+
+\usepackage{fancyvrb}
+\usepackage[a4paper,textwidth=156mm,textheight=239mm,heightrounded,centering,headheight=14pt,headsep=14pt]{geometry}
+\usepackage{xcolor}
+\definecolor{links}{HTML}{125B63}
+\usepackage[colorlinks,linkcolor=links,citecolor=links,urlcolor=links,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={Restricted cuts at prime counts},pdfauthor={}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\A}{\mathcal A}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\bd}{\partial H}
+\newcommand{\file}[1]{\nolinkurl{#1}}
+\newcommand{\dd}{\det}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\allowdisplaybreaks[1]
+\newcommand{\Pp}{\mathcal P}
+
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\pos}[1]{(#1)_+}
+\title[Restricted cuts at prime counts]{Restricted cuts at prime counts in a regular hexagon}
+\date{Research manuscript 06 $\cdot$ Revised 17 December 2026}
+\begin{document}
+\begin{abstract}
+At a prime count $p\ge11$, two arms of a three-way cut that are recursively subdivided parallel to their sides force a loss of at least two shapes. We prove a rigidity theorem for a second three-way cut and rule out a family of zigzag subdivisions of arbitrary length. A local example at $p=139$ shows the effect of a change in the allowed cuts.
+\end{abstract}
+\maketitle
+\section{Why the cutting rule matters}
+Work in the setting of Rold\'an~\cite{roldan}. Reflections are allowed. Use unit vectors making a $60^\circ$ angle, $z=x+y$, and the parent
+$H=\{\max(|x|,|y|,|z|)\le1\}$. Put $A=3/p$. A compatible region has area $jA$ for an integer $j>0$, its weight. All vertices are rational and all edges follow the grid. Write $G_c=H\cap\{x,z\le c\}$. In the notation of the coprime-count paper~\cite{new}, let $P(w,h,d)$ denote the box $[0,w]\times[0,h]$ clipped by $X+Y\le w+h-d$.
+When an edge of length $L_j$ is used for a strip of area $A$ away from the clip, the next perpendicular-coordinate span is
+\begin{equation}\label{rec}
+ L_{j-1}=((j-1)A+d^2/2)/L_j.
+\end{equation}
+We use the following construction proved in~\cite{new}.
+\begin{theorem}[Alternating strips]\label{main}
+For every prime $p\ge11$ a full Y with two arms of weight $\lfloor p/3\rfloor$ followed by alternating strips gives exactly $p-2$ shapes. Each arm contributes a repeated pair.
+\end{theorem}
+For $p\ge73$ the same paper gives $p$ shapes by replacing the last strips with rectangular tilings. This isolates the role of the recursive restriction in Corollary~\ref{sharp}. The following local example predates that replacement.
+\section{A perfect arm at the target area for 139}
+An arm of weight $j$ means $R_j=[0,jA]\times[0,1]$ up to
+isometry. An alternating sequence of strips in a parallelogram
+always ends in a repeated pair. A change of layout can remove that
+pair locally.
+
+\begin{proposition}\label{arm}
+At $p=139$, the parallelogram $R_{18}$ admits a perfect subdivision
+into eighteen pieces of area $3/139$.
+\end{proposition}
+\begin{proof}
+Set $A=3/139$. First take four alternating strips, starting along
+the side of length $18A$. The remaining parallelogram has sides
+\[
+ w=18A\frac{16}{17}\frac{14}{15}=\frac{4032}{11815},
+ \qquad h=\frac{14A}{w}=\frac{85}{96}.
+\]
+Translate its lower left vertex to the origin. Set
+$s=6A=18/139$ and $t=1/6-s/2=85/834$.
+A junction at $(s,t)$ with rays $(1,0),(-1,1),(0,-1)$
+gives a box, a trapezoid and a pentagon. Indeed $s+t<h$ and
+\[
+  (w-s)t=A,\qquad s(s+2t)/2=A .
+\]
+The trapezoid has vertices $(0,0),(s,0),(s,t),(0,s+t)$.
+After a half-turn the pentagon is $P(w,h-t,s)$ of weight $12$.
+Take eleven alternating strips there starting along $w$.
+For an explicit finite check, set $L_{12}=w$ and use
+\eqref{rec} with $d=s$. Direct rational comparison gives
+$\min_i L_i=L_2>138/1000>s$. For the four initial strips,
+the new box and the eleven final strips, the respective values of
+$\lfloor 1000\max(L,A/L)\rfloor$ are
+\[
+ 388,944,365,885,\quad 211,\quad
+ 341,720,311,650,278,573,240,483,195,373,156 .
+\]
+They are all distinct.
+The trapezoid has three edge directions, whereas every
+parallelogram has two. The pentagon is the only five-sided tile.
+These comparisons are also checked from the vertex lists in the
+accompanying program.
+\end{proof}
+\begin{center}
+\includegraphics[width=.84\linewidth]{arm139.pdf}
+\end{center}
+\noindent
+The choice of prime can be recovered from the area equations.
+Setting $s=6A$ forces $t=1/6-s/2$ and $w=s+A/t$.
+Thus $1344/85=w/A=6+6p/(p-54)$, giving $p=139$.
+Using this arm as $U$ would require $c=85/139$ and another
+weight-$18$ arm with a disjoint set of shapes. Theorem~\ref{main}
+uses weight $46$ at this prime. The two constructions do not
+automatically combine.
+
+
+\section{Successive three-way cuts}
+A \emph{full Y} in a region consists of three straight segments in
+lattice directions, spaced $120^\circ$ apart, from an interior point
+to the boundary. Only rational junctions are considered. We recall
+the first step from our previous notes~\cite{prev}.
+
+\begin{lemma}\label{first}
+Up to symmetry a compatible full Y in $H$ has rays
+$(1,0),(-1,1),(0,-1)$ at $(c,0)$, where $c=1-mA$ and
+$1\le m<p/3$ is an integer. The regions are $R_m,R_m,G_c$.
+\end{lemma}
+\begin{proof}
+By symmetry take the indicated directions and apex $(u,v)$
+with $u,v\ge0$ and $u+v<1$. The sectors $\{y\ge v,z\ge u+v\}$ and
+$\{x\le u,z\le u+v\}$ inside $H$ have areas
+$iA=(1-v)(1-u-v)$ and $jA=1+2u+v-v^2/2$.
+Eliminating $u$ gives
+$p(v^3+v^2-8v+6)=6j(1-v)+12i$.
+Writing $v=a/b$ in lowest terms gives $b^2\mid p$, hence $v=0$.
+The two equal parallelograms have width $1-u=iA$.
+\end{proof}
+
+\begin{theorem}\label{nested}
+Let $p\ge11$ be prime, $1\le m<p/3$ integral and $c=1-mA$.
+Up to a symmetry of $G_c$, every compatible full Y in $G_c$
+has the same directions as in Lemma~\ref{first} and apex $(u,0)$
+with $0<u<c$. It cuts off two congruent parallelograms $R_j$,
+where $j=(c-u)/A$, leaving $G_u$.
+\end{theorem}
+\begin{proof}
+The half-turn $(x,y)\mapsto(c-1-x,-y)$ and reflection
+$(x,y)\mapsto(x+y,-y)$ preserve $G_c$. They let us choose the
+stated directions and take the apex $(u,v)$ with $0\le v<1$.
+Write
+\[
+ d=mA,\qquad h=2-d=1+c,\qquad X=1+u,\qquad Y=X+v.
+\]
+Thus $0<X\le Y<h$. For $a_+=\max(a,0)$, the areas on
+$\{x\le u,z\le u+v\}$ and $\{y\ge v,z\ge u+v\}$ inside $G_c$ are
+\begin{align*}
+ jA&=XY-\tfrac12\big(\pos{X-1}^2+\pos{Y-1}^2\big),\\
+ iA&=(h-Y)(1-v)-\tfrac12\pos{1-Y}^2.
+\end{align*}
+For the first equation use a box in $(x,z)$ and subtract the corners
+with $|z-x|>1$. For the second use $(z,y)$ and remove $z-y<-1$.
+
+If $X\ge1$, elimination gives
+\[
+ 4iA=(4c+2-2jA-2v-v^2)(1-v).
+\]
+The same denominator argument as in Lemma~\ref{first} gives $v=0$.
+The arms then have sides $1,c-u$, and $u=0$ would force
+$p/3-m$ to be integral. This is the asserted configuration.
+
+Assume $X<1$. If $Y=1$ then $X=jA$ and $i=cj$, impossible
+since $0<j<p$ and the reduced denominator of $c$ is $p$.
+If $Y>1$ or $Y<1$, respectively, eliminate $X$ to obtain
+\begin{align}
+ Y^3-hY^2-(1+2(i+j)A)Y+h(1+2jA)&=0,\label{high}\\
+ Y^3-2hY^2+(2h-1-2(i+j)A)Y+2hjA&=0.\label{low}
+\end{align}
+For either cubic the variable $l=pY$ satisfies a monic integral
+polynomial. Thus $l$ is integral. Reduction modulo $p$ gives
+$l^2(l-ph)\equiv0$ in \eqref{high} and
+$l^2(l-2ph)\equiv0$ in \eqref{low}.
+In \eqref{high} the interval $p<l<ph<2p$ contains neither
+possible residue.
+
+In \eqref{low}, $0<l<p$ leaves only $Y=1-2d$ or $2-2d$
+when these values are in $(0,1)$. Now $X=jA/Y$. For $Y=1-2d$
+the second area equation becomes $iA=2d+(1+d)X$.
+Hence $p-6m$ divides $j(p+3m)$. Since $\gcd(p-6m,9m)=1$,
+we have $X=3j/(p-6m)\ge3$. For $Y=2-2d$ we get
+$2iA=-1+2d+2dX$, so $p-3m$ divides $9mj$.
+Here $\gcd(p-3m,9m)=1$ gives $X=3j/(2(p-3m))\ge3/2$.
+Both conclusions contradict $X<1$.
+\end{proof}
+
+The theorem iterates with $m$ replaced by $m+j$. It forces pairs of
+congruent \emph{regions}. Perfect refinements could still use different
+patterns inside the two members of a pair. Moreover, one may use
+layouts without any full Y.
+
+
+\begin{corollary}\label{sharp}
+For each prime $p\ge11$, the maximum number of shapes is exactly
+$p-2$ under the following restrictions. There is a full Y in $H$
+as in Lemma~\ref{first} with $m\ge2$, and each of the two arms
+is subdivided recursively by cuts parallel to its sides. The
+subdivision of $G_c$ is unrestricted.
+\end{corollary}
+\begin{proof}
+In the cut tree of either arm, a deepest splitting node has two
+terminal children. These are parallelograms of equal area sharing
+one full side, so they are congruent. The two arms give disjoint
+pairs. Even if the pairs have the same shape, deleting one member
+of each preserves all the shapes. Hence there are at most $p-2$
+classes, attained by Theorem~\ref{main}.
+\end{proof}
+
+\section{An obstruction for zigzag subdivisions}
+Here is a different attempt to avoid duplicate strips. In a
+parallelogram $[0,1]\times[0,b]$, $0<b\le1$, take a path from
+$y=0$ to $y=b$ with successive segments in direction $(0,1)$
+of lengths $V_0,\dots,V_n>0$ at abscissae
+$1>x_0>x_1>\dots>x_n>0$. Join consecutive segments by diagonals
+of direction $(-1,1)$. At the start of each diagonal draw a horizontal
+segment to the right side and at its end draw one to the left side.
+
+\begin{center}
+\includegraphics[width=.68\linewidth]{zigzag.pdf}
+
+\small The red path and green segments specify the layout.
+This sketch shows the incidences only.
+\end{center}
+
+\begin{theorem}\label{zig}
+For a prime $p\ge11$ and any $n\ge1$, this pattern admits no rational
+compatible subdivision, even if equal shapes are allowed and the
+regions have different positive integral weights.
+\end{theorem}
+
+\begin{proof}
+Set $x_{-1}=x_0$, $x_{n+1}=x_n$. The regions touching vertical
+segment $i$ from the left and right have weights $a_i,b_i$ with
+\begin{align*}
+ a_i A&=x_iV_i+\tfrac12(x_i^2-x_{i+1}^2),\\
+ b_i A&=(1-x_i)V_i+\tfrac12((1-x_i)^2-(1-x_{i-1})^2).
+\end{align*}
+These are a box and a possible trapezoidal extension on each side.
+Eliminating $V_i$ gives
+\begin{equation}\label{zigrec}
+ x_{i+1}^2=x_i^2-2Aa_i+
+ \frac{x_i}{1-x_i}\left(2Ab_i-(1-x_i)^2+(1-x_{i-1})^2\right).
+\end{equation}
+The half-turn about the center of the parallelogram reverses the path,
+interchanging the two ends. We will use the same estimates at both.
+
+\smallskip\noindent
+\emph{Propagation of denominators.}
+For a prime $q$ dividing at least one reduced denominator put
+$e=\max_i(-\nu_q(x_i))>0$ and $t_i=q^e x_i$. When $t_i$ is
+a unit at $q$, the ratio $x_i/(1-x_i)$ is $-1$ modulo $q^e$.
+Multiplying \eqref{zigrec} by $q^{2e}$ yields
+\begin{equation}\label{mod}
+ t_{i+1}^2\equiv 2t_i^2-t_{i-1}^2\pmod q
+ \qquad\text{if }t_i\not\equiv0\pmod q .
+\end{equation}
+Indeed $\nu_q(2A)\ge-1$. For $q=2$ and $e\ge2$ the same
+congruence holds modulo four.
+
+If a run of units meets either endpoint, it fills the entire path.
+This follows from the equal adjacent endpoint values and
+\eqref{mod}. An interior run starts after a zero and has squared
+residues $a,2a,3a,\dots$ up to the next zero, with $a\ne0$.
+For odd $q$ this would include all nonzero residues modulo $q$,
+which cannot all be squares. For $q=2$ an interior run must consist
+of a single odd unit between even neighbors. If $e\ge2$, this violates
+\eqref{mod} modulo four. Consequently every pole of maximum order
+propagates to all indices, unless
+$q=2$, $e=1$, and both endpoints are integral at $2$.
+
+\smallskip\noindent
+\emph{Endpoint differences.}
+Let $\Delta=x_0^2-x_1^2\in(0,1)$. At the first segment
+\begin{equation}\label{ep}
+ V_0=\frac{3b_0}{p(1-x_0)},\qquad
+ \Delta=\frac6p\left(a_0+b_0-\frac{b_0}{1-x_0}\right).
+\end{equation}
+Whenever a pole propagates, $1/(1-x_0)$ is integral at that prime.
+Thus $\Delta$ is integral away from $2,p$, has at most a simple
+pole at $p$, and is integral at $2$ except possibly in the exceptional
+case just described. If $\Delta$ is nonintegral at $2$, $x_0$ is
+integral there and $x_1$ has a simple pole, so $\nu_2(\Delta)=-2$.
+
+Suppose first no $x_i$ has a pole at $p$. Then $4\Delta$ is an
+integer, and $0<\Delta<1$ forces the exceptional case. Modulo four
+we have $4\Delta=(2x_0)^2-(2x_1)^2\equiv-1$. Hence $\Delta=3/4$,
+which implies $x_0-x_1>1/2$ since $x_0<1$. For $n=1$ the pole
+of $x_1$ at $2$ is impossible at an endpoint. For $n\ge2$ the
+last diagonal also rises by more than $1/2$, exceeding the total
+height bound.
+
+\smallskip\noindent
+\emph{A common pole at $p$.}
+In the remaining case all $x_i$ have a pole at $p$.
+Write $x_0=a/s$ in lowest terms, $s=pL$, $v=s-a$, so $\gcd(s,v)=1$.
+If $\Delta$ is integral at $2$ then $p\Delta$ is an integer.
+By \eqref{ep}, $6b_0/v$ is integral, giving
+$V_0=(6b_0/v)L/2\ge1/2$.
+
+Otherwise $s,L$ are odd and $4p\Delta$ is an odd integer.
+From $4p\Delta=24(a_0+b_0)-Ks$ we obtain
+$K=24b_0/v\in\Z$, odd, and $8\mid v$. Now
+\[
+ (2s x_1)^2=4(s-v)^2-24pL^2(a_0+b_0)+Kp^2 L^3
+             \equiv4+KL\pmod8 .
+\]
+The right side is an odd integer square, so $KL\equiv5\pmod8$.
+It follows that $V_0=KL/8\ge5/8$. In either case the half-turn
+gives $V_n\ge1/2$ as well. This contradicts
+$b=\sum_i V_i+x_0-x_n\le1$.
+\end{proof}
+
+\section{Checks and scope}
+The archived Prime-Gap program verifies the local example and the earlier full constructions. The restrictions in Corollary~\ref{sharp} are essential.
+\smallskip
+\noindent\textbf{Verification.} The Lean companion checks the 18-piece local example and full examples at $11,13,17,79,139$ with the two repeated pairs. The geometric exclusions here are proved on paper.
+\par\smallskip\noindent\textbf{Contributions.} CazzoKenny directed the prime-count investigation and pressed for a study of the third cutting direction. GPT-6.3 Astra developed the constructions and proof arguments, wrote the original verification programs and drafted the text. In Chat mode GPT-6.2 Sol contributed ideas and helped him read and interpret the drafts. The present revision and Lean companion were prepared with further AI assistance. This is a research draft awaiting external review.
+\begin{thebibliography}{9}
+\bibitem{new} \emph{Perfect partitions of a regular hexagon at counts coprime to six}, companion paper 07, Sections 2--3.
+\bibitem{roldan} \'E. Rold\'an, \emph{The Sophie Taeuber-Arp Problem:
+Partitioning Hexagons into Non-Congruent Convex Polyiamonds},
+\href{https://arxiv.org/abs/2612.12915v1}{arXiv:2612.12915v1} (2026).
+\bibitem{prev} \emph{Prime piece counts in perfect hexagon partitions
+and four families of elliptic curves}, project research draft,
+revised 17 December 2026, section on one or two junctions.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,26 @@
+SHA-256 checks passed
+N = 73 L = 478883927500343741769716625514074358009034668618707637620753779860597773529939200
+side counts {4: 71, 5: 2} vertices 149 twice area per tile 18849025974094888854859357359029385049185251148833587321971139103106162406344855169295641758707483529656788631252392472213452960057083606999626299038801838080000
+all pairs strictly distinguished and interior-disjoint: 2628 keys: 73
+repacked square with exact horizontal intervals: OK
+complementary incidence, integral cofactors, 300 gcds: OK
+73 polygons, 73 vertical slabs fully covered, 73 distinct edge-length multisets
+hex73.json sha256 = d7de983727c97d05598d921b793b09a9c4bca310209492a370b0005a41db91ad
+beta = 7/8 max width ratio below one = 384/385 2-adic range = [-8,5]
+i = 24 minimum |q u_i / u_j - 1|, j, id = (Fraction(123759, 16777216), 2, 13)
+i = 25 minimum |q u_i / u_j - 1|, j, id = (Fraction(3, 437), 19, 1)
+finite counts = 236 from 73 through 779 parallelograms checked = 100064
+all 236 finite counts, separate coordinate evaluation: OK
+template vertices: four corners and 46 T-junctions
+template area = 819624960000 width and height count = 48, subrectangle candidates = 7098
+incidence ranks = 13 12 zero cross-product: yes
+connected after all 91 two-vertex deletions
+connected after all 78 two-vertex deletions
+coarsest aligned partition in Q: 24 singleton classes
+Gram determinant = 296350 exterior cofactor = 161215 gcd = 5
+interior entries of T column 0: [69625, 56250, 35340, 20910, 14430, 6480, 7950, -1470, 3670, 5750, 1590, 2080, -6730, 8320, 13375, 30865, 31200, 7830, -17490, 48020, 335, 16150, 65510, 47685]
+all 300 gcd witnesses have lcm = 34927200000
+p=73, nonzero entries of u,v = 25 25
+p=73, high rank = 13, left nullity = 12, modular area and kernel: OK
+full hexagon, 24-tile U, resolution 1: {'size': 24, 'boundary_rank': 2, 'quadratic_rank': 2, 'I_to_J': 0, 'J_to_I': 1, 'full_I': 25, 'full_J': 50}
+All exact checks passed.

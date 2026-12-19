@@ -1,0 +1,138 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=23mm,right=23mm,top=24mm,bottom=23mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor,fancyhdr,tikz}
+\usepackage[T1]{fontenc}
+\usepackage[expansion=false]{microtype}
+\usepackage[bookmarks=false,hidelinks]{hyperref}
+\hypersetup{pdftitle={Interface graphs and convex coarsenings},pdfauthor={Hexagon Studies, private supplement}}
+\definecolor{fog}{HTML}{D6E5E4}\definecolor{clay}{HTML}{EB9D59}
+\definecolor{sand}{HTML}{F7E6C6}\definecolor{leaf}{HTML}{5AB887}
+\definecolor{water}{HTML}{5DA8E0}
+\definecolor{ink}{HTML}{183346}\definecolor{sea}{HTML}{006A61}
+\definecolor{warn}{HTML}{964A1F}\definecolor{shade}{HTML}{ECF5F1}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{sea} HEXAGON STUDIES \quad / \quad STUDIES 04 AND 05}
+\fancyhead[R]{\small\sffamily\color{ink} PROOF SUPPLEMENT \quad / \quad 18 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{warn} Private review \quad / \quad 857-module edition}
+\fancyfoot[R]{\small\sffamily\bfseries\color{sea}\thepage\quad / \quad 5}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\linespread{1.22}
+\newcommand{\head}[1]{\par{\Large\sffamily\bfseries\color{ink}#1\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\large\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\R}{\mathbb Z_{(p)}}
+\newcommand{\dx}{d_x}\newcommand{\dz}{d_z}
+\newcommand{\entry}[1]{\par\vfill{\color{sea}\hrule}\vspace{4pt}{\footnotesize\sffamily\color{sea} Lean 4.28.0 \quad #1\par}}
+\newcommand{\note}[1]{\par{\small\sffamily\color{warn}#1\par}}
+\newcommand{\tagline}[1]{\par{\small\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\spot}[1]{\fill[clay,draw=ink,line width=.35pt] #1 circle[radius=1.9pt];}
+\newcommand{\board}[1]{\begin{tikzpicture}[x={(1.95cm,0)},y={(.975cm,1.68875cm)},line join=round,line cap=round]
+ \filldraw[fill=shade,draw=ink,line width=.9pt] (1,0)--(0,1)--(-1,1)--(-1,0)--(0,-1)--(1,-1)--cycle;
+ #1\end{tikzpicture}}
+\begin{document}\color{ink}
+\head{Keeping one component of an interface graph}
+\tagline{Studies 04 and 05 \quad / \quad A constructive lattice proof}
+A subdivision of a convex triangular-grid polygon has straight internal interfaces. Delete the outer boundary, keep the free ends separate and suppress straight vertices of degree two. For each component write $v$ for the number of interior junctions, $e$ for the number of edges joining them and $r$ for the number of spokes. Set $g=e-v+1$.
+
+\sub{What survives after erasing the other components}
+For a chordless subdivision the retained component alone gives a convex coarsening into $r+g$ regions, each a union of whole input pieces. If $n$ is the original number of regions, the exact identities and bounds are
+\[
+        n-1=\sum_C(r_C+g_C-1),\qquad r_C\ge3,\qquad
+        v_C\le r_C+2g_C-2 .
+\]
+With no full Y or triangular union either, the nontrivial cases with $n\le5$ reduce to the following necessary graph types.
+
+\begin{center}
+\begin{tabular}{ccc}
+\board{\draw[sea,line width=1.35pt] (-1,.73)--(-.42,.15)--(-.42,-.58) (-.42,.15)--(.36,.15) (.36,.64)--(.36,.15)--(1,-.49);\spot{(-.42,.15)}\spot{(.36,.15)}}&
+\board{\draw[sea,line width=1.35pt] (-1,.32)--(-.5,-.18)--(-.5,-.5) (-.5,-.18)--(.22,-.18)--(.22,.34) (.22,-.18)--(1,-.96) (-.44,1)--(.22,.34)--(.66,.34);\spot{(-.5,-.18)}\spot{(.22,-.18)}\spot{(.22,.34)}}&
+\board{\draw[sea,line width=1.35pt] (-.28,-.28)--(.28,-.28)--(.28,.28)--(-.28,.28)--cycle (-.72,-.28)--(-.28,-.28) (.28,-.28)--(1,-1) (.28,.28)--(.72,.28) (-.28,.28)--(-1,1);\spot{(-.28,-.28)}\spot{(.28,-.28)}\spot{(.28,.28)}\spot{(-.28,.28)}}\\
+\textsf{Double Y} & \textsf{Path} & \textsf{Four-cycle}\\
+$4$ regions & $5$ regions & $5$ regions
+\end{tabular}
+\end{center}
+\note{Diagrams show incidences only. The locations do not prescribe equal areas or prime weights. The mixed $3,4$ edge in the original list is already excluded on page 3.}
+
+\sub{Input to the formal statement}
+Use tight integral bounds on $x,y,z=x+y$ after any common scaling. The input includes the subdivision and its compressed graph. Every unit interface belongs to exactly one component. Components may meet at the outer boundary. The correspondence between edges and unit interfaces is part of the input. Automatic extraction from bare coordinates is a separate task.
+\entry{Net45.components \quad Net45.graphList \quad Net45.sharpened}
+\newpage
+\head{Growing convex regions on the grid}
+Call a unit edge open if its two incident elementary triangles are in a single piece. Fix a component and open all internal edges except those in that component. The exterior stays closed. The new rule is symmetric at the two endpoints of each edge.
+
+\sub{A local condition and its global consequence}
+At any site, three consecutive open rays force all six to be open. Indeed, the four consecutive triangles belong to one original piece, so convexity puts the site in its interior. After erasure, any site with three consecutive open rays is interior to the parent. Either the retained component meets the site and all original interfaces there survive, or all six rays are now open.
+
+Start with one elementary triangle. A tight polygon is clear when all of its internal unit edges are open. Suppose an open edge leads out through the interior of a side. At each intermediate lattice site along that side the two inward rays are open. The open crossing creates three consecutive open rays, which opens the whole fan. This propagates along the side. Moving its support out by one step and tightening the remaining bounds yields a larger clear polygon. A side consisting of one unit edge needs no intermediate propagation. Rotation covers all six supports.
+
+The sum of the three widths strictly increases and is bounded by the parent's width sum. A maximal clear polygon is therefore sealed along its boundary. All triangles in a tight polygon communicate through internal edges. One proof descends towards the corner minimizing $x+z$, using the two triangles adjacent to that corner when both are present. Consequently, a clear polygon meeting a sealed one in a cell is contained in it.
+
+\sub{Recovering the exact coarsening}
+Choose a maximal clear polygon above each old piece and discard duplicates. Two different choices with a common triangle would contain one another. The resulting collection covers the parent exactly once and contains every old piece intact. Its internal open edges are precisely the prescribed ones, by clearness in one direction and sealing in the other.
+
+\note{This argument works directly on the original lattice. Coincident outer endpoints do not have to be separated by shrinking the parent.}
+\entry{Net45.enclosing \quad Net45.contain \quad Net45.coarsen \quad Net45.Atlas.retain}
+\newpage
+\head{Counting starts and classifying the graphs}
+\sub{A local form of Euler's count}
+Orient every segment upwards for $x+z=2x+y$. At a site $w$, count the regions whose unique lowest vertex is $w$, then subtract the corresponding indicator for the parent. The result is the number of upward unit interfaces there, less one if $w$ is an interior site on an interface.
+
+To check this, write $a,b,c,d$ for the four cell indicators around the three upward rays, in order from north to southeast. With multiplication as conjunction, the indicator of a minimum is
+\[
+                   b+c-ab-bc-cd+abcd.
+\]
+Summing over all regions cancels the two cell terms against the parent. The three adjacent pairs count the missing open rays and the last product corrects an interior site. On the interior of a straight segment the net contribution vanishes. Thus the sum counts one start per compressed edge and subtracts each interior junction once. The single-component count follows by erasing the others.
+
+\sub{Why three spokes are necessary}
+For each of the six signed coordinate functions $\pm x,\pm y,\pm z$, some spoke strictly increases it outwards. Otherwise at every maximum the angular gap bound forces both tangents. A finite chain along each tangent reaches the boundary, giving a chord. Each spoke increases just two functions, so $2r\ge6$. The degree sum gives $3v\le2e+r$.
+
+\sub{The last five-vertex candidate}
+Without a chord or full Y one vertex is impossible. Hence $2(e+r-v)\ge v+r\ge5$, so each component contributes at least three. With at most five regions there is exactly one component and $v\le5$. At two vertices a straight pair is either a chord or continues the joining edge to the boundary. The other vertex then gives a chord or a full Y. Both vertices must therefore be genuine Ys.
+
+For $v=3,4,5$, the degree bound gives $e\ge2v-4$. Pick a vertex of maximum internal degree. Its neighbours are independent. This forces a path, a four-cycle or $K_{2,3}$ respectively. In the last case the two poles have no spokes. An opposite pair at one pole would make a triangular circuit through the other. Both poles must be Ys. Each of their two coordinates is then the median of the corresponding coordinates of the three common neighbours. The poles coincide, a contradiction.
+\entry{Net45.balance \quad Net45.threeSpokes \quad Net45.noBipartite \quad Net45.twoNodes}
+\newpage
+\head{The prime case and the four-cycle}
+\tagline{Study 05.17 \quad / \quad No condition on congruence classes}
+Let $p\ge11$ be prime. In a hexagon of side $s$ give each region a positive integral weight $i$ with $p\,\mathcal A=6is^2$, where $\mathcal A$ is twice its coordinate area. A nonempty proper convex union bounded by interfaces has weight between $1$ and $p-1$. The proof selects the regions it meets in a cell, proves they lie wholly inside and adds their weights.
+
+A chord must be central by squarefreeness and would require $p/2$ to be integral. A triangular circuit has square doubled area after normalization, impossible since $6i/p$ has odd valuation at $p$. The circuit test allows a long side to traverse several junctions. Rotations and reflection transport the closed-region weight rule.
+
+\sub{The area identities used by the reduction}
+At unit scale let $(a,b)$ and $(c,b)$ be joined horizontally, with $a<c$. For a Y at the left end with outgoing northwest and south rays and a southeast ray at the right end, two closed sectors have doubled areas
+\begin{align*}
+ T(a,b)&=2(1+a)(1+a+b)-a_+^2-(a+b)_+^2,\\
+ M(a,b,c)&=2(1-a)(1+b)-(-a)_+^2-(1-c)^2+(-b-c)_+^2 .
+\end{align*}
+Here $x_+=\max(x,0)$. For a double Y the opposite pair is $T(-c,-b)$ and $M(-c,-b,-a)$. These four areas sum to six. With $b\ge0$, set $h=1-b$, $u=1+a$, $v=1-b-c$ and exchange ends if necessary. The formulas now give exactly the input to the double-Y criterion, which excludes $p$. For a three-Y path with last vertex $(c,d)$, $d>b$, reflection and reversal supply the two additional fees $T(-d,-c)$ and $M(-d,-c,-b)$ used in Study 05.13.
+
+\sub{Reducing a path without a general-position assumption}
+A ray at the central junction either reaches the boundary or runs to a leaf. For an unfinished ray the leaf has two full arms making a Y. An opposite pair at the leaf would continue the ray or give a chord. At the centre a straight pair now yields a chord, a full Y at a leaf or a double Y. For an alternating triple there are at most two unfinished arms. Zero gives a full Y, one gives a double Y and two give a triple Y. This leaves exactly five regions with a four-cycle.
+\entry{Net45.measuring \quad Net45.blockTwin \quad Net45.blockTrio \quad Net45.onlyCycle}
+\newpage
+\head{What the component bounds still require}
+\sub{The precise implication}
+Suppose the original subdivision has no convex coarsening into two through five regions. A chord would split the parent into two tight polygons, each a union of full tiles. Hence there is no chord. Retaining any component gives at least two regions by the degree and spoke estimates, so it gives at least six. For $k$ tiles and $c$ components this proves
+\[
+                           1+5c\le k.
+\]
+When $k>1$ there is at least one component. The following implications have been checked with the same input graph convention as on page 1.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.45}
+\begin{tabular}{lll}
+\hline
+\textbf{Count} & \textbf{Component conclusion} & \textbf{Required exclusion}\\ \hline
+$10$ & Exactly one & Study 04.02 at $10$\\
+$11,13$ & At most two & Study 04.02 at $11,13$\\
+$17$ & At most three & First part of Study 05.18\\ \hline
+\end{tabular}
+\end{center}
+
+For $11,13,17$ an equal-area grid automatically gives integer weights to every convex coarsening. Any small coarsening with a supplied drawing forces either a full Y in the original grid or a five-region four-cycle in that coarsening. The remaining local exclusions and the completeness of the finite searches are open in the Lean index. The ten-piece case also needs its separate composite-count argument.
+
+\sub{Independent finite checks}
+A separate Python calculation considered all $262{,}144$ masks of the 18 internal unit edges in a triangle of side four. Exactly $70{,}848$ satisfy the local rule. Of those, $63{,}553$ have multiple components and $60{,}884$ have distinct components sharing a boundary point. Flood fills, tight support tests and individual erasures verified the counts and the grouping of whole regions. The program also checked all $1{,}098$ labelled simple graphs on two to five vertices and counted elementary triangles in $1{,}950$ double-Y placements.
+
+\note{These calculations test the new arguments on finite inputs. They do not certify the remaining algebraic searches. The source studies and their credits remain unchanged.}
+\entry{Net45.smallPrimeCases \quad Net45.limitFive \quad Net45.tenToThirteen \quad Net45.seventeen}
+\end{document}

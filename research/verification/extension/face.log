@@ -1,0 +1,6 @@
+'Fan70.links' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fan70.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fan70.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fan70.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fan70.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fan70.nine' depends on axioms: [propext, Classical.choice, Quot.sound]

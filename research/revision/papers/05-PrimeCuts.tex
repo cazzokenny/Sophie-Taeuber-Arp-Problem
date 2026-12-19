@@ -1,0 +1,1288 @@
+% Compile twice with xelatex from the directory containing this file.
+\documentclass[11pt,a4paper,reqno]{amsart}
+\usepackage[no-math]{fontspec}
+\setmainfont{Latin Modern Roman}[SmallCapsFont=Latin Modern Roman Caps]
+\usepackage{amsmath,amssymb,mathtools,booktabs,graphicx}
+
+\usepackage{fancyvrb}
+\usepackage[a4paper,textwidth=156mm,textheight=239mm,heightrounded,centering,headheight=14pt,headsep=14pt]{geometry}
+\usepackage{xcolor}
+\definecolor{links}{HTML}{125B63}
+\usepackage[colorlinks,linkcolor=links,citecolor=links,urlcolor=links,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={Prime piece counts in perfect hexagon partitions},pdfauthor={}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\A}{\mathcal A}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\bd}{\partial H}
+\newcommand{\file}[1]{\nolinkurl{#1}}
+\newcommand{\dd}{\det}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\allowdisplaybreaks[1]
+
+\newcommand{\val}{\nu_p}
+\newcommand{\pos}[1]{(#1)_+}
+\newcommand{\Z}{\mathbb Z}
+\title[Prime piece counts in hexagon partitions]{Prime piece counts in perfect hexagon partitions\\
+and four families of elliptic curves}
+\date{Research manuscript 05 $\cdot$ Revised 17 December 2026}
+\begin{document}
+\begin{abstract}
+We study equal-area partitions of a regular lattice hexagon into
+pairwise noncongruent convex polyiamonds. At a prime count $p>3$,
+tile adjacencies on lines whose normalized denominators are divisible
+by $p$ must connect all tiles. For $p\ge11$ we characterize the
+smallest perfect guillotine subdivision of a rational parallelogram
+at the prescribed tile area by the ranks of four elliptic curves.
+We compute the $2$-Selmer orders as functions of $p$ modulo $24$.
+Using a finite Selmer criterion from an OpenAI preprint, we determine
+the minimum in six residue classes. A direct comparison via Tunnell's
+theorem gives different minima for $23$ and $47$.
+We also exclude three successive $120^\circ$ junctions spanning the
+hexagon. Combining this result with exact elimination, we show that
+a perfect partition into $17$ tiles cannot be coarsened to between
+two and five convex regions. A separate construction now realizes every prime count at least $73$. The restrictions here concern local cuts and the smaller counts.
+\end{abstract}
+\maketitle
+
+\section{The problem and the normalization}
+In the problem of Rold\'an~\cite{roldan}, one can choose the integer
+side of the regular hexagon. Each piece is convex and consists of
+whole unit triangles. A partition is \emph{perfect} if all pieces
+have equal area and no two are congruent, even after reflection.
+We always require at least two pieces.
+
+Use two unit vectors at $60^\circ$ as basis and divide lengths by
+the side of the outer hexagon. Write $z=x+y$. The parent becomes
+\[
+ H=\{(x,y): |x|,|y|,|z|\le1\}.
+\]
+All edge lines have the form $x=c,y=c$ or $z=c$ with $c\in\Q$.
+Conversely, a rational subdivision in these directions can be
+scaled to the triangular lattice by clearing denominators.
+We use \emph{coordinate area}, for which $H$ has area $3$,
+and write $\A$ for twice this area. For $k$ pieces the target is
+$A=3/k$ in coordinate area and $\A=6/k$ per piece. A region of
+\emph{weight} $j$ has coordinate area $jA$. A \emph{coarsening}
+groups whole tiles into convex unions. Its regions need not be
+mutually incongruent. A subdivision is \emph{compatible} with $k$
+if all its weights are positive integers.
+
+The main distinction is between restrictions on every subdivision
+(Section~\ref{global}), the possible shapes of local constructions
+(Sections~\ref{ell}--\ref{sieve}), and restrictions on whole
+coarsenings (Sections~\ref{separator}--\ref{exact}). A local
+construction inside $H$ leaves an additional tiling problem in
+the complement.
+
+The methodological prompt came from OpenAI's arithmetic tensor
+geometry preprint~\cite{atg}, where Euclidean error and divisibility
+by powers of two are controlled simultaneously. Here we combine
+real bounds on vertices with valuations of exact rational areas.
+The direct arithmetic input for Corollary~\ref{conditional} comes
+from a separate preprint on elliptic curves~\cite{openai}.
+
+\section{An adjacency condition at every prime}\label{global}
+Let $\nu_q$ denote the valuation at a prime $q$, with
+$\nu_q(0)=+\infty$. Say $c$ is integral at $q$ when
+$\nu_q(c)\ge0$. A pole of order $e$ means $\nu_q(c)=-e<0$.
+
+\begin{theorem}\label{adj}
+Let $r=\nu_q(k)-\nu_q(6)>0$ and $t\ge0$ be an integer with $2t<r$.
+In a rational equal-area partition of $H$ form the graph on tiles
+by retaining exactly the positive-length adjacencies on lines whose
+constant $c$ satisfies $\nu_q(c)<-t$. Each connected component has
+size divisible by $q^{r-2t}$. In particular, for $k=p>3$ prime the
+graph for $q=p,t=0$ is connected.
+\end{theorem}
+\begin{proof}
+Sum the oriented boundaries of the tiles in a component of size
+$m$, splitting edges wherever another vertex occurs. All surviving
+segments are on lines with $\nu_q(c)\ge-t$, including those on
+$\bd$. The oriented segments decompose into closed walks, so holes
+or point contacts cause no difficulty. Suppress collinear steps.
+Any two nonparallel normals from the three directions have determinant
+$\pm1$. Thus each coordinate at a turn has valuation at least $-t$.
+The determinant formula for doubled area gives
+$\nu_q(6m/k)\ge-2t$, which proves the claim.
+\end{proof}
+For prime $p>3$ at least $p-1$ adjacencies must survive. Moreover,
+the discarded internal edges, with the entire outer boundary
+contracted to one vertex, form a forest. Indeed a cycle would give
+a closed internal polygon or a boundary-to-boundary path separating
+tiles without any retained adjacency crossing the separator.
+Here edges in the planar drawing are split at all junctions.
+
+\begin{proposition}\label{bridge}
+For $k=p>3$, suppose a retained adjacency is a bridge of the
+retained graph. On the boundary of either component after its
+deletion, the two lines continuing from the ends of the bridge
+are parallel to each other. In coordinates where the bridge is
+$x=c$ and these lines are $y=u,v$, one has
+$\nu_p(c)+\nu_p(v-u)=-1$.
+\end{proposition}
+\begin{proof}
+Take the union of the tiles on one side of the bridge in the graph.
+Its doubled area has valuation exactly $-1$. Only the bridge lies
+on a nonintegral line in its boundary. After merging collinear
+steps, all turns except its endpoints are integral at $p$.
+If the flanking lines are nonparallel, take them to be $y=u,z=v$.
+The endpoints are $(c,u),(c,v-c)$ and their determinant contributes
+$\pm c^2$ plus a linear term with integral coefficients. The other
+terms have degree at most one in $c$ with integral coefficients,
+so the valuation would be $2\nu_p(c)\le-2$. For parallel flanks
+the three successive determinants involving the endpoints sum
+to $\pm 2(v-u)c$ plus an integral constant. This proves the formula.
+\end{proof}
+
+\section{The parallelogram problem}\label{ell}
+Fix a prime $p\ge11$ and $A=3/p$. A \emph{guillotine} subdivision
+recursively cuts a current region in two by a straight chord in an
+allowed direction. Define $g(p)$ as the smallest $m\ge2$ for which
+\emph{some} rational parallelogram in the allowed directions has
+a perfect guillotine subdivision into $m$ pieces of area $A$ each.
+For now the parallelogram may be anywhere in the plane.
+Write $D=6p$ and, for $i,j\in\{1,2\}$, put
+\[
+ E_{ij}:\quad Y^2=X(X+iD)(X+(i+j)D).
+\]
+
+\begin{theorem}\label{rank}
+With $\min\varnothing=+\infty$, one has
+\[
+ \boxed{\displaystyle
+ g(p)=\min\{1+i+j:\ i,j\in\{1,2\},\
+                \operatorname{rank}E_{ij}(\Q)>0\}.}
+\]
+For $p\ge19$ the answer is unchanged if the parallelogram is
+required to lie inside $H$.
+\end{theorem}
+
+\subsection{Three squares}
+We recall the standard full $2$-descent map for a cubic with
+three rational roots, as in~\cite{boston,silverman}. It embeds
+$E_{ij}(\Q)/2E_{ij}(\Q)$ into $(\Q^*/\Q^{*2})^3$ by taking the
+classes of the three factors on the right. At a root replace
+the zero factor by the product of the other two. At infinity use
+$(1,1,1)$. The same rule applies over the local fields.
+
+\begin{lemma}\label{squares}
+The torsion group of $E_{ij}(\Q)$ consists of the four points
+of order dividing two. Positive rank is equivalent to the existence
+of positive rational numbers $x,y,z$ with
+\begin{equation}\label{gaps}
+ y^2-x^2=iD,\qquad z^2-y^2=jD.
+\end{equation}
+When they exist, the possible $x$ are dense in $(0,\infty)$.
+\end{lemma}
+\begin{proof}
+The curves have good reduction at $5$ and $7$. Counting solutions,
+including infinity, for all nonzero residues of $D$ gives orders
+$4$ or $8$ at $5$, and $4,8$ or $12$ at $7$.
+By injectivity on torsion of order prime to the reduction
+characteristic, this excludes all odd torsion, using $7$ for the
+prime $5$. At a root the two nonzero factors both have valuation
+one at $p$. Thus no nonzero point of order two is a double, excluding
+order four. The count is reproduced in \file{descent.py}.
+
+A solution gives the point $(x^2,xyz)$, which has infinite order.
+Conversely, take a point of infinite order and all its even
+multiples. They are dense in the identity component of the
+real curve, since this is a circle group and the double still has
+infinite order. This component contains the entire branch $X>0$.
+By the descent map all three factors at finite nonzero doubles
+are rational squares. Taking positive square roots proves the lemma.
+\end{proof}
+
+\subsection{From a cut tree to a triple}
+In local coordinates write
+\[
+ T(u,r)=\{0\le s\le u,\ 0\le t\le r-s\},\qquad r>u>0.
+\]
+This trapezoid has parallel bases of lengths $r,r-u$. We call
+$u$ its height in lattice coordinates. Its doubled area is the
+difference of the squares of its base lengths.
+
+\begin{proof}[Proof of Theorem~\ref{rank}, necessity]
+Take a subdivision attaining a finite minimum. Every proper
+parallelogram in its cut tree is a single tile by minimality.
+No triangle can occur in the tree. Any allowed cut of a triangle
+leaves a triangle, and a terminal triangle would have side
+$\sqrt{6/p}\notin\Q$. A first cut parallel to a side would give
+two single parallelograms of equal area with a common dimension,
+hence congruent. A cut in the third direction must therefore give
+two genuine trapezoids of the same height, the shorter side of the
+parallelogram.
+
+A cut of $T(u,r)$ along $s=\mathrm{constant}$ is parallel to its bases. Every other
+allowed cut removes a triangle or a parallelogram, as is seen by
+intersecting with $t=\mathrm{constant}$ or $s+t=\mathrm{constant}$.
+With triangles excluded, a removal leaves a trapezoid of height $u$
+and a single parallelogram of sides $u,A/u$. Two such removals
+along a branch at this height would repeat a tile.
+
+There must be a cut parallel to the bases. Otherwise each original
+trapezoid ends with a terminal trapezoid of the same height and
+area $A$, giving a congruent pair. Choose a deepest cut parallel
+to the bases. The two child trapezoids have weights $i,j\in\{1,2\}$,
+in order from shorter to longer bases. Their three successive base
+lengths, multiplied by $p$, give~\eqref{gaps}. At least one tile
+lies on the other side of the first cut, so $m\ge1+i+j$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{rank}, construction and fit]
+From~\eqref{gaps} set
+\[
+ (\xi,\eta,\zeta)=(x,y,z)/p,\quad u=\zeta-\eta,\quad
+ v=\eta-\xi,\quad h=u+v,\quad w=(1+i+j)A/h .
+\]
+Choose $x$ sufficiently large that $h^2<2A$ and $u\ne v$.
+Indeed $u/v$ tends to $j/i$, and when $i=j$ we always have $u<v$.
+In $[0,h]\times[0,w]$ cut along $s+t=\zeta$. The upper part is a
+trapezoid of area $A$ since $w-\zeta=A/h-h/2>0$.
+Cut the lower part by $s=u$ into trapezoids of weights $j,i$.
+From each child of weight two remove a parallelogram along $t=0$
+of width $A/u$ or $A/v$, respectively. The shorter base of a
+weight-two child of height $a$ is $2A/a-a/2>A/a$,
+so the remainder is a genuine trapezoid. The three final trapezoids
+have distinct heights $h,u,v$, recoverable as differences of base
+lengths. If two parallelograms occur, they are incongruent since
+$u\ne v$ and $uv\le h^2/4<A$.
+
+The parallelogram fits inside $H$ precisely when $h+w\le2$,
+by its span in $s+t$ and by centering. As $x$ varies continuously
+over the positive reals, $h$ ranges over $(0,\sqrt{2(i+j)A})$.
+The condition $u=v$ excludes at most one $x$ by the two gap
+equations. By Lemma~\ref{squares} one can choose $h$ arbitrarily
+close to $\sqrt{2A}$ from below. For $m=1+i+j\le5$ and $p\ge19$,
+\[
+ h+w\ \longrightarrow\ (m+2)\sqrt{A/2}
+ \ \le\ 7\sqrt{3/38}<2 .
+\]
+This proves both assertions.
+\end{proof}
+
+
+\section{A squareclass sieve modulo 24}\label{sieve}
+\begin{proposition}\label{tab}
+The entries below bound $\#(E_{ij}(\Q)/2E_{ij}(\Q))$ from above.
+An entry of four proves rank zero. Larger entries alone do not
+establish positive rank.
+\begin{center}
+\begin{tabular}{r|rrrr}
+\toprule
+$p\bmod24$ & $(1,1)$ & $(2,2)$ & $(1,2)$ & $(2,1)$\\
+\midrule
+1 &32&16&16&16\\
+5 &8&8&16&4\\
+7 &4&8&8&8\\
+11&4&4&8&8\\
+13&8&8&4&4\\
+17&8&4&4&4\\
+19&4&4&8&8\\
+23&16&8&8&8\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{proposition}
+
+\begin{proof}
+The product of the three classes is trivial. A prime outside
+$\{2,3,p\}$ divides no root difference. If $X$ is integral there,
+at most one factor has positive valuation, which must be even.
+At a pole all three valuations coincide and must be even.
+The signs on the two real components therefore leave $128$ candidates
+\[
+ (\sigma a,\sigma b,ab),\quad \sigma=\pm1,\qquad
+ a,b\in\{1,2,3,6,p,2p,3p,6p\},
+\]
+interpreted modulo squares. We filter by the following local rules.
+A class is specified by valuation parity and the unit modulo $8$
+at $2$, or its Legendre symbol at an odd prime.
+
+At $p$ the local image consists exactly of the four torsion images.
+If $\nu_p(X)<1$, the factors have the same squareclass, which must
+then be trivial. Otherwise their valuations are all at least one,
+and they cannot all be one. Near the unique root where the valuation
+is at least two, the other two classes are those at the root itself.
+Their product determines the third class.
+
+At $q=2,3$, a pole of $X$ has even order at least two and again
+all classes agree. At $2$ the ratios to $X$ are $1$ modulo $8$
+because the shifts are even. For integral $X$ put
+\[
+ M=\max_{r\ne s}\nu_q(r-s),\qquad
+ \delta=\begin{cases}3&q=2,\\1&q=3,\end{cases}
+\]
+where $r,s$ run over roots. Include the four torsion images first.
+If $\nu_q(X-r)\ge M+\delta$, the two other classes are fixed by
+the root, and the product rule finishes. For the rest enumerate
+$X$ modulo $q^{M+2\delta-1}$. This precision determines all three
+classes since each valuation is at most $M+\delta-1$. Retain the
+triples with square product.
+
+It suffices to take one prime per residue class. At $2,3$ the ratio
+of two primes in the same class is a local square, so scaling $X$
+by that ratio identifies the tests. At $p$ all required unit
+symbols are products of the symbols of $-1,2,3$, determined by
+$p\bmod24$ by quadratic reciprocity. The finite loops above with
+representatives $73,29,31,11,13,17,19,23$ give the table
+(\file{descent.py}). The rank conclusion follows from finite
+generation and the four torsion classes in Lemma~\ref{squares}.
+\end{proof}
+
+\begin{corollary}\label{local}
+Consider any two rational trapezoids formed by splitting a larger
+trapezoid parallel to its bases, with weights $i a^2,j a^2$ in
+order of increasing base lengths, for $a\in\Q_{>0}$. This is
+impossible if the corresponding entry of Proposition~\ref{tab}
+is four. In particular, two individual tiles of this form cannot
+occur for primes $p\equiv7,11,19\pmod{24}$.
+\end{corollary}
+\begin{proof}
+Multiply the three successive base lengths by $p/a$ and apply
+Lemma~\ref{squares}. No assumption on how the rest is subdivided
+is needed.
+\end{proof}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{examples.pdf}
+\caption{Local constructions, drawn at the same scale. Gray marks
+the unit hexagon. For $p=11$ the red outline shows the failure of
+containment. For $13,17$ the gray complement remains unpartitioned.}
+\label{figex}
+\end{figure}
+
+\begin{corollary}\label{examples}
+We have $g(11)=4$ and $g(13)=g(17)=3$. Inside $H$ the first
+minimum becomes infinite and the other two remain three.
+\end{corollary}
+\begin{proof}
+The following triples solve~\eqref{gaps} exactly.
+\[
+\begin{array}{ccl}
+p&(i,j)&(x,y,z)\\ \hline
+11&(2,1)&(101,251,299)/20\\
+13&(1,1)&(623,677,727)/30\\
+17&(1,1)&(2399,2501,2599)/70
+\end{array}
+\]
+For $11$ the table excludes $(1,1)$. Inside $H$ a parallelogram
+has area $hw\le (h+w)^2/4\le1$, so at most three tiles of area
+$3/11$ fit. For explicit shapes we double each point on the curve.
+The new first square root is
+$|x^4-(y^2-x^2)(z^2-x^2)|/(2xyz)$, with cyclic formulas for
+the other two, by the tangent formula. The construction gives
+\[
+\begin{array}{c|rr}
+ p&h&w\\ \hline
+ 11&30199/55220&60240/30199\\
+ 13&243720/452921&452921/352040\\
+ 17&2100840/6235001&18705003/11904760
+\end{array}
+\]
+These dimensions satisfy the required inequalities as shown in
+Figure~\ref{figex}. The file \file{pieces.py} also verifies the
+scaled integer vertices, areas, separation and edge lengths.
+\end{proof}
+
+
+\subsection{When the table proves existence}
+\begin{proposition}\label{sel}
+The entries in Proposition~\ref{tab} are the exact orders of
+$\operatorname{Sel}_2(E_{ij}/\Q)$.
+\end{proposition}
+\begin{proof}
+For clarity, the full descent description identifies
+$H^1(K,E[2])$ with the triples of squareclasses over $K$ having
+square product, for $K=\Q$ or any completion. Indeed, pairing with
+the three nonzero $2$-torsion points identifies $E[2]$ with the
+kernel of the product on $\mu_2^3$. The product has a section, and
+Kummer theory gives the description. The Selmer condition is
+membership in the local descent image at each place.
+
+Both sign patterns in the real test occur, one on each component.
+At $2,3,p$ the calculation includes only images of genuine local
+points. Each retained residue representative away from the roots
+has a square product in the local field, which supplies $Y$.
+The near-root classes actually occur at torsion points.
+For an odd prime $q\nmid 6p$ we saw that the three classes must
+be units up to squares. This gives four possibilities, all realized.
+Indeed good reduction identifies the local quotient modulo doubles
+with $E(\mathbb F_q)/2E(\mathbb F_q)$ since the formal kernel is
+uniquely $2$-divisible. This quotient has order four by full
+rational $2$-torsion. Thus there are no omitted conditions.
+The global candidates are distinct because their first two
+squareclasses determine the signed squarefree representatives.
+\end{proof}
+
+\begin{corollary}[Using the finite Selmer criterion of~\cite{openai}]\label{conditional}
+Assume the finite Selmer criterion stated in OpenAI's preprint
+\cite{openai}. For primes $p\ge11$ the following conclusions hold
+for the minimum in the plane.
+\[
+\begin{array}{c|c|l}
+p\bmod24 & g(p)& \text{Input from the table}\\ \hline
+5,13,17 & 3 & E_{11}\text{ has Selmer order }8\\
+7,11,19 & 4 & \#\operatorname{Sel}_2(E_{11})=4,\ \#\operatorname{Sel}_2(E_{12})=8\\
+23 & 3\text{ or }4 & E_{12}\text{ has Selmer order }8\\
+1 & \text{undetermined by this test} &\text{all orders exceed }8
+\end{array}
+\]
+For containment in $H$ the same conclusions hold except at $p=11$,
+where there is no such subdivision.
+\end{corollary}
+\begin{proof}
+The precise external input is that if
+\[
+ d_2(E)=\dim_{\mathbb F_2}\operatorname{Sel}_2(E/\Q)
+                  -\dim_{\mathbb F_2}E(\Q)[2]\in\{0,1\},
+ \quad\text{then}\quad \operatorname{rank}E(\Q)=d_2(E).
+\]
+Here the second dimension is two, so an entry of eight gives
+$d_2=1$. Apply Theorem~\ref{rank} and, for the small containment
+cases, Corollary~\ref{examples}. The order-four exclusions already
+follow from the elementary upper bound. We use the preprint
+specifically for the jump from order eight to positive rank.
+\end{proof}
+Only Corollary~\ref{conditional} uses this preprint as a theorem.
+The finite descent and the constructions below can be checked
+independently of that input.
+
+\subsection{The congruent number problem detects a difference}
+A \emph{congruent number} is a positive integer occurring as the
+area of a right triangle with positive rational sides.
+\begin{proposition}\label{tunn}
+For $p\ge11$ we have $g(p)=3$ if and only if $6p$ is a congruent
+number. In particular
+\[
+ g(23)=3,\qquad g(47)=4,\qquad g(73)=3 .
+\]
+Thus even among primes congruent to $23$ modulo $24$, both
+possibilities in Corollary~\ref{conditional} occur.
+\end{proposition}
+\begin{proof}
+For $i=j=1$, the triple in~\eqref{gaps} gives a right triangle
+with legs $z-x,z+x$ and hypotenuse $2y$, of area $6p$.
+Conversely take half the difference and half the sum of the legs,
+and half the hypotenuse for the middle term. The legs cannot be
+equal. Apply Theorem~\ref{rank} and Lemma~\ref{squares}.
+Here are explicit witnesses for the upper bounds.
+\[
+\begin{array}{ccl}
+p&(i,j)&(x,y,z)\\ \hline
+23&(1,1)&(527,577,623)/20\\
+47&(1,2)&(1103,1153,1247)/20\\
+73&(1,1)&(527,2977,4177)/140
+\end{array}
+\]
+To exclude three tiles at $47$ we use the necessary direction in
+Tunnell's theorem~\cite{tunnell}. Write
+\[
+ G(q)=q\prod_{a\ge1}(1-q^{8a})(1-q^{16a}),
+ \qquad b(n)=[q^n]G(q)\sum_{t\in\Z}q^{4t^2}.
+\]
+If $2n$ is a congruent number then $b(n)=0$. For $n=141=3\cdot47$,
+the coefficients of $G$ at $141-4t^2$, $t=0,\ldots,5$,
+are $0,2,0,0,0,2$ by truncating the product at degree $141$.
+Thus $b(141)=8$ and $282$ is excluded. This step uses no
+conjectural converse to Tunnell's theorem.
+\end{proof}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{further.pdf}
+\caption{Left, three pieces fit for $11$ if a Y is allowed.
+Center and right, guillotine minima differ at $23$ and $47$
+even though the primes are congruent modulo $24$.}
+\label{further}
+\end{figure}
+
+\subsection{What changes if a junction is allowed?}
+For every $p\ge11$ a freely chosen rational parallelogram inside
+$H$ admits a perfect three-piece partition at area $A=3/p$ by a
+single Y. To see this, choose rational $s>0$ and put
+\[
+ t=A/s-s/2,\qquad w=s+A/t,\qquad h=3A/w .
+\]
+In $[0,w]\times[0,h]$ draw rays from $(s,t)$ in directions
+$(1,0),(-1,1),(0,-1)$. If $t>0$ and $s+t<h$ the three pieces
+are a parallelogram, a trapezoid and a pentagon. The first two
+areas are $(w-s)t=A$ and $st+s^2/2=A$, so the third is also $A$.
+
+At the real parameter $s=\sqrt{A/2}$ one has
+$t=3s/2,\ w=7s/3,\ h=18s/7$. Thus $s+t<h$ and
+$w+h=(103/21)\sqrt{3/(2p)}<2$ for $p\ge11$. These strict
+inequalities persist for nearby rational $s$. At $p=11$ the
+choice $s=1/3$ gives $t=43/66$ and $(w,h)=(97/129,1161/1067)$,
+as in Figure~\ref{further}. Two pieces are impossible by central
+symmetry. This flexibility concerns a freely chosen parallelogram.
+The dimensions forced by a full Y in the outer hexagon are much
+more restrictive (Section~\ref{rectangle}).
+
+
+\section{Junctions spanning the hexagon}\label{separator}
+In this section all areas denoted by capital letters such as
+$L,M,N,R,T$ are doubled areas. A \emph{chord} runs along internal
+interfaces from boundary to boundary. A \emph{full Y} has three
+rays $120^\circ$ apart running from one interior point to the
+boundary. In a \emph{double Y} or a \emph{triple Y}, two or three
+such junctions form a simple path of straight edges, with every
+remaining ray going straight to the boundary. Paths may pass
+through other junctions of the finer partition. In each case the
+displayed lines enclose convex unions of tiles.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{junctions.pdf}
+\caption{A full Y, a double Y and a triple Y. The examples illustrate
+directions only. The weights are left unspecified.}
+\end{figure}
+
+\subsection{One or two junctions}
+We first recall two reductions from our earlier work~\cite{earlier},
+giving the proofs for completeness.
+\begin{lemma}\label{little}
+Suppose $k$ is squarefree. A compatible chord in $H$ is central.
+A compatible full Y cuts out two congruent parallelograms, each
+of sides $1$ and $3m/k$ for some integer $1\le m\le k/3$.
+\end{lemma}
+\begin{proof}
+The cap on the smaller side of a chord has depth $0<r\le1$ in a
+lattice coordinate. Its area is $r(2+r)=6j/k$.
+The rational square $(1+r)^2$ has reduced denominator dividing
+$k$. Hence $1+r$ is an integer, which gives $r=1$.
+
+By symmetry take the ray directions $(1,0),(-1,1),(0,-1)$
+and the center $(p,q)$ in the sector $p,q\ge0$, $p+q<1$.
+The first two regions are given by $y\ge q,\ z\ge p+q$ and
+$x\ge p,\ y\le q$ inside $H$. Their areas and the remaining area are
+\[
+ A=2(1-q)(1-p-q),\quad B=2(1-p)(1+q)-q^2,\quad
+ C=2+4p+2q-q^2 .
+\]
+Writing $A=6i/k$ and $C=6l/k$, eliminate $p$ to obtain
+\[
+ k(q^3+q^2-8q+6)=6l(1-q)+12i.
+\]
+For $q=a/d$ in lowest terms the numerator of the cubic over $d^3$
+is congruent to $a^3$ modulo $d$. Thus $d^2\mid k$, forcing
+$q=0$. Now $A=B=2(1-p)$ and the two parallelograms are related by
+reflection. Take $m=i$.
+\end{proof}
+
+By symmetry place the connecting segment at $y=b=1-h\ge0$,
+with endpoints of abscissae $u-1$ and $h-v$. Reflecting by
+$(x,y)\mapsto(-x-y,y)$ exchanges the ends. Thus
+\[
+ 0<h\le1,\qquad 0<v\le u,\qquad u+v<1+h.
+\]
+The left end occupies $x\le u-1,\ z\le u-h$ in $H$. With
+$t_+=\max(t,0)$ define
+\[
+ F(t)=2t(t+1-h)-\pos{t-h}^2-\pos{t-1}^2 .
+\]
+The two end areas and the area above the segment are
+\begin{equation}\label{area}
+ L=F(u),\quad R=F(v),\quad
+ T=2h+h^2-\sum_{t=u,v}\big(t^2-\pos{t-h}^2\big).
+\end{equation}
+Indeed the left end is a box in $(x,z)$ of widths $u,u+1-h$
+clipped by $|z-x|\le1$. In the cap $b\le y\le1$, the widths
+removed at height $b+s$ are $(u-s)_+$ and $(v-s)_+$.
+This gives~\eqref{area} by integration, with both terms counted
+when $u=v$.
+
+\begin{theorem}\label{class}
+For squarefree $k$, a double Y is compatible with $k$ precisely
+in the following two cases, up to symmetry.
+\begin{enumerate}
+\item $u=U/k,\ v=V/k,\ h=(U+V)/k$, where
+$1\le V\le U$, $U+V\le k$, and
+\[
+ U,V,m=UV/k\text{ are integers},\qquad U\equiv V\equiv m\pmod3.
+\]
+\item $h=3/7,\ u=v=4/7$, and $14\mid k$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Write $(L,R,T)=6(i,j,w)/k$. Separate an end parameter $t$
+into ranges I ($t\le h$), II ($h<t\le1$) and III ($t>1$).
+The four possible pairs in descending order of parameters are
+I--I, III--I, II--I and II--II.
+
+Take $p$ to be any prime. Each of $L,R,T$ has valuation at least $-1$,
+and at least zero for $p=2,3$. We repeatedly use that a sum with
+a unique term of lowest valuation cannot vanish.
+
+\smallskip
+\noindent\textit{I--I.}
+Put $r=u+v+b$ and $d=u-v$. Equation~\eqref{area} gives
+\[
+ L+R=r^2+d^2-b^2,\qquad (L-R)/2=rd,\qquad
+ 3-T-(L+R)/2=b(4-r).
+\]
+If $r$ had a pole, the last two identities would make both $d$
+and $b$ integral there. The first identity would then give a pole of
+order at least two for $L+R$. Hence $r$ is an integer and $0<r<2$
+forces $r=1$. Thus $u+v=h$. We obtain
+\[
+ \begin{gathered}
+ U=ku=2i-j+w,\qquad V=kv=2j-i+w,\\
+ i=(U-m)/3,\quad j=(V-m)/3,\quad w=(U+V+m)/3
+ \end{gathered}
+\]
+with $m=UV/k$. This proves the conditions in part 1. Conversely
+the same expressions give positive integer weights, the last
+region having weight $k-i-j-w>0$ by the geometry.
+
+\smallskip
+\noindent\textit{III--I.}
+Here $L=4u-1-h^2$, $R=2v(v+1-h)$ and
+\[
+ 2T=4h+4h^2-h(L+1+h^2)-2v^2.
+\]
+If $h$ has a pole of order $e$, then $v$ cannot have a pole
+of larger order since $\val(R/2)\ge-1$. The cubic term $-h^3$
+would have uniquely lowest valuation. Thus $h$ is integral and
+equals one. Now $R=2v^2$ forces $v$ to be integral at all odd
+primes and also at $2$ since $R$ is integral there. This contradicts
+$0<v<1$.
+
+\smallskip
+\noindent\textit{II--I.}
+With $X=1+u$ we obtain
+\[
+ X^2=1+h^2+L,\qquad R=2v(v+1-h),\qquad
+ T=4h+2h^2-2hX-v^2.
+\]
+Suppose $\val(v)=-e<0$. Then $\val(v+1-h)\ge e-1$,
+so $h$ and $X$ have the same pole order $e$. For $p=2$ the
+term $-v^2$ has uniquely lowest valuation in the equation for $T$.
+For odd $p$ we have
+\[
+ v=h-1+\delta,\qquad X=\sigma h+\epsilon,\qquad
+ \sigma\in\{1,-1\},\qquad \val(\delta),\val(\epsilon)\ge e-1.
+\]
+Indeed $(X-h)(X+h)=1+L$, and at least one factor has valuation
+$-e$ by taking the difference. At $p=3$ both error bounds improve
+to $e$. Substitution gives
+\[
+ T=(1-2\sigma)h^2+6h+E,\qquad
+ \val(E)\ge-1,\qquad \nu_3(E)\ge0\ \text{if }p=3.
+\]
+For $p\ne3$ the quadratic term has valuation $-2e$. At $p=3$
+its valuation is at most $1-2e$, strictly below that of $6h$
+and below zero. Both cases are impossible. Hence $v$ is integral,
+contrary to $0<v\le h<1$.
+
+\smallskip
+\noindent\textit{II--II.}
+Write $X=1+u$ and $Y=1+v$. This time
+\[
+ X^2=1+h^2+L,\qquad Y^2=1+h^2+R,\qquad
+ T=6h+3h^2-2h(X+Y).
+\]
+At any pole of $h$ of order $e$ both $X,Y$ have pole order $e$.
+The prime $2$ is impossible by the term $3h^2$. For odd primes the
+factorization just used gives signs $\sigma,\tau$ and
+\[
+ T=6h+\big(3-2(\sigma+\tau)\big)h^2+E
+\]
+with the same bounds on $E$. The coefficient is $-1$, $3$ or $7$.
+As above, $p=3$ is excluded. The only possible pole is at $7$,
+with $\sigma=\tau=-1$ and $e=1$, since $1-2e<-e$ for $e>1$.
+
+As $0<h<1$, we have $h=t/7$ with $1\le t\le6$. The square
+equations make $X,Y$ integral away from $7$, while at $7$ the
+two negative signs give integral $X+h,Y+h$. Both lie strictly
+between one and three, so $u=v=1-h$. The inequalities $h<u$ and
+$2u<1+h$ imply $1/3<h<1/2$, giving $t=3$.
+The four areas are $(9/7,9/7,3/7,3)$, which give integral weights
+exactly when $14\mid k$. This proves part 2 and the converse.
+\end{proof}
+
+
+Consequently no compatible double Y exists when $k=p\ge11$ is
+prime. The first case would give $p\mid UV$ with $0<U,V<p$,
+and the second requires $14\mid p$. Lemma~\ref{little} also
+excludes a chord, whose two weights would have to be equal.
+
+\subsection{Three junctions}
+\begin{theorem}\label{three}
+For any prime $p\ge11$ there is no rational triple Y in $H$
+compatible with $p$. The assertion does not require the tiles
+to be mutually incongruent.
+\end{theorem}
+\begin{proof}
+A rotation and, if necessary, a reflection put the junctions at
+\[
+ P=(a,b),\qquad Q=(c,b),\qquad R_0=(c,d),
+ \qquad a<c,\quad b<d .
+\]
+Their remaining rays, in order, are $(-1,1),(0,-1)$ at $P$,
+$(1,-1)$ at $Q$, and $(1,0),(-1,1)$ at $R_0$.
+The map $(x,y)\mapsto(-y,-x)$ reverses the path and permits
+$b+c\ge0$. In particular $0<c+d<1$. Put
+\[
+ U=1+a,\qquad C=1-c,\qquad D=1-d .
+\]
+Here $D$ is a length, independent of the notation for the curves.
+
+Four of the five regions are cut from $H$ by the following inequalities.
+The table gives their doubled areas.
+\[
+\begin{array}{cll}
+ &\text{Constraints inside }H & \text{Doubled area}\\ \hline
+ L& x\le a,\ z\le a+b & 2U(U+b)-a_+^2-(a+b)_+^2\\
+ M& x\ge a,\ y\le b,\ z\le b+c
+    &2(1-a)(1+b)-(-a)_+^2-C^2\\
+ N& x\ge c,\ z\ge b+c,\ y\le d &2C(C-b)-(C-d)^2+(-d)_+^2\\
+ R& y\ge d,\ z\ge c+d &2D(C+D-1)-(-d)_+^2
+\end{array}
+\]
+For example use the box in $(x,z)$ for $L$ and remove the two
+corners where $|z-x|>1$. For $M$ use $(x,y)$, removing corners
+at $z<-1$ and $z>b+c$. For $N$ take $c\le x\le1$,
+$b+c\le z\le1$ and impose $z\le x+d$, adding back the overcount
+at $x=1$ if $d<0$. For $R$ use $(y,z)$ and impose $z-y\le1$.
+In particular
+\begin{equation}\label{TR}
+ T=N+R=C^2+2(1-b)C+D^2-1,\quad
+ R=\begin{cases}2D(C+D-1)&d\ge0,\\ D(D+2C)-1&d<0.\end{cases}
+\end{equation}
+With $S=L+M$ the other equations take four forms.
+\[
+\begin{array}{ccll}
+ &(\operatorname{sgn}a,\operatorname{sgn}(a+b))&
+ L & M\text{ or }S\\ \hline
+ \mathrm I &(+,+)&4U-b^2+2b-2 &M=-2U(b+1)-C^2+4b+4\\
+ \mathrm {II} &(-,+)&(U+1)^2-(b-1)^2-1
+              &M=-(U+b)^2+b^2-C^2+4b+3\\
+ \mathrm {III} &(+,-)&U(U+2b+2)-1 &S=U^2-C^2+4b+3\\
+ \mathrm {IV} &(-,-)&2U(U+b)&S=U^2-C^2+4b+3
+\end{array}
+\]
+A plus includes zero. In case II one has $d>b>0$.
+
+\smallskip
+\noindent\textit{Local estimates.}
+Fix a prime $q$. Write $\epsilon=1$ for $q=p$ and $0$ otherwise,
+$\lambda=\nu_q(2)$, and $O_q(n)$ for a rational quantity with
+valuation at least $n$. Every doubled area above and half of each
+has valuation at least $-\epsilon$. At $p$, $R$ has valuation
+exactly $-1$, since it is a proper positive weight.
+A pole of $D$ forces a pole of $C$ by~\eqref{TR}, as otherwise
+the quadratic term in $R/2$ for $d\ge0$, or in $R$ for $d<0$,
+would dominate. Thus $C$ has a pole at $p$.
+
+Suppose $C$ has a pole of order $e$. We claim
+\begin{equation}\label{leading}
+ 2b=tC+s+O_q(e-\epsilon),\qquad
+ (t,s)=
+ \begin{cases}
+ (1,2)& D\text{ integral at }q,\\
+ (2,0)& D\text{ has a pole},\ d\ge0,\\
+ (5,2)& D\text{ has a pole},\ d<0 .
+ \end{cases}
+\end{equation}
+Use $2b=C+2+(D^2-1-T)/C$. In the second row $R/2$ gives
+$D=1-C+O_q(e-\epsilon)$. In the third row $D$ must have order
+$e-\lambda>0$ and $D=-2C+\delta$ with
+$\delta=O_q(e-\lambda-\epsilon)$ by $R+1=D(D+2C)$.
+The correction in $D^2/C$ is $-4\delta+\delta^2/C$,
+which has the required valuation even at $2$.
+In cases III and IV the equation for $S$ now forces a pole of
+order $e$ for $U$.
+
+\smallskip
+\noindent\textit{Case I.}
+At $p$ the variable $b$ has pole order $e$. The equation for $L$
+gives order $2e$ for $U$. Then $M$ has order $3e$, a contradiction.
+
+\smallskip
+\noindent\textit{Case IV.}
+At a pole of $C$, $L/2$ implies $U=-b+O_q(e-\epsilon)$.
+If $d<0$, take $q=p$. Comparing the terms of order $2e$ in $S$
+requires $t^2\equiv4\pmod p$ with $t=1$ or $5$, impossible.
+Suppose $d\ge0$. We show $C+D$ is integral at every prime.
+Only a pole of $C$ with $D$ integral needs checking. Here $t=1$
+and $b$ has order $e+\lambda$, so $q=2$ is impossible.
+For odd $q$, substitution gives
+\[
+ S=-3C^2/4+3C+O_q(-\epsilon).
+\]
+The quadratic term dominates, even at $3$ since then
+$1-2e<\min(0,1-e)$. This proves the integrality, which contradicts
+$1<C+D<2$.
+
+\smallskip
+\noindent\textit{Case III.}
+At each pole of $C$, $L+1$ gives
+$U=-tC-s-2+O_q(e-\epsilon)$. The equation for $S$ implies
+\begin{equation}\label{case3}
+ (t^2-1)C^2+2t(s+3)C=O_q(-\epsilon).
+\end{equation}
+For $t=1$, $U+C$ is integral. For $t=2$, the expression
+$3C^2+12C$ is impossible, including at $3$. For $t=5$ it becomes
+$24C^2+50C$. Comparing valuations leaves only $q=2,e=2$
+or $q=3,e=1$ with $3C\equiv-1\pmod3$. Indeed the two valuations
+at $2$ are $3-2e,1-e$ and a pole of $D$ requires $e>1$ there.
+At $3$ they are $1-2e,-e$. At $2$ the sum $U+C$ is still integral.
+
+If $C$ is integral at $q$, then $q\ne p$. A pole of $U$ would
+force a pole of the same order in $2b$ by $L+1$, contradicting
+the equation for $S$. Hence $U$ and $4b$ are integral there.
+It follows that $c-a=2-U-C$, strictly between zero and one,
+must have the exceptional pole at $3$. In this case $d<0$ and
+$c-a=6+4C+O_3(1)$, giving $c-a=2/3$ by integrality elsewhere.
+
+Now $f=a+2b$ lies in $(-2,0)$. At poles of $C$,
+$f+3=U+2b+2=O_q(e-\epsilon)$, and at other primes $2f$
+is integral. Thus $f$ is a half-integer with $f+3$ divisible
+by $3$ locally, forcing $f=-3/2$. The exceptional pole at $2$
+is now impossible since $f+3$ is nonintegral there.
+Consequently $D$ is integral away from $3$, and at $3$,
+$D=-2C+O_3(1)$. This gives $d\equiv1/3$ modulo integers,
+so $d=-2/3$. Substituting $c=a+2/3$, $2b=-3/2-a$ and $d=-2/3$
+in the area equations gives $L+3N=1$. Its left side is an
+integer multiple of $6/p$, a contradiction.
+
+\smallskip
+\noindent\textit{Case II.}
+Here $d>0$. We track $c+d=2-C-D$ and $a+b=U+b-1$ together.
+If $b$ has a pole of order $l$, then $U$ has order $l$ and
+\begin{equation}\label{sign}
+ U+1=\sigma(b-1)+O_q(l-\epsilon-\lambda),\qquad \sigma=\pm1 .
+\end{equation}
+Indeed the two factors of $L+1=(U+1)^2-(b-1)^2$ differ by
+$2(b-1)$, so at least one has valuation at most $\lambda-l$.
+
+If $C$ is integral, so is $D$ and $q\ne p$. A pole of $b$ at $2$
+is impossible in $M=-U^2-2Ub-C^2+4b+3$ by the leading term
+$-U^2$. At odd $q$ the quadratic coefficient in $b$ is
+$-(1+2\sigma)$, leaving only $q=3,\sigma=1$ to check.
+There $M=-3b^2+12b+O_3(0)$ is impossible. Thus $b,U$ are integral.
+
+If $D$ has a pole, $C+D$ is integral and
+$b=C+O_q(e-\epsilon-\lambda)$ by~\eqref{leading}.
+In particular $b^2-C^2=O_q(-\epsilon)$, by expanding
+$2C(b-C)+(b-C)^2$. If $U+b$ has a pole, the factorization
+$(U+b)(U+2-b)=L+1$ forces $\nu_q(U+b)=\lambda-e<0$
+by subtracting the two factors. Then $(U+b)^2$ dominates $4b$
+and the other terms in $M$, a contradiction.
+
+There remains a pole of $C$ with $D$ integral. Now $2b=C+2+
+O_q(e-\epsilon)$. At $2$ the pole of $U$ has order $e+1$,
+so $-U^2$ dominates in $M$. For odd primes~\eqref{sign} gives
+\[
+ M=-(5+2\sigma)C^2/4+3C+O_q(-\epsilon).
+\]
+The coefficient $3$ for $\sigma=-1$ cannot work even at $3$,
+as in case IV. The only possibility is $q=7,\sigma=1,e=1$,
+with $7C\equiv5\pmod7$. Without this exception $c+d$ would be an
+integer in $(0,1)$. With it, the two numbers $c+d,a+b$ are integral
+away from $7$, and at $7$ they equal $-C,C$ up to integral
+terms. Thus $c+d=2/7$ and $a+b=5/7$, contradicting
+$0\le a+b<c+d<1$. This finishes all cases.
+\end{proof}
+
+\section{Parallelograms in a full Y}\label{rectangle}
+For $1\le m<p/3$ put $R_m=[0,3m/p]\times[0,1]$. These are
+the two congruent regions from Lemma~\ref{little} for $k=p$.
+
+\begin{proposition}\label{inner}
+No $R_m$ admits a compatible full Y. Suppose a compatible cut
+in the third direction $x+y=\text{constant}$ divides $R_m$ into
+two trapezoids. Neither trapezoid admits a compatible cut parallel
+to its bases.
+\end{proposition}
+\begin{proof}
+Rotate through $180^\circ$ if necessary to take the rays of a Y
+from $(s,t)$ to be $(1,0),(-1,1),(0,-1)$ in a box of dimensions
+$w,h$. We may suppose $s+t\le h$ by applying
+$(x,y)\mapsto(h-y,w-x)$ and exchanging the dimensions if needed.
+Two sectors give
+\[
+ (w-s)t=iA,\qquad s(s+2t)=2jA.
+\]
+Writing $s/w=a/b$ in lowest terms and eliminating $t$ yields
+\[
+ \frac{w^2}{A} a^2(b-a)=2b^2\big(jb-(i+j)a\big).
+\]
+Hence $b^2$ divides the reduced numerator of $w^2/A$. For $w=1$
+this is $p$, impossible since $b>1$. For $w=3m/p$ it is $3m^2$,
+so $b\mid m$ and $s=3u/p$ for $0<u<m$ integral. Substitution
+gives $3u^2(m-u)=2p(jm-(i+j)u)$, impossible modulo $p$.
+
+The two trapezoids have lattice height $v=3m/p$. In a child of
+weight $j<m$ the longer base is $j/m+3m/(2p)$. Splitting off
+weight $i$ from the longer end, $0<i<j$, would require
+\[
+ (3m^2+2pj)^2-24pim^2=s^2,\qquad s\in\Z,
+\]
+by the difference of squares formula and clearing $(2pm)^2$.
+Choose the sign so $s\equiv3m^2\pmod{2p}$, using the congruence
+modulo $p$ and parity. Put $s=3m^2+2pt$. Then
+\[
+ p(j^2-t^2)=3m^2(t-j+2i),\qquad
+ -j-m<-j-3m^2/p<t<j .
+\]
+The bounds follow from $|s|<3m^2+2pj$. In particular
+$|j^2-t^2|<3m^2$, while $3m^2\mid j^2-t^2$. The possibilities
+$t=j,-j$ would require $i=0,j$, respectively.
+\end{proof}
+\section{Which interface graphs must be tested?}\label{graphs}
+Consider a convex parent polygon subdivided into convex regions along
+lattice directions. In the graph of internal interfaces suppress
+straight degree-two vertices, and regard each edge ending on the
+outer boundary as a spoke. We assume there is no chord. Every
+interior vertex has degree at least three, with all successive
+angular gaps at most $180^\circ$ by convexity.
+
+\begin{lemma}\label{components}
+After removing the outer boundary, let a connected component have
+$v$ interior vertices, $e$ internal edges, $r$ spokes and
+$g=e-v+1$. Then $r\ge3$ and $v\le r+2g-2$. Its interfaces alone
+give a convex coarsening into $r+g$ regions. The sum of $r+g-1$
+over components equals the number of regions minus one.
+\end{lemma}
+\begin{proof}
+If the outward spoke directions lay in a closed half-plane, choose
+a nonzero linear functional nonpositive on them. At an interior
+vertex maximizing the functional the gap bound forces both tangent
+directions. Continuing along that level line in both directions must
+therefore produce a chord. This proves $r\ge3$. Counting degrees
+gives $3v\le2e+r$.
+
+Shrink the parent slightly about an interior point so that all
+interior vertices remain inside, each spoke meets the new boundary
+separately and all regions survive. For a single component add the
+new boundary cycle. The resulting graph has no cut vertex. Indeed
+removing a boundary vertex leaves the connected interior and the
+remaining boundary attached. If deleting an interior vertex $a$
+detached a part from the boundary, choose a generic linear
+functional larger at some vertex of this part than at $a$. At its
+unique maximum in the detached part all incident edges would be
+strictly decreasing, violating the gap bound. Thus face boundaries
+are simple, and each face is convex by its angles. Euler's formula
+gives $r+g$ inner faces. With all components present the same count
+adds $e+r-v$ for each component to the initial one face.
+Each single-component face is a union of the clipped original
+regions. As the shrinkage tends to zero, the corresponding unions
+of whole regions are convex by passage to the limit. Equivalently,
+one may pass to a subsequence with the grouping fixed.
+\end{proof}
+
+\begin{lemma}\label{list}
+Suppose there is no chord, no full Y and no triangular union of regions.
+For a subdivision into at most five regions the only possible
+interior graphs are as follows. Degrees include spokes.
+\begin{center}
+\begin{tabular}{cll}
+\toprule
+Regions & Interior graph & Degrees\\
+\midrule
+4 & one edge (double Y) & $3,3$\\
+5 & one edge & $3,4$\\
+5 & three-vertex path & $3,3,3$\\
+5 & four-cycle & $3,3,3,3$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here a nontrivial subdivision is understood.
+\end{lemma}
+\begin{proof}
+A component contributing two in Lemma~\ref{components} has one
+trivalent vertex, necessarily a full Y in the absence of a chord.
+All contributions are therefore at least three, so there is just
+one component. The interior graph is simple. A triangular cycle
+would enclose a triangular union of regions.
+
+If $g=0$, then $r=4$ or $5$ and $v\le r-2$. A single vertex of
+degree at least four forces a chord. With two trivalent vertices,
+a straight angle at either continues the joining line to the boundary
+or gives a chord directly. The other vertex then gives a full Y or
+a chord. This leaves the double Y. The other trees have the stated
+degrees by summing degrees. If $g=1$, then $v\le r\le4$, leaving
+the four-cycle. If $g=2$, then $r=3$ and $v\le5$. A triangle-free
+simple graph with $e=v+1$ in this range can only be $K_{2,3}$
+(a four-cycle with the fifth vertex joined to opposite vertices).
+Its two inner quadrilaterals share a two-edge path. Convexity on
+both sides would make the path straight, leaving triangular faces.
+Larger $g$ is impossible.
+\end{proof}
+
+
+\begin{corollary}\label{onlycycle}
+For a prime $p\ge11$, if a compatible coarsening into two to five
+regions has no full Y, it has exactly five regions, with a four-cycle
+as its interior graph.
+\end{corollary}
+\begin{proof}
+Every proper union of weight $j$ has doubled area $6j/p$ of
+valuation $-1$ at $p$. A triangle in the allowed directions is
+equilateral, of doubled area a rational square. Thus triangular
+unions are excluded, and Section~\ref{separator} excludes chords
+and double Ys.
+
+In the degree-$3,4$ tree, the four-valent vertex has opposite
+directions. Either they make a chord or one of them is the joining
+edge. In the latter case the trivalent vertex has all three rays
+extending to the boundary, giving a chord or full Y.
+In the trivalent path, if a vertex has a straight angle, delete
+the third ray and the subtree beyond it. Suppress the straight
+vertex. This leaves a chord, a single junction or two junctions,
+with all free rays running to the boundary. These give a chord,
+a full Y or a double Y by the same straight-angle argument.
+Otherwise every trivalent vertex has three equal angles, giving
+a triple Y, excluded by Theorem~\ref{three}. Apply Lemma~\ref{list}.
+\end{proof}
+
+\section{The count seventeen}\label{count}
+\begin{theorem}\label{obstruction}
+A perfect partition of $H$ into $17$ tiles, if one exists, has no
+coarsening into $2,3,4$ or $5$ convex regions. Its internal interfaces
+with the outer boundary removed have at most three components.
+\end{theorem}
+\begin{proof}
+We exclude full Ys first. The two congruent copies of $R_m$ have
+$m\le5$. Weight one would repeat a tile. A centrally symmetric
+parallelogram of weight two cannot be perfectly divided. The line
+separating two convex pieces must bisect area and hence passes
+through the center, giving congruent pieces.
+
+For $m=3,4,5$ we must also consider smaller parallelograms reached
+by cuts parallel to the sides. Up to exchanging axes, the following
+list suffices. For each listed width $w$ the other dimension is
+$h=3m/(17w)$.
+\[
+\begin{array}{cl}
+ m& w\\ \hline
+ 3& 9/17,\quad 12/17,\quad 15/17,\quad 45/68\\
+ 4&12/17,\quad 15/17\\
+ 5&15/17
+\end{array}
+\]
+Indeed a side-parallel cut must avoid a weight-two child, leaving
+only $1+2$ (impossible), $1+3$, or $1+4$ for the respective
+weights. In the latter two cases multiply either dimension by
+$(m-1)/m$ to get the larger child. The list is closed under these
+transitions. The last width in the first row is $(15/17)(3/4)$.
+
+Consider a chord of constant $x+y$. If the smaller child has
+weight $j$, a pair of trapezoids requires $6j/17>\min(w,h)^2$,
+since the areas up to that threshold cut off a triangle.
+Thus weight five admits no such chord. At weight three only
+$w=9/17$ can qualify. In a $1+2$ split of this box,
+Proposition~\ref{inner} forbids a base-parallel bisection of the
+larger trapezoid. Removing a parallelogram would leave a trapezoid
+congruent to the weight-one child, by equality of area and height.
+At weight four only $2+2$ can qualify. For $w=12/17$ apply
+Proposition~\ref{inner} again. For $w=15/17$, the shorter dimension
+is $4/5$, and the required intermediate base would have square
+\[
+ \left(\frac{15}{34}\right)^2+\left(\frac25\right)^2
+       =\frac{10249}{170^2},
+ \qquad 101^2<10249<102^2.
+\]
+In both boxes the only remaining bisections would repeat the
+same parallelogram in the two children.
+
+The chordless possibilities for these boxes are excluded by
+Lemma~\ref{list} and the small-parent calculation in
+Section~\ref{exact}, including the full Y tests. This excludes
+the two equal parallelograms and hence every full Y in $H$.
+Corollary~\ref{onlycycle} now leaves only the four-cycle.
+Section~\ref{five} excludes all its weight assignments. Finally,
+each component in Lemma~\ref{components} contributes at least five
+to $17-1=16$, giving the component bound.
+\end{proof}
+\section{Exact enumeration}\label{exact}
+We give the algorithm for the two finite checks used above. The
+files \file{small.py} and \file{five.py} implement the steps in
+this section. All elimination uses rational coefficients.
+
+\subsection{Directions and faces}
+Let $D_0=(1,0)$, $D_1=(0,1)$, $D_2=(-1,1)$,
+$D_{i+3}=-D_i$ and $N_i=(-D_{i,y},D_{i,x})$. Indices are taken
+modulo six. A layout assigns each edge a direction at one end and
+the opposite direction at the other. At each vertex choose the
+remaining spokes from the unused directions so that every cyclic
+gap is one, two or three steps. For the four-cycle traverse the
+inner face counterclockwise, requiring turns of one or two steps
+summing to six and placing each spoke outside. A straight turn
+would leave a triangle. In graphs other than the single Y, discard
+a layout if continuing straight to the boundary yields opposite rays
+or three alternating rays at a vertex. Remove duplicates by vertex
+permutations. For $H$ also divide by its twelve symmetries.
+
+For an edge $P_iP_j$ in direction $D_d$ solve the linear equations
+$N_d\cdot(P_j-P_i)=0$. Require $N_{d-1}\cdot(P_j-P_i)>0$ and
+all junctions strictly inside the parent. The free coordinates
+$\mathbf x$ from row reduction are a subset of the junction
+coordinates. For $H$ each therefore has absolute value below one.
+
+A face is given by six bounds $N_d\cdot P\le b_d$. Start with
+the parent bounds. The sector from direction $d$ to the next
+direction $t$ counterclockwise at $P_i$ sets the bounds for
+$d+3,t$ equal to $N_{d+3}\cdot P_i,N_t\cdot P_i$. Continue across
+the edge in direction $t$, using its reverse as the next starting
+direction. Start open walks at spokes, then trace any closed walk.
+In a valid convex face all occurrences of a given outer normal
+agree if they come from internal edges. Additional restrictions
+against crossings are unnecessary for exclusion, since every actual
+subdivision satisfies the retained conditions.
+
+\subsection{Area equations}
+The tight support values of a positive-area face are
+\[
+ s_d=\min(b_d,b_{d-1}+b_{d+1}).
+\]
+Indeed a supporting edge gives $b_d$ and a missing direction
+between consecutive edges must lie between $d-1$ and $d+1$,
+since the turn is strictly below $180^\circ$. In the latter case
+use $N_d=N_{d-1}+N_{d+1}$. Intersecting consecutive support lines
+gives the side lengths $(Cs)_d=s_{d-1}+s_{d+1}-s_d$, with zeros
+allowed. Summing edge determinants gives $\A=s^\top Cs$.
+
+Branch on each minimum. For an equality one choice suffices.
+Fourier--Motzkin elimination checks linear feasibility, retaining
+strictness whenever a strict bound is combined with another bound.
+One may relax a strict sign to weak after assigning its branch.
+For prescribed face weights $w_i$ solve
+$k\,s_i^\top Cs_i=6w_i$ simultaneously. For each system the
+computed Gr\"obner basis over $\Q$ gives the unit ideal or a
+zero-dimensional ideal. In the latter case convert to lexicographic
+order and successively enumerate rational roots of a univariate
+polynomial after substitution. Test the equations and sign
+conditions on all resulting tuples. A positive-dimensional ideal
+or missing elimination polynomial stops the checker.
+
+\subsection{The small parents}
+
+Test the boxes listed in Section~\ref{count}. For a full Y
+test all ordered positive triples of weights summing to the weight
+of the box. Other graphs have one tile per face. The positive
+control uses doubled target area $49/81$ in the box
+$[0,49/54]\times[0,1]$. The last column counts distinct surviving
+tuples of face bounds. Counts in a grouped row are per box.
+\begin{center}
+\small
+\begin{tabular}{llrrr}
+\toprule
+Parent & Graph & Layouts & Branches & Survivors\\
+\midrule
+All seven boxes & full Y & 2&6&0\\
+Both weight-four boxes & one edge, $3,3$ &3&15&0\\
+$R_5$ & one edge, $3,4$ &0&0&0\\
+$R_5$ & path &66&402&0\\
+$R_5$ & cycle &78&354&0\\
+Control & full Y &2&6&2\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Five weighted regions in the hexagon}\label{five}
+There are eight cycle layouts up to symmetry. For each layout
+we test all $\binom{16}4=1820$ ordered positive weight vectors
+summing to $17$.
+To shorten the calculation we use certified linear inequalities.
+Let $y$ be any integer six-vector with $\ell=Cy\ge0$ and
+$B=y^\top Cy>0$. For a face of area $A=6w/k$ we have
+\begin{equation}\label{mix}
+ \ell^\top b\ \ge\ \ell^\top s\ \ge\ \sqrt{AB}.
+\end{equation}
+The first inequality uses $b\ge s$. The eigenvalues of $C$ are
+$2\cos(2\pi j/6)-1$, $0\le j<6$, with just one positive
+eigenvalue, in the constant direction. The sums of the entries of
+$s$ and $y$ are positive because $C$ preserves sums and $Cs,Cy$
+are nonnegative and nonzero. After rescaling the negative
+eigendirections and discarding the nullspace, the bilinear form is
+$t t'-u\cdot u'$ with $t>\|u\|$, $t'>\|u'\|$. Cauchy's inequality
+and $(t\|u'\|-t'\|u\|)^2\ge0$ give the second inequality.
+
+Take $S=10^6$. Each certificate combines the strict geometry rows,
+optionally one weak branch sign, and rows
+$S\ell^\top b-\lfloor S\sqrt{AB}\rfloor\ge0$
+with positive integer multipliers. The floor uses an integer square
+root. A sum $c+q\cdot\mathbf x$ with $c+\|q\|_1<0$, or an
+identically zero sum using a strict row, proves infeasibility.
+The program checks the trial vectors, multipliers and contradictions
+directly. Floating-point optimization in \file{screen.py} only
+proposes witnesses. No floating-point output is trusted.
+
+
+\begin{center}
+\small
+\begin{tabular}{crrrr}
+\toprule
+Layout & Linear branches & Entire vectors rejected & Systems solved & Survivors\\
+\midrule
+0 &25&1184&694&0\\
+1 &29&1190&700&0\\
+2 &37&1027&901&0\\
+3 &25& 944&938&0\\
+4 &29&1152&742&0\\
+5 &25& 976&1026&0\\
+6 &37& 901&1089&0\\
+7 &45& 773&1263&0\\
+\midrule
+Total &252&8147&7353&0\\
+\bottomrule
+\end{tabular}
+\end{center}
+Of the $14\,560$ layout--weight pairs, $8\,147$ are eliminated
+before branching. A remaining pair can contribute several
+branch systems. After applying certificates for individual signs,
+$7\,353$ systems require exact polynomial elimination. None has a
+rational solution satisfying the retained constraints.
+
+
+\section{Scope and reproducibility}
+Run \texttt{bash verify.sh} in the companion archive to reproduce
+the squareclass table, check all seven examples, regenerate the
+small-parent calculations and replay the cycle certificates.
+The computation uses Python and SymPy. It verifies the finite
+claims in the text. The structural reductions are mathematical
+arguments subject to separate review.
+
+The global connectivity condition does not force a small convex
+coarsening. The positive-rank test decides a local guillotine
+problem, and leaves the complement of each example to be tiled.
+In particular the results do not decide existence for $11,13$ or
+$17$. The companion paper on coprime counts resolves existence for all primes at least $73$.
+
+\smallskip
+\smallskip
+\noindent\textbf{Verification.} Poly.Local in the Lean companion checks the support records for the seven examples. The descent, the elliptic-curve inputs and the coarsening exclusions are outside that check.
+\par\smallskip\noindent\textbf{Contributions.} CazzoKenny proposed studying prime counts by number-theoretic methods and suggested examining recent arithmetic work. GPT-6.3 Astra developed the constructions and proof arguments, wrote the original verification programs and drafted the text. In Chat mode GPT-6.2 Sol contributed ideas and helped him read and interpret the drafts. The present revision and Lean companion were prepared with further AI assistance. This is a research draft awaiting external review.
+\begin{thebibliography}{9}
+\bibitem{roldan} \'E. Rold\'an, \emph{The Sophie Taeuber-Arp Problem:
+Partitioning Hexagons into Non-Congruent Convex Polyiamonds},
+\href{https://arxiv.org/abs/2612.12915v1}{arXiv:2612.12915v1} (2026).
+\bibitem{atg} OpenAI, \href{https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex}{\emph{Arithmetic tensor geometry}},
+preprint, December 11 version (2026), introduction and two-error bounds.
+\bibitem{boston} N. Boston, notes by D. Hast,
+\href{https://math.bu.edu/people/drhast/Notes/Math844-elliptic-curves-notes.pdf}{\emph{Math 844 Notes: Elliptic Curves, Arithmetic Geometry, and Modular Forms}},
+University of Wisconsin--Madison (2013), Chapters V--VI.
+\bibitem{silverman} J. H. Silverman, \emph{The Arithmetic of Elliptic
+Curves}, second edition, Graduate Texts in Mathematics 106,
+Springer (2009), Chapters VII--VIII.
+\bibitem{openai} OpenAI,
+\href{https://github.com/openai/math/blob/main/preprints/Goldfelds-analytic-density-conjecture-and-the-2-converse-for-elliptic-curves-September-23-2026/build/sections/00-introduction.tex}{\emph{Goldfeld's analytic density conjecture and the
+$2$-converse for elliptic curves}}, preprint (2026), introduction,
+corollary \emph{A finite Selmer criterion}.
+\bibitem{tunnell} J. B. Tunnell,
+\href{https://doi.org/10.1007/BF01389327}{\emph{A classical Diophantine problem and modular forms of weight $3/2$}},
+Invent. Math. \textbf{72} (1983), 323--334, opening theorem, part (b).
+\bibitem{earlier} \emph{Perfect hexagon partitions with 14, 16, 18
+and 24 pieces and obstructions to convex coarsening}, preceding
+project manuscript (2026), Sections 3--7.
+\end{thebibliography}
+\end{document}

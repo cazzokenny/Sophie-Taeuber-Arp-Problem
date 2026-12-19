@@ -1,0 +1,150 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=23mm,right=23mm,top=24mm,bottom=24mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor,fancyhdr}
+\usepackage[T1]{fontenc}
+\usepackage[expansion=false]{microtype}
+\usepackage{tikz}
+\usepackage[bookmarks=false,hidelinks]{hyperref}
+\hypersetup{pdftitle={Study 20. A proposed repair of the rank argument},pdfauthor={Hexagon Studies, internal review}}
+\definecolor{ink}{HTML}{183346}\definecolor{sea}{HTML}{006A61}
+\definecolor{warn}{HTML}{8F441B}\definecolor{shade}{HTML}{ECF5F1}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{sea} HEXAGON STUDIES \quad / \quad 20.02}
+\fancyhead[R]{\small\sffamily\color{ink} PROPOSED CORRECTION \quad / \quad 18 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{warn} Private working paper \quad / \quad Lean coverage is partial}
+\fancyfoot[R]{\small\sffamily\bfseries\color{sea}\thepage\quad / \quad 4}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\newcommand{\head}[1]{\par{\Large\sffamily\bfseries\color{ink}#1\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{4pt}{\large\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\R}{\mathbb Z_{(p)}}
+\newcommand{\dx}{d_x}\newcommand{\dz}{d_z}
+\newcommand{\tagline}[1]{\par{\small\sffamily\color{warn}#1\par}}
+\begin{document}\color{ink}
+\head{1\quad A proposed repair of the rank argument}
+\tagline{Study 20, Theorem B, original sections 6--9. Retain the hypotheses and sections 1--5.}
+In the ordered list of active paths, inserting a block before deleting another can replace exterior paths without changing a single surviving label. This note isolates the missing case, gives an argument for excluding it, and states which implications have passed Lean. It proposes no change to the theorem statement.
+
+\sub{Coordinates and hypotheses}
+Let $p=3m+\rho\ge7$ be prime with $\rho\in\{1,2\}$. Use the side-one hexagon
+$|x|,|y|,|z|\le1$, where $z=x+y$. Work with rational vertices, the three prescribed directions and determinant area $A=3/p$. Repetitions are allowed. Precisely two tiles are pentagons and the rest are parallelograms. The unpaired horizontal sides have length $c>0$. Write their left endpoints in the $(x,z)$ chart as
+\[
+ C\text{ at its top } (X,Z),\qquad D\text{ at its bottom } (Y,W),
+ \qquad T=Z-X,\quad B=W-Y.
+\]
+Their right endpoints add $(c,c)$. Each pentagon is a rectangular box with one corner clipped off. Both spans of each box strictly exceed $c$. Write
+$\dx=Y-X$ and $\dz=Z-W$, so $\dx+\dz=T-B$.
+Use $\R$ for the ring of rationals whose reduced denominator is prime to $p$. The arithmetic in sections 1--5 gives $c\notin\R$ and $v_p(c)=-1$.
+A path through a horizontal-sided parallelogram descends with $x$ or $z$ fixed. The height of every such step lies in $\R$.
+
+\sub{Reduction to the aligned and two exceptional configurations}
+It suffices to work under $pc\le \rho$. The boundary moments give
+\[
+ pc\,d_i=p-3n_i,\qquad i=x,z,
+\]
+where $n_i$ counts parallelograms without an edge on a level of $i$.
+Indeed the two exceptional moments sum to $2A-cd_i$. For instance, on the $x$ axis their sum is $2(A+c^2/2)+cX-c(Y+c)$. The remaining moment is $A(p-2-n_i)$ and the total is 2. The $z$ computation exchanges the clipped ends.
+
+Since $|d_i|<2$, for $\rho=1$ both products are 1. For $\rho=2$ each is either 2 or $-1$. If both are positive then $d_x,d_z\ge1$ and $T-B\le2$ forces $\dx=\dz=1$, $pc=\rho$, $T=1$, $B=-1$. In the remaining cases $p\ge11$. Put $u=1/(pc)\ge1/2$. Up to reflection the possibilities are
+\[
+  (\dx,\dz)=(-u,2u)\quad\text{or}\quad(-u,-u).
+\]
+The reflection $(x,z)\mapsto(-z,-x)$ interchanges the two displacements and reverses horizontal order. It preserves the two heights.
+\sub{What must be proved}
+For $\dx=\dz=1$, the aligned sides should force central bounds $a-1\le x,z\le a+c$ with $a=3l/p$, $0\le l\le m$. Outside these bounds each arm must use its own two directions. We must exclude both other configurations. The negative pair gives insertion first, so it is exactly where one must revisit the rank argument.
+
+\tagline{Lean references include Two20.reduction, Path20.classify and Path20.theoremB\_one.}
+
+\newpage
+\head{2\quad What the surviving labels determine}
+Call a horizontal-sided parallelogram active. Descend through each active tile along the other direction. Horizontal seam intervals match, except for the loss at $C$ and the gain at $D$. This follows by restricting to a generic point of a horizontal seam and using the two incident tile edges. A step is a translation and visits a new tile. Split the finite itineraries at changes of tile and ignore endpoints. Thus the paths fill the active tiles up to edges and preserve order and length between events. Rank at a fixed height is the total active width strictly to the left. A full path has change of $x$ in $\R$, since each complete step has change zero or the height of the tile. This applies to paths ending or starting on a pentagon as well. The top label is $z$ and the bottom label is $x$.
+
+\sub{Deletion followed by insertion}
+Let $a,b$ be the initial ranks of the deleted and inserted intervals, respectively. For $0<i<1-c$ the two exterior labels of middle rank $i$ are $i+c\,\mathbf 1_{i>a}$ and $i+c\,\mathbf 1_{i>b}$. Their difference lies in $\R$. Thus $a=b$. For the two special bands the top-to-$C$ and $D$-to-bottom labels both run from $a$ to $a+c$. Monotonicity of $x$ and $z$ gives
+\[
+ a-1\le X,\quad Z\le a,\qquad Y\le a,\quad a-1\le W.
+\]
+In particular $\dx,\dz\le1$. In the mixed case $\dz=2u$ this forces $u=1/2$, $Z=a$ and $W=a-1$. Both special bands must then keep $z$ fixed throughout.
+
+\sub{Insertion followed by deletion}
+Now $a$ starts the interval deleted at $C$ and $b$ starts the interval inserted at $D$, in the common middle rank scale of length $1+c$.
+For an illustration take seven original slots, insert two after slot 2, and remove the old slots 1 and 2.
+\begin{center}
+\begin{tikzpicture}[x=0.88cm,y=0.60cm]
+\foreach \y/\lab in {2/Top,1/Middle,0/Bottom}
+  \node[anchor=east,font=\sffamily\small] at (-0.55,\y){\lab};
+\foreach \y/\seq in {2/{0,1,2,3,4,5,6},1/{0,1,2,A,B,3,4,5,6},0/{0,A,B,3,4,5,6}}{
+ \foreach \q [count=\i from 0] in \seq{
+  \gdef\co{shade}
+  \foreach \v in {1,2}{\ifnum\pdfstrcmp{\q}{\v}=0\relax\gdef\co{cyan!17}\fi}
+  \foreach \v in {A,B}{\ifnum\pdfstrcmp{\q}{\v}=0\relax\gdef\co{orange!32}\fi}
+  \node[fill=\co,minimum width=7.8mm,minimum height=5mm,font=\sffamily\small] at (\i,\y){\q};
+ }}
+\end{tikzpicture}
+\end{center}
+The surviving labels are unchanged. The intervals are adjacent. This is an example of order data alone.
+
+For middle rank $i$ let
+\[
+ L(i;q,h)=\begin{cases}0&i<h,\\q-h&h<i<h+c,\\-c&i>h+c.\end{cases}
+\]
+Relative to $i$, the terminal and initial $x$ coordinates modulo $\R$ are respectively $L(i;X,a)$ and $L(i;Y,b)$. Their difference lies in $\R$. Assume $a<b$ by reflection. If $a+c<b$, test in the gap to obtain $-c\in\R$. If $a<b<a+c$, testing on the three nonempty open subintervals gives
+\[
+ X-a,\qquad (X-a)-(Y-b),\qquad -c-(Y-b)\ \in\R.
+\]
+This also implies $c\in\R$. The surviving possibilities are $a=b$ and $a+c=b$. In the latter case $X-a,Y-a\in\R$ by the two outer tests.
+\tagline{The finite-grid versions are Path20.removing, Path20.inserting and Path20.adjacentBounds.}
+\newpage
+\head{3\quad The two terminal tiles in the adjacent case}
+\sub{Exterior bands and the gap argument}
+In each surviving configuration there are two contiguous exterior bands. The left band has labels $(0,a)$, and the right band has labels $(a+e,1)$, where $e=0$ for coincident intervals with insertion first and $e=c$ otherwise. Empty bands are omitted. Within either band no birth or death separates two originally adjacent labels.
+
+Each through path is a horizontal translate of the respective outer boundary. To see this, work separately on the finitely many intervals of constant itinerary, on which translation holds. At a breakpoint within the band, the two limits have common start and common finish. Include the outer edge as one comparison at the outside of each nonempty band. If the two paths separate, the open gap between them contains no active path. Every interior boundary segment of the gap borders active tiles on its active side. No tile can cross this segment. The gap is thus a union of whole tiles up to edges, even if it has several components.
+
+Translate the common starting vertex to zero. All vertices of the two limiting paths have coordinates in $\R$ since all step heights, including the unit outer steps, lie there. Their oriented area difference lies in $\R$ by the polygon formula. The limits stay ordered, so it equals the unsigned gap area up to sign. A nonempty gap has area $3j/p$ for $0<j<p$, impossible. Propagation from the outermost comparison proves the claim.
+In particular a left label $t$ keeps $x=t-1$ above zero and $z=t-1$ below. A right label $t$ keeps $z=t$ above zero and $x=t$ below. Consequently all other paths and all nonactive tiles lie in
+\[
+ G_e=H\cap\{a-1\le x,z\le a+e\}.
+\]
+An empty exterior band gives the corresponding inequality directly from $H$.
+
+\sub{Insertion first with $b=a+c$}
+Here $\dx=\dz=-u$, so $X=Y+u$, $Z=W-u$ and $B-T=2u\ge1$. A genuine pentagon has $T>-1$ and $B<1$. Hence $T<0<B$. The two extra families have width $c$ each. The first runs from the top to $C$ and the second from $D$ to the bottom. Where both are present the first is entirely to the left of the second.
+
+At height $B$ the first family lies to the left of $Y$, and its left limit started at $a-1$. At height $T$ the second lies to the right of $X+c$, and its left limit ends at $a$. Monotonicity gives $a-1+c\le Y$ and $X+c\le a$. Both inequalities are strict since $X-a,Y-a\in\R$ and $c\notin\R$. Therefore
+\[
+ \boxed{\quad Y-(a-1)>c,\qquad a-X>c.\quad}
+\]
+Also $Z>a-1$ and $W+c<a+c$, by the strict vertical spans of $C,D$ in $G_c$. At height $T$ the left and right boundaries of the central slice are $x=a-1-T$ and $x=a+c$. At $B$ they are $x=a-1$ and $x=a+c-B$. The two distances from the respective short side to these boundaries are therefore
+\[
+\begin{array}{c|cc}
+ & \text{left gap}&\text{right gap}\\ \hline
+ C\text{ at }T & Z-(a-1)>0 & a-X>c\\
+ D\text{ at }B & Y-(a-1)>c & a-W>0 .
+\end{array}
+\]
+The quantities refer to the limiting sections from the active sides of the two cuts.
+
+\tagline{The remaining geometric reasoning about gaps and whole tiles is a proposed manuscript argument. The aligned case has a separate proof in Lean.}
+
+\newpage
+\head{4\quad Area exclusion and the equality layout}
+\sub{No room for the adjacent pair}
+Select a horizontal-sided parallelogram ending along a positive part of the top of $C$. Immediately above $T$, a positive gap to the left exterior band follows from $Z>a-1$. On the right the distance from the end of the cap to the exterior band tends to $a-X>c$. At most $c$ of this distance is occupied by the second family. The first family tends to the cap itself. In a sufficiently thin strip just above the cap its paths are translates of the cap subintervals by at most the strip height, because there are only finitely many horizontal seam levels. Thus the selected tile cannot meet either through band in positive width. Indeed such a path would persist to its terminal row in this tile, whose horizontal sections are intervals. The same argument immediately below $B$ uses $Y-(a-1)>c$ on the left and $W+c<a+c$ on the right. We obtain a whole tile at each end belonging entirely to the two extra families.
+
+These two tiles are distinct. A common tile would span height at least $2u$. Its fixed $x$ or fixed $z$ interval must meet two width-$c$ intervals displaced by $u$, so its width exceeds $u-c$. But its area allows width at most $A/(2u)=3c/2$, whereas $u/c=pu^2\ge11/4$.
+The two families have total area
+\[
+ c(1-T)+c(1+B)=2c(1+u)\le 2A
+\]
+since $u\ge1/2$. The two whole tiles therefore exhaust them, with equality. Above $B$ only the tile ending at $C$ can occur, because the other starts at $B$. The tile ending at $C$ must therefore reach the top, have width $c$, and descend straight to $C$. This forces $X=a-1$ or $Z=a$, impossible since $X=Y+u>a-1$ and $Z=W-u<a$.
+
+If insertion comes first with $a=b$, only the $D$-to-$C$ family remains between the through bands. Its two extreme $x$ and $z$ coordinates are strictly inside $[a-1,a]$ by the strict spans of the pentagons and monotonicity. It is separated from the through bands and must consist of whole tiles, but its area $2uc=2/p$ is smaller than $A$.
+
+\sub{Deletion first and equality}
+For the mixed case page 2 gave $Z=a$, $W=a-1$, $T-B=1/2$, $c=2/p$. Strict horizontal spans in $G_c$ give $T>0>B$. Above zero the right arm has a fixed-$z$ extension of area $c(1-T)$ and below zero the left arm has the other extension. No active tile crosses zero. Near zero the upper left and lower right fixed-$x$ arms have disjoint $x$ ranges. Likewise the upper right and lower left fixed-$z$ arms have disjoint $z$ ranges. A tile has one direction throughout. Each enlarged arm is tiled separately. The right half-arm areas differ by $c(1-T)\in(0,A)$, impossible for multiples of $A$.
+
+Only $T=1$, $B=-1$, $c=\rho/p$ remain. Each left arm has area $a=lA$ and each right arm has area $1-c-a=(m-l)A$. The central region contains just the two pentagons and all nonhorizontal parallelograms. This is the asserted necessity. The construction in the original section 10 is separate.
+\tagline{The numeric estimates are formalized in Path20.separateEnds and Path20.bandLimit. The geometric passage to their hypotheses still needs Lean verification.}
+\end{document}

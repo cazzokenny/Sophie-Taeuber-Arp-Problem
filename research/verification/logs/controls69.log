@@ -1,0 +1,5 @@
+'Controls69.placements' depends on axioms: [propext]
+'Controls69.twoNodes' does not depend on any axioms
+'Controls69.threeNodes' does not depend on any axioms
+'Controls69.projective' does not depend on any axioms
+'Controls69.ends' does not depend on any axioms

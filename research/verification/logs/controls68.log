@@ -1,0 +1,5 @@
+'Controls68.splitSquare' does not depend on any axioms
+'Controls68.cutoff' does not depend on any axioms
+'Controls68.triples' depends on axioms: [propext, Quot.sound]
+'Controls68.steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Controls68.recurrence' does not depend on any axioms

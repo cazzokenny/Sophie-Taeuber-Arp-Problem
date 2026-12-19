@@ -1,0 +1,4 @@
+02 coordinate grid OK, raw 85008 distinct 51659 verified by direct reduction and totient sum
+02 boundary and sign cases OK 46700
+01 and 02 squared tangent lower bounds OK
+02 column totals only [1405, 8771834, 8603452, 168312, 28, 42]

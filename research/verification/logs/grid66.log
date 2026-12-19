@@ -1,0 +1,8 @@
+Positive controls recovered in all 81 sign cases.
+k = 10 systems, heights, back substitutions, in range: 10206 162 13 4
+k = 11 systems, heights, back substitutions, in range: 17010 90 0 0
+k = 13 systems, heights, back substitutions, in range: 40095 192 3 0
+k = 17 systems, heights, back substitutions, in range: 147420 616 5 0
+All 21 records match the Lean candidate literals.
+21 point interpolation check passed on every projection.
+No sign-consistent solution in the required geometry. No rank loss, zero polynomial or unexamined line.

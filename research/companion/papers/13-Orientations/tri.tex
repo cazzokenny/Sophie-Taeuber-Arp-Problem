@@ -1,0 +1,18 @@
+\begin{tikzpicture}[x=\unit,y=\unit,line join=round]
+\fill[foam] (11,0)--(15,0)--(1,14)--(3,4)--cycle;
+\fill[gold!21] (1,14)--(0,15)--(0,1)--(2,9)--cycle;
+\fill[bluegrey] (0,1)--(0,0)--(11,0)--(1,5)--cycle;
+\fill[teal] (1,5)--(3,4)--(2,9)--cycle;
+\draw[ink,line width=.8pt] (0,0)--(15,0)--(0,15)--cycle;
+\draw[ink,line width=.65pt] (1,5)--(11,0) (3,4)--(1,14) (2,9)--(0,1);
+\foreach \x/\y in {11/0,1/14,0/1,1/5,3/4,2/9} \fill[ink] (\x,\y) circle (1.18pt);
+\node[ink] at (6.8,3.6) {$P_0$};
+\node[ink] at (.855,9.95) {$\scriptstyle P_1$};
+\node[ink] at (3.1,1.6) {$P_2$};
+\node[below] at (11,0) {$E_0$};
+\node[above right,inner sep=1.7pt] at (1,14) {$E_1$};
+\node[left] at (0,1) {$E_2$};
+\node[above right,inner sep=1.1pt] at (3,4) {$C_1$};
+\draw[thin,ink!75] (1,5)--(-.7,5.5) node[left,inner sep=1pt]{$C_0$};
+\draw[thin,ink!75] (2,9)--(3.36,8.72) node[right,inner sep=1pt]{$C_2$};
+\end{tikzpicture}

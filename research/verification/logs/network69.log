@@ -1,0 +1,7 @@
+Ring   81 sign rows times 5 weights = 405. Square rows 65, sign exclusions 319, exact projections 21.
+Ring   441 integer evaluations, 22 modular factors and 0 linear factors.
+Y      224 assignments, 204 sign exclusions, 20 exact eliminations.
+Z      560 assignments, 518 sign exclusions, 42 exact eliminations.
+Paths  62 strict sign identities, 166 elimination identities and 62 factorizations.
+Paths  79 factor tests, 7593 nonzero residue pairs, highest degree 15 and largest modulus 23
+Exceptional c=0 branch reduces to 3d^2-6d+1, tested modulo 7. The other linear root is below -1.

@@ -1,0 +1,356 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[left=23mm,right=23mm,top=24mm,bottom=23mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor,fancyhdr,tikz}
+\usepackage[T1]{fontenc}
+\usepackage[expansion=false]{microtype}
+\usepackage[bookmarks=false,hidelinks]{hyperref}
+\hypersetup{pdftitle={Five interior junctions are necessary},pdfauthor={Hexagon Studies, private supplement}}
+\definecolor{fog}{HTML}{D6E5E4}\definecolor{clay}{HTML}{EB9D59}
+\definecolor{sand}{HTML}{F7E6C6}\definecolor{leaf}{HTML}{5AB887}
+\definecolor{water}{HTML}{5DA8E0}
+\definecolor{ink}{HTML}{183346}\definecolor{sea}{HTML}{006A61}
+\definecolor{warn}{HTML}{964A1F}\definecolor{shade}{HTML}{ECF5F1}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{sea} HEXAGON STUDIES \quad / \quad STUDIES 01 + 02}
+\fancyhead[R]{\small\sffamily\color{ink} SUPPLEMENT \quad / \quad 19 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{warn} Private review \quad / \quad 2843-module edition}
+\fancyfoot[R]{\small\sffamily\bfseries\color{sea}\thepage\quad / \quad 12}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}\linespread{1.15}
+\newcommand{\head}[1]{\par{\Large\sffamily\bfseries\color{ink}#1\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\large\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\R}{\mathbb Z_{(p)}}
+\newcommand{\dx}{d_x}\newcommand{\dz}{d_z}
+\newcommand{\entry}[1]{\par\vfill{\color{sea}\hrule}\vspace{4pt}{\footnotesize\sffamily\color{sea} Lean 4.28.0 \quad #1\par}}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\newcommand{\boxx}{\mathcal{R}}
+\newcommand{\cf}[1]{{\color{sea}\bfseries #1}}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\raggedbottom
+\begin{document}
+\color{ink}
+\head{Five interior junctions are necessary}
+{\large\sffamily\color{sea}A geometric lower bound for seven, eight and nine tiles}\par
+\medskip
+We work on the triangular lattice. The outer regular hexagon has positive integer side $s$. The $k$ tiles are convex lattice polygons with edges in the three grid directions, equal area and pairwise distinct congruence classes. A unit triangle has area one. A tile belongs to the rim if it meets the boundary, including at a single point.
+
+\sub{Theorem}
+For $7\le k\le9$ the reduced cut network has at least five interior junctions. At order seven at least five tiles belong to the rim. If all seven belong to the rim, exactly five junctions occur and each has valence three.
+\begin{center}
+\renewcommand{\arraystretch}{1.28}
+\begin{tabular}{ccc}
+\hline
+Tiles & Minimum interior junctions required & Contacts required\\
+\hline
+7&5&11\\
+8&5&12\\
+9&5&13\\
+\hline
+\end{tabular}
+\end{center}
+A contact counts an unordered pair sharing a segment of positive length. Point contacts count only for the rim convention above. The lower bounds hold uniformly in $s$. Existence at a given order is a separate question.
+
+\sub{Proof strategy}
+A signed count bounds how many ends can reach the outer boundary. Four junctions then leave very few possible networks. We reduce their labels by explicit cyclic maps and check their angle tables in the Lean kernel. One seven-tile table needs an area comparison beyond the linear certificates.
+
+The large computations on pages 11 and 12 measure the work left for the two minimum problems. Neither minimum is inferred from the program totals.
+\entry{NodeFloor90.minimum \quad contacts \quad sevenRim \quad ranges}
+\newpage
+
+\head{Counting rays that reach the frame}
+Let $v$ be the number of interior junctions, $e$ the number of segments between them and $r$ the number of spokes from a junction to the frame. Earlier results give one connected reduced network, with no triangle, no straight chord and no full alternating triple of rays reaching the frame. They identify $r$ with the number of rim tiles. Write $d_x$ for the valence at $x$.
+
+\sub{A signed count}
+Let $W_x(i)$ indicate a cut in direction $i$ at $x$, and $F_x(i)$ indicate a straight continuation along cuts to the frame. Write $\bar i$ for the opposite direction. Define
+\[
+ L_x=\sum_{i=0}^5 W_x(i)\bigl(F_x(i)-F_x(\bar i)\bigr).
+\]
+A spoke contributes one at its interior endpoint. On an internal edge from $x$ to $y$ in direction $i$, a continuation from $y$ in direction $i$ extends back to $x$. The analogous implication holds in reverse. Thus the two endpoint contributions have nonnegative sum. Summation gives $r\le\sum_x L_x$.
+
+\sub{The local estimate}
+The contribution of each opposite pair of directions is at most one. If both directions are present their terms cancel. Adding the number of present directions to the contribution of that pair gives at most two. The local angular condition and the exclusions above give an occupied direction which fails to reach the frame, by the earlier unfinished-ray lemma. Its pair contributes at most zero. Consequently
+\[
+ L_x\le2,\qquad L_x+d_x\le6.
+\]
+Since $\sum_xd_x=2e+r$, summing these inequalities yields
+\[
+ \boxed{\,e+r\le3v,\qquad r+\sum_x\max(0,d_x-4)\le2v.\,}
+\]
+A junction of valence five consumes one additional unit of the latter bound, and a junction of valence six consumes two.
+\entry{Flux82.singleAxis \quad localCap \quad across \quad contribution \quad refined}
+\newpage
+
+\head{The small networks left by the count}
+Euler counting in the reduced network gives
+\[
+ e+r=v+k-1,\qquad \sum_x d_x=2(v+k-1)-r.
+\]
+Combining $e+r\le3v$ with the first formula gives $k\le2v+1$. If $v=3$, the simple triangle-free internal graph has at most two edges. Since $r\le6$, this forces $k\le6$. Thus $v\ge4$ throughout our range.
+
+\sub{Suppose there are four junctions}
+The internal graph then has at most four edges. In the formal proof this is the four-vertex density lemma. Hence $r\ge k-1$. Also $r\le k$ and $r\le8$. There is at most one strictly interior tile.
+\begin{center}
+\renewcommand{\arraystretch}{1.28}
+\begin{tabular}{cccc}
+\hline
+$k$ & Possible $r$ & With one interior tile & All tiles on rim\\
+\hline
+7 & 6 or 7 & page 8 & pages 9--10\\
+8 & 7 or 8 & page 8 & page 9\\
+9 & 8 & page 7 & impossible by count\\
+\hline
+\end{tabular}
+\end{center}
+If a unique interior tile occurs, it meets at least four distinct junctions by the established degree and incidence results. It therefore meets them all. This observation determines which words to enumerate on pages 7 and 8.
+
+\sub{Consequences once four is excluded}
+Every junction has valence at least three. The displayed sum bounds $v$ above by $2k-r-2$. Equality forces every valence to be three. In particular $k=r=7$ gives $v=5$ after the exclusion. The sum of the tile contact degrees is $2(v+k-1)$, so there are at least $k+4$ contacts.
+\entry{Flux82.atLeastFour \quad Blocks84.alternative \quad NodeFloor90.trivalent}
+\newpage
+
+\head{Changing labels without losing geometry}
+Each junction supplies a cyclic word of incident tile labels. Number the rim from $0$ to $r-1$ in its positive order. The remaining labels index interior tiles. A direction table lists the gap and outgoing direction at each transition between consecutive labels.
+
+\sub{Admissible changes}
+A witness maps the proposed representative to the numbered input. It consists of a common cyclic shift of the rim and a permutation of the interior labels. The checker compares the collections of cyclic words allowing a separate rotation of each word and an arbitrary change of visitation order.
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily\small]
+\foreach \p/\t/\s in {0/Numbered disk/physical chart,5.14/Representative/transported chart,10.28/Angle table/integer positions}{
+ \fill[fill=shade] (\p,0) rectangle + (4.16,1.42);
+ \node at (\p+2.08,.90) {\color{ink}\bfseries \t};
+ \node at (\p+2.08,.42) {\color{sea}\s};}
+\foreach \p in {4.23,9.37} \draw[sea,very thick,->] (\p,.71)--+(.78,0);
+\end{tikzpicture}
+\end{center}
+An arbitrary change of orientation would require a further argument. If a reflected representative is needed in the large computation, we generate it explicitly and run its own arithmetic tests.
+
+\sub{Transport lemma}
+The new marking keeps the physical tiles, the sites and their oriented incidences. Numbering and word membership are separated, so that the direction theorem can be applied to a transported marking. Choose the new order of sites and the anchor of the representative. The earlier completeness result constructs a generated table with feasible integer positions.
+
+For the last seven-tile case we retain more information. Rebuilding the boxes from those positions yields the original tiles up to one frame change and a permutation. The reconstructed list passes the area and distinctness tests. This stronger assertion is called \id{Possible}. It also supplies the contact data used for nine tiles.
+\entry{Rename79.transport \quad another \quad Screening85.realized \quad search}
+\newpage
+
+\head{Integer certificates for a single table}
+Fix the table. Use two integer coordinates per junction, in reverse visitation order. For each coordinate $x_j$, strict interior placement gives $|x_j|\le s-1$. Every accepted row has the form
+\[
+  c s+\sum_j a_j x_j\ \ge\ d.
+\]
+The checker reconstructs the row from the table. It accepts either sign of a supporting-line equality, strict interior and segment bounds with slack one, and weak rim bounds. A weak bound permits a tile meeting the frame only at a point.
+
+\sub{Rows from area}
+Write $B$ for the six upper support bounds of one tile. The width row is $2k(B_i+B_{i+3})\ge3s$. For a proposed integer support vector $h$, set $a_i=h_{i-1}+h_{i+1}-h_i$ cyclically and $A=a\cdot h$. The checker requires
+\[
+  a_i\ge0,\qquad A>0,\qquad u>0,\qquad kt^2\le6Au^2.
+\]
+The mixed-area inequalities in the coordinate model and the monotonicity of $a\cdot B$ then give $u\,a\cdot B\ge t s$. The proposer can use approximate calculations. The inequalities above are tested in integer arithmetic.
+
+\sub{Eliminating all coordinates}
+Take a nonnegative integer combination. With $M=\sum_j|a_j|$ its left side is at most $(c+M)s-M$. At $s=1$ this equals $c$. Hence $c<d$ and $c+M\le0$ reject every positive side. On $1\le s\le n$ we may instead check both endpoints, using $n(c+M)<d+M$ at the upper one.
+
+The bound tolerates nonzero residual coefficients. It therefore permits rounding when proposing multipliers without treating approximate cancellation as equality.
+\entry{Linear78.tangentValid \quad safeSum \quad impossible \quad reject}
+\newpage
+
+\head{Keeping a single integer coordinate}
+Divisibility and the existing order-nine witnesses reduce the bounded problem to $s=3,6,\ldots,504$. Failure of the preceding direct test gives no evidence of realizability. The integer requirement may still leave a gap between two bounds.
+
+\sub{Projection}
+Keep one coordinate $x$ and let $M'$ be the sum of the absolute coefficients of the other coordinates. Their contribution is at most $M'(s-1)$. A necessary inequality is therefore
+\[
+  a x + b s\ge d',\qquad b=c+M',\quad d'=d+M'.
+\]
+A second combination can project to the same $x$ with coefficient $a'<0$. For $a>0$ any admissible integer must satisfy
+\[
+ -\left\lfloor\frac{bs-d'}a\right\rfloor
+    \le x\le
+ \left\lfloor\frac{b's-d''}{-a'}\right\rfloor .
+\]
+The floor operations use strictly positive denominators, including when the numerators are negative.
+
+\sub{Covering the side list}
+For each of the 168 sides the checker seeks a pair whose upper bound is strictly below its lower bound. The pair and coordinate may change with $s$. If the search succeeds at every side, the original table is impossible across the entire target range.
+
+The two computational runs required a joint test on 23 and 14 tables respectively. All 37 explicit tables have kernel proofs of exclusion, together with a further example requiring one pair. On one of the joint examples, deleting either half makes the test fail. These negative controls establish a property of the test, without implying existence of a tiling for a failed input.
+\entry{Window80.gap \quad valid \quad Intervals86.excluded \quad Intervals87.excluded}
+\newpage
+\head{Two short lists with different origins}
+\sub{Seven tiles and four rim tiles}
+Here $r=4$ is fixed, with no assumption on $v$. The numbered disk generator has 42 outputs. A checked list of cyclic relabellings covers them by five representatives. Their full angle lists have lengths
+\[
+ 20,\quad416,\quad590,\quad4,\quad52.
+\]
+All 1,082 entries have direct contradictions valid for unbounded $s$. The corresponding proof splits large branches by the first row and, when needed, by smaller sublists. The kernel checks that the index intervals cover their parent and that the certificates consume the generated tables. Since the preceding rim theorem gave $r\ge4$, this proves $r\ge5$ for seven tiles.
+
+\sub{Nine tiles and four junctions}
+Now $v=4$ forces $r=8$ and $e=4$. Equality in the spoke bound rules out valence above four. Since the sum of valences is sixteen, all four equal four. Label the interior tile $8$. At every junction, starting the word at $8$ gives
+\[
+ (8,i,i+1,i+2)\qquad \text{with rim indices modulo }8.
+\]
+Indeed, successive rim labels in such a word follow the positive boundary cycle. The two rim arcs in each word cover the eight directed arcs exactly once. Thus the starts must alternate.
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small\sffamily]
+\foreach \x in {0,...,7}{
+  \pgfmathtruncatemacro{\y}{mod(\x+1,8)}
+  \pgfmathtruncatemacro{\j}{mod(floor(\x/2),2)}
+  \ifnum\j=0\def\cc{sea}\else\def\cc{warn}\fi
+  \fill[\cc!11!white] (1.7*\x,0) rectangle + (1.64,1);
+  \node[text=\cc] at (1.7*\x+.82,.52) {$\x\to\y$};}
+\end{tikzpicture}
+\end{center}
+Shifting the odd starts once identifies the same representative as for the even starts. A kernel reduction checks its twelve tables with no side bound. This proves $v\ge5$ for order nine.
+\entry{FourRim79.fiveOuter \quad Quads83.parity \quad Quads83.fiveNodes}
+\newpage
+
+\head{Four junctions around one interior tile}
+For $k=7,8$ suppose that $v=4$ and $r=k-1$. Write $C$ for the interior tile. As in the nine-tile case, every junction word contains $C$. The sum of valences is $8+r$. With $r=6$, three other valences of at least three leave at most five for any one junction. With $r=7$, the excess bound on page 2 also gives at most five.
+
+\sub{Decompose a directed cycle}
+Rotate each word to begin at $C$. The rest is a chain of consecutive rim labels. It uses one, two or three directed rim arcs. Every directed rim arc occurs exactly once. Hence these chains partition the cycle into four nonempty runs.
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily\small]
+\foreach \p/\w/\t in {0/1.7/1,1.78/3.4/2,5.26/1.7/1,7.04/5.1/3}{
+ \fill[fill=shade] (\p,0) rectangle +(\w,1.08);
+ \draw[sea,very thick] (\p,.01)--+(\w,0);
+ \node[text=sea] at (\p+\w/2,.56) {\bfseries \t};}
+\node[text=ink] at (6.07,-.51) {One possible list of run lengths for seven directed arcs};
+\end{tikzpicture}
+\end{center}
+At each recursion take the first unused arc and choose a chain containing it, with all chain arcs still unused. Remove those arcs. In any genuine decomposition there is a unique block containing the chosen arc, so induction on the number of blocks proves coverage. The chosen arc can occur anywhere in its block.
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{crrr}
+\hline
+Rim size & Decompositions & Representatives & Tables by representative\\
+\hline
+6 &15&3&4,\quad38,\quad40\\
+7 &28&4&2,\quad2,\quad0,\quad22\\
+\hline
+\end{tabular}
+\end{center}
+The zero is itself checked by the same enumeration. Each of the 108 tables is rejected by an integer combination. Thus $v=4$ would require $r=k$ for these two orders.
+\entry{Blocks84.shape \quad reduction \quad Via7.encoded \quad Via8.encoded \quad allOuter}
+\newpage
+
+\head{When every tile is on the rim}
+There is no distinguished interior tile in this case. We use the numbered generator, restricting to four junctions. With no interior labels the initial triangular fans arise from triangulations of the labelled rim. The generator yields 42 lists of triangles for the heptagon and 132 for the octagon.
+\begin{center}
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{lrr}
+\hline
+Stage & Seven tiles & Eight tiles\\
+\hline
+Triangulations & 42 & 132\\
+Groups of six & 7 & 22\\
+Filtered numbered outputs & 336 & 2,880\\
+Representatives & 12 & 25\\
+Generated directions & 287 & 117\\
+Direct contradictions & 286 & 117\\
+Area comparison & 1 & 0\\
+\hline
+\end{tabular}
+\end{center}
+
+\sub{Two coverage arguments}
+First, the earlier disk theorem gives a coarsening into junction words for every geometric input. We retain only lists of length four satisfying the valence sum, the excess bound and the rim conditions. The preceding arguments establish that all genuine four-junction inputs at these orders pass this filter.
+
+Second, for a triangle list of index $i$, Euclidean division writes $i=6j+t$ with $0\le t<6$. The group at $j$ contains that list. A checked transformation for every retained output in this group transports it to a member of the stated representative list. The proof has seven groups for order seven and twenty-two for order eight.
+
+All eight-tile tables now give direct contradictions. Of the seven-tile tables a single one remains, with a four-way junction incident to the two tiles used on page 10. This last step uses \id{Possible}, including its exact reconstructed areas.
+\entry{Leaf89.allGroups \quad Leaf89.full \quad Tree88.full \quad Tree88.fiveNodes}
+\newpage
+
+\head{A final pair of adjacent tiles}
+For the exceptional seven-tile table, the four cyclic words in visit order are $0456,024,012,423$. At the first junction put $(x,y)=(a,b)$. Write $z=x+y$. Thus $a,b,a+b$ all lie strictly between $-s$ and $s$.
+
+The support decoder places tile 6 in the intersection of the hexagon with $x\le a,\ y\le b$. Tile 5 is its counterpart with $z\le a+b,\ y\ge b$. For $t_+=\max(0,t)$ set
+\[
+ M(a,b)=(s+a+b)^2-a_+^2-b_+^2 .
+\]
+Tightening the six supports and expanding the area polynomial gives the two areas $M(a,b)$ and $M(a+b,-b)$. In the first formula, the two subtractions are the triangular caps cut off by the frame.
+
+\begin{center}
+\begin{tikzpicture}[x={(.23cm,0cm)},y={(.115cm,.199186cm)},font=\sffamily\small]
+ \fill[leaf!37!white] (-10,2)--(-3,2)--(-10,9)--cycle;
+ \fill[water!33!white] (-10,2)--(-10,0)--(-3,-7)--(-3,2)--cycle;
+ \draw[ink,semithick] (10,0)--(0,10)--(-10,10)--(-10,0)--(0,-10)--(10,-10)--cycle;
+ \draw[sea,thick] (-3,-7)--(-3,2)--(-10,9) (-3,2)--(-10,2);
+ \fill[warn] (-3,2) circle (2pt);
+ \node[anchor=west,text=warn,font=\footnotesize] at (-2.6,2) {$P$};
+ \node at (-7.9,4.3) {\bfseries 5};
+ \node at (-6,-.9) {\bfseries 6};
+ \node[anchor=west,align=left,text=ink] at (13,0)
+  {Example with $s=10$ and $P=(-3,2)$\\[4pt]
+   Tile 5 has area $49$. Tile 6 has area $77$.\\[4pt]
+   The unequal pair illustrates the local test.};
+\end{tikzpicture}
+\end{center}
+\sub{Equality fixes a coordinate}
+For $b>0$ the difference is
+\[
+ M(a,b)-M(a+b,-b)
+   =2(s+a)b+(a+b)_+^2-a_+^2>0.
+\]
+The map $(a,b)\mapsto(a+b,-b)$ is an involution preserving the three strict bounds. It reverses the sign of $b$, so $b<0$ gives the opposite strict inequality. Equal area forces $b=0$.
+
+\sub{The integral contradiction}
+For $a>0$ the common area would be $s^2+2sa$, larger than the required $6s^2/7$. For $a\le0$ we would need
+\[
+ 7(s+a)^2=6s^2,\qquad 0<s+a\le s .
+\]
+The exponent of seven is odd on the left and even on the right. Lean applies the previously verified rational square obstruction with mass one. This completes the four-junction exclusion at order seven for every positive integral side.
+\entry{Twin89.level \quad impossible \quad decodePair \quad excluded \quad Leaf89.fiveNodes}
+\newpage
+
+\head{An arithmetic census with explicit mirrors}
+The proof of the junction bound is complete independently of the following experiments. These computations measure the remaining coverage problem. We preserve all 1,667 historical representatives and add a reflected copy when the available rotations and permutations fail to cover that orientation. Each added copy is run separately.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.30}
+\begin{tabular}{crrrr}
+\hline
+$k$ & Numbered & After filters & Active disks & Active tables\\
+\hline
+7&1,635&313&25&25,656\\
+8&15,129&8,023&286&682,624\\
+9&168,934&137,021&2,384&18,279,295\\
+\hline
+\end{tabular}
+\end{center}
+A numbered entry is a generator output, with repeats. An active disk here is a representative assigned to at least one retained output. The two full runs together test 18,989,181 tables on 2,911 disks before this restriction. A separate Lean program checks all 185,698 proposed label changes, including those discarded by the first filter.
+
+\sub{Results on the active representatives}
+\begin{center}
+\renewcommand{\arraystretch}{1.32}
+\begin{tabular}{crrrr}
+\hline
+$k$ & Direct & Single pair & Joint & Retained\\
+\hline
+7&20,927&0&0&4,729\\
+8&641,488&0&0&41,136\\
+9&17,887,411&391,737&37&110\\
+\hline
+\end{tabular}
+\end{center}
+The two small orders have no side cap. Retained entries are unresolved by the direct test. They may include inconsistent tables, extra orientations and repeated geometric possibilities. At order nine the final column counts successful contact matches.
+
+The compiled checker reads integer witnesses proposed by a C++ search. All original per-disk counts and residual lists agreed on a second run. Labels and reference numbers can be located via \id{profile.log}, \id{counts9.txt} and \id{second9.txt}.
+\entry{Computational controls \quad LabelsDriver.lean \quad Stream.lean \quad profile.py}
+\newpage
+
+\head{What remains for the two minima}
+\sub{The terminal implication}
+The original run leaves 92 tables. The additional mirrors leave 18 more. A certificate for a table supplies a historical record index, a permutation of the nine labels and one of the twelve symmetries of the frame. Every required contact is checked with that same permutation and symmetry. Its direction is reversed if the endpoints are exchanged.
+
+All 110 explicit matches pass in the kernel. The original batch reaches each of the 42 record indices. The preceding record proof reconstructs the 42 records and retains twelve after the tile tests. Matching a table does not assert that this table is realizable.
+
+\sub{Remaining proof obligations}
+For orders seven and eight, prove that the chosen representatives cover the shortened numbered lists and discharge every table on them for all positive integral sides. For order nine, prove the corresponding representative coverage and partition the generated tables between certified contradictions and the two checked lists of matches.
+
+The program files and counts do not supply these universal Lean proofs. The conditional theorem \id{Orbit87.nine} gives $504\le s$ and, at equality, membership up to congruence in the supplied layouts once those premises hold. Both minimum statements remain partial in the index.
+
+\sub{Review and provenance}
+The accompanying sources contain the certificate batches, module order, replay reports, axiom inventories and rerun scripts. This private continuation of Hexagon Studies was directed by CazzoKenny. GPT-6.3 Astra developed the formalisation and verification programs. GPT-6.2 Sol assisted with ideas and reading in earlier work. Independent review remains welcome.
+\entry{Leaf89.reduce \quad Tree88.reduce \quad Orbit87.both \quad Orbit87.nine}
+\end{document}

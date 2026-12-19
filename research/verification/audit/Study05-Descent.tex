@@ -1,0 +1,289 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=23mm,right=23mm,top=24mm,bottom=23mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor,fancyhdr,tikz}
+\usepackage[T1]{fontenc}
+\usepackage[expansion=false]{microtype}
+\usepackage[bookmarks=false,hidelinks]{hyperref}
+\hypersetup{pdftitle={Rational cuts and an elementary descent at 47},pdfauthor={Hexagon Studies, private supplement}}
+\definecolor{fog}{HTML}{D6E5E4}\definecolor{clay}{HTML}{EB9D59}
+\definecolor{sand}{HTML}{F7E6C6}\definecolor{leaf}{HTML}{5AB887}
+\definecolor{water}{HTML}{5DA8E0}
+\definecolor{ink}{HTML}{183346}\definecolor{sea}{HTML}{006A61}
+\definecolor{warn}{HTML}{964A1F}\definecolor{shade}{HTML}{ECF5F1}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{sea} HEXAGON STUDIES \quad / \quad RATIONAL CUTS}
+\fancyhead[R]{\small\sffamily\color{ink} SUPPLEMENT \quad / \quad 18 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{warn} Private review \quad / \quad 1007-module edition}
+\fancyfoot[R]{\small\sffamily\bfseries\color{sea}\thepage\quad / \quad 8}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\linespread{1.23}
+\newcommand{\head}[1]{\par{\Large\sffamily\bfseries\color{ink}#1\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\large\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\R}{\mathbb Z_{(p)}}
+\newcommand{\dx}{d_x}\newcommand{\dz}{d_z}
+\newcommand{\entry}[1]{\par\vfill{\color{sea}\hrule}\vspace{4pt}{\footnotesize\sffamily\color{sea} Lean 4.28.0 \quad #1\par}}
+\newcommand{\note}[1]{\par{\small\sffamily\color{warn}#1\par}}
+\newcommand{\tagline}[1]{\par{\small\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\Pp}{119\,989\,756\,886\,297}
+\newcommand{\tile}{\mathcal A}
+\newcommand{\code}[1]{\texttt{#1}}
+\begin{document}
+\color{ink}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\dd}{\mathcal D}
+\newcommand{\set}[1]{\left\{#1\right\}}
+\newcommand{\units}{\{1,2,3,6\}}
+\tagline{STUDY 05 \qquad PROOF SUPPLEMENT \qquad 05.03--05.10}
+\head{Rational cuts and an elementary descent at 47}
+For two primes in the same class modulo 24 the least number of pieces can differ. We give a proof of this phenomenon that uses only rational arithmetic, divisibility and finite residue tests. The difficult lower bound at 47 follows from a second descent on three pairs of conics.
+
+\sub{The local problem}
+Use two unit directions at \(60^\circ\) as coordinates. In these units the regular hexagon \(H\), defined by \(|s|,|t|,|s+t|\le1\), has area three. Fix a prime \(p\ge11\). Seek a rational parallelogram cut recursively by full chords in the three grid directions into at least two pairwise incongruent pieces of area \(3/p\). Write \(g(p)\) for the least number of pieces, with value \(\infty\) for an empty set. Write \(g_H(p)\) if the parallelogram must fit inside \(H\).
+
+\begin{center}
+\begin{tikzpicture}[scale=2.75,line join=round]
+\draw[draw=sea!47,fill=shade,line width=.55pt] (0:1) \foreach \a in {60,120,...,300} {-- (\a:1)} --cycle;
+\draw[fill=leaf!85,draw=ink,line width=.65pt] (0.04917775,0.18263711)--(0.56931558,0.18263711)--(0.35842441,-0.18263711)--(0.26006892,-0.18263711)--cycle;
+\draw[fill=water!85,draw=ink,line width=.65pt] (-0.56931558,-0.18263711)--(-0.48135299,-0.03028144)--(0.17210633,-0.03028144)--(0.26006892,-0.18263711)--cycle;
+\draw[fill=sand!85,draw=ink,line width=.65pt] (-0.48135299,-0.03028144)--(-0.35842441,0.18263711)--(0.04917775,0.18263711)--(0.17210633,-0.03028144)--cycle;
+\node[font=\small\sffamily\bfseries,text=ink] at (0,-1.04) {\(p=23\) \quad 3 pieces};
+\end{tikzpicture}
+\hspace{12mm}
+\begin{tikzpicture}[scale=2.75,line join=round]
+\draw[draw=sea!47,fill=shade,line width=.55pt] (0:1) \foreach \a in {60,120,...,300} {-- (\a:1)} --cycle;
+\draw[fill=leaf!85,draw=ink,line width=.65pt] (0.37836879,0.06633386)--(0.87163121,0.06633386)--(0.79503546,-0.06633386)--(0.45496454,-0.06633386)--cycle;
+\draw[fill=water!85,draw=ink,line width=.65pt] (-0.87163121,-0.06633386)--(-0.82163121,0.02026868)--(-0.18333333,0.02026868)--(-0.23333333,-0.06633386)--cycle;
+\draw[fill=sand!85,draw=ink,line width=.65pt] (-0.18333333,0.02026868)--(0.40496454,0.02026868)--(0.45496454,-0.06633386)--(-0.23333333,-0.06633386)--cycle;
+\draw[fill=clay!85,draw=ink,line width=.65pt] (-0.82163121,0.02026868)--(-0.79503546,0.06633386)--(0.37836879,0.06633386)--(0.40496454,0.02026868)--cycle;
+\node[font=\small\sffamily\bfseries,text=ink] at (0,-1.04) {\(p=47\) \quad 4 pieces};
+\end{tikzpicture}
+\end{center}
+\note{The two hexagons have equal scale. Only the coloured parallelograms are subdivided. The space around a parallelogram carries no completion claim.}
+
+\sub{Six exact minima}
+\[
+\renewcommand{\arraystretch}{1.17}
+\begin{array}{c|rrrrrr}
+p &11&13&17&23&47&73\\ \hline
+g(p)&4&3&3&3&4&3\\
+g_H(p)&\infty&3&3&3&4&3
+\end{array}
+\]
+The proof establishes \(g(p)=3\) exactly when \(6p\) is the area of a rational right triangle. In particular, 282 is not a congruent number. The general formula below uses rational points with nonzero ordinate. Its translation to the language of ranks has a separate proof obligation.
+
+\entry{Guill05.examples \quad Guill05.iffThree \quad Gap47.threeExamples \quad Gap47.noncongruent}
+\newpage
+\head{The smallest parallel split}
+Put \(\tile=3/p\). A box has side lengths \(w,r\). The only other non-triangular shape needed in a successful tree is
+\[
+ T(u,r)=\{(s,t):0\le s\le u,\ 0\le t,\ s+t\le r\},\qquad 0<u<r .
+\]
+Its bases have lengths \(r,r-u\), so twice its area is \(r^2-(r-u)^2\). For a terminal trapezoid the height \(u\) fixes both bases since \(u(2r-u)=2\tile\). A terminal box is recorded by its unordered pair of sides. These records distinguish the two types by their number of parallel pairs.
+
+\sub{Which chords survive}
+Every interior chord of a triangle leaves at least one triangle. A terminal triangle would give a rational side squared equal to \(6/p\), impossible by the odd valuation at \(p\). For a box with \(w\le r\), the line \(s+t=d\) therefore requires \(w<d<r\). Its children are \(T(w,d)\) and the half-turn of \(T(w,w+r-d)\). At either endpoint there is a triangle.
+
+In \(T(u,r)\), cutting at \(s=d\) gives \(T(d,r)\) and a translate of \(T(u-d,r-d)\). Cutting at \(t=d\) either removes a box of dimensions \(u,d\) or leaves a triangle if \(d\ge r-u\). Reflection \(t\mapsto r-s-t\) handles the last direction. These statements follow by intersection of the closed half-planes. The Lean tree keeps a triangle branch only through its necessary triangular descendant.
+
+\sub{An induction that also covers nonminimal trees}
+Call a witness for a bound \(N\) a pair \(i,j\in\{1,2\}\) with \(1+i+j\le N\) and a positive rational triple satisfying
+\[
+ y^2-x^2=6ip,\qquad z^2-y^2=6jp. \tag{1}
+\]
+In a box subtree of \(m\) leaves, either it is a single tile or there is a witness for \(m\). In a trapezoid subtree either there is a witness for \(m+1\), or the original height survives to a terminal trapezoid, with at most one box removed. Two removals at fixed height repeat a box.
+
+To see the induction step, a side cut of a box cannot give two leaves, and a diagonal cut cannot have the height survive on both sides. A removed box with its own witness passes it upward. At a parallel split with both children in the surviving case, their leaf counts are \(i,j\le2\). Read the three successive bases from shortest to longest and multiply by \(p\). The area identities give (1). A witness already present in one child passes to the parent since the other child has at least one leaf.
+\sub{The input to the proof}
+The recursive data consist of rational dimensions and legal local chords, as required by the guillotine hypothesis. The leaf list has no repeated shape. No ambient perfect partition is assumed. A general subdivision with crossings or an interior junction need not give a tree of this kind.
+
+\entry{Guill05.Cut.info \quad Guill05.necessity \quad Guill05.triangleBranches \quad Guill05.sameBox}
+\newpage
+\head{Density by rational operations}
+Let \(A=6ip,\ B=6(i+j)p\). Call \(x>0\) available when \(x^2+A=y^2\) and \(x^2+B=z^2\) for positive rationals \(y,z\). One available value implies one in every open interval with rational endpoints \(0\le L<R\).
+
+\sub{First obtain infinitely many values}
+Clear denominators primitively, writing the triple as \((a,b,c)/t\). The parity argument on page 5 gives odd numerators and even \(t>0\). The following replacement preserves both equations by expansion. Take absolute values of the new numerators.
+\[
+\begin{aligned}
+a'&=a^4-ABt^4, & b'&=b^4+A(B-A)t^4,\\
+c'&=c^4-B(B-A)t^4, & t'&=2|abc|t .
+\end{aligned}
+\]
+All three new numerators are odd. The exponent of two in the reduced first denominator increases by one at every step, so a finite list cannot exhaust the available values.
+
+\sub{Then make the first coordinate arbitrarily large}
+Take two triples \((x,y,z),(a,b,c)\) with \(x<a\). For \(v=\pm a\), put
+\[
+ X_v=\frac{xbc+vyz}{a^2-x^2},\qquad
+ Y_v=\frac{yvc+bxz}{a^2-x^2},\qquad
+ Z_v=\frac{zvb+cxy}{a^2-x^2}.
+\]
+For instance, subtracting the squared numerators of \(Y_v\) and \(X_v\) gives \((y^2v^2-x^2b^2)(c^2-z^2)=A(a^2-x^2)^2\). Thus a positive \(X_v\) is available. If all values were bounded by \(M\), two could be found with \(a-x<1/(2M)\). Since \(yz>1\), we get \(X_a>a/(a^2-x^2)>M\).
+
+\sub{Finally step into the target interval}
+Start at \(x>L\) and fix a second triple with \(a>2z\) and \(a(R-L)>2z^2\). While \(x\ge R\), replace it by \(X_{-a}\). One has
+\[
+  \frac{1}{2a}<x-X_{-a}<\frac{2z^2}{a}.
+\]
+Indeed \(0<x(bc-a^2+x^2)<zyz\) since \(b<c\) and \(x<y\). Subtract this term from \(ayz\) and divide by \(a^2-x^2\). The upper bound keeps the iterate above \(L\), and \(z\) only decreases. The fixed lower bound forces termination. More explicitly, choose an integer \(n>2ax\) for the starting value. At each step the new \(2ax\) is less than \(n-1\), so ordinary induction on \(n\) suffices.
+\sub{Scope of the argument}
+This proves density through rational test intervals. It does not require a topological description of a real elliptic curve. The same odd numerators also control the iterates of the tangent formula, which gives a separate route to the finite-order test on the next page.
+
+\entry{Density05.Grid.next \quad Density05.unbounded \quad Density05.stride \quad Density05.density}
+\newpage
+\head{From a triple back to the hexagon}
+Put \((\xi,\eta,\zeta)=(x,y,z)/p\), \(u=\zeta-\eta,\ v=\eta-\xi,\ h=u+v\). Choose \(x\) so large that \(h^2<2\tile\), using \((z-x)(z+x)=B\). Then \(u\ne v\). Equality would give \(6(j-i)p=2(y-x)^2\), strictly positive and smaller than \(6p\).
+
+\sub{A construction of exactly \(1+i+j\) pieces}
+Take a box of dimensions \(h,w\) where \(w=\xi+\tile/h+h/2\). Cut it at \(s+t=\zeta\). The upper trapezoid has area \(\tile\), since \(w-\zeta=\tile/h-h/2>0\). Cut the lower one at \(s=u\), giving weights \(j,i\). In a child of weight two and height \(d\) remove a box of width \(\tile/d\) from its base. Its shorter parallel side had length \(2\tile/d-d/2>\tile/d\). The three surviving heights are distinct. Two removed boxes could agree only if \(u=v\) or \(uv=\tile\), and \(4uv\le h^2<2\tile\).
+
+A box fits in \(H\) precisely for \(h+w\le2\), by the range of \(s+t\) and centering. When \(p\ge19\), set \(M=6(i+j-1)p\) and choose
+\[
+ M/21<x<M/21+1/10 .
+\]
+Writing \(d=z-x\), the identity \(d^2+2xd=M+6p\) gives \(d>21/2\), as \(441/4+21/10<114\le6p\). Thus \(2xd>M\) and \(d^2<6p\). Finally \(ph(h+w)=ph^2+3(1+i+j)<21<2ph\). The two minima agree even when the admissible set is empty.
+
+\sub{The precise curve statement}
+On \(Y^2=X(X+A)(X+B)\), a triple gives \((X,Y)=(x^2,xyz)\). Conversely, for \(Y\ne0\), divide the three numerators
+\[
+ X^2-AB,\quad X^2+2AX+AB,\quad X^2+2BX+AB
+\]
+by \(2Y\) and take absolute values. Their squares differ as required. A vanishing first term would make \(A\) a rational square. The first square is the abscissa of the tangent double. Page 3 now precludes repetition of the doubled abscissas.
+
+Given an associative point addition with identity at infinity and the stated tangent and vertical rules, a finite-order point has repeating dyadic multiples by reduction modulo its order. Thus only the three roots and infinity have finite order. The formal rank interpretation still needs the actual group law and the link to rank. In particular, the unconditional threshold proved for each \(n\) is
+\[
+ g(p)\le n \quad\Longleftrightarrow\quad
+ \exists i,j\in\{1,2\},\ 1+i+j\le n,\quad
+ \exists (X,Y)\in E_{ij}(\QQ),\ Y\ne0 .
+\]
+\entry{Density05.atMost \quad Density05.sameMinimum \quad Curve05.pointIff \quad Curve05.rankThreshold}
+\newpage
+\head{A descent without a rank computation}
+For the obstruction take any rational solution of (1). Clear the denominators and choose the least \(t>0\) admitting integers \(X,Y,Z\), of either sign, with
+\[
+ Y^2-X^2=6ip t^2,\qquad Z^2-Y^2=6jp t^2. \tag{2}
+\]
+Minimality excludes a common prime factor of all four integers. In particular, if a prime divides \(t\), none of \(X,Y,Z\) is divisible by it, by reduction of (2).
+
+\sub{Parity and signs}
+An odd \(t\) would force \(i=j=2\), since a difference of squares cannot be 2 modulo 4. In the remaining case three squares modulo 16 would be in progression of step \(4\) or \(12\), impossible among \(0,1,4,9\). Thus \(t=2s\) and the numerators are odd. All are units at \(3\) and \(p\). Indeed, if one vanished modulo such a prime all would, forcing its square to divide \(6ip t^2\), hence the prime to divide \(t\).
+
+Choose signs so \(X,Y,Z\) agree modulo \(p\). Define
+\[
+ a=(X+Y)/2,\quad b=(X+Z)/2,\quad c=(Y+Z)/2.
+\]
+Then \(a,b,c\) agree and are nonzero modulo \(p\). Factoring gives
+\[
+ a(c-b)=6ip s^2,\quad b(c-a)=6(i+j)p s^2,\quad c(b-a)=6jp s^2. \tag{3}
+\]
+Each product is coprime across its two factors. For example, a common prime in the first divides \(X=a+b-c\), so it is outside \(2,3,p\). It must divide \(s\) by (3), a contradiction. For the middle and last pairs use \(X\) and \(Y\), respectively.
+
+\sub{The descent step}
+For \(k=1,2,3,4\) the squarefree part \(K_k\) of \(6k\) is respectively \(6,3,2,6\). Each ordered pair in (3) consequently takes the form
+\[
+  (d r^2,\ p(K_k/d)u^2),\qquad d\mid K_k,\quad d\in\{\pm1,\pm2,\pm3,\pm6\}.
+\]
+The factor \(p\) is on the right. Record the three signed representatives in order. If they coincide, \(ab,ac,bc\) are integer squares. Their successive differences give (2) with denominator \(s<t\), contradicting minimality. This argument explains why equal codes are decisive even without a group interpretation. The new numerators need not retain the signs chosen for the old ones. Minimality was imposed before making any sign choices, so that the new solution is admissible.
+
+\entry{Gaps05.integral \quad Gaps05.normalize \quad Gaps05.factor \quad Gaps05.impossible}
+\newpage
+\head{A sieve with eleven exclusions}
+The following tests are necessary for a primitive solution. They are finite once \(p\bmod24\) and the weights are known.
+
+\sub{Recovering the signed representatives}
+Modulo 8 enumerate \(X\in\{1,3,5,7\}\) and \(s^2\bmod 2\). Solve \(a(a-X)=6ip s^2\) and \(b(b-X)=6(i+j)p s^2\) modulo 8, then use \(c=a+b-X\). Exactly one factor of each pair in (3) is odd. An odd left factor reads off \(d\) modulo 8 among \(\pm1,\pm3\). For an odd right factor, multiplying by \(p\) reads off \(K_k/d\) in the same way.
+
+Modulo 3 the three half-sums either agree at a nonzero value or exactly one is nonzero. This follows since \(a+b-c,a+c-b,b+c-a\) are units. In each pattern compare the nonzero entries of the factor pairs with their representatives, since a unit square is one modulo 3.
+
+\sub{The character test at \(p\)}
+Write \(m=(p-1)/2\). The three \(d^m\) agree modulo \(p\), by the square factorizations, the common residue of \(a,b,c\), and Fermat's identity. To compute them within Lean, let \(S\) shift a sequence by one place. If \(f+S^2f=cSf\), then
+\[
+ f(0)+f(p)\equiv ((1+S)^p f)(0)
+    =(2+c)^m\bigl(f(m)+f(m+1)\bigr)\pmod p.
+\]
+The congruence follows by linearity and the first moment of each interior binomial term, \(k\binom{p}{k}=p\binom{p-1}{k-1}\). Use the periodic sequences \((0,1,0,-1)\) and \((0,1,1,0,-1,-1)\) with \(c=0,1\). They determine \(2^m,3^m\) from \(p\bmod24\). Multiplication and parity give the other signs.
+
+\sub{Four times the code count}
+Identify simultaneous negation by making the first component positive and remove duplicates. The rows below use the displayed order of residues.
+\[
+\begin{array}{c|rrrrrrrr}
+ p\bmod24&1&5&7&11&13&17&19&23\\ \hline
+ (1,1)&32&8&4&4&8&8&4&16\\
+ (2,2)&16&8&8&4&8&4&4&8\\
+ (1,2)&16&16&8&8&4&4&8&8\\
+ (2,1)&16&4&8&8&4&4&8&8
+\end{array}
+\]
+At each four every survivor is diagonal. For adjacent trapezoids of weights \(i\alpha^2,j\alpha^2\) scale the three bases by \(p/\alpha\) and apply the descent. The factor four is a reporting convention here. Identifying these counts with Selmer orders remains open in Lean.
+\entry{Gaps05.transform \quad Gaps05.allCells \quad Gaps05.sieve \quad Gaps05.obstruction}
+\newpage
+\head{A second descent for the prime 47}
+For \(i=j=1\), the normalized codes at 47 are
+\[
+ (1,1,1),\qquad (6,3,2),\qquad (1,3,6),\qquad (6,1,3).
+\]
+The first descends. For the remaining codes write \(ab,ac,bc\) as \(a_0X^2,b_0Y^2,c_0Z^2\) respectively. The coefficients are
+\[
+ (2,3,6),\qquad (3,6,2),\qquad (6,2,3).
+\]
+Both successive differences are \(282T^2\), initially with \(T=s\). Divide out common factors and take positive \(Y,Z,T\). The coordinates \(X,Y,Z\) remain units modulo 47. A prime greater than three dividing \(T\) and one coordinate divides the other two, contradicting primitivity.
+
+\sub{A sign constraint on a conic}
+Use positive \(A,B,k\) supported on \(2,3\) and consider
+\[
+ BZ^2-AX^2=47kT^2,\qquad BV^2-AU^2=47k,
+\]
+where \(Z,V>0,\ 47\nmid 2BVZ\), and \(Z,T\) have no common prime above three. Choose the sign of \(X\) so \(BVZ\equiv AUX\pmod{47}\), possible by squaring. The two forms \(L_\pm=BVZ+AUX\pm47kT\) are units at 47 and positive, since
+\[
+ (BVZ)^2-(AUX\pm47kT)^2=47Ak(UT\mp X)^2 .
+\]
+Their product is \(AB(UZ+VX)^2\). Any common prime \(q>3\) is different from 47 and divides \(T\) and \(BVZ+AUX\). Reducing the displayed identity modulo \(q\) forces \(q\mid X\), hence \(q\mid Z\), a contradiction. Thus each form is a square times one of \(1,2,3,6\). All four are squares modulo 47. It follows that
+\[
+ Z^{23}\equiv(2BV)^{23}\pmod{47}.
+\]
+
+\sub{The two immediate contradictions}
+Use the conics for the last two and the outer two weighted squares. The entries are \((A,B,k,U,V)\), followed by the forced sign of \(Z^{23}\).
+\[
+\begin{array}{c|cc}
+(a_0,b_0,c_0)&\text{last pair}&\text{outer pair}\\ \hline
+(2,3,6)&(3,6,6,2,7)\quad +1 &(2,6,12,9,11)\quad -1\\
+(6,2,3)&(2,3,6,3,10)\quad -1 &(6,3,12,2,14)\quad +1
+\end{array}
+\]
+The signs disagree in both rows. The remaining row requires compatibility of the actual linear forms, including their signs.
+
+\entry{Gap47.Conic.classify \quad Gap47.Conic.tag \quad Gap47.firstCase \quad Gap47.thirdCase}
+\newpage
+\head{The remaining conic pair and the witnesses}
+In the middle case \((3,6,2)\), reduction of the equations gives \(2\mid X,\ 6\mid Z\). Write \(X=2x,\ Y=y,\ Z=6z,\ T=t\). Then
+\[
+ 6z^2=x^2+47t^2,\qquad y^2=2x^2+47t^2 .
+\]
+Parity and primitivity force \(x,y,t\) odd and \(z\) even. The conic tests \((2,1,1,1,7)\) on \(x,y\) and \((1,12,1,1,2)\) on \(y,z\) make \(y,z\) both squares modulo 47. Since \(24^2\equiv12\), \(24\) is a square and \(-1\) is not, we have \(y\equiv24z\). Choose the sign of \(x\) so \(7x\equiv24z\). Then \(7y\equiv2x\). The first conic and \((1,6,1,7,4)\) now use the same sign of \(x\).
+
+Both pairs \(7y+2x\pm47t\) and \(24z+7x\pm47t\) have the positive squareclasses on page 7. In each pair one form is 2 modulo 4, so its residue modulo 16 must be 2 or 6. Since \(z\) is even, retain just odd \(x,y,t\) modulo 16 and impose
+\[
+ x^2+47t^2\equiv0,24\pmod{32},\qquad
+ y^2-2x^2-47t^2\equiv0\pmod{32}.
+\]
+Of the \(8^3\) triples none passes both form tests. The kernel enumerates all 512. A separate four-variable check keeps \(z\) and tests all four forms.
+
+\sub{Rational triangles and upper bounds}
+For equal gaps take legs \(z-x,z+x\) and hypotenuse \(2y\). Conversely, take half the absolute leg difference, half the hypotenuse and half the leg sum, in that order. Equal legs would require a rational square \(12p\). Pages 2--4 now give the equivalence at three. At 11, page 6 excludes three and \(3m\le p\) follows from \(hw\le1\) for a contained box.
+
+The table gives starting triples \((x,y,z)=(a,b,c)/d\). Apply the page 3 replacement once except at 47, where the initial triple already fits. Then apply the box construction.
+\[
+\begin{array}{r|cc|rrrr}
+p&i&j&a&b&c&d\\ \hline
+11&2&1&101&251&299&20\\
+13&1&1&623&677&727&30\\
+17&1&1&2399&2501&2599&70\\
+23&1&1&527&577&623&20\\
+47&1&2&1103&1153&1247&20\\
+73&1&1&527&2977&4177&140
+\end{array}
+\]
+\note{Private project of CazzoKenny. The original research credits are preserved in the collection, including GPT-6.3 Astra for proof development and drafting and GPT-6.2 Sol for ideas and reading support. The verification is internal. The arithmetic at 47 uses no external rank criterion.}
+\entry{Gap47.obstruction32 \quad Gap47.secondCase \quad Gap47.noTriple \quad Guill05.nowhere11}
+\end{document}

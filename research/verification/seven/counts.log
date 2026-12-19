@@ -1,0 +1,26 @@
+Pilot distinct matrices 77
+Cluster distinct matrices 83
+Wide distinct matrices 14
+Hot distinct matrices 77
+FiveSet distinct matrices 971
+Dimension 5 cores 550 maps 700 row exchanges 652
+SixSet distinct matrices 499
+Dimension 6 cores 160 maps 384 row exchanges 465
+Twelve second proofs, no extra keys. 12
+Archive 10254 old 8533 new 1721
+Order 7 keys 1304 covered 1304 left 0
+Visits 4459 covered 4459 new 400
+Tables 4388 all 4388 previously 4002 partial 0 none 0
+Order 8 keys 15056 covered 8930 left 6126
+Visits 36893 covered 21237 new 4464
+Tables 35993 all 20622 previously 16252 partial 99 none 15272
+New visits seven 400
+New visits five 2197
+New visits wide 38
+New visits hot 1078
+New visits six 1151
+PASS 10234 of 16360 requested keys, 25696 of 41352 visits.
+The counts describe arithmetic availability. Matching the geometric traces is a separate proof.
+Eight-tile tables by distinct missing keys [(0, 20622), (1, 15204), (2, 108), (4, 59)]
+Remaining keys by number of visits [(1, 1758), (2, 2857), (4, 1297), (14, 214)]
+PASS 6126 pending indices ranked by tables with just that key missing.

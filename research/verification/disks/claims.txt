@@ -1,0 +1,1487 @@
+Words 36 0
+BoundaryRecursion 427 342
+PolygonEnumeration 263 216
+Turning 266 239
+Directions 216 171
+Patterns 86 22
+SearchCompleteness 136 126
+IntegerModel 70 51
+RecordTransfer 79 57
+Reconstruction 47 37
+EndChecks 25 16
+Supplementary modules 11
+Declarations 1651, theorem entries 1277, other entries 374
+Theorem dependencies #[propext, Classical.choice, Quot.sound]
+Other dependencies #[propext, Classical.choice, Quot.sound]
+Polygon72.disks reaches Fan70.extract
+Polygon72.disks reaches Disk71.allStarts
+Polygon72.disks reaches Disk71.spineVanish
+Polygon72.disks reaches Disk71.surfaceFull
+Polygon72.disks reaches Disk71.separate
+Polygon72.disks reaches Disk71.peel
+Polygon72.disks reaches Screen.Disk.enumerate
+Polygon72.disks reaches Polygon72.diskFound
+Polygon72.disks reaches Polygon72.coverAll
+Polygon72.disks reaches Polygon72.localDart
+Polygon72.disks reaches Polygon72.boundaryArc
+Turn73.realize reaches Polygon72.disks
+Turn73.realize reaches Turn73.positiveTurns
+Turn73.realize reaches Turn73.boundaryFormula
+Turn73.realize reaches Turn73.signedArc
+Turn73.realize reaches Turn73.traceBeam
+Turn73.realize reaches Turn73.exactRegion
+Turn73.realize reaches Turn73.rows
+Turn73.realize reaches Screen.rowSmall
+Search74.exhaustive reaches Turn73.realize
+Search74.exhaustive reaches Search74.menuComplete
+Search74.exhaustive reaches Search74.safePrune
+Search74.exhaustive reaches Search74.safeRay
+Search74.exhaustive reaches Search74.reciprocal
+Search74.exhaustive reaches Search74.origin
+Search74.exhaustive reaches Search74.anyOrder
+System75.systems reaches Search74.exhaustive
+System75.systems reaches Search74.fastEq
+System75.systems reaches System75.readBound
+System75.systems reaches System75.arcValue
+System75.systems reaches System75.readRows
+System75.systems reaches System75.confirmSegment
+Transfer76.atMost reaches Transfer76.coverage
+Transfer76.atMost reaches Transfer76.save
+Transfer76.atMost reaches Transfer76.placed
+Transfer76.atMost reaches Transfer76.survives
+Transfer76.atMost reaches System75.verified
+Transfer76.atMost reaches System75.readRows
+Transfer76.atMost reaches Search74.exhaustive
+Transfer76.atMost reaches ContactOrder.fromCoverage
+Readback.twelve reaches Readback.verified42
+Readback.twelve reaches Readback.part0
+Readback.twelve reaches Readback.part1
+Readback.twelve reaches Readback.part2
+Readback.twelve reaches Readback.part3
+Readback.twelve reaches Readback.part4
+Readback.twelve reaches Readback.part5
+Readback.twelve reaches Readback.part6
+Readback.twelve reaches ContactOrder.liveCount
+Rebuild77.nine reaches Rebuild77.sufficient
+Rebuild77.nine reaches Rebuild77.actual
+Rebuild77.nine reaches Rebuild77.pieceSound
+Rebuild77.nine reaches Rebuild77.recoverList
+Rebuild77.nine reaches Rebuild77.saturate
+Rebuild77.nine reaches ContactOrder.uniqueInFrame
+Rebuild77.nine reaches Transfer76.save
+Rebuild77.nine reaches ContactOrder.fromCoverage
+Rebuild77.nine reaches Search74.exhaustive
+Rebuild77.smallOrders reaches Rebuild77.actual
+Rebuild77.smallOrders reaches System75.verified
+Rebuild77.smallOrders reaches System75.readRows
+Transfer76.noSmall reaches Transfer76.survives
+Transfer76.noSmall reaches System75.verified
+Transfer76.noSmall reaches Search74.exhaustive
+Disk71.connectedBound {ps : List Poly.Box} {E : Fan70.Edges} (n : ps.Nodup) (u : Dual69.Linked ps E)
+  (v : ∀ (p : Poly.Box), p ∈ ps → ∀ (q : Poly.Box), q ∈ ps → E p q → E q p) : 2 * (↑ps.length - 1) ≤ Fan70.size ps E
+'Disk71.connectedBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.Current.cutSum {ps : List Poly.Box} {D : Disk71.Ink} (h : Disk71.Current ps D) (F : Poly.Box → Prop) :
+  (Net45.tot ps fun x => Net45.tot ps fun y => (if x_1 : F x then D x y else 0) + if x_1 : F y then D y x else 0) = 0
+'Disk71.Current.cutSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.Current.noBridge {ps : List Poly.Box} {a b : Poly.Box} {E : Fan70.Edges} {D : Disk71.Ink}
+  (h : Disk71.Current ps D) (e : Disk71.Carried ps E D)
+  (dis : ∀ (p : Poly.Box), p ∈ ps → ∀ (q : Poly.Box), q ∈ ps → E p q → p ≠ q) (n : ps.Nodup) (m : a ∈ ps) (i : b ∈ ps)
+  (k : D a b ≠ 0) (F : Poly.Box → Prop)
+  (u : ∀ (p : Poly.Box), p ∈ ps → ∀ (q : Poly.Box), q ∈ ps → Fan70.cut E a b p q → (F p ↔ F q)) : F a ↔ F b
+'Disk71.Current.noBridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.spineLinked {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {E : Fan70.Edges} (h : Fan70.Complex s k ps c f) (r : Fan70.Spine ps c f E) : Dual69.Linked ps E
+'Disk71.spineLinked' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.spineVanish {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {a b : Poly.Box} {E : Fan70.Edges} {D : Disk71.Ink} (h : Fan70.Complex s k ps c f) (r : Fan70.Spine ps c f E)
+  (d : Disk71.Current ps D) (e : Disk71.Carried ps E D) (m : a ∈ ps) (i : b ∈ ps) : D a b = 0
+'Disk71.spineVanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.edgeRev (a b x y : Poly.Box) : Disk71.edge a b x y = -Disk71.edge b a x y
+'Disk71.edgeRev' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.edgeFlip (a b x y : Poly.Box) : Disk71.edge a b x y = -Disk71.edge a b y x
+'Disk71.edgeFlip' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.edgeRow {ps : List Poly.Box} {a b : Poly.Box} (n : ps.Nodup) (l : a ∈ ps) (r : b ∈ ps) (x : Poly.Box) :
+  Net45.tot ps (Disk71.edge a b x) = Net45.tag (a = x) - Net45.tag (b = x)
+'Disk71.edgeRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.triCurrent {ps : List Poly.Box} {a b d : Poly.Box} (n : ps.Nodup) (l : a ∈ ps) (r : b ∈ ps) (m : d ∈ ps) :
+  Disk71.Current ps (Disk71.tri a b d)
+'Disk71.triCurrent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.splitFlag {ps : List Poly.Box} {f : HalfNet.V → Poly.Box} {b d : Poly.Box} {v : HalfNet.V}
+  (u : Fan70.Slice ps f v b d) (x y : Poly.Box) :
+  Disk71.flag f v b d x y = Net45.tag (f v = x ∧ b = y) + Net45.tag (b = x ∧ d = y) + Net45.tag (d = x ∧ f v = y)
+'Disk71.splitFlag' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.triFlag {ps : List Poly.Box} {f : HalfNet.V → Poly.Box} {b d : Poly.Box} {v : HalfNet.V}
+  (u : Fan70.Slice ps f v b d) (x y : Poly.Box) :
+  Disk71.tri (f v) b d x y = Disk71.flag f v b d x y - Disk71.flag f v b d y x
+'Disk71.triFlag' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.useRev {ps : List Poly.Box} {f : HalfNet.V → Poly.Box} {b d x y : Poly.Box} {v : HalfNet.V}
+  (u : Fan70.Slice ps f v b d) (h : Fan70.Uses f v b d x y) : ¬Fan70.Uses f v b d y x
+'Disk71.useRev' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.triYes {ps : List Poly.Box} {f : HalfNet.V → Poly.Box} {b d x y : Poly.Box} {v : HalfNet.V}
+  (u : Fan70.Slice ps f v b d) (h : Fan70.Uses f v b d x y) : Disk71.tri (f v) b d x y = 1
+'Disk71.triYes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.Current.trim {ps : List Poly.Box} {a b d : Poly.Box} {D : Disk71.Ink} (h : Disk71.Current ps D) (n : Int)
+  (y : Disk71.Current ps (Disk71.tri a b d)) : Disk71.Current ps (Disk71.trimmed D a b d n)
+'Disk71.Current.trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.sameFace {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {b d p q : Poly.Box} {v w : HalfNet.V} {l r : Poly.Box} (h : Fan70.Complex s k ps c f) (i : v ∈ c.nodes)
+  (j : w ∈ c.nodes) (x : Fan70.Slice ps f v b d) (y : Fan70.Slice ps f w l r) (u : Fan70.Uses f v b d p q)
+  (t : Fan70.Uses f w l r p q) : v = w ∧ b = l ∧ d = r
+'Disk71.sameFace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.printed {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {b d p q : Poly.Box} {v : HalfNet.V} {T : Fan70.Pieces} (h : Fan70.Complex s k ps c f) (g : Fan70.Inside ps c f T)
+  (i : v ∈ c.nodes) (t : T v b d) (u : Fan70.Uses f v b d p q) : ¬Fan70.Runs c f (Fan70.pop T v b d) p q
+'Disk71.printed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.afterPop {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {b d : Poly.Box} {v : HalfNet.V} {T : Fan70.Pieces}
+  (t : T v b d) (i : v ∈ c.nodes) (p q : Poly.Box) :
+  Fan70.Runs c f T p q ↔ Fan70.Uses f v b d p q ∨ Fan70.Runs c f (Fan70.pop T v b d) p q
+'Disk71.afterPop' does not depend on any axioms
+Disk71.peelWeight {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {b d p q : Poly.Box} {v : HalfNet.V} {T : Fan70.Pieces} {E : Fan70.Edges} {D : Disk71.Ink}
+  (h : Fan70.Complex s k ps c f) (sh : Fan70.Shell ps c f T E) (i : v ∈ c.nodes) (t : T v b d)
+  (u : Fan70.Uses f v b d p q) (cur : Disk71.Current ps D) (cp : Disk71.Carried ps E D) :
+  Disk71.Carried ps (Fan70.cut E p q) (Disk71.trimmed D (f v) b d (D p q))
+'Disk71.peelWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.restoreWeight {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {b d : Poly.Box} {v : HalfNet.V} {T : Fan70.Pieces} {D W : Disk71.Ink} (h : Fan70.Complex s k ps c f)
+  (g : Fan70.Inside ps c f T) (i : v ∈ c.nodes) (t : T v b d) (n : Int)
+  (wt : Disk71.Filling ps c f (Fan70.pop T v b d) (Disk71.trimmed D (f v) b d n) W) :
+  Disk71.Filling ps c f T D fun p q => W p q + n * Disk71.flag f v b d p q
+'Disk71.restoreWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.fillAux {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  (h : Fan70.Complex s k ps c f) (n : Nat) {T : Fan70.Pieces} {E : Fan70.Edges} :
+  Fan70.Shell ps c f T E →
+    Fan70.amount ps c T ≤ ↑n →
+      Fan70.size ps E = 2 * (↑ps.length - 1) + 2 * Fan70.amount ps c T →
+        ∀ (D : Disk71.Ink), Disk71.Current ps D → Disk71.Carried ps E D → ∃ W, Disk71.Filling ps c f T D W
+'Disk71.fillAux' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.surfaceFull {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  (h : Fan70.Complex s k ps c f) : Disk71.Full ps c f (Fan70.Slice ps f)
+'Disk71.surfaceFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.dropFull {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {b d p q : Poly.Box} {v : HalfNet.V} {T : Fan70.Pieces} (h : Fan70.Complex s k ps c f) (g : Fan70.Inside ps c f T)
+  (t0 : Disk71.Full ps c f T) (i : v ∈ c.nodes) (t : T v b d) (u : Fan70.Uses f v b d p q)
+  (op : ¬Fan70.Runs c f T q p) : Disk71.Full ps c f (Fan70.pop T v b d)
+'Disk71.dropFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.Color.other {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {T : Fan70.Pieces}
+  {P : Fan70.Edges} (h : Disk71.Color ps c f T P) : Disk71.Color ps c f T fun x y => ¬P x y
+'Disk71.Color.other' does not depend on any axioms
+Disk71.Color.test {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {T : Fan70.Pieces} {P : Fan70.Edges}
+  (h : Disk71.Color ps c f T P) (x y : Poly.Box) :
+  Fan70.Runs c f (Disk71.pickSide T P) x y ↔ Fan70.Runs c f T x y ∧ P x y
+'Disk71.Color.test' does not depend on any axioms
+Disk71.Color.balance {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {T : Fan70.Pieces}
+  {P : Fan70.Edges} (h : Disk71.Color ps c f T P) (x y : Poly.Box) :
+  Disk71.net c f (Disk71.pickSide T P) x y + Disk71.net c f (Disk71.pickSide T fun b d => ¬P b d) x y =
+    Disk71.net c f T x y
+'Disk71.Color.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.pickCount (ps : List Poly.Box) (c : Net45.Graph) (T : Fan70.Pieces) (P : Fan70.Edges) :
+  Fan70.amount ps c (Disk71.pickSide T P) + Fan70.amount ps c (Disk71.pickSide T fun x y => ¬P x y) =
+    Fan70.amount ps c T
+'Disk71.pickCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.Color.full {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {T : Fan70.Pieces} {P : Fan70.Edges}
+  (h : Disk71.Color ps c f T P) (u : Disk71.Full ps c f T) : Disk71.Full ps c f (Disk71.pickSide T P)
+'Disk71.Color.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.netPop {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {b d : Poly.Box}
+  {v : HalfNet.V} {T : Fan70.Pieces} (h : Fan70.Complex s k ps c f) (g : Fan70.Inside ps c f T) (i : v ∈ c.nodes)
+  (t : T v b d) (x y : Poly.Box) :
+  Disk71.net c f T x y = Disk71.net c f (Fan70.pop T v b d) x y + Disk71.tri (f v) b d x y
+'Disk71.netPop' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.selectValue {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {T : Fan70.Pieces}
+  {D W : Disk71.Ink} (u : Disk71.Filling ps c f T D W) (h : Disk71.Color ps c f T fun p q => W p q ≠ 0)
+  (a : ∀ (x : Poly.Box), x ∈ ps → ∀ (y : Poly.Box), y ∈ ps → D x y = 0 ∨ Disk71.net c f T x y = D x y) :
+  Disk71.Border ps c f (Disk71.pickSide T fun p q => W p q ≠ 0) D
+'Disk71.selectValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.separate {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {T : Fan70.Pieces} {A B : Disk71.Ink}
+  (u : Disk71.Full ps c f T) (a : Disk71.Current ps A) (e : Disk71.Border ps c f T fun p q => A p q + B p q)
+  (dis : ∀ (x : Poly.Box), x ∈ ps → ∀ (y : Poly.Box), y ∈ ps → A x y ≠ 0 → B x y = 0) :
+  ∃ P,
+    Disk71.Color ps c f T P ∧
+      Disk71.Border ps c f (Disk71.pickSide T P) A ∧ Disk71.Border ps c f (Disk71.pickSide T fun p q => ¬P p q) B
+'Disk71.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.rimNil (a b p q : Poly.Box) : Disk71.rim a [] b p q = 0
+'Disk71.rimNil' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.chain (a x b : Poly.Box) (l r : List Poly.Box) (p q : Poly.Box) :
+  Disk71.track a (l ++ x :: r) b p q = Disk71.track a l x p q + Disk71.track x r b p q
+'Disk71.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.expose (a b x : Poly.Box) (l : List Poly.Box) (p q : Poly.Box) :
+  Disk71.rim a l b p q = Disk71.rim a (l ++ [b]) x p q + Disk71.tri b a x p q
+'Disk71.expose' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.fork (a b x : Poly.Box) (l r : List Poly.Box) (p q : Poly.Box) :
+  Disk71.rim a (l ++ x :: r) b p q = Disk71.rim a l x p q + Disk71.rim x r b p q + Disk71.tri b a x p q
+'Disk71.fork' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.edgeEnds {a b p q : Poly.Box} (e : Disk71.edge a b p q ≠ 0) : a = p ∧ b = q ∨ b = p ∧ a = q
+'Disk71.edgeEnds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.trackEnds {a b p q : Poly.Box} {l : List Poly.Box} (e : Disk71.track a l b p q ≠ 0) :
+  p ∈ Disk71.path a l b ∧ q ∈ Disk71.path a l b ∧ p ≠ q
+'Disk71.trackEnds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.rimEnds {a b p q : Poly.Box} {l : List Poly.Box} (e : Disk71.rim a l b p q ≠ 0) :
+  p ∈ Disk71.path a l b ∧ q ∈ Disk71.path a l b ∧ p ≠ q
+'Disk71.rimEnds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.rimRoot {a b : Poly.Box} {l : List Poly.Box} (nd : (Disk71.path a l b).Nodup) (n : l ≠ []) :
+  Disk71.rim a l b b a = 1
+'Disk71.rimRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.trackSkew (a b : Poly.Box) (l : List Poly.Box) (p q : Poly.Box) :
+  Disk71.track a l b p q = -Disk71.track a l b q p
+'Disk71.trackSkew' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.trackSum {ps : List Poly.Box} {a b : Poly.Box} {l : List Poly.Box} (n : ps.Nodup) (h : Disk71.path a l b ⊆ ps)
+  (p : Poly.Box) : Net45.tot ps (Disk71.track a l b p) = Net45.tag (a = p) - Net45.tag (b = p)
+'Disk71.trackSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.rimCurrent {ps : List Poly.Box} {a b : Poly.Box} {l : List Poly.Box} (n : ps.Nodup)
+  (h : Disk71.path a l b ⊆ ps) : Disk71.Current ps (Disk71.rim a l b)
+'Disk71.rimCurrent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.Simple.front {ps : List Poly.Box} {a b : Poly.Box} {l : List Poly.Box} (h : Disk71.Simple ps a l b) : a ∈ ps
+'Disk71.Simple.front' depends on axioms: [propext]
+Disk71.Simple.back {ps : List Poly.Box} {a b : Poly.Box} {l : List Poly.Box} (h : Disk71.Simple ps a l b) : b ∈ ps
+'Disk71.Simple.back' depends on axioms: [propext]
+Disk71.asLeft (a b x : Poly.Box) (l r : List Poly.Box) : Disk71.path a (l ++ x :: r) b = Disk71.path a l x ++ (r ++ [b])
+'Disk71.asLeft' depends on axioms: [propext]
+Disk71.asRight (a b x : Poly.Box) (l r : List Poly.Box) : Disk71.path a (l ++ x :: r) b = a :: l ++ Disk71.path x r b
+'Disk71.asRight' depends on axioms: [propext]
+Disk71.Simple.left {ps : List Poly.Box} {a b x : Poly.Box} {l r : List Poly.Box}
+  (h : Disk71.Simple ps a (l ++ x :: r) b) : Disk71.Simple ps a l x
+'Disk71.Simple.left' depends on axioms: [propext, Quot.sound]
+Disk71.Simple.right {ps : List Poly.Box} {a b x : Poly.Box} {l r : List Poly.Box}
+  (h : Disk71.Simple ps a (l ++ x :: r) b) : Disk71.Simple ps x r b
+'Disk71.Simple.right' depends on axioms: [propext, Quot.sound]
+Disk71.Simple.meet {ps : List Poly.Box} {a b p x : Poly.Box} {l r : List Poly.Box}
+  (h : Disk71.Simple ps a (l ++ x :: r) b) (i : p ∈ Disk71.path a l x) (j : p ∈ Disk71.path x r b) : p = x
+'Disk71.Simple.meet' depends on axioms: [propext, Quot.sound]
+Disk71.Simple.disjoint {ps : List Poly.Box} {a b p q x : Poly.Box} {l r : List Poly.Box}
+  (h : Disk71.Simple ps a (l ++ x :: r) b) (t : Disk71.rim a l x p q ≠ 0) : Disk71.rim x r b p q = 0
+'Disk71.Simple.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.extended (a b x : Poly.Box) (l : List Poly.Box) : Disk71.path a (l ++ [b]) x = Disk71.path a l b ++ [x]
+'Disk71.extended' depends on axioms: [propext]
+Disk71.Simple.add {ps : List Poly.Box} {a b x : Poly.Box} {l : List Poly.Box} (h : Disk71.Simple ps a l b) (n : ¬x ∈ l)
+  (o : x ≠ a) (z : x ≠ b) (m : x ∈ ps) : Disk71.Simple ps a (l ++ [b]) x
+'Disk71.Simple.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.Domain.exposed {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {a b : Poly.Box}
+  {T : Fan70.Pieces} {l : List Poly.Box} (h : Disk71.Domain ps c f T a l b) (n : l ≠ []) :
+  Fan70.Runs c f T b a ∧ ¬Fan70.Runs c f T a b
+'Disk71.Domain.exposed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.Domain.empty {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {a b x y : Poly.Box} {v : HalfNet.V} {T : Fan70.Pieces} (h : Fan70.Complex s k ps c f)
+  (d0 : Disk71.Domain ps c f T a [] b) (i : v ∈ c.nodes) (t : T v x y) : False
+'Disk71.Domain.empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.Rot.refl (a b d : Poly.Box) : Disk71.Rot a b d a b d
+'Disk71.Rot.refl' does not depend on any axioms
+Disk71.Rot.back {a b d x y z : Poly.Box} (h : Disk71.Rot a b d x y z) : Disk71.Rot x y z a b d
+'Disk71.Rot.back' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.Rot.trans {a b d p q x y z o : Poly.Box} (h : Disk71.Rot a b d x y z) (i : Disk71.Rot x y z p q o) :
+  Disk71.Rot a b d p q o
+'Disk71.Rot.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.Rot.sums {a b d x y z : Poly.Box} (h : Disk71.Rot a b d x y z) (p q : Poly.Box) :
+  Disk71.tri a b d p q = Disk71.tri x y z p q
+'Disk71.Rot.sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.Rot.edge0 {f : HalfNet.V → Poly.Box} {b d x y z : Poly.Box} {v : HalfNet.V} (h : Disk71.Rot (f v) b d x y z) :
+  Fan70.Uses f v b d x y
+'Disk71.Rot.edge0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.Rot.edge1 {f : HalfNet.V → Poly.Box} {b d x y z : Poly.Box} {v : HalfNet.V} (h : Disk71.Rot (f v) b d x y z) :
+  Fan70.Uses f v b d y z
+'Disk71.Rot.edge1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.Rot.edge2 {f : HalfNet.V → Poly.Box} {b d x y z : Poly.Box} {v : HalfNet.V} (h : Disk71.Rot (f v) b d x y z) :
+  Fan70.Uses f v b d z x
+'Disk71.Rot.edge2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.Rot.member {a b d x y z : Poly.Box} (h : Disk71.Rot a b d x y z) (p : Poly.Box) : p ∈ [a, b, d] ↔ p ∈ [x, y, z]
+'Disk71.Rot.member' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.thirdOf {f : HalfNet.V → Poly.Box} {a b p : Poly.Box} {v : HalfNet.V} {o : Poly.Box}
+  (u : Fan70.Uses f v o p b a) : ∃ x, Disk71.Rot (f v) o p b a x
+'Disk71.thirdOf' does not depend on any axioms
+Disk71.takeTop {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {a b : Poly.Box}
+  {T : Fan70.Pieces} {l : List Poly.Box} (h : Fan70.Complex s k ps c f) (z0 : Disk71.Domain ps c f T a l b)
+  (n : l ≠ []) : ∃ x v o u, Disk71.Top ps c f T a b x v o u
+'Disk71.takeTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.Top.inner {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {a b x : Poly.Box} {v : HalfNet.V} {T : Fan70.Pieces} {l : List Poly.Box} {o u : Poly.Box}
+  (h : Fan70.Complex s k ps c f) (dom : Disk71.Domain ps c f T a l b) (t : Disk71.Top ps c f T a b x v o u)
+  (w : ¬x ∈ l) : Disk71.Domain ps c f (Fan70.pop T v o u) a (l ++ [b]) x
+'Disk71.Top.inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.Top.split {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {a b x : Poly.Box} {v : HalfNet.V} {T : Fan70.Pieces} {l r : List Poly.Box} {o u : Poly.Box}
+  (h : Fan70.Complex s k ps c f) (dom : Disk71.Domain ps c f T a (l ++ x :: r) b)
+  (t : Disk71.Top ps c f T a b x v o u) :
+  ∃ P,
+    Disk71.Domain ps c f (Disk71.pickSide (Fan70.pop T v o u) P) a l x ∧
+      Disk71.Domain ps c f (Disk71.pickSide (Fan70.pop T v o u) fun p q => ¬P p q) x r b
+'Disk71.Top.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.Reads.vertex {a b d : Poly.Box} {ys : List Poly.Box} {t : Screen.Disk.Face} (h : Disk71.Reads ys t a b d)
+  (i : Nat) (x : Poly.Box) (m : i ∈ Disk71.labels t) (n : ys[i]? = some x) : x ∈ [a, b, d]
+'Disk71.Reads.vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.Reads.includes {a b d : Poly.Box} {ys : List Poly.Box} {t : Screen.Disk.Face} (h : Disk71.Reads ys t a b d)
+  (x : Poly.Box) (m : x ∈ [a, b, d]) : ∃ i, i ∈ Disk71.labels t ∧ ys[i]? = some x
+'Disk71.Reads.includes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.Reads.vertices {a b d : Poly.Box} {ys : List Poly.Box} {t : Screen.Disk.Face} (h : Disk71.Reads ys t a b d)
+  (x : Poly.Box) (m : x ∈ [a, b, d]) : x ∈ ys
+'Disk71.Reads.vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.Copies.rename {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {T : Fan70.Pieces} {us ws : List Poly.Box}
+  {F : Screen.Disk.Faces} (h : Disk71.Copies c f T us F) {g : Nat → Nat} (e : Disk71.Relabel us ws g) :
+  Disk71.Copies c f T ws (List.map (Screen.Disk.rename g) F)
+'Disk71.Copies.rename' depends on axioms: [propext, Quot.sound]
+Disk71.Copies.append {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {T : Fan70.Pieces} {ys : List Poly.Box}
+  {F G : Screen.Disk.Faces} {P : Fan70.Edges} (i : Disk71.Copies c f (Disk71.pickSide T P) ys F)
+  (j : Disk71.Copies c f (Disk71.pickSide T fun x y => ¬P x y) ys G) : Disk71.Copies c f T ys (F ++ G)
+'Disk71.Copies.append' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.Copies.add {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {v : HalfNet.V} {T : Fan70.Pieces} {ys : List Poly.Box}
+  {o u : Poly.Box} {F : Screen.Disk.Faces} {t : Screen.Disk.Face} (i : v ∈ c.nodes) (z0 : T v o u)
+  (e : Disk71.Reads ys t (f v) o u) (h : Disk71.Copies c f (Fan70.pop T v o u) ys F) : Disk71.Copies c f T ys (t :: F)
+'Disk71.Copies.add' depends on axioms: [propext]
+Disk71.leftMap (pre post ys zs : List Poly.Box) (r j : Nat) (a : pre.length = j + 1) (b : (pre ++ post).length = r) :
+  Disk71.Relabel (pre ++ ys) (pre ++ post ++ (ys ++ zs)) (Screen.Disk.liftLeft r j)
+'Disk71.leftMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.rightMap (pre post ys zs : List Poly.Box) (r j : Nat) (a : pre.length = j) (b : (pre ++ post).length = r) :
+  Disk71.Relabel (post ++ zs) (pre ++ post ++ (ys ++ zs)) (Screen.Disk.liftRight r j ys.length)
+'Disk71.rightMap' depends on axioms: [propext, Quot.sound]
+Disk71.headLabel (a b : Poly.Box) (l us : List Poly.Box) : (Disk71.path a l b ++ us)[0]? = some a
+'Disk71.headLabel' depends on axioms: [propext]
+Disk71.tailLabel (a b : Poly.Box) (l us : List Poly.Box) :
+  (Disk71.path a l b ++ us)[(Disk71.path a l b).length - 1]? = some b
+'Disk71.tailLabel' depends on axioms: [propext, Quot.sound]
+Disk71.extraLabel (a b x : Poly.Box) (l us : List Poly.Box) :
+  (Disk71.path a l b ++ x :: us)[(Disk71.path a l b).length]? = some x
+'Disk71.extraLabel' depends on axioms: [propext, Quot.sound]
+Disk71.middleLabel (a b x : Poly.Box) (l r us : List Poly.Box) :
+  (Disk71.path a (l ++ x :: r) b ++ us)[l.length + 1]? = some x
+'Disk71.middleLabel' depends on axioms: [propext]
+Disk71.combined {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {T : Fan70.Pieces} {l r us ws : List Poly.Box}
+  {F G : Screen.Disk.Faces} (a b x : Poly.Box) {P : Fan70.Edges}
+  (s0 : Disk71.Copies c f (Disk71.pickSide T P) (Disk71.path a l x ++ us) F)
+  (s1 : Disk71.Copies c f (Disk71.pickSide T fun p q => ¬P p q) (Disk71.path x r b ++ ws) G) :
+  have B := Disk71.path a (l ++ x :: r) b;
+  have j := l.length + 1;
+  Disk71.Copies c f T (B ++ (us ++ ws))
+    (List.map (Screen.Disk.rename (Screen.Disk.liftLeft B.length j)) F ++
+      List.map (Screen.Disk.rename (Screen.Disk.liftRight B.length j us.length)) G)
+'Disk71.combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.avoids {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {a b : Poly.Box} {T : Fan70.Pieces} {l us : List Poly.Box}
+  {F : Screen.Disk.Faces} (h : Disk71.Copies c f T (Disk71.path a l b ++ us) F)
+  (g : ¬Fan70.Runs c f T b a ∧ ¬Fan70.Runs c f T a b) (ne : a ≠ b) :
+  Screen.Disk.free (Disk71.path a l b).length F = true
+'Disk71.avoids' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.peelLength {F : Screen.Disk.Faces} {r g : Nat} (p : Screen.Disk.Peels r g F) : List.length F + 2 = r + 2 * g
+'Disk71.peelLength' depends on axioms: [propext, Quot.sound]
+Disk71.two {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {a b : Poly.Box}
+  {T : Fan70.Pieces} (h : Fan70.Complex s k ps c f) (dm : Disk71.Domain ps c f T a [] b) :
+  Disk71.Certificate ps c f T (Disk71.path a [] b) [] []
+'Disk71.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.raiseCert {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {a b x : Poly.Box} {v : HalfNet.V}
+  {T : Fan70.Pieces} {l us : List Poly.Box} {o u : Poly.Box} {F : Screen.Disk.Faces} (h : Disk71.Simple ps a l b)
+  (n : l ≠ []) (root : Disk71.Top ps c f T a b x v o u)
+  (sub : Disk71.Certificate ps c f (Fan70.pop T v o u) (Disk71.path a (l ++ [b]) x) us F) :
+  Disk71.Certificate ps c f T (Disk71.path a l b) (x :: us)
+    (((Disk71.path a l b).length - 1, 0, (Disk71.path a l b).length) :: F)
+'Disk71.raiseCert' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.splitCert {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {a b x : Poly.Box} {v : HalfNet.V}
+  {T : Fan70.Pieces} {l r us ws : List Poly.Box} {o u : Poly.Box} {F G : Screen.Disk.Faces} {P : Fan70.Edges}
+  (root : Disk71.Top ps c f T a b x v o u)
+  (lc : Disk71.Certificate ps c f (Disk71.pickSide (Fan70.pop T v o u) P) (Disk71.path a l x) us F)
+  (rc : Disk71.Certificate ps c f (Disk71.pickSide (Fan70.pop T v o u) fun p q => ¬P p q) (Disk71.path x r b) ws G) :
+  Disk71.Certificate ps c f T (Disk71.path a (l ++ x :: r) b) (us ++ ws)
+    (Screen.Disk.join (Disk71.path a (l ++ x :: r) b).length (l.length + 1) us.length F G)
+'Disk71.splitCert' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.peel {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  (h : Fan70.Complex s k ps c f) (n : Nat) {T : Fan70.Pieces} {a : Poly.Box} {l : List Poly.Box} {b : Poly.Box} :
+  Disk71.Domain ps c f T a l b → Fan70.amount ps c T ≤ ↑n → ∃ us F, Disk71.Certificate ps c f T (Disk71.path a l b) us F
+'Disk71.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.prolong {s : Int} {a b x : Poly.Box} {l : List Poly.Box} (h : Disk71.route s a l b) (t : Dual69.Next s x b) :
+  Disk71.route s a (l ++ [b]) x
+'Disk71.prolong' depends on axioms: [propext, Quot.sound]
+Disk71.earlier {s : Int} {a b x : Poly.Box} {l : List Poly.Box} (h : Disk71.route s a l b) (m : x ∈ l ++ [b]) :
+  ∃ p, p ∈ a :: l ∧ Dual69.Next s x p
+'Disk71.earlier' depends on axioms: [propext, Quot.sound]
+Disk71.complement {ps : List Poly.Box} {a b x : Poly.Box} {l : List Poly.Box} (h : Disk71.Simple ps a l b)
+  (m : x ∈ a :: l) : x ∈ ps ∧ x ≠ b
+'Disk71.complement' depends on axioms: [propext, Quot.sound]
+Disk71.extendRing {s : Int} {ps : List Poly.Box} (cy : Dual69.Cycle s ps) (n : Nat) {a : Poly.Box} {l : List Poly.Box}
+  {b : Poly.Box} :
+  Disk71.Simple ps a l b →
+    Disk71.route s a l b →
+      Dual69.Outer s b →
+        ps.length < (Disk71.path a l b).length + n →
+          ∃ l b, Disk71.Simple ps a l b ∧ Disk71.route s a l b ∧ Dual69.Next s a b
+'Disk71.extendRing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.startAt {s : Int} {ps : List Poly.Box} {a : Poly.Box} (cy : Dual69.Cycle s ps) (m : a ∈ ps)
+  (x : Dual69.Outer s a) : ∃ l b, Disk71.Order s ps a l b
+'Disk71.startAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.Order.members {s : Int} {ps : List Poly.Box} {a b p : Poly.Box} {l : List Poly.Box} (cy : Dual69.Cycle s ps)
+  (o : Disk71.Order s ps a l b) (m : p ∈ ps) : p ∈ Disk71.path a l b ↔ Dual69.Outer s p
+'Disk71.Order.members' depends on axioms: [propext, Quot.sound]
+Disk71.Order.count {s : Int} {ps : List Poly.Box} {a b : Poly.Box} {l : List Poly.Box} (cy : Dual69.Cycle s ps)
+  (n : ps.Nodup) (o : Disk71.Order s ps a l b) : Dual69.outerCount s ps = ↑(Disk71.path a l b).length
+'Disk71.Order.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.singleStep {s : Int} {ps : List Poly.Box} {a b p : Poly.Box} (cy : Dual69.Cycle s ps) (m : p ∈ ps) (i : a ∈ ps)
+  (j : b ∈ ps) (t : Dual69.Next s b a) (q : Poly.Box) :
+  Net45.tag (q = b ∧ Dual69.Next s q p) = Net45.tag (a = p ∧ b = q)
+'Disk71.singleStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.stepPlus {s : Int} {ps : List Poly.Box} {a b p : Poly.Box} {l : List Poly.Box} (cy : Dual69.Cycle s ps)
+  (m : p ∈ ps) (i : a ∈ ps) (j : b ∈ ps) (t : Dual69.Next s b a) (k : ¬b ∈ l) (q : Poly.Box) :
+  Net45.tag (q ∈ b :: l ∧ Dual69.Next s q p) = Net45.tag (a = p ∧ b = q) + Net45.tag (q ∈ l ∧ Dual69.Next s q p)
+'Disk71.stepPlus' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.walkSum {s : Int} {ps : List Poly.Box} {a b p q : Poly.Box} {l : List Poly.Box} (cy : Dual69.Cycle s ps)
+  (m : p ∈ ps) (n : q ∈ ps) (h : Disk71.Simple ps a l b) (u : Disk71.route s a l b) :
+  Disk71.track a l b p q = Net45.tag (q ∈ l ++ [b] ∧ Dual69.Next s q p) - Net45.tag (p ∈ l ++ [b] ∧ Dual69.Next s p q)
+'Disk71.walkSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.Order.rimValue {s : Int} {ps : List Poly.Box} {a b p q : Poly.Box} {l : List Poly.Box} (cy : Dual69.Cycle s ps)
+  (m : p ∈ ps) (n : q ∈ ps) (o : Disk71.Order s ps a l b) :
+  Disk71.rim a l b p q = Net45.tag (Dual69.Next s q p) - Net45.tag (Dual69.Next s p q)
+'Disk71.Order.rimValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.exposedNet {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {p q : Poly.Box}
+  (h : Fan70.Complex s k ps c f) (m : p ∈ ps) (n : q ∈ ps) :
+  Disk71.net c f (Fan70.Slice ps f) p q = Net45.tag (Dual69.Next s q p) - Net45.tag (Dual69.Next s p q)
+'Disk71.exposedNet' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.beginDomain {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {a b : Poly.Box} {l : List Poly.Box} (h : Fan70.Complex s k ps c f) (o : Disk71.Order s ps a l b) :
+  Disk71.Domain ps c f (Fan70.Slice ps f) a l b
+'Disk71.beginDomain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.exactSize {α : Type} {L R : List α} (n : L.Nodup) (s : L ⊆ R) (h : L.length = R.length) : L.Perm R
+'Disk71.exactSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.existsFace {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {p q : Poly.Box}
+  (h : Fan70.Complex s k ps c f) (m : p ∈ ps) (n : q ∈ ps) (x : Dual69.Adj c f p q) :
+  Fan70.Runs c f (Fan70.Slice ps f) p q ∨ Fan70.Runs c f (Fan70.Slice ps f) q p
+'Disk71.existsFace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.CoversTiles {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {ys : List Poly.Box} {F : Screen.Disk.Faces} (j : 7 ≤ k) (d0 : Poly.Dissection s k ps) (h : Fan70.Complex s k ps c f)
+  (z0 : Disk71.Copies c f (Fan70.Slice ps f) ys F) : ps ⊆ ys
+'Disk71.CoversTiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.numbered {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {a : Poly.Box}
+  (j : 7 ≤ k) (d0 : Poly.Dissection s k ps) (h : Fan70.Complex s k ps c f) (m : a ∈ ps) (y : Dual69.Outer s a) :
+  ∃ l b us F, Disk71.Numbered s k ps c f a l b us F
+'Disk71.numbered' depends on axioms: [propext, Classical.choice, Quot.sound]
+Disk71.allStarts {s : Int} {k : Nat} {ps : List Poly.Box} (j : Floor69.Range k) (d0 : Poly.Dissection s k ps) :
+  ∃ c f,
+    Fan70.Complex s k ps c f ∧
+      ∀ (a : Poly.Box), a ∈ ps → Dual69.Outer s a → ∃ l b us F, Disk71.Numbered s k ps c f a l b us F
+'Disk71.allStarts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.extend {a b x : Poly.Box} {v : HalfNet.V} {l : List Poly.Box} (h : Polygon72.way v a l b)
+  (t : Dual69.Follows v b x) : Polygon72.way v a (l ++ [b]) x
+'Polygon72.extend' depends on axioms: [propext, Quot.sound]
+Polygon72.past {a b x : Poly.Box} {v : HalfNet.V} {l : List Poly.Box} (h : Polygon72.way v a l b) (m : x ∈ l ++ [b]) :
+  ∃ p, p ∈ a :: l ∧ Dual69.Follows v p x
+'Polygon72.past' depends on axioms: [propext, Quot.sound]
+Polygon72.future {a b x : Poly.Box} {v : HalfNet.V} {l : List Poly.Box} (h : Polygon72.way v a l b) (m : x ∈ a :: l) :
+  ∃ p, p ∈ l ++ [b] ∧ Dual69.Follows v x p ∧ (x, p) ∈ Polygon72.pairs (Disk71.path a l b)
+'Polygon72.future' depends on axioms: [propext, Quot.sound]
+Polygon72.inWay {a b p q : Poly.Box} {v : HalfNet.V} {l : List Poly.Box} (h : Polygon72.way v a l b)
+  (t : (p, q) ∈ Polygon72.pairs (Disk71.path a l b)) : Dual69.Follows v p q
+'Polygon72.inWay' depends on axioms: [propext, Quot.sound]
+Polygon72.pairMembers {α : Type} {A : List α} {p q : α} (h : (p, q) ∈ Polygon72.pairs A) : p ∈ A ∧ q ∈ A
+'Polygon72.pairMembers' depends on axioms: [propext]
+Polygon72.extendLoop {ps : List Poly.Box} {v : HalfNet.V} (cy : Face70.Loop ps v) (n : Nat) {a : Poly.Box}
+  {l : List Poly.Box} {b : Poly.Box} :
+  Disk71.Simple ps a l b →
+    Polygon72.way v a l b →
+      HalfNet.touch b v →
+        ps.length < (Disk71.path a l b).length + n →
+          ∃ l b, Disk71.Simple ps a l b ∧ Polygon72.way v a l b ∧ Dual69.Follows v b a
+'Polygon72.extendLoop' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.ringAt {ps : List Poly.Box} {a : Poly.Box} {v : HalfNet.V} (cy : Face70.Loop ps v) (m : a ∈ ps)
+  (x : HalfNet.touch a v) : ∃ l b, Polygon72.Wheel ps v a l b
+'Polygon72.ringAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.Wheel.members {ps : List Poly.Box} {a b p : Poly.Box} {v : HalfNet.V} {l : List Poly.Box}
+  (cy : Face70.Loop ps v) (z0 : Polygon72.Wheel ps v a l b) (m : p ∈ ps) : p ∈ Disk71.path a l b ↔ HalfNet.touch p v
+'Polygon72.Wheel.members' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.Wheel.length {ps : List Poly.Box} {a b : Poly.Box} {v : HalfNet.V} {l : List Poly.Box} (cy : Face70.Loop ps v)
+  (z0 : Polygon72.Wheel ps v a l b) (n : ps.Nodup) : 3 ≤ (Disk71.path a l b).length ∧ (Disk71.path a l b).length ≤ 6
+'Polygon72.Wheel.length' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.Wheel.stepsIff {ps : List Poly.Box} {a b p q : Poly.Box} {v : HalfNet.V} {l : List Poly.Box}
+  (cy : Face70.Loop ps v) (z0 : Polygon72.Wheel ps v a l b) (m : p ∈ ps) (n : q ∈ ps) :
+  Dual69.Follows v p q ↔ (p, q) ∈ Polygon72.pairs (Disk71.path a l b) ∨ p = b ∧ q = a
+'Polygon72.Wheel.stepsIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.tailPairs {p q a : Poly.Box} {l : List Poly.Box} :
+  (p, q) ∈ Polygon72.pairs (a :: l) ↔ p = a ∧ l.head? = some q ∨ (p, q) ∈ Polygon72.pairs l
+'Polygon72.tailPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.Wheel.slice {ps : List Poly.Box} {f : HalfNet.V → Poly.Box} {b : Poly.Box} {v : HalfNet.V} {l : List Poly.Box}
+  (cy : Face70.Loop ps v) (z0 : Polygon72.Wheel ps v (f v) l b) (p q : Poly.Box) :
+  (p, q) ∈ Polygon72.pairs (l ++ [b]) ↔ Fan70.Slice ps f v p q
+'Polygon72.Wheel.slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.lookup {p : Poly.Box} {ys : List Poly.Box} (m : p ∈ ys) : ys[Polygon72.pos ys p]? = some p
+'Polygon72.lookup' depends on axioms: [propext]
+Polygon72.number {p : Poly.Box} {ys : List Poly.Box} {i : Nat} (n : ys.Nodup) (m : ys[i]? = some p) :
+  Polygon72.pos ys p = i
+'Polygon72.number' depends on axioms: [propext, Quot.sound]
+Polygon72.inj {p q : Poly.Box} {ys : List Poly.Box} (m : p ∈ ys) (n : q ∈ ys)
+  (eq : Polygon72.pos ys p = Polygon72.pos ys q) : p = q
+'Polygon72.inj' depends on axioms: [propext]
+Polygon72.mapNodup {l ys : List Poly.Box} (h : l ⊆ ys) (n : l.Nodup) : (List.map (Polygon72.pos ys) l).Nodup
+'Polygon72.mapNodup' depends on axioms: [propext, Quot.sound]
+Polygon72.keyTurn (a b d : Nat) (ab : a ≠ b) (ad : a ≠ d) (_bd : b ≠ d) :
+  Polygon72.key (a, b, d) = Polygon72.key (b, d, a)
+'Polygon72.keyTurn' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.keySpin (t : Screen.Disk.Face) : Polygon72.key t ∈ Polygon72.rotations t
+'Polygon72.keySpin' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.sameKey {t : Screen.Disk.Face} {i j e : Nat} (h : Polygon72.key (i, j, e) = Polygon72.key t) :
+  (i, j, e) ∈ Polygon72.rotations t
+'Polygon72.sameKey' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.keyContains (t : Screen.Disk.Face) (n : Nat) : n ∈ Disk71.labels (Polygon72.key t) ↔ n ∈ Disk71.labels t
+'Polygon72.keyContains' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.readKey {a b d : Poly.Box} {ys : List Poly.Box} {t : Screen.Disk.Face} (n : ys.Nodup)
+  (h : Disk71.Reads ys t a b d) (ab : a ≠ b) (ad : a ≠ d) (bd : b ≠ d) : Polygon72.key t = Polygon72.token ys a b d
+'Polygon72.readKey' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.keyTwice (t : Screen.Disk.Face) : Polygon72.key (Polygon72.key t) = Polygon72.key t
+'Polygon72.keyTwice' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.normalizeKeys (u : Polygon72.Word) : Polygon72.keys (Polygon72.normalize u) = Polygon72.keys u
+'Polygon72.normalizeKeys' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.normalizeMem (u : Polygon72.Word) (i : Nat) : i ∈ Polygon72.normalize u ↔ i ∈ u
+'Polygon72.normalizeMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.normalizePerm (u : Polygon72.Word) : List.Perm u (Polygon72.normalize u)
+'Polygon72.normalizePerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.validIff (u : Polygon72.Word) : Polygon72.validWord u = true ↔ List.Nodup u
+'Polygon72.validIff' depends on axioms: [propext, Quot.sound]
+Polygon72.reachOK (R : Screen.Disk.Faces) (n a b : Nat) (u : List Nat) (l : u.length ≤ n)
+  (h : ∀ (p q : Nat), (p, q) ∈ Polygon72.pairs (b :: u) → (a, p, q) ∈ R) : b :: u ∈ Polygon72.reach R n a b
+'Polygon72.reachOK' depends on axioms: [propext, Quot.sound]
+Polygon72.fanToList {F : Screen.Disk.Faces} (a : Nat) (l : List Nat)
+  (e : Polygon72.keys (a :: l) ⊆ List.map Polygon72.key F) (p q : Nat) (i : (p, q) ∈ Polygon72.pairs l) :
+  (a, p, q) ∈ List.flatMap Polygon72.rotations F
+'Polygon72.fanToList' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.buildOption {F : Screen.Disk.Faces} (u : Polygon72.Word) (len : 3 ≤ List.length u ∧ List.length u ≤ 6)
+  (n : List.Nodup u) (e : Polygon72.keys u ⊆ List.map Polygon72.key F) : Polygon72.normalize u ∈ Polygon72.options F
+'Polygon72.buildOption' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.pairsMap {α β : Type} (g : α → β) (L : List α) :
+  Polygon72.pairs (List.map g L) = List.map (fun z => (g z.fst, g z.snd)) (Polygon72.pairs L)
+'Polygon72.pairsMap' depends on axioms: [propext]
+Polygon72.spellingKeys {ps : List Poly.Box} {f : HalfNet.V → Poly.Box} {b : Poly.Box} {v : HalfNet.V}
+  {l : List Poly.Box} (u : Face70.Loop ps v) (g : Polygon72.Wheel ps v (f v) l b) (ys : List Poly.Box)
+  (z : Screen.Disk.Face) :
+  z ∈ Polygon72.keys (Polygon72.spelling ys (f v) l b) ↔
+    ∃ p q, Fan70.Slice ps f v p q ∧ Polygon72.token ys (f v) p q = z
+'Polygon72.spellingKeys' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.spellingMember {ps : List Poly.Box} {a b p : Poly.Box} {v : HalfNet.V} {l ys : List Poly.Box}
+  (cy : Face70.Loop ps v) (g : Polygon72.Wheel ps v a l b) (s0 : ps ⊆ ys) (m : p ∈ ps) :
+  Polygon72.pos ys p ∈ Polygon72.spelling ys a l b ↔ HalfNet.touch p v
+'Polygon72.spellingMember' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.tokenReads {ps : List Poly.Box} {f : HalfNet.V → Poly.Box} {b d : Poly.Box} {v : HalfNet.V}
+  {ys : List Poly.Box} {t : Screen.Disk.Face} (u : Fan70.Slice ps f v b d) (n : ys.Nodup)
+  (h : Disk71.Reads ys t (f v) b d) : Polygon72.key t = Polygon72.token ys (f v) b d
+'Polygon72.tokenReads' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.tokenOn {a b d x : Poly.Box} {ys : List Poly.Box} (m : a ∈ ys) (n : b ∈ ys) (s0 : d ∈ ys) (j : x ∈ ys) :
+  Polygon72.pos ys x ∈ Disk71.labels (Polygon72.token ys a b d) ↔ x = a ∨ x = b ∨ x = d
+'Polygon72.tokenOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.tokenDistinct {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {b d x : Poly.Box} {v w : HalfNet.V} {ys : List Poly.Box} {o : Poly.Box} (h : Fan70.Complex s k ps c f) (s0 : ps ⊆ ys)
+  (i : v ∈ c.nodes) (j : w ∈ c.nodes) (u : Fan70.Slice ps f v b d) (z : Fan70.Slice ps f w o x)
+  (eq : Polygon72.token ys (f v) b d = Polygon72.token ys (f w) o x) : v = w ∧ b = o ∧ d = x
+'Polygon72.tokenDistinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.buildMap {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {ys : List Poly.Box} (h : Fan70.Complex s k ps c f) (s0 : ps ⊆ ys) : ∃ A, Polygon72.SiteMap ps ys c f A
+'Polygon72.buildMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.firstSet {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {ys : List Poly.Box}
+  {F : Screen.Disk.Faces} {A : HalfNet.V → Polygon72.Word} (n : ys.Nodup) (m : Polygon72.SiteMap ps ys c f A)
+  (cp : Disk71.Copies c f (Fan70.Slice ps f) ys F) : Polygon72.Contains A c.nodes (List.map Polygon72.key F)
+'Polygon72.firstSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.available {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {v : HalfNet.V} {ys : List Poly.Box} {F : Screen.Disk.Faces} {A : HalfNet.V → Polygon72.Word}
+  (h : Fan70.Complex s k ps c f) (s0 : ps ⊆ ys) (m : Polygon72.SiteMap ps ys c f A)
+  (e : Polygon72.Contains A c.nodes (List.map Polygon72.key F)) (i : v ∈ c.nodes) : A v ∈ Polygon72.options F
+'Polygon72.available' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.containsPoint {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {p : Poly.Box} {v : HalfNet.V} {ys : List Poly.Box} {A : HalfNet.V → Polygon72.Word} (h : Fan70.Complex s k ps c f)
+  (s0 : ps ⊆ ys) (m : Polygon72.SiteMap ps ys c f A) (i : v ∈ c.nodes) (j : p ∈ ps) (x : HalfNet.touch p v) :
+  ∃ z, z ∈ Polygon72.keys (A v) ∧ Polygon72.pos ys p ∈ Disk71.labels z
+'Polygon72.containsPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.nonemptyKeys {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {v : HalfNet.V} {ys : List Poly.Box} {A : HalfNet.V → Polygon72.Word} (h : Fan70.Complex s k ps c f) (s0 : ps ⊆ ys)
+  (m : Polygon72.SiteMap ps ys c f A) (i : v ∈ c.nodes) : ∃ z, z ∈ Polygon72.keys (A v)
+'Polygon72.nonemptyKeys' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.siteBound {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {ys : List Poly.Box} {F : Screen.Disk.Faces} {A : HalfNet.V → Polygon72.Word} (h : Fan70.Complex s k ps c f)
+  (s0 : ps ⊆ ys) (m : Polygon72.SiteMap ps ys c f A) (e : Polygon72.Contains A c.nodes (List.map Polygon72.key F)) :
+  c.nodes.length ≤ List.length F
+'Polygon72.siteBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.incCount (M : Polygon72.MapWords) (j : Nat) :
+  Polygon72.inc M j = ↑(List.filter (fun u => List.contains u j) M).length
+'Polygon72.incCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.enoughIff (r k : Nat) (M : Polygon72.MapWords) :
+  Polygon72.enough r k M = true ↔ ∀ (i : Nat), r ≤ i → i < k → 4 ≤ Polygon72.inc M i
+'Polygon72.enoughIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.splitInc (M N : Polygon72.MapWords) (i : Nat) :
+  Polygon72.inc (M ++ N) i = Polygon72.inc M i + Polygon72.inc N i
+'Polygon72.splitInc' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.incMap {α : Type} (l : List α) (B : α → Polygon72.Word) (i : Nat) :
+  Polygon72.inc (List.map B l) i = Net45.tot l fun v => Net45.tag (i ∈ B v)
+'Polygon72.incMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.innerSites {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {p : Poly.Box} (h : Fan70.Complex s k ps c f) (m : p ∈ ps) (a0 : Dual69.Core s p) :
+  4 ≤ Net45.tot c.nodes fun v => Net45.tag (HalfNet.touch p v)
+'Polygon72.innerSites' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.siteCount {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {p : Poly.Box}
+  {ys : List Poly.Box} {A : HalfNet.V → Polygon72.Word} {vs : List HalfNet.V} (m : Polygon72.SiteMap ps ys c f A)
+  (sub : vs ⊆ c.nodes) (j : p ∈ ps) :
+  Polygon72.inc (List.map A vs) (Polygon72.pos ys p) = Net45.tot vs fun v => Net45.tag (HalfNet.touch p v)
+'Polygon72.siteCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.upper {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {p : Poly.Box}
+  {ys : List Poly.Box} {G : Screen.Disk.Faces} {A : HalfNet.V → Polygon72.Word} {vs : List HalfNet.V}
+  (h : Fan70.Complex s k ps c f) (s0 : ps ⊆ ys) (m : Polygon72.SiteMap ps ys c f A) (n : vs.Nodup) (sub : vs ⊆ c.nodes)
+  (z : Polygon72.Contains A vs G) (j : p ∈ ps) :
+  (Net45.tot vs fun v => Net45.tag (HalfNet.touch p v)) ≤ Polygon72.inc (List.map Disk71.labels G) (Polygon72.pos ys p)
+'Polygon72.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.inners {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {a b : Poly.Box}
+  {l us : List Poly.Box} {F : Screen.Disk.Faces} (g : Poly.Dissection s k ps) (h : Fan70.Complex s k ps c f)
+  (t0 : Disk71.Numbered s k ps c f a l b us F) :
+  Polygon72.Numbering s ps (Disk71.path a l b ++ us) (Disk71.path a l b).length k
+'Polygon72.inners' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.addSum {α : Type} (us vs : List α) (H : α → Int) : Net45.tot (us ++ vs) H = Net45.tot us H + Net45.tot vs H
+'Polygon72.addSum' depends on axioms: [propext]
+Polygon72.enoughNow {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {ys : List Poly.Box} {G : Screen.Disk.Faces} {r0 : Nat} {A : HalfNet.V → Polygon72.Word} {vs ds : List HalfNet.V}
+  (h : Fan70.Complex s k ps c f) (s0 : ps ⊆ ys) (m : Polygon72.SiteMap ps ys c f A)
+  (num : Polygon72.Numbering s ps ys r0 k) (ord : c.nodes.Perm (vs ++ ds)) (rem : Polygon72.Contains A vs G) :
+  Polygon72.enough r0 k (List.map A ds ++ List.map Disk71.labels G) = true
+'Polygon72.enoughNow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.enoughFirst {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {ys : List Poly.Box} {F : Screen.Disk.Faces} {r0 : Nat} {A : HalfNet.V → Polygon72.Word}
+  (h : Fan70.Complex s k ps c f) (s0 : ps ⊆ ys) (m : Polygon72.SiteMap ps ys c f A)
+  (num : Polygon72.Numbering s ps ys r0 k) (e : Polygon72.Contains A c.nodes (List.map Polygon72.key F)) :
+  Polygon72.enough r0 k (List.map Disk71.labels F) = true
+'Polygon72.enoughFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.nextSet {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {v : HalfNet.V} {ys : List Poly.Box}
+  {G : Screen.Disk.Faces} {A : HalfNet.V → Polygon72.Word} {vs : List HalfNet.V} (m : Polygon72.SiteMap ps ys c f A)
+  (s1 : v :: vs ⊆ c.nodes) (n : ¬v ∈ vs) (z : Polygon72.Contains A (v :: vs) G) :
+  Polygon72.Contains A vs (Polygon72.removeFan (A v) G)
+'Polygon72.nextSet' depends on axioms: [propext, Quot.sound]
+Polygon72.reorder {α : Type} {vs ds : List α} {v : α} (i : v ∈ vs) :
+  ∃ bs, vs.Perm (v :: bs) ∧ (vs ++ ds).Perm (bs ++ v :: ds)
+'Polygon72.reorder' does not depend on any axioms
+Polygon72.reroute {F : Screen.Disk.Faces} {A : HalfNet.V → Polygon72.Word} {vs ds : List HalfNet.V} (x : vs.Perm ds)
+  (h : Polygon72.Contains A vs F) : Polygon72.Contains A ds F
+'Polygon72.reroute' depends on axioms: [propext]
+Polygon72.coverAll {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {ys : List Poly.Box} {F : Screen.Disk.Faces} {r0 : Nat} {A : HalfNet.V → Polygon72.Word}
+  (h : Fan70.Complex s k ps c f) (s0 : ps ⊆ ys) (m : Polygon72.SiteMap ps ys c f A)
+  (num : Polygon72.Numbering s ps ys r0 k) (init : Polygon72.Contains A c.nodes (List.map Polygon72.key F)) (n : Nat)
+  {vs ds : List HalfNet.V} {G : Screen.Disk.Faces} :
+  c.nodes.Perm (vs ++ ds) →
+    Polygon72.Contains A vs G →
+      vs.length ≤ n →
+        ∃ out, c.nodes.Perm out ∧ List.map A out ∈ Polygon72.cover r0 k (Polygon72.options F) n G (List.map A ds)
+'Polygon72.coverAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.diskFound {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {a b : Poly.Box} {l us : List Poly.Box} {F : Screen.Disk.Faces} {A : HalfNet.V → Polygon72.Word}
+  (g : Poly.Dissection s k ps) (h : Fan70.Complex s k ps c f) (num : Disk71.Numbered s k ps c f a l b us F)
+  (m : Polygon72.SiteMap ps (Disk71.path a l b ++ us) c f A) :
+  ∃ out,
+    c.nodes.Perm out ∧
+      List.map A out ∈ Polygon72.candidates (Disk71.path a l b).length k ∧
+        List.map A out ∈ Polygon72.coarsen (Disk71.path a l b).length k F
+'Polygon72.diskFound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.triangleArcs (a b d p q : Nat) :
+  Polygon72.around [a, b, d] p q ↔ p = a ∧ q = b ∨ p = b ∧ q = d ∨ p = d ∧ q = a
+'Polygon72.triangleArcs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.turnArcs (u : Polygon72.Word) (p q : Nat) :
+  Polygon72.around (Polygon72.normalize u) p q ↔ Polygon72.around u p q
+'Polygon72.turnArcs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.cyclePath (a b : Poly.Box) (l : List Poly.Box) (x y : Poly.Box) :
+  Polygon72.around (Disk71.path a l b) x y ↔ (x, y) ∈ Polygon72.pairs (Disk71.path a l b) ∨ x = b ∧ y = a
+'Polygon72.cyclePath' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.spellingAround {a b p q : Poly.Box} {l ys : List Poly.Box} (m : p ∈ ys) (n : q ∈ ys)
+  (z : Disk71.path a l b ⊆ ys) :
+  Polygon72.around (Polygon72.spelling ys a l b) (Polygon72.pos ys p) (Polygon72.pos ys q) ↔
+    Polygon72.around (Disk71.path a l b) p q
+'Polygon72.spellingAround' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.localDart {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {p q : Poly.Box} {v : HalfNet.V} {ys : List Poly.Box} {A : HalfNet.V → Polygon72.Word} (h : Fan70.Complex s k ps c f)
+  (s0 : ps ⊆ ys) (t0 : Polygon72.SiteMap ps ys c f A) (j : v ∈ c.nodes) (m : p ∈ ps) (n : q ∈ ps) :
+  Polygon72.around (A v) (Polygon72.pos ys p) (Polygon72.pos ys q) ↔ Dual69.Follows v p q
+'Polygon72.localDart' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.localSize {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {v : HalfNet.V} {ys : List Poly.Box} {A : HalfNet.V → Polygon72.Word} (h : Fan70.Complex s k ps c f) (s0 : ps ⊆ ys)
+  (t0 : Polygon72.SiteMap ps ys c f A) (j : v ∈ c.nodes) :
+  List.Nodup (A v) ∧ 3 ≤ List.length (A v) ∧ List.length (A v) ≤ 6 ∧ ∀ (i : Nat), i ∈ A v → i < ys.length
+'Polygon72.localSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.tailStep {s : Int} {a b x : Poly.Box} {l : List Poly.Box} (h : Disk71.route s a l b) (m : x ∈ l ++ [b]) :
+  ∃ p, p ∈ a :: l ∧ Dual69.Next s x p ∧ (p, x) ∈ Polygon72.pairs (Disk71.path a l b)
+'Polygon72.tailStep' depends on axioms: [propext, Quot.sound]
+Polygon72.stepIn {s : Int} {a b p q : Poly.Box} {l : List Poly.Box} (h : Disk71.route s a l b)
+  (t : (p, q) ∈ Polygon72.pairs (Disk71.path a l b)) : Dual69.Next s q p
+'Polygon72.stepIn' depends on axioms: [propext, Quot.sound]
+Polygon72.stepIff {s : Int} {ps : List Poly.Box} {a b p q : Poly.Box} {l : List Poly.Box} (cy : Dual69.Cycle s ps)
+  (o : Disk71.Order s ps a l b) (m : p ∈ ps) (n : q ∈ ps) : Polygon72.around (Disk71.path a l b) p q ↔ Dual69.Next s q p
+'Polygon72.stepIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.rangeStep (n : Nat) : Polygon72.pairs (List.range (n + 1)) = List.map (fun i => (i, i + 1)) (List.range n)
+'Polygon72.rangeStep' depends on axioms: [propext, Quot.sound]
+Polygon72.rimArc (r i j : Nat) (n : 0 < r) : Polygon72.around (List.range r) i j ↔ i < r ∧ j = (i + 1) % r
+'Polygon72.rimArc' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.boundaryNames {l us : List Poly.Box} (n : (l ++ us).Nodup) :
+  List.map (Polygon72.pos (l ++ us)) l = List.range l.length
+'Polygon72.boundaryNames' depends on axioms: [propext, Quot.sound]
+Polygon72.boundaryArc {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {a b p q : Poly.Box} {l us : List Poly.Box} {F : Screen.Disk.Faces} (h : Fan70.Complex s k ps c f)
+  (u : Disk71.Numbered s k ps c f a l b us F) (m : p ∈ ps) (n : q ∈ ps) :
+  have ys := Disk71.path a l b ++ us;
+  have r := (Disk71.path a l b).length;
+  Dual69.Next s q p ↔ Polygon72.pos ys p < r ∧ Polygon72.pos ys q = (Polygon72.pos ys p + 1) % r
+'Polygon72.boundaryArc' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.flipSign (v : HalfNet.V) (p q : Poly.Box) (d : HalfNet.D) :
+  Polygon72.rightLeft v p q d ↔ p ≠ q ∧ Dual69.Flanks p q v (Net45.rd d)
+'Polygon72.flipSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.compatible (v : HalfNet.V) (p q : Poly.Box) : Dual69.Follows v p q ↔ ∃ d, Polygon72.rightLeft v p q d
+'Polygon72.compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.chartAt {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {a b : Poly.Box}
+  {l us : List Poly.Box} {F : Screen.Disk.Faces} (g : Poly.Dissection s k ps) (h : Fan70.Complex s k ps c f)
+  (u : Disk71.Numbered s k ps c f a l b us F) :
+  ∃ vs A,
+    Polygon72.Chart s k ps c f (Disk71.path a l b).length (Disk71.path a l b ++ us) vs A ∧
+      List.map A vs ∈ Polygon72.coarsen (Disk71.path a l b).length k F
+'Polygon72.chartAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.allDisks {s : Int} {k : Nat} {ps : List Poly.Box} (j : Floor69.Range k) (g : Poly.Dissection s k ps) :
+  ∃ c f,
+    Fan70.Complex s k ps c f ∧
+      ∀ (a : Poly.Box),
+        a ∈ ps →
+          Dual69.Outer s a →
+            ∃ l b us F vs A,
+              Disk71.Numbered s k ps c f a l b us F ∧
+                Polygon72.Chart s k ps c f (Disk71.path a l b).length (Disk71.path a l b ++ us) vs A ∧
+                  List.map A vs ∈ Polygon72.coarsen (Disk71.path a l b).length k F
+'Polygon72.allDisks' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.disks {s : Int} {k : Nat} {ps : List Poly.Box} (j : Floor69.Range k) (g : Poly.Dissection s k ps) :
+  Polygon72.Represented s k ps
+'Polygon72.disks' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.seven {s : Int} {ps : List Poly.Box} (g : Poly.Dissection s 7 ps) : Polygon72.Represented s 7 ps
+'Polygon72.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.eight {s : Int} {ps : List Poly.Box} (g : Poly.Dissection s 8 ps) : Polygon72.Represented s 8 ps
+'Polygon72.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Polygon72.nine {s : Int} {ps : List Poly.Box} (g : Poly.Dissection s 9 ps) : Polygon72.Represented s 9 ps
+'Polygon72.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.startSpin (p : Poly.Box) (d : HalfNet.D) :
+  Dual69.start (Poly.turn p) (HalfNet.nxt d) = Net45.spin (Dual69.start p d)
+'Turn73.startSpin' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.spinEq (v w : HalfNet.V) : Net45.spin v = Net45.spin w ↔ v = w
+'Turn73.spinEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.sameTot {F G : HalfNet.D → Int} (e : ∀ (d : HalfNet.D), F d = G (HalfNet.nxt d)) :
+  Net45.tot Net45.dirs F = Net45.tot Net45.dirs G
+'Turn73.sameTot' depends on axioms: [propext, Quot.sound]
+Turn73.gapSpin (p : Poly.Box) (v : HalfNet.V) : Turn73.gap p v = Turn73.gap (Poly.turn p) (Net45.spin v)
+'Turn73.gapSpin' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.bendSpin (p : Poly.Box) (v : HalfNet.V) : Turn73.bend p v = Turn73.bend (Poly.turn p) (Net45.spin v)
+'Turn73.bendSpin' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.baseEntry {p : Poly.Box} {v : HalfNet.V} (h : Dual69.sideAt p v HalfNet.D.E) :
+  v.y = p.c ∧ v.x < p.b ∧ p.e ≤ v.z ∧ v.z < p.f ∧ p.a ≤ v.x
+'Turn73.baseEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.eastGap {p : Poly.Box} {v : HalfNet.V} (ok : p.ok) (h : Dual69.sideAt p v HalfNet.D.E) :
+  Turn73.gap p v = 1 + Net45.tag (p.a < v.x) + Net45.tag (p.e < v.z)
+'Turn73.eastGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.eastBend {p : Poly.Box} {v : HalfNet.V} (ok : p.ok) (h : Dual69.sideAt p v HalfNet.D.E) :
+  Turn73.bend p v = Net45.tag (p.e = v.z) + Net45.tag (p.a = v.x)
+'Turn73.eastBend' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.east {p : Poly.Box} {v : HalfNet.V} (ok : p.ok) (h : Dual69.sideAt p v HalfNet.D.E) :
+  Turn73.Sector p v HalfNet.D.E
+'Turn73.east' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.allDirs (F : HalfNet.D → Prop) (base : F HalfNet.D.E) (move : ∀ (d : HalfNet.D), F (HalfNet.nxt d) → F d)
+  (d : HalfNet.D) : F d
+'Turn73.allDirs' does not depend on any axioms
+Turn73.arcSpin (d i : HalfNet.D) (n : Int) : Turn73.span (HalfNet.nxt d) (HalfNet.nxt i) n ↔ Turn73.span d i n
+'Turn73.arcSpin' depends on axioms: [propext]
+Turn73.atSide {p : Poly.Box} {v : HalfNet.V} {d : HalfNet.D} (ok : p.ok) (h : Dual69.sideAt p v d) : Turn73.Sector p v d
+'Turn73.atSide' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.noDeep {s : Int} {ps : List Poly.Box} {c : Net45.Graph} {p : Poly.Box} {v : HalfNet.V}
+  (a : Net45.Atlas (Poly.hex s) ps [c]) (m : p ∈ ps) (i : v ∈ c.nodes) : ¬Net45.Deep p v
+'Turn73.noDeep' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.sectorAt {s : Int} {ps : List Poly.Box} {c : Net45.Graph} {p : Poly.Box} {v : HalfNet.V}
+  (a : Net45.Atlas (Poly.hex s) ps [c]) (m : p ∈ ps) (i : v ∈ c.nodes) (l : HalfNet.touch p v) :
+  1 ≤ Turn73.gap p v ∧ Turn73.gap p v ≤ 3 ∧ Turn73.gap p v + Turn73.bend p v = 3
+'Turn73.sectorAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.aroundSix {s : Int} {ps : List Poly.Box} {c : Net45.Graph} {v : HalfNet.V} (a : Net45.Atlas (Poly.hex s) ps [c])
+  (i : v ∈ c.nodes) : (Net45.tot ps fun p => Turn73.gap p v) = 6
+'Turn73.aroundSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.supportPoint {p : Poly.Box} (ok : p.ok) (d : HalfNet.D) :
+  HalfNet.touch p (Dual69.start p d) ∧ ¬Net45.Deep p (Dual69.start p d)
+'Turn73.supportPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.sharpPoint {p : Poly.Box} (d : HalfNet.D) : 0 < Turn73.bend p (Dual69.start p d)
+'Turn73.sharpPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.exitAtPoint {p : Poly.Box} {v : HalfNet.V} (ok : p.ok) (t : HalfNet.touch p v) (y : ¬Net45.Deep p v) :
+  ∃ i, Turn73.exitSide p v i
+'Turn73.exitAtPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.cutFront {s : Int} {ps : List Poly.Box} {p : Poly.Box} {v : HalfNet.V} {d : HalfNet.D}
+  (a : Net45.Division (Poly.hex s) ps) (m : p ∈ ps) (y : Net45.Deep (Poly.hex s) v) (z : Dual69.sideAt p v d) :
+  Net45.cuts (Poly.hex s) ps v d
+'Turn73.cutFront' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.cutBack {s : Int} {ps : List Poly.Box} {p : Poly.Box} {v : HalfNet.V} {d : HalfNet.D}
+  (a : Net45.Division (Poly.hex s) ps) (m : p ∈ ps) (y : Net45.Deep (Poly.hex s) v) (z : Turn73.exitSide p v d) :
+  Net45.cuts (Poly.hex s) ps v d
+'Turn73.cutBack' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.stops {s : Int} {ps : List Poly.Box} {c : Net45.Graph} {v : HalfNet.V} {d : HalfNet.D}
+  (a : Net45.Atlas (Poly.hex s) ps [c]) (y : Net45.Deep (Poly.hex s) v) (notNode : ¬v ∈ c.nodes)
+  (u : Net45.cuts (Poly.hex s) ps v d) : ¬Weave.Stop s ps v
+'Turn73.stops' depends on axioms: [propext, Quot.sound]
+Turn73.flat {p : Poly.Box} {v : HalfNet.V} {i j : HalfNet.D} (h : Turn73.span i j (Turn73.gap p v))
+  (k : j = i ∨ j = HalfNet.rev i) : Turn73.gap p v = 3
+'Turn73.flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.vertexNode {s : Int} {ps : List Poly.Box} {c : Net45.Graph} {p : Poly.Box} (h : Net45.Atlas (Poly.hex s) ps [c])
+  (m : p ∈ ps) (d : HalfNet.D) : Dual69.start p d ∈ c.nodes ↔ Net45.Deep (Poly.hex s) (Dual69.start p d)
+'Turn73.vertexNode' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.totalEq {s : Int} {ps : List Poly.Box} {c : Net45.Graph} {p : Poly.Box} (h : Net45.Atlas (Poly.hex s) ps [c])
+  (m : p ∈ ps) : Turn73.total c p = Net45.tot Net45.dirs fun d => Net45.tag (Net45.Deep (Poly.hex s) (Dual69.start p d))
+'Turn73.totalEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.innerSix {s : Int} {ps : List Poly.Box} {c : Net45.Graph} {p : Poly.Box} (h : Net45.Atlas (Poly.hex s) ps [c])
+  (m : p ∈ ps) (b : Dual69.Core s p) : Turn73.total c p = 6
+'Turn73.innerSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.borderFour {s : Int} {ps : List Poly.Box} {c : Net45.Graph} {p : Poly.Box} (h : Net45.Atlas (Poly.hex s) ps [c])
+  (m : p ∈ ps) (b : Dual69.Outer s p) : Turn73.total c p ≤ 4
+'Turn73.borderFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.positiveTurns {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {p : Poly.Box} (j : Floor69.Range k)
+  (g : Poly.Dissection s k ps) (h : Net45.Atlas (Poly.hex s) ps [c]) (m : p ∈ ps) (b : Dual69.Core s p) :
+  4 ≤ Turn73.corners c p
+'Turn73.positiveTurns' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.away {p : Poly.Box} {v : HalfNet.V} (ok : p.ok) (n : ¬HalfNet.touch p v) : Turn73.bend p v = 0
+'Turn73.away' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.turnBound {s : Int} {ps : List Poly.Box} {c : Net45.Graph} {p : Poly.Box} {v : HalfNet.V}
+  (h : Net45.Atlas (Poly.hex s) ps [c]) (m : p ∈ ps) (i : v ∈ c.nodes) : 0 ≤ Turn73.bend p v ∧ Turn73.bend p v ≤ 2
+'Turn73.turnBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.lengthEq (p : Poly.Box) (d : HalfNet.D) :
+  Dual69.length p d = Turn73.H p (Net45.prev d) + Turn73.H p (HalfNet.nxt d) - Turn73.H p d
+'Turn73.lengthEq' depends on axioms: [propext, Quot.sound]
+Turn73.leSupport {s : Int} {p : Poly.Box} (z : Net45.Under p (Poly.hex s)) (d : HalfNet.D) : Turn73.H p d ≤ s
+'Turn73.leSupport' depends on axioms: [propext, Quot.sound]
+Turn73.nonneg {p : Poly.Box} (ok : p.ok) (d : HalfNet.D) : 0 ≤ Dual69.length p d
+'Turn73.nonneg' depends on axioms: [propext, Quot.sound]
+Turn73.skipped {p : Poly.Box} {d : HalfNet.D} (ok : p.ok) (t : Dual69.length p d = 0) :
+  0 < Dual69.length p (Net45.prev d) ∧
+    0 < Dual69.length p (HalfNet.nxt d) ∧ Dual69.start p d = Dual69.start p (HalfNet.nxt d)
+'Turn73.skipped' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.pnext (d : HalfNet.D) : Net45.prev (HalfNet.nxt d) = d
+'Turn73.pnext' does not depend on any axioms
+Turn73.nprev (d : HalfNet.D) : HalfNet.nxt (Net45.prev d) = d
+'Turn73.nprev' does not depend on any axioms
+Turn73.wall {s : Int} {p : Poly.Box} {d : HalfNet.D} (a : Turn73.H p d = s) :
+  ¬Net45.Deep (Poly.hex s) (Dual69.start p d) ∧ ¬Net45.Deep (Poly.hex s) (Dual69.start p (HalfNet.nxt d))
+'Turn73.wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.tight {s : Int} {p : Poly.Box} {d : HalfNet.D} (ok : p.ok) (sub : Net45.Under p (Poly.hex s))
+  (t : 0 < Dual69.length p d) (x : ¬Net45.Deep (Poly.hex s) (Dual69.start p d)) :
+  Turn73.H p d = s ∨
+    Turn73.H p (Net45.prev d) = s ∨ Dual69.length p (Net45.prev d) = 0 ∧ Turn73.H p (Net45.prev (Net45.prev d)) = s
+'Turn73.tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.inward {s : Int} {p : Poly.Box} {d : HalfNet.D} (ok : p.ok) (sub : Net45.Under p (Poly.hex s))
+  (t : Turn73.enter s p d) : Dual69.Launch s p (Dual69.start p d) d
+'Turn73.inward' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.outgoing {s : Int} {p : Poly.Box} {d : HalfNet.D} (ok : p.ok) (sub : Net45.Under p (Poly.hex s))
+  (t : Turn73.leave s p d) :
+  HalfNet.both (Poly.hex s) (Dual69.start p (HalfNet.nxt d)) (HalfNet.rev d) ∧
+    Turn73.exitSide p (Dual69.start p (HalfNet.nxt d)) (HalfNet.rev d)
+'Turn73.outgoing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.marked {s : Int} {p : Poly.Box} {v : HalfNet.V} {d : HalfNet.D} (ok : p.ok) (sub : Net45.Under p (Poly.hex s))
+  (a : Dual69.Launch s p v d) : v = Dual69.start p d ∧ Turn73.enter s p d
+'Turn73.marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.endMarked {s : Int} {p : Poly.Box} {v : HalfNet.V} {d : HalfNet.D} (ok : p.ok) (sub : Net45.Under p (Poly.hex s))
+  (t : ¬Net45.Deep (Poly.hex s) v) (a : HalfNet.both (Poly.hex s) v (HalfNet.rev d))
+  (z : Turn73.exitSide p v (HalfNet.rev d)) : v = Dual69.start p (HalfNet.nxt d) ∧ Turn73.leave s p d
+'Turn73.endMarked' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.regularPair {s a b : Int} (h : a = s ∨ b = s) : Turn73.tariff s a b + Turn73.tariff s b a = 2 * s
+'Turn73.regularPair' depends on axioms: [propext, Quot.sound]
+Turn73.shortPair {s a b t : Int} (z : 0 < s) (e : a + b = t) (l : t ≤ s) (h : a = s ∨ t = s ∨ b = s) :
+  Turn73.tariff s a t + Turn73.tariff s b t = 4 * s
+'Turn73.shortPair' depends on axioms: [propext, Quot.sound]
+Turn73.direct {s : Int} {p : Poly.Box} {d : HalfNet.D} (ok : p.ok) (sub : Net45.Under p (Poly.hex s))
+  (i : 0 < Dual69.length p d) (j : 0 < Dual69.length p (Net45.prev d)) :
+  Turn73.front s p d + Turn73.back s p (Net45.prev d) = Turn73.cost s p d
+'Turn73.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.through {s : Int} {p : Poly.Box} {d : HalfNet.D} (z : 0 < s) (ok : p.ok) (sub : Net45.Under p (Poly.hex s))
+  (i : 0 < Dual69.length p d) (j : Dual69.length p (Net45.prev d) = 0) :
+  Turn73.front s p d + Turn73.back s p (Net45.prev (Net45.prev d)) = Turn73.cost s p d + Turn73.cost s p (Net45.prev d)
+'Turn73.through' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.balance {s : Int} {p : Poly.Box} (z : 0 < s) (ok : p.ok) (sub : Net45.Under p (Poly.hex s)) (d : HalfNet.D) :
+  Turn73.front s p d + Turn73.back s p (Net45.prev d) + Turn73.carry s p (Net45.prev d) - Turn73.carry s p d =
+    Turn73.cost s p d
+'Turn73.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.summed {s : Int} {p : Poly.Box} (z : 0 < s) (ok : p.ok) (sub : Net45.Under p (Poly.hex s)) :
+  (Net45.tot Net45.dirs fun d => Turn73.front s p d + Turn73.back s p d) = Net45.tot Net45.dirs (Turn73.cost s p)
+'Turn73.summed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.arcNonneg {p : Poly.Box} (ok : p.ok) (s : Int) : 0 ≤ Turn73.arclength s p
+'Turn73.arcNonneg' depends on axioms: [propext, Quot.sound]
+Turn73.sideBalance {s : Int} {p : Poly.Box} (ok : p.ok) (sub : Net45.Under p (Poly.hex s)) (d : HalfNet.D) :
+  Turn73.front s p d + Turn73.back s p d =
+    Turn73.rim s p d + Turn73.rim s p d + Turn73.charge s p (Turn73.enter s p) d +
+      Turn73.charge s p (Turn73.leave s p) d
+'Turn73.sideBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.onlyOne {s : Int} {p : Poly.Box} {i : HalfNet.D} {P : HalfNet.D → Prop} (h : P i)
+  (uniq : ∀ (d : HalfNet.D), P d → d = i) : Net45.tot Net45.dirs (Turn73.charge s p P) = 3 * s - 2 * Turn73.H p i
+'Turn73.onlyOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.factor {α : Type} (l : List α) (F : α → Int) (t : Int) : (Net45.tot l fun x => F x * t) = Net45.tot l F * t
+'Turn73.factor' depends on axioms: [propext]
+Turn73.budget {s : Int} {ps : List Poly.Box} {c : Net45.Graph} {p : Poly.Box} (h : Net45.Atlas (Poly.hex s) ps [c])
+  (m : p ∈ ps) : Net45.tot Net45.dirs (Turn73.cost s p) = (6 - Turn73.total c p) * (2 * s)
+'Turn73.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.perimeter {s : Int} {ps : List Poly.Box} {c : Net45.Graph} {p : Poly.Box} {i j : HalfNet.D}
+  (h : Net45.Atlas (Poly.hex s) ps [c]) (m : p ∈ ps) (z : 0 < s) (y : Turn73.enter s p i)
+  (l : ∀ (d : HalfNet.D), Turn73.enter s p d → d = i) (x : Turn73.leave s p j)
+  (r : ∀ (d : HalfNet.D), Turn73.leave s p d → d = j) :
+  Turn73.arclength s p = (3 - Turn73.total c p) * s + Turn73.H p i + Turn73.H p j
+'Turn73.perimeter' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.uniqueIn {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {v : HalfNet.V} {i : HalfNet.D}
+  (a : Net45.Division (Poly.hex s) ps) (cy : Dual69.Cycle s ps) (m : p ∈ ps) (n : q ∈ ps) (e : p ≠ q)
+  (x : ¬Net45.Deep (Poly.hex s) v) (y : Dual69.Flanks p q v i) (d : HalfNet.D) (z : Turn73.enter s p d) : d = i
+'Turn73.uniqueIn' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.uniqueOut {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {v : HalfNet.V} {i : HalfNet.D}
+  (a : Net45.Division (Poly.hex s) ps) (cy : Dual69.Cycle s ps) (m : p ∈ ps) (n : q ∈ ps) (e : q ≠ p)
+  (x : ¬Net45.Deep (Poly.hex s) v) (y : Dual69.Flanks q p v i) (d : HalfNet.D) (z : Turn73.leave s p d) :
+  d = HalfNet.rev i
+'Turn73.uniqueOut' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.finish {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {v : HalfNet.V} {i : HalfNet.D}
+  (a : Net45.Division (Poly.hex s) ps) (m : p ∈ ps) (n : q ∈ ps) (e : q ≠ p) (x : ¬Net45.Deep (Poly.hex s) v)
+  (y : Dual69.Flanks q p v i) : Turn73.leave s p (HalfNet.rev i)
+'Turn73.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.boundaryFormula {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {p q u : Poly.Box} {v w : HalfNet.V} {i j : HalfNet.D} (h : Fan70.Complex s k ps c f) (z : 0 < s) (m : p ∈ ps)
+  (n : q ∈ ps) (l : u ∈ ps) (x : Dual69.Next s p q) (y : Dual69.Next s u p) (t : Dual69.Flanks q p v i)
+  (r : Dual69.Flanks p u w j) :
+  Turn73.arclength s p = (3 - Turn73.total c p) * s + Turn73.H p (HalfNet.rev i) + Turn73.H p j
+'Turn73.boundaryFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.codeRange (d : HalfNet.D) : 0 ≤ Turn73.code d ∧ Turn73.code d < 6
+'Turn73.codeRange' does not depend on any axioms
+Turn73.codeOpposite (d : HalfNet.D) : Turn73.code (HalfNet.rev d) = (Turn73.code d + 3) % 6
+'Turn73.codeOpposite' does not depend on any axioms
+Turn73.reflectOpposite (d : HalfNet.D) : Net45.rd (HalfNet.rev d) = HalfNet.rev (Net45.rd d)
+'Turn73.reflectOpposite' does not depend on any axioms
+Turn73.codeSpan {i d : HalfNet.D} {g : Int} (u : Turn73.span (Net45.rd d) (Net45.rd i) g) :
+  Turn73.code d = (Turn73.code i + g) % 6
+'Turn73.codeSpan' does not depend on any axioms
+Turn73.line {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {v : HalfNet.V} {d : HalfNet.D}
+  (a : Net45.Division (Poly.hex s) ps) (m : p ∈ ps) (n : q ∈ ps) (x : Polygon72.rightLeft v p q d) :
+  Turn73.H p (Net45.rd d) = Turn73.normal (Net45.rv v) d ∧
+    Turn73.H q (HalfNet.rev (Net45.rd d)) = -Turn73.normal (Net45.rv v) d
+'Turn73.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.maxCoord {s : Int} {v : HalfNet.V} (x : Net45.Deep (Poly.hex s) v) (d : HalfNet.D) :
+  -s < Turn73.normal (Net45.rv v) d ∧ Turn73.normal (Net45.rv v) d < s
+'Turn73.maxCoord' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.increasing {v w : HalfNet.V} {d : HalfNet.D} (t : HalfNet.toward v d w) :
+  Turn73.normal v d = Turn73.normal w d ∧ 1 ≤ Turn73.normal w (Net45.prev d) - Turn73.normal v (Net45.prev d)
+'Turn73.increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.reverses {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {v w : HalfNet.V} {i d : HalfNet.D}
+  (a : Net45.Division (Poly.hex s) ps) (m : p ∈ ps) (n : q ∈ ps) (e : p ≠ q) (z : Weave.Stop s ps v)
+  (x : Dual69.Flanks p q v d) (y : Dual69.Flanks q p w i) : i = HalfNet.rev d ∧ HalfNet.toward v d w
+'Turn73.reverses' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.crosses {s : Int} {ps : List Poly.Box} {c : Net45.Graph} {p q : Poly.Box} {v w : HalfNet.V} {i d : HalfNet.D}
+  (a : Net45.Atlas (Poly.hex s) ps [c]) (m : p ∈ ps) (n : q ∈ ps) (z : v ∈ c.nodes) (x : Polygon72.rightLeft v p q d)
+  (y : Polygon72.rightLeft w q p i) :
+  i = HalfNet.rev d ∧
+    HalfNet.toward (Net45.rv v) d (Net45.rv w) ∧
+      Turn73.normal (Net45.rv v) d = Turn73.normal (Net45.rv w) d ∧
+        1 ≤ Turn73.normal (Net45.rv w) (Net45.prev d) - Turn73.normal (Net45.rv v) (Net45.prev d)
+'Turn73.crosses' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.interpolate {p q : Poly.Box} {v w : HalfNet.V} {d : HalfNet.D} {x : HalfNet.V} (a : Dual69.Flanks p q v d)
+  (b : Dual69.Flanks q p w (HalfNet.rev d)) (i : Net45.ahead v d x) (j : HalfNet.toward x d w) : Dual69.Flanks p q x d
+'Turn73.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.between {s : Int} {ps : List Poly.Box} {c : Net45.Graph} {p q : Poly.Box} {v w : HalfNet.V} {d : HalfNet.D}
+  (a : Net45.Atlas (Poly.hex s) ps [c]) (m : p ∈ ps) (n : q ∈ ps) (z : v ∈ c.nodes) (x : Polygon72.rightLeft v p q d)
+  {d' : HalfNet.D} (y : Polygon72.rightLeft w q p d') : Net45.Wall (Net45.gate ps) v (Net45.rd d) w
+'Turn73.between' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.beyond {s : Int} {ps : List Poly.Box} {v w : HalfNet.V} {d : HalfNet.D} (a : Net45.Division (Poly.hex s) ps)
+  (x : Net45.Deep (Poly.hex s) v) (y : ¬Net45.Deep (Poly.hex s) w) (j : HalfNet.toward v d w) :
+  Net45.Beam (Net45.gate ps) w d
+'Turn73.beyond' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.firstLeg {s : Int} {ps : List Poly.Box} {c : Net45.Graph} {p q : Poly.Box} {v : HalfNet.V} {d : HalfNet.D}
+  (a : Net45.Atlas (Poly.hex s) ps [c]) (m : p ∈ ps) (n : q ∈ ps) (z : v ∈ c.nodes) (x : Polygon72.rightLeft v p q d)
+  (b : Dual69.Next s q p) :
+  ∃ w,
+    ¬Net45.Deep (Poly.hex s) w ∧
+      HalfNet.toward (Net45.rv v) d (Net45.rv w) ∧
+        Turn73.normal (Net45.rv v) d = Turn73.normal (Net45.rv w) d ∧
+          1 ≤ Turn73.normal (Net45.rv w) (Net45.prev d) - Turn73.normal (Net45.rv v) (Net45.prev d) ∧
+            Net45.Beam (Net45.gate ps) v (Net45.rd d)
+'Turn73.firstLeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.traceBeam {s : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {v : HalfNet.V} {d : HalfNet.D} {r : Nat} {vs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word}
+  {D0 : HalfNet.V → Poly.Box → HalfNet.D} (h : Fan70.Complex s k ps c f) (o : Turn73.Marking s k ps c f r ys vs M)
+  (a : Turn73.ReadsDir ps ys vs M D0) (x : Turn73.Trace ps ys vs M r D0 d v) : Net45.Beam (Net45.gate ps) v (Net45.rd d)
+'Turn73.traceBeam' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.uncluttered {s : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {v : HalfNet.V} {d : HalfNet.D} {r : Nat} {vs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word}
+  {D0 : HalfNet.V → Poly.Box → HalfNet.D} (t : Floor69.Range k) (g : Poly.Dissection s k ps)
+  (h : Fan70.Complex s k ps c f) (o : Turn73.Marking s k ps c f r ys vs M) (a : Turn73.ReadsDir ps ys vs M D0)
+  (z : v ∈ vs) (b : Turn73.Trace ps ys vs M r D0 d v) :
+  ¬Turn73.Trace ps ys vs M r D0 (HalfNet.rev d) v ∧
+    ¬(Turn73.Trace ps ys vs M r D0 (HalfNet.nxt (HalfNet.nxt d)) v ∧
+        Turn73.Trace ps ys vs M r D0 (HalfNet.rev (HalfNet.nxt d)) v)
+'Turn73.uncluttered' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.chooseDirs {s : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {r : Nat}
+  {vs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word} (h : Fan70.Complex s k ps c f)
+  (o : Turn73.Marking s k ps c f r ys vs M) : ∃ D0, Turn73.ReadsDir ps ys vs M D0
+'Turn73.chooseDirs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.stepAngle {s : Int} {ps : List Poly.Box} {p q u : Poly.Box} {v : HalfNet.V} {i j : HalfNet.D}
+  (a : Net45.Division (Poly.hex s) ps) (l : u ∈ ps) (m : p ∈ ps) (n : q ∈ ps) (x : Polygon72.rightLeft v u p i)
+  (y : Polygon72.rightLeft v p q j) : Turn73.code j = (Turn73.code i + Turn73.gap p v) % 6
+'Turn73.stepAngle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.boundarySite {s : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {p q : Poly.Box} {r : Nat} {vs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word} (h : Fan70.Complex s k ps c f)
+  (o : Turn73.Marking s k ps c f r ys vs M) (m : p ∈ ps) (n : q ∈ ps) (e : Turn73.outsideArc r ys p q) :
+  ∃ v, v ∈ vs ∧ Turn73.arrow ys M v p q
+'Turn73.boundarySite' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.signedArc {s : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {p q u : Poly.Box} {v w : HalfNet.V} {r : Nat} {vs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word}
+  {D0 : HalfNet.V → Poly.Box → HalfNet.D} (h : Fan70.Complex s k ps c f) (o : Turn73.Marking s k ps c f r ys vs M)
+  (a : Turn73.ReadsDir ps ys vs M D0) (z : 0 < s) (m : p ∈ ps) (n : q ∈ ps) (l : u ∈ ps)
+  (x : Turn73.outsideArc r ys q p) (y : Turn73.outsideArc r ys p u) (i : v ∈ vs) (j : w ∈ vs)
+  (t : Turn73.arrow ys M v q p) (b : Turn73.arrow ys M w p u) :
+  Turn73.arclength s p =
+    (3 - Turn73.total c p) * s + Turn73.normal (Net45.rv w) (D0 w p) - Turn73.normal (Net45.rv v) (D0 v q)
+'Turn73.signedArc' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.headOuter {s : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {p : Poly.Box}
+  {r : Nat} {vs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word} (g : Poly.Dissection s k ps)
+  (h : Fan70.Complex s k ps c f) (o : Turn73.Marking s k ps c f r ys vs M) (m : p ∈ ps) :
+  Polygon72.pos ys p < r ↔ Dual69.Outer s p
+'Turn73.headOuter' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.revRight {s : Int} {ps : List Poly.Box} {p q : Poly.Box} {v w : HalfNet.V} {i d : HalfNet.D}
+  (a : Net45.Division (Poly.hex s) ps) (m : p ∈ ps) (n : q ∈ ps) (e : p ≠ q) (b : Dual69.Flanks p q v d)
+  (l : Polygon72.rightLeft w q p i) : HalfNet.rev i = Net45.rd d
+'Turn73.revRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.writePositive {s : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {p : Poly.Box} {r : Nat} {vs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word}
+  {D0 : HalfNet.V → Poly.Box → HalfNet.D} (h : Fan70.Complex s k ps c f) (o : Turn73.Marking s k ps c f r ys vs M)
+  (a : Turn73.ReadsDir ps ys vs M D0) (m : p ∈ ps) (d : HalfNet.D) (l : 0 < Dual69.length p (Net45.rd d))
+  (e : Turn73.H p (Net45.rd d) < s) : Turn73.written ps ys vs M D0 p d
+'Turn73.writePositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.supports {s : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {p : Poly.Box}
+  {r : Nat} {vs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word} {D0 : HalfNet.V → Poly.Box → HalfNet.D}
+  (h : Fan70.Complex s k ps c f) (o : Turn73.Marking s k ps c f r ys vs M) (a : Turn73.ReadsDir ps ys vs M D0)
+  (m : p ∈ ps) (d : HalfNet.D) :
+  have B := Turn73.envelope s p (Turn73.written ps ys vs M D0 p);
+  Turn73.H p (Net45.rd d) ≤ B d ∧ B d ≤ s ∧ (0 < Dual69.length p (Net45.rd d) → B d = Turn73.H p (Net45.rd d))
+'Turn73.supports' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.exactRegion {p : Poly.Box} (ok : p.ok) (B : HalfNet.D → Int)
+  (l : ∀ (d : HalfNet.D), Turn73.H p (Net45.rd d) ≤ B d)
+  (t : ∀ (d : HalfNet.D), 0 < Dual69.length p (Net45.rd d) → B d = Turn73.H p (Net45.rd d)) (v : HalfNet.V) :
+  (∀ (d : HalfNet.D), Turn73.normal (Net45.rv v) d ≤ B d) ↔ HalfNet.touch p v
+'Turn73.exactRegion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.tileArea (p : Poly.Box) (h : Rat) : Mixed.area (Turn73.tile h p) = h ^ 2 * ↑p.area
+'Turn73.tileArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.tileSides {p : Poly.Box} {h : Rat} (ok : p.ok) (z : 0 < h) : Mixed.sides (Mixed.C (Turn73.tile h p))
+'Turn73.tileSides' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.monotoneSix {h : Rat} {F G : HalfNet.D → Int} (z : 0 < h) (l : ∀ (d : HalfNet.D), F d ≤ G d) :
+  Mixed.below (Turn73.unitSix h F) (Turn73.unitSix h G)
+'Turn73.monotoneSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.unitScale {s : Int} (z : 0 < s) : 0 < 1 / ↑s ∧ 1 / ↑s * ↑s = 1
+'Turn73.unitScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.unitArea {s : Int} {k : Nat} {ps : List Poly.Box} {p : Poly.Box} {h : Rat} (g : Poly.Dissection s k ps)
+  (m : p ∈ ps) (hs : h * ↑s = 1) : ↑k * Mixed.area (Turn73.tile h p) = 6
+'Turn73.unitArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.rows {s : Int} {k : Nat} {ps : List Poly.Box} {p : Poly.Box} {F : HalfNet.D → Int} (g : Poly.Dissection s k ps)
+  (m : p ∈ ps) (hb : ∀ (d : HalfNet.D), Turn73.H p (Net45.rd d) ≤ F d ∧ F d ≤ s) :
+  Turn73.ModelRows k (Turn73.tile (1 / ↑s) p) (Turn73.unitSix (1 / ↑s) F)
+'Turn73.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.modelOf {s : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {r : Nat}
+  {vs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word} {D0 : HalfNet.V → Poly.Box → HalfNet.D} (t : Floor69.Range k)
+  (g : Poly.Dissection s k ps) (h : Fan70.Complex s k ps c f) (o : Turn73.Marking s k ps c f r ys vs M)
+  (a : Turn73.ReadsDir ps ys vs M D0) : Turn73.Geometry s k ps c f r ys vs M D0
+'Turn73.modelOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+Turn73.realize {s : Int} {k : Nat} {ps : List Poly.Box} (t : Floor69.Range k) (g : Poly.Dissection s k ps) :
+  ∃ c f r ys vs M D0, Turn73.Geometry s k ps c f r ys vs M D0 ∧ List.map M vs ∈ Polygon72.candidates r k
+'Turn73.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Search74.cacheEq (r k : Nat) (anchor : Search74.Arc) (ws : Polygon72.MapWords) (X : Search74.Table) :
+  Search74.cached r k ws (List.map (Search74.prepare r anchor) ws) X = Search74.sweep r k anchor ws X
+'Search74.cacheEq' depends on axioms: [propext, Quot.sound]
+Search74.fastEq (r k : Nat) (anchor : Search74.Arc) (ws : Polygon72.MapWords) :
+  Search74.fast r k anchor ws = Search74.enumerate r k anchor ws
+'Search74.fastEq' depends on axioms: [propext, Quot.sound]
+Search74.readPos {ys : List Poly.Box} {p : Poly.Box} (m : p ∈ ys) : Search74.atId ys (Polygon72.pos ys p) = p
+'Search74.readPos' depends on axioms: [propext]
+Search74.needed {s : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {r i : Nat}
+  {vs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word} (g : Poly.Dissection s k ps) (j : i < k)
+  (o : Turn73.Marking s k ps c f r ys vs M) : Search74.atId ys i ∈ ps ∧ Polygon72.pos ys (Search74.atId ys i) = i
+'Search74.needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Search74.headMap (x a : Nat) (l : Polygon72.Word) : List.map Prod.fst (Search74.legs x a l) = a :: l
+'Search74.headMap' depends on axioms: [propext]
+Search74.firsts (w : Polygon72.Word) : List.map Prod.fst (Search74.edges w) = w
+'Search74.firsts' depends on axioms: [propext]
+Search74.appendLast (x a : Nat) (l : Polygon72.Word) :
+  Search74.legs x a l = Polygon72.pairs (a :: l) ++ [((a :: l).getLast ⋯, x)]
+'Search74.appendLast' depends on axioms: [propext]
+Search74.edgeIff {a b : Nat} (w : Polygon72.Word) : (a, b) ∈ Search74.edges w ↔ Polygon72.around w a b
+'Search74.edgeIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Search74.edgeLabels {a b : Nat} {l : Polygon72.Word} (m : (a, b) ∈ Search74.edges l) : a ∈ l ∧ b ∈ l
+'Search74.edgeLabels' depends on axioms: [propext, Classical.choice, Quot.sound]
+Search74.decodePoint {s : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {v : HalfNet.V} {r a : Nat} {vs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word}
+  {D0 : HalfNet.V → Poly.Box → HalfNet.D} (G : Turn73.Geometry s k ps c f r ys vs M D0) (g : Poly.Dissection s k ps)
+  (j : v ∈ vs) (l : a ∈ M v) :
+  Search74.atId ys a ∈ ps ∧ Polygon72.pos ys (Search74.atId ys a) = a ∧ HalfNet.touch (Search74.atId ys a) v
+'Search74.decodePoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Search74.decodeArrow {s : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {v : HalfNet.V} {r a b : Nat} {vs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word}
+  {D0 : HalfNet.V → Poly.Box → HalfNet.D} (G : Turn73.Geometry s k ps c f r ys vs M D0) (g : Poly.Dissection s k ps)
+  (j : v ∈ vs) (l : (a, b) ∈ Search74.edges (M v)) : Turn73.arrow ys M v (Search74.atId ys a) (Search74.atId ys b)
+'Search74.decodeArrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Search74.decodePick {s t : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {v : HalfNet.V} {r : Nat} {vs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word}
+  {D0 : HalfNet.V → Poly.Box → HalfNet.D} {e : Search74.Pick} (G : Turn73.Geometry s k ps c f r ys vs M D0)
+  (g : Poly.Dissection s k ps) (j : v ∈ vs) (l : e ∈ Search74.block ys M D0 t v) :
+  ∃ p,
+    p ∈ ps ∧
+      ∃ q,
+        q ∈ ps ∧
+          Turn73.arrow ys M v p q ∧
+            e =
+              { a := Polygon72.pos ys p, b := Polygon72.pos ys q, g := Turn73.gap p v, d := Search74.shift t (D0 v p) }
+'Search74.decodePick' depends on axioms: [propext, Classical.choice, Quot.sound]
+Search74.mapSum {α β : Type} (l : List α) (g : α → β) (F : β → Int) :
+  Net45.tot (List.map g l) F = Net45.tot l fun x => F (g x)
+'Search74.mapSum' depends on axioms: [propext]
+Search74.pointSum {l : Polygon72.Word} (n : List.Nodup l) (i : Nat) (F : Nat → Int) :
+  (Net45.tot l fun a => if a = i then F a else 0) = if i ∈ l then F i else 0
+'Search74.pointSum' depends on axioms: [propext, Quot.sound]
+Search74.notPresent {p : Poly.Box} {v : HalfNet.V} (z : ¬HalfNet.touch p v) : Turn73.gap p v = 0
+'Search74.notPresent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Search74.wordSix {s : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {v : HalfNet.V} {r : Nat} {vs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word}
+  {D0 : HalfNet.V → Poly.Box → HalfNet.D} (G : Turn73.Geometry s k ps c f r ys vs M D0) (g : Poly.Dissection s k ps)
+  (j : v ∈ vs) : (Net45.tot (M v) fun i => Turn73.gap (Search74.atId ys i) v) = 6
+'Search74.wordSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+Search74.chargeAt {s : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {p : Poly.Box} {v : HalfNet.V} {r : Nat} {vs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word}
+  {D0 : HalfNet.V → Poly.Box → HalfNet.D} (G : Turn73.Geometry s k ps c f r ys vs M D0) (t : Int) (j : v ∈ vs)
+  (m : p ∈ ps) (F : Int → Int) :
+  Search74.atTile (Search74.score F) (Polygon72.pos ys p) (Search74.block ys M D0 t v) =
+    if Polygon72.pos ys p ∈ M v then F (Turn73.gap p v) else 0
+'Search74.chargeAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+Search74.turnAt {s : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {p : Poly.Box}
+  {v : HalfNet.V} {r : Nat} {vs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word}
+  {D0 : HalfNet.V → Poly.Box → HalfNet.D} (G : Turn73.Geometry s k ps c f r ys vs M D0) (t : Int) (j : v ∈ vs)
+  (m : p ∈ ps) :
+  Search74.atTile Search74.turn (Polygon72.pos ys p) (Search74.block ys M D0 t v) = Turn73.bend p v ∧
+    Search74.atTile Search74.sharp (Polygon72.pos ys p) (Search74.block ys M D0 t v) = Net45.tag (0 < Turn73.bend p v)
+'Search74.turnAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+Search74.axisIff (z : Int) : z ∈ Search74.axes ↔ 0 ≤ z ∧ z < 6
+'Search74.axisIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Search74.moveIff (z : Int) : z ∈ Search74.choices ↔ 1 ≤ z ∧ z ≤ 3
+'Search74.moveIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Search74.shiftExists (d : HalfNet.D) (t : Int) : Search74.shift t d ∈ Search74.axes
+'Search74.shiftExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+Search74.shifted {x : Int} (t : Int) {i j : HalfNet.D} (y : Turn73.code j = (Turn73.code i + x) % 6) :
+  Search74.shift t j = (Search74.shift t i + x) % 6
+'Search74.shifted' depends on axioms: [propext, Quot.sound]
+Search74.runLegs {s : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {v : HalfNet.V} {r : Nat} {vs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word}
+  {D0 : HalfNet.V → Poly.Box → HalfNet.D} (G : Turn73.Geometry s k ps c f r ys vs M D0) (g : Poly.Dissection s k ps)
+  (j : v ∈ vs) (t : Int) (x a : Nat) (l : Polygon72.Word) (sub : Search74.legs x a l ⊆ Search74.edges (M v))
+  (u : Poly.Box) (m : u ∈ ps) (inc : Turn73.arrow ys M v u (Search74.atId ys a)) :
+  List.map (Search74.datum ys D0 t v) (Search74.legs x a l) ∈
+    Search74.paths (Search74.legs x a l) (Search74.shift t (D0 v u))
+      (Net45.tot (a :: l) fun b => Turn73.gap (Search74.atId ys b) v)
+'Search74.runLegs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Search74.menuComplete {s : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {v : HalfNet.V} {r : Nat} {vs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word}
+  {D0 : HalfNet.V → Poly.Box → HalfNet.D} (G : Turn73.Geometry s k ps c f r ys vs M D0) (g : Poly.Dissection s k ps)
+  (j : v ∈ vs) (t : Int) : Search74.block ys M D0 t v ∈ Search74.menu (M v)
+'Search74.menuComplete' depends on axioms: [propext, Classical.choice, Quot.sound]
+Search74.splitTotal {α : Type} (l m : List α) (F : α → Int) : Net45.tot (l ++ m) F = Net45.tot l F + Net45.tot m F
+'Search74.splitTotal' depends on axioms: [propext, Quot.sound]
+Search74.unpaid {s : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {p : Poly.Box}
+  {r : Nat} {vs xs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word} {D0 : HalfNet.V → Poly.Box → HalfNet.D}
+  (G : Turn73.Geometry s k ps c f r ys vs M D0) (sub : xs ⊆ vs) (m : p ∈ ps) :
+  0 ≤ Net45.tot xs (Turn73.bend p) ∧
+    Net45.tot xs (Turn73.bend p) ≤ 2 * Polygon72.inc (List.map M xs) (Polygon72.pos ys p) ∧
+      (Net45.tot xs fun v => Net45.tag (0 < Turn73.bend p v)) ≤ Polygon72.inc (List.map M xs) (Polygon72.pos ys p)
+'Search74.unpaid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Search74.paid {s : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {p : Poly.Box}
+  {r : Nat} {vs zs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word} {D0 : HalfNet.V → Poly.Box → HalfNet.D}
+  (G : Turn73.Geometry s k ps c f r ys vs M D0) (t : Int) (sub : zs ⊆ vs) (m : p ∈ ps) :
+  Search74.used Search74.turn (List.map (Search74.block ys M D0 t) zs) (Polygon72.pos ys p) =
+      Net45.tot zs (Turn73.bend p) ∧
+    Search74.used Search74.sharp (List.map (Search74.block ys M D0 t) zs) (Polygon72.pos ys p) =
+      Net45.tot zs fun v => Net45.tag (0 < Turn73.bend p v)
+'Search74.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Search74.safePrune {s : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {r : Nat}
+  {vs zs xs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word} {D0 : HalfNet.V → Poly.Box → HalfNet.D}
+  (G : Turn73.Geometry s k ps c f r ys vs M D0) (g : Poly.Dissection s k ps) (t : Int) (h : (xs ++ zs).Perm vs) :
+  Search74.viable r k (List.map M xs) (List.map (Search74.block ys M D0 t) zs) = true
+'Search74.safePrune' depends on axioms: [propext, Classical.choice, Quot.sound]
+Search74.pass (v : HalfNet.V) (xs zs : List HalfNet.V) : (xs ++ v :: zs).Perm (v :: xs ++ zs)
+'Search74.pass' does not depend on any axioms
+Search74.shiftedOpp (t : Int) (d : HalfNet.D) : Search74.shift t (HalfNet.rev d) = (Search74.shift t d + 3) % 6
+'Search74.shiftedOpp' depends on axioms: [propext, Quot.sound]
+Search74.shiftedTwo (t : Int) (d : HalfNet.D) :
+  Search74.shift t (HalfNet.nxt (HalfNet.nxt d)) = (Search74.shift t d + 2) % 6
+'Search74.shiftedTwo' depends on axioms: [propext, Quot.sound]
+Search74.shiftedFour (t : Int) (d : HalfNet.D) :
+  Search74.shift t (HalfNet.rev (HalfNet.nxt d)) = (Search74.shift t d + 4) % 6
+'Search74.shiftedFour' depends on axioms: [propext, Quot.sound]
+Search74.shiftInj {t : Int} {d i : HalfNet.D} (h : Search74.shift t d = Search74.shift t i) : d = i
+'Search74.shiftInj' depends on axioms: [propext, Quot.sound]
+Search74.coversAxes {x : Int} (t : Int) (h : x ∈ Search74.axes) : ∃ d, x = Search74.shift t d
+'Search74.coversAxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Search74.mate {s t : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {p q : Poly.Box} {v w : HalfNet.V} {r : Nat} {vs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word}
+  {D0 : HalfNet.V → Poly.Box → HalfNet.D} {y : Search74.Pick} (G : Turn73.Geometry s k ps c f r ys vs M D0)
+  (g : Poly.Dissection s k ps) (j : w ∈ vs) (m : p ∈ ps) (n : q ∈ ps) (z : y ∈ Search74.block ys M D0 t w)
+  (b :
+    Search74.reversePair
+        { a := Polygon72.pos ys p, b := Polygon72.pos ys q, g := Turn73.gap p v, d := Search74.shift t (D0 v p) } y =
+      true) :
+  Turn73.arrow ys M w q p ∧ y.d = Search74.shift t (D0 w q)
+'Search74.mate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Search74.reciprocal {s : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {v : HalfNet.V} {r : Nat} {vs zs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word}
+  {D0 : HalfNet.V → Poly.Box → HalfNet.D} (G : Turn73.Geometry s k ps c f r ys vs M D0) (g : Poly.Dissection s k ps)
+  (t : Int) (sub : zs ⊆ vs) (i : v ∈ vs) :
+  Search74.consistent (List.map (Search74.block ys M D0 t) zs) (Search74.block ys M D0 t v) = true
+'Search74.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Search74.origin {s : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {r : Nat}
+  {vs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word} {D0 : HalfNet.V → Poly.Box → HalfNet.D}
+  (G : Turn73.Geometry s k ps c f r ys vs M D0) (g : Poly.Dissection s k ps) (pin : Search74.Arc) :
+  ∃ t, ∀ (v : HalfNet.V), v ∈ vs → Search74.pinned pin (Search74.block ys M D0 t v) = true
+'Search74.origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+Search74.toTrace {s t : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {v : HalfNet.V} {r : Nat} {vs zs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word}
+  {D0 : HalfNet.V → Poly.Box → HalfNet.D} {d : HalfNet.D} (G : Turn73.Geometry s k ps c f r ys vs M D0)
+  (g : Poly.Dissection s k ps) (sub : zs ⊆ vs) (n : Nat) (j : v ∈ vs)
+  (b :
+    Search74.reaches r (List.map (Search74.block ys M D0 t) zs) (Search74.shift t d) n (Search74.block ys M D0 t v) =
+      true) :
+  Turn73.Trace ps ys vs M r D0 d v
+'Search74.toTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Search74.safeRay {s : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {v : HalfNet.V} {r : Nat} {vs zs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word}
+  {D0 : HalfNet.V → Poly.Box → HalfNet.D} (G : Turn73.Geometry s k ps c f r ys vs M D0) (g : Poly.Dissection s k ps)
+  (t : Int) (sub : zs ⊆ vs) (n : Nat) (j : v ∈ vs) :
+  Search74.permitted r (List.map (Search74.block ys M D0 t) zs) n (Search74.block ys M D0 t v) = true
+'Search74.safeRay' depends on axioms: [propext, Classical.choice, Quot.sound]
+Search74.filtered {s t : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {v : HalfNet.V} {r : Nat} {vs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word}
+  {D0 : HalfNet.V → Poly.Box → HalfNet.D} (G : Turn73.Geometry s k ps c f r ys vs M D0) (g : Poly.Dissection s k ps)
+  (pin : Search74.Arc) (j : v ∈ vs) (x : Search74.pinned pin (Search74.block ys M D0 t v) = true) :
+  Search74.block ys M D0 t v ∈ Search74.prepare r pin (M v)
+'Search74.filtered' depends on axioms: [propext, Classical.choice, Quot.sound]
+Search74.sweepComplete {s t : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {r : Nat} {vs zs xs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word} {D0 : HalfNet.V → Poly.Box → HalfNet.D}
+  (G : Turn73.Geometry s k ps c f r ys vs M D0) (g : Poly.Dissection s k ps) (pin : Search74.Arc)
+  (h : ∀ (v : HalfNet.V), v ∈ vs → Search74.pinned pin (Search74.block ys M D0 t v) = true) (l : (xs ++ zs).Perm vs) :
+  List.map (Search74.block ys M D0 t) (xs.reverse ++ zs) ∈
+    Search74.sweep r k pin (List.map M xs) (List.map (Search74.block ys M D0 t) zs)
+'Search74.sweepComplete' depends on axioms: [propext, Classical.choice, Quot.sound]
+Search74.anyOrder {s : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {r : Nat}
+  {vs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word} {D0 : HalfNet.V → Poly.Box → HalfNet.D}
+  (G : Turn73.Geometry s k ps c f r ys vs M D0) (g : Poly.Dissection s k ps) (pin : Search74.Arc) :
+  ∃ t,
+    0 ≤ t ∧
+      t < 6 ∧
+        ∀ (xs : List HalfNet.V),
+          xs.Perm vs → List.map (Search74.block ys M D0 t) xs.reverse ∈ Search74.enumerate r k pin (List.map M xs)
+'Search74.anyOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+Search74.exhaustive {s : Int} {k : Nat} {ps : List Poly.Box} (a : Floor69.Range k) (g : Poly.Dissection s k ps) :
+  Search74.Indexed s k ps
+'Search74.exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Search74.seven {s : Int} {ps : List Poly.Box} (g : Poly.Dissection s 7 ps) : Search74.Indexed s 7 ps
+'Search74.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+Search74.eight {s : Int} {ps : List Poly.Box} (g : Poly.Dissection s 8 ps) : Search74.Indexed s 8 ps
+'Search74.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Search74.nine {s : Int} {ps : List Poly.Box} (g : Poly.Dissection s 9 ps) : Search74.Indexed s 9 ps
+'Search74.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+System75.norm {t : Int} (u : 0 ≤ t) (b : t < 6) (v : HalfNet.V) (d : HalfNet.D) :
+  System75.Ndir (System75.rotate t v) (Search74.shift t d) = Turn73.normal v d
+'System75.norm' depends on axioms: [propext, Quot.sound]
+System75.shiftPrev (d : HalfNet.D) (t : Int) : (Search74.shift t d + 5) % 6 = Search74.shift t (Net45.prev d)
+'System75.shiftPrev' depends on axioms: [propext, Quot.sound]
+System75.tables (ys : List Poly.Box) (M : HalfNet.V → Polygon72.Word) (D0 : HalfNet.V → Poly.Box → HalfNet.D) (t : Int)
+  (xs : List HalfNet.V) : List.map Prod.fst (System75.project ys M D0 t xs) = List.map (Search74.block ys M D0 t) xs
+'System75.tables' depends on axioms: [propext, Classical.choice, Quot.sound]
+System75.unpack {t : Int} {ys : List Poly.Box} {xs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word}
+  {D0 : HalfNet.V → Poly.Box → HalfNet.D} {x : System75.Sample}
+  (u : x ∈ System75.samples (System75.project ys M D0 t xs)) :
+  ∃ v, v ∈ xs ∧ x.fst ∈ Search74.block ys M D0 t v ∧ x.snd = System75.rotate t (Net45.rv v)
+'System75.unpack' depends on axioms: [propext, Classical.choice, Quot.sound]
+System75.recordArrow {s : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {p q : Poly.Box} {v : HalfNet.V} {r : Nat} {vs xs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word}
+  {D0 : HalfNet.V → Poly.Box → HalfNet.D} (G : Turn73.Geometry s k ps c f r ys vs M D0) (t : Int) (l : v ∈ xs)
+  (m : p ∈ ps) (_n : q ∈ ps) :
+  Turn73.arrow ys M v p q →
+    ({ a := Polygon72.pos ys p, b := Polygon72.pos ys q, g := Turn73.gap p v, d := Search74.shift t (D0 v p) },
+        System75.rotate t (Net45.rv v)) ∈
+      System75.samples (System75.project ys M D0 t xs)
+'System75.recordArrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+System75.present {s : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {p : Poly.Box}
+  {r : Nat} {vs xs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word} {D0 : HalfNet.V → Poly.Box → HalfNet.D}
+  {d : HalfNet.D} (G : Turn73.Geometry s k ps c f r ys vs M D0) (a : xs.Perm vs) (z : Turn73.written ps ys vs M D0 p d)
+  (m : p ∈ ps) (t : Int) :
+  ∃ x,
+    x ∈ System75.samples (System75.project ys M D0 t xs) ∧
+      System75.records (Polygon72.pos ys p) (Search74.shift t d) x = true
+'System75.present' depends on axioms: [propext, Classical.choice, Quot.sound]
+System75.readBound {s t : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {p : Poly.Box} {r : Nat} {vs xs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word}
+  {D0 : HalfNet.V → Poly.Box → HalfNet.D} (G : Turn73.Geometry s k ps c f r ys vs M D0) (g : Poly.Dissection s k ps)
+  (a : xs.Perm vs) (u : 0 ≤ t) (h : t < 6) (m : p ∈ ps) (d : HalfNet.D) :
+  System75.bound s (System75.project ys M D0 t xs) (Polygon72.pos ys p) (Search74.shift t d) =
+    Turn73.limitsAt s ps ys vs M D0 p d
+'System75.readBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+System75.confirmSegment {s t : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {r : Nat} {vs xs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word} {D0 : HalfNet.V → Poly.Box → HalfNet.D}
+  (G : Turn73.Geometry s k ps c f r ys vs M D0) {x y0 : System75.Sample} (g : Poly.Dissection s k ps) (a : xs.Perm vs)
+  (u : 0 ≤ t) (h : t < 6) (l : x ∈ System75.samples (System75.project ys M D0 t xs))
+  (b : y0 ∈ System75.samples (System75.project ys M D0 t xs)) : System75.along x y0 = true
+'System75.confirmSegment' depends on axioms: [propext, Classical.choice, Quot.sound]
+System75.readDisp {s t : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {p q : Poly.Box} {v : HalfNet.V} {r : Nat} {vs xs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word}
+  {D0 : HalfNet.V → Poly.Box → HalfNet.D} (G : Turn73.Geometry s k ps c f r ys vs M D0) (g : Poly.Dissection s k ps)
+  (a : xs.Perm vs) (u : 0 ≤ t) (h : t < 6) (m : p ∈ ps) (n : q ∈ ps) (j : v ∈ vs) (i : Turn73.outsideArc r ys p q)
+  (z : Turn73.arrow ys M v p q) :
+  System75.disp r (System75.project ys M D0 t xs) (Polygon72.pos ys p) = Turn73.normal (Net45.rv v) (D0 v p)
+'System75.readDisp' depends on axioms: [propext, Classical.choice, Quot.sound]
+System75.previous (r j : Nat) (a : j < r) : ((j + 1) % r + r - 1) % r = j
+'System75.previous' depends on axioms: [propext, Quot.sound]
+System75.arcValue {s t : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {p : Poly.Box} {r : Nat} {vs xs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word}
+  {D0 : HalfNet.V → Poly.Box → HalfNet.D} (G : Turn73.Geometry s k ps c f r ys vs M D0) (g : Poly.Dissection s k ps)
+  (a : xs.Perm vs) (u : 0 ≤ t) (h : t < 6) (m : p ∈ ps) (y : Polygon72.pos ys p < r) :
+  System75.lambda s r (System75.project ys M D0 t xs) (Polygon72.pos ys p) = Turn73.arclength s p
+'System75.arcValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+System75.verified {s t : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {r : Nat}
+  {vs xs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word} {D0 : HalfNet.V → Poly.Box → HalfNet.D}
+  (G : Turn73.Geometry s k ps c f r ys vs M D0) (g : Poly.Dissection s k ps) (a : xs.Perm vs) (u : 0 ≤ t) (h : t < 6) :
+  System75.test s r (System75.project ys M D0 t xs) = true
+'System75.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+System75.forwardRows {k : Nat} {x b : Mixed.Six Rat} (t : 0 < ↑k) (g : Turn73.ModelRows k x b) :
+  Turn73.ModelRows k (System75.forward x) (System75.forward b)
+'System75.forwardRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+System75.transport {s t : Int} {k : Nat} {B : Int → Int} {x : Mixed.Six Rat} (kp : 0 < ↑k) (u : 0 ≤ t) (h : t < 6)
+  (j : Turn73.ModelRows k x (Turn73.unitSix (1 / ↑s) fun d => B (Search74.shift t d))) :
+  ∃ q, Turn73.ModelRows k q (Turn73.unitSix (1 / ↑s) fun d => B (Turn73.code d))
+'System75.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+System75.readRows {s t : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {r i : Nat}
+  {vs xs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word} {D0 : HalfNet.V → Poly.Box → HalfNet.D}
+  (G : Turn73.Geometry s k ps c f r ys vs M D0) (g : Poly.Dissection s k ps) (l : xs.Perm vs) (u : 0 ≤ t) (h : t < 6)
+  (j : i < k) : ∃ x, Turn73.ModelRows k x (System75.Bvec s (System75.project ys M D0 t xs) i)
+'System75.readRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+System75.systems {s : Int} {k : Nat} {ps : List Poly.Box} (t0 : Floor69.Range k) (g : Poly.Dissection s k ps) :
+  ∃ r,
+    4 ≤ r ∧
+      r ≤ k ∧
+        ∃ ws,
+          ws ∈ Polygon72.candidates r k ∧
+            ∀ (pin : Search74.Arc), ∃ X, X ∈ Search74.fast r k pin ws ∧ System75.Feasible s r k X
+'System75.systems' depends on axioms: [propext, Classical.choice, Quot.sound]
+System75.obstruction {s : Int} {k : Nat} (a : Floor69.Range k) (e : System75.Excluded s k) :
+  ¬∃ ps, Poly.Dissection s k ps
+'System75.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Transfer76.levelStep (p : Poly.Box) (n : Transfer76.Axis) :
+  ContactOrder.level (Poly.turn p) n = ContactOrder.level p (Transfer76.backwards n)
+'Transfer76.levelStep' depends on axioms: [propext]
+Transfer76.levelSteps (p : Poly.Box) (j : Nat) (n : Transfer76.Axis) :
+  ContactOrder.level (Poly.turns p j) n = ContactOrder.level p (Transfer76.steps j n)
+'Transfer76.levelSteps' depends on axioms: [propext]
+Transfer76.levelPull (p : Poly.Box) (j : Nat) (n : Transfer76.Axis) :
+  ContactOrder.level (Poly.oriented p j) n = ContactOrder.level p (Transfer76.pull j n)
+'Transfer76.levelPull' depends on axioms: [propext]
+Transfer76.pullOpp (j : Nat) (n : Transfer76.Axis) :
+  Transfer76.pull j (ContactOrder.opp n) = ContactOrder.opp (Transfer76.pull j n)
+'Transfer76.pullOpp' does not depend on any axioms
+Transfer76.same {ps ys : List Poly.Box} (t : Int) (l : ps.Perm ys) :
+  Poly.SameLayout ps (List.map (Transfer76.orientedAt t) ys)
+'Transfer76.same' depends on axioms: [propext, Quot.sound]
+Transfer76.matchesAxis {t : Int} (z : 0 ≤ t) (u : t < 6) (p : Poly.Box) (d : HalfNet.D) :
+  ContactOrder.level (Transfer76.orientedAt t p) (Transfer76.axis (Search74.shift t d)) = Turn73.H p (Net45.rd d) ∧
+    ContactOrder.level (Transfer76.orientedAt t p) (ContactOrder.opp (Transfer76.axis (Search74.shift t d))) =
+      Turn73.H p (HalfNet.rev (Net45.rd d))
+'Transfer76.matchesAxis' depends on axioms: [propext, Quot.sound]
+Transfer76.placed {s t : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {r : Nat}
+  {vs xs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word} {D0 : HalfNet.V → Poly.Box → HalfNet.D}
+  (G : Turn73.Geometry s k ps c f r ys vs M D0) (g : Poly.Dissection s k ps) (z : 0 ≤ t) (h : t < 6) (sub : xs ⊆ vs) :
+  Transfer76.Contacts (List.map (Search74.block ys M D0 t) xs) (List.map (Transfer76.orientedAt t) ys)
+'Transfer76.placed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Transfer76.arranged {k : Nat} {rs : List Poly.Box} {π : List Nat} (j : Nat) (k0 : rs.length = k)
+  (l : π.Perm (List.range k)) : Poly.SameLayout rs (Transfer76.arrange rs π j)
+'Transfer76.arranged' depends on axioms: [propext, Quot.sound]
+Transfer76.sampleAt {a i : Nat} {π : List Nat} (rs : List Poly.Box) (j : Nat) (h : π[i]? = some a) :
+  ContactOrder.atBox (Transfer76.arrange rs π j) i = Poly.oriented (Search74.atId rs a) j
+'Transfer76.sampleAt' depends on axioms: [propext]
+Transfer76.save {k : Nat} {X : Search74.Table} {rs : List Poly.Box} (c0 : Transfer76.Contacts X rs) (z : rs.length = k)
+  (w : Transfer76.Matches k X) : ContactOrder.retained rs
+'Transfer76.save' depends on axioms: [propext, Quot.sound]
+Transfer76.reorderMap {α β : Type} {F : α → β} {l : List α} {w : List β} (h : w.Perm (List.map F l)) :
+  ∃ u, u.Perm l ∧ List.map F u = w
+'Transfer76.reorderMap' depends on axioms: [propext]
+Transfer76.survives {s : Int} {k : Nat} {ps : List Poly.Box} (a : Floor69.Range k) (g : Poly.Dissection s k ps)
+  {accept : Search74.Table → Prop} (l : Transfer76.Screens s k accept) :
+  ∃ X, accept X ∧ ∃ rs, Poly.SameLayout ps rs ∧ rs.length = k ∧ Transfer76.Contacts X rs
+'Transfer76.survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+Transfer76.noSmall {k : Nat} (a : Floor69.Range k) (e : Transfer76.SmallCheck k) : ¬Poly.Attainable k
+'Transfer76.noSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+Transfer76.coverage (w : Transfer76.NineCheck) : ContactOrder.Coverage
+'Transfer76.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+Transfer76.atMost {ps : List Poly.Box} (w : Transfer76.NineCheck) {s : Nat} (g : Poly.Dissection (↑s) 9 ps) :
+  504 ≤ s ∧ (s = 504 → ∃ t, t ∈ Poly.layouts ∧ Poly.SameLayout ps t)
+'Transfer76.atMost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rebuild77.clipping (B : Int → Int) (i : Int) (l : i ∈ Search74.axes) :
+  ContactOrder.level (Poly.tight (Rebuild77.unpackBox B)) (Transfer76.axis i) = Rebuild77.clipped B i
+'Rebuild77.clipping' depends on axioms: [propext, Quot.sound]
+Rebuild77.inverseTurns (d : HalfNet.D) :
+  Net45.rd (Net45.prev d) = HalfNet.nxt (Net45.rd d) ∧ Net45.rd (HalfNet.nxt d) = Net45.prev (Net45.rd d)
+'Rebuild77.inverseTurns' does not depend on any axioms
+Rebuild77.saturate {p : Poly.Box} (ok : p.ok) (F : HalfNet.D → Int) (l : ∀ (d : HalfNet.D), Turn73.H p d ≤ F d)
+  (e : ∀ (d : HalfNet.D), 0 < Dual69.length p d → F d = Turn73.H p d) (d : HalfNet.D) :
+  min (F d) (F (HalfNet.nxt d) + F (Net45.prev d)) = Turn73.H p d
+'Rebuild77.saturate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rebuild77.sharpBound {s : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {p : Poly.Box} {r : Nat} {vs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word}
+  {D0 : HalfNet.V → Poly.Box → HalfNet.D} (G : Turn73.Geometry s k ps c f r ys vs M D0) (m : p ∈ ps) (d : HalfNet.D) :
+  have F := Turn73.limitsAt s ps ys vs M D0 p;
+  min (F d) (F (Net45.prev d) + F (HalfNet.nxt d)) = Turn73.H p (Net45.rd d)
+'Rebuild77.sharpBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rebuild77.oneMore (d : HalfNet.D) (t : Int) : (Search74.shift t d + 1) % 6 = Search74.shift t (HalfNet.nxt d)
+'Rebuild77.oneMore' depends on axioms: [propext, Quot.sound]
+Rebuild77.sameBox {p q : Poly.Box}
+  (h :
+    ∀ (n : Int),
+      n ∈ Search74.axes → ContactOrder.level p (Transfer76.axis n) = ContactOrder.level q (Transfer76.axis n)) :
+  p = q
+'Rebuild77.sameBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rebuild77.decodeOne {s t : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {p : Poly.Box} {r : Nat} {vs xs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word}
+  {D0 : HalfNet.V → Poly.Box → HalfNet.D} (G : Turn73.Geometry s k ps c f r ys vs M D0) (g : Poly.Dissection s k ps)
+  (l : xs.Perm vs) (u : 0 ≤ t) (h : t < 6) (m : p ∈ ps) :
+  Rebuild77.decode s (System75.project ys M D0 t xs) (Polygon72.pos ys p) = Transfer76.orientedAt t p
+'Rebuild77.decodeOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rebuild77.recoverList {s t : Int} {k : Nat} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {r : Nat} {vs xs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word} {D0 : HalfNet.V → Poly.Box → HalfNet.D}
+  (G : Turn73.Geometry s k ps c f r ys vs M D0) (g : Poly.Dissection s k ps) (l : xs.Perm vs) (u : 0 ≤ t) (h : t < 6) :
+  Rebuild77.rebuild s k (System75.project ys M D0 t xs) = List.map (Transfer76.orientedAt t) ys
+'Rebuild77.recoverList' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rebuild77.pieceSound {s : Int} {k : Nat} {ps rs : List Poly.Box} (g : Poly.Dissection s k ps)
+  (b : Poly.SameLayout ps rs) : Rebuild77.pieceTest s k rs = true
+'Rebuild77.pieceSound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rebuild77.bounded {s : Int} {r : Nat} {P : System75.Positions} (l : System75.test s r P = true)
+  (x : Search74.Row × HalfNet.V) : x ∈ P → Rebuild77.small s x.snd
+'Rebuild77.bounded' depends on axioms: [propext, Quot.sound]
+Rebuild77.forget {s : Int} {k r : Nat} {X : Search74.Table} (h : Rebuild77.Possible s r k X) : System75.Feasible s r k X
+'Rebuild77.forget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rebuild77.actual {s : Int} {k : Nat} {ps : List Poly.Box} (t0 : Floor69.Range k) (g : Poly.Dissection s k ps) :
+  ∃ r,
+    4 ≤ r ∧
+      r ≤ k ∧
+        ∃ ws,
+          ws ∈ Polygon72.candidates r k ∧
+            ∀ (w : List Polygon72.Word),
+              w.Perm ws →
+                ∀ (pin : Search74.Arc),
+                  ∃ X,
+                    X ∈ Search74.fast r k pin w ∧
+                      Rebuild77.Possible s r k X ∧
+                        ∃ P,
+                          List.map Prod.fst P = X ∧
+                            Poly.SameLayout ps (Rebuild77.rebuild s k P) ∧
+                              Transfer76.Contacts X (Rebuild77.rebuild s k P) ∧ Rebuild77.trial s r k P = true
+'Rebuild77.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rebuild77.smallOrders {k : Nat} (j : k = 7 ∨ k = 8) (h : ∀ (s : Int), 0 < s → Rebuild77.Remaining s k fun x => False) :
+  ¬Poly.Attainable k
+'Rebuild77.smallOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rebuild77.sufficient (h : Rebuild77.FinalCheck) : ContactOrder.Coverage
+'Rebuild77.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rebuild77.nine {ps : List Poly.Box} (h : Rebuild77.FinalCheck) {s : Nat} (g : Poly.Dissection (↑s) 9 ps) :
+  504 ≤ s ∧ (s = 504 → ∃ t, t ∈ Poly.layouts ∧ Poly.SameLayout ps t)
+'Rebuild77.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+Readback.part0 : (List.take 6 (List.drop 0 ContactOrder.joined)).all Readback.verifyRecord = true
+'Readback.part0' depends on axioms: [propext]
+Readback.part1 : (List.take 6 (List.drop 6 ContactOrder.joined)).all Readback.verifyRecord = true
+'Readback.part1' depends on axioms: [propext]
+Readback.part2 : (List.take 6 (List.drop 12 ContactOrder.joined)).all Readback.verifyRecord = true
+'Readback.part2' depends on axioms: [propext]
+Readback.part3 : (List.take 6 (List.drop 18 ContactOrder.joined)).all Readback.verifyRecord = true
+'Readback.part3' depends on axioms: [propext]
+Readback.part4 : (List.take 6 (List.drop 24 ContactOrder.joined)).all Readback.verifyRecord = true
+'Readback.part4' depends on axioms: [propext]
+Readback.part5 : (List.take 6 (List.drop 30 ContactOrder.joined)).all Readback.verifyRecord = true
+'Readback.part5' depends on axioms: [propext]
+Readback.part6 : (List.take 6 (List.drop 36 ContactOrder.joined)).all Readback.verifyRecord = true
+'Readback.part6' depends on axioms: [propext]
+Readback.verified42 (x : ContactOrder.Word × Poly.Candidate) : x ∈ ContactOrder.joined → Readback.verifyRecord x = true
+'Readback.verified42' depends on axioms: [propext, Quot.sound]
+Readback.twelve :
+  (List.filter (fun z => Readback.verifyRecord z && Poly.survivor z.snd) ContactOrder.joined).length = 12
+'Readback.twelve' depends on axioms: [propext, Quot.sound]

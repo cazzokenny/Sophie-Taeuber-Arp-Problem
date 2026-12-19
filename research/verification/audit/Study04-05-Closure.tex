@@ -1,0 +1,259 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[left=23mm,right=23mm,top=24mm,bottom=23mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor,fancyhdr,tikz}
+\usepackage[T1]{fontenc}
+\usepackage[expansion=false]{microtype}
+\usepackage[bookmarks=false,hidelinks]{hyperref}
+\hypersetup{pdftitle={Convex coarsenings and interior connectivity},pdfauthor={Hexagon Studies, private supplement}}
+\definecolor{fog}{HTML}{D6E5E4}\definecolor{clay}{HTML}{EB9D59}
+\definecolor{sand}{HTML}{F7E6C6}\definecolor{leaf}{HTML}{5AB887}
+\definecolor{water}{HTML}{5DA8E0}
+\definecolor{ink}{HTML}{183346}\definecolor{sea}{HTML}{006A61}
+\definecolor{warn}{HTML}{964A1F}\definecolor{shade}{HTML}{ECF5F1}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{sea} HEXAGON STUDIES \quad / \quad STUDIES 04 + 05}
+\fancyhead[R]{\small\sffamily\color{ink} SUPPLEMENT \quad / \quad 19 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{warn} Private review \quad / \quad 1721-module edition}
+\fancyfoot[R]{\small\sffamily\bfseries\color{sea}\thepage\quad / \quad 9}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\linespread{1.10}
+\newcommand{\head}[1]{\par{\Large\sffamily\bfseries\color{ink}#1\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\large\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\R}{\mathbb Z_{(p)}}
+\newcommand{\dx}{d_x}\newcommand{\dz}{d_z}
+\newcommand{\entry}[1]{\par\vfill{\color{sea}\hrule}\vspace{4pt}{\footnotesize\sffamily\color{sea} Lean 4.28.0 \quad #1\par}}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\newcommand{\boxx}{\mathcal{R}}
+\newcommand{\cf}[1]{{\color{sea}\bfseries #1}}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\raggedbottom
+\begin{document}
+\color{ink}
+\head{Convex coarsenings and interior connectivity}
+{\large\sffamily\color{sea}A finite proof for ten, eleven, thirteen and seventeen tiles}
+
+The question concerns a regular hexagon in the integer triangular lattice. All sides follow the three lattice directions. A perfect dissection consists of convex tiles of equal area, no two congruent. A convex coarsening groups whole tiles into convex regions. The groups may have different sizes.
+
+\sub{Theorem \quad / \quad Studies 04.02, 04.08 and 05.18}
+Suppose that a perfect dissection has $k\in\{10,11,13,17\}$ tiles. Every convex coarsening with more than one region has at least six. Remove the outer boundary from the set of tile interfaces. The number $n$ of remaining connected components satisfies
+\[
+                 1\le n\le\left\lfloor\frac{k-1}{5}\right\rfloor .
+\]
+In particular, any two interior cut sites can be joined along the interfaces at $k=10$. None of these statements presupposes a decision on existence at seventeen.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{crl}
+\hline
+Tiles & Components & Direct formal statement\\\hline
+10 & 1 & \id{Gate66.tenConnected}\\
+11, 13 & 1 or 2 & \id{Gate66.twoComponents}\\
+17 & 1, 2 or 3 & \id{Gate66.study0518}\\\hline
+\end{tabular}
+\end{center}
+
+\sub{The step completed here}
+The preceding supplement, \emph{From a hexagon dissection to eight four-cycles}, reduces a hypothetical five-region coarsening to finitely many systems. Its external enumeration left a completeness premise in a formal theorem. We keep the inequalities of the geometric problem during elimination. This gives a direct proof from the dissection and closes the three statements above.
+
+{\small This private supplement continues the research collection and retains its attribution and source records. The proof and the independent audit are distributed together.}
+\entry{Gate66.study0402 \quad / \quad Gate66.study0408 \quad / \quad Gate66.study0518}
+\newpage
+\head{1 \quad Where the four-cycles enter}
+Remove the outer edges and use walks along unit cut segments between interior lattice sites. Cutting a long straight segment into unit steps preserves connectivity. Interior junctions and segments can be recovered from the division, so the graph need not be supplied separately.
+
+Earlier proofs exclude two, three and four regions. With five regions the remaining possibilities have a quadrilateral with a ray at each vertex. Up to the symmetries used in the reduction the center is a parallelogram (P) or a trapezoid (T). The letters give the four rays in order from the lower left vertex. Starting at east, the positive cyclic order is E, N, L, W, S, R.
+
+\begin{center}
+\begin{tabular}{@{}cll@{\qquad}cll@{}}
+\begin{tikzpicture}[x=1.4cm,y=1.4cm,baseline=(current bounding box.center)]\path (-1,-.98) rectangle (1,.98);\path[draw=ink,fill=shade,line width=.7pt] (1.00000,0.00000)--(0.50000,0.86603)--(-0.50000,0.86603)--(-1.00000,0.00000)--(-0.50000,-0.86603)--(0.50000,-0.86603)--cycle;\path[draw=sea,fill=sand,line width=1.05pt] (-0.48000,-0.24249)--(0.20000,-0.24249)--(0.48000,0.24249)--(-0.20000,0.24249)--cycle;\draw[sea,line width=1.05pt] (-0.48000,-0.24249)--(-0.86000,-0.24249);\fill[warn] (-0.48000,-0.24249) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (0.20000,-0.24249)--(-0.16000,-0.86603);\fill[warn] (0.20000,-0.24249) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (0.48000,0.24249)--(0.86000,0.24249);\fill[warn] (0.48000,0.24249) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (-0.20000,0.24249)--(0.16000,0.86603);\fill[warn] (-0.20000,0.24249) circle[radius=1.25pt];\end{tikzpicture} & {\bfseries P1} & \texttt{WSEN} &
+\begin{tikzpicture}[x=1.4cm,y=1.4cm,baseline=(current bounding box.center)]\path (-1,-.98) rectangle (1,.98);\path[draw=ink,fill=shade,line width=.7pt] (1.00000,0.00000)--(0.50000,0.86603)--(-0.50000,0.86603)--(-1.00000,0.00000)--(-0.50000,-0.86603)--(0.50000,-0.86603)--cycle;\path[draw=sea,fill=sand,line width=1.05pt] (-0.48000,-0.24249)--(0.20000,-0.24249)--(0.48000,0.24249)--(-0.20000,0.24249)--cycle;\draw[sea,line width=1.05pt] (-0.48000,-0.24249)--(-0.86000,-0.24249);\fill[warn] (-0.48000,-0.24249) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (0.20000,-0.24249)--(-0.16000,-0.86603);\fill[warn] (0.20000,-0.24249) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (0.48000,0.24249)--(0.86000,0.24249);\fill[warn] (0.48000,0.24249) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (-0.20000,0.24249)--(-0.53000,0.81406);\fill[warn] (-0.20000,0.24249) circle[radius=1.25pt];\end{tikzpicture} & {\bfseries P2} & \texttt{WSEL}\\[8pt]
+\begin{tikzpicture}[x=1.4cm,y=1.4cm,baseline=(current bounding box.center)]\path (-1,-.98) rectangle (1,.98);\path[draw=ink,fill=shade,line width=.7pt] (1.00000,0.00000)--(0.50000,0.86603)--(-0.50000,0.86603)--(-1.00000,0.00000)--(-0.50000,-0.86603)--(0.50000,-0.86603)--cycle;\path[draw=sea,fill=sand,line width=1.05pt] (-0.48000,-0.24249)--(0.20000,-0.24249)--(0.48000,0.24249)--(-0.20000,0.24249)--cycle;\draw[sea,line width=1.05pt] (-0.48000,-0.24249)--(-0.86000,-0.24249);\fill[warn] (-0.48000,-0.24249) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (0.20000,-0.24249)--(0.53000,-0.81406);\fill[warn] (0.20000,-0.24249) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (0.48000,0.24249)--(0.86000,0.24249);\fill[warn] (0.48000,0.24249) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (-0.20000,0.24249)--(-0.53000,0.81406);\fill[warn] (-0.20000,0.24249) circle[radius=1.25pt];\end{tikzpicture} & {\bfseries P3} & \texttt{WREL} &
+\begin{tikzpicture}[x=1.4cm,y=1.4cm,baseline=(current bounding box.center)]\path (-1,-.98) rectangle (1,.98);\path[draw=ink,fill=shade,line width=.7pt] (1.00000,0.00000)--(0.50000,0.86603)--(-0.50000,0.86603)--(-1.00000,0.00000)--(-0.50000,-0.86603)--(0.50000,-0.86603)--cycle;\path[draw=sea,fill=sand,line width=1.05pt] (-0.61250,-0.22950)--(0.51750,-0.22950)--(0.25250,0.22950)--(-0.34750,0.22950)--cycle;\draw[sea,line width=1.05pt] (-0.61250,-0.22950)--(-0.86750,-0.22950);\fill[warn] (-0.61250,-0.22950) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (0.51750,-0.22950)--(0.69250,-0.53261);\fill[warn] (0.51750,-0.22950) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (0.25250,0.22950)--(0.86750,0.22950);\fill[warn] (0.25250,0.22950) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (-0.34750,0.22950)--(0.02000,0.86603);\fill[warn] (-0.34750,0.22950) circle[radius=1.25pt];\end{tikzpicture} & {\bfseries T1} & \texttt{WREN}\\[8pt]
+\begin{tikzpicture}[x=1.4cm,y=1.4cm,baseline=(current bounding box.center)]\path (-1,-.98) rectangle (1,.98);\path[draw=ink,fill=shade,line width=.7pt] (1.00000,0.00000)--(0.50000,0.86603)--(-0.50000,0.86603)--(-1.00000,0.00000)--(-0.50000,-0.86603)--(0.50000,-0.86603)--cycle;\path[draw=sea,fill=sand,line width=1.05pt] (-0.61250,-0.22950)--(0.51750,-0.22950)--(0.25250,0.22950)--(-0.34750,0.22950)--cycle;\draw[sea,line width=1.05pt] (-0.61250,-0.22950)--(-0.86750,-0.22950);\fill[warn] (-0.61250,-0.22950) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (0.51750,-0.22950)--(0.69250,-0.53261);\fill[warn] (0.51750,-0.22950) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (0.25250,0.22950)--(0.86750,0.22950);\fill[warn] (0.25250,0.22950) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (-0.34750,0.22950)--(-0.60750,0.67983);\fill[warn] (-0.34750,0.22950) circle[radius=1.25pt];\end{tikzpicture} & {\bfseries T2} & \texttt{WREL} &
+\begin{tikzpicture}[x=1.4cm,y=1.4cm,baseline=(current bounding box.center)]\path (-1,-.98) rectangle (1,.98);\path[draw=ink,fill=shade,line width=.7pt] (1.00000,0.00000)--(0.50000,0.86603)--(-0.50000,0.86603)--(-1.00000,0.00000)--(-0.50000,-0.86603)--(0.50000,-0.86603)--cycle;\path[draw=sea,fill=sand,line width=1.05pt] (-0.61250,-0.22950)--(0.51750,-0.22950)--(0.25250,0.22950)--(-0.34750,0.22950)--cycle;\draw[sea,line width=1.05pt] (-0.61250,-0.22950)--(-0.86750,-0.22950);\fill[warn] (-0.61250,-0.22950) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (0.51750,-0.22950)--(0.69250,-0.53261);\fill[warn] (0.51750,-0.22950) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (0.25250,0.22950)--(0.56000,0.76210);\fill[warn] (0.25250,0.22950) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (-0.34750,0.22950)--(0.02000,0.86603);\fill[warn] (-0.34750,0.22950) circle[radius=1.25pt];\end{tikzpicture} & {\bfseries T3} & \texttt{WRNN}\\[8pt]
+\begin{tikzpicture}[x=1.4cm,y=1.4cm,baseline=(current bounding box.center)]\path (-1,-.98) rectangle (1,.98);\path[draw=ink,fill=shade,line width=.7pt] (1.00000,0.00000)--(0.50000,0.86603)--(-0.50000,0.86603)--(-1.00000,0.00000)--(-0.50000,-0.86603)--(0.50000,-0.86603)--cycle;\path[draw=sea,fill=sand,line width=1.05pt] (-0.61250,-0.22950)--(0.51750,-0.22950)--(0.25250,0.22950)--(-0.34750,0.22950)--cycle;\draw[sea,line width=1.05pt] (-0.61250,-0.22950)--(-0.86750,-0.22950);\fill[warn] (-0.61250,-0.22950) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (0.51750,-0.22950)--(0.69250,-0.53261);\fill[warn] (0.51750,-0.22950) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (0.25250,0.22950)--(0.56000,0.76210);\fill[warn] (0.25250,0.22950) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (-0.34750,0.22950)--(-0.60750,0.67983);\fill[warn] (-0.34750,0.22950) circle[radius=1.25pt];\end{tikzpicture} & {\bfseries T4} & \texttt{WRNL} &
+\begin{tikzpicture}[x=1.4cm,y=1.4cm,baseline=(current bounding box.center)]\path (-1,-.98) rectangle (1,.98);\path[draw=ink,fill=shade,line width=.7pt] (1.00000,0.00000)--(0.50000,0.86603)--(-0.50000,0.86603)--(-1.00000,0.00000)--(-0.50000,-0.86603)--(0.50000,-0.86603)--cycle;\path[draw=sea,fill=sand,line width=1.05pt] (-0.61250,-0.22950)--(0.51750,-0.22950)--(0.25250,0.22950)--(-0.34750,0.22950)--cycle;\draw[sea,line width=1.05pt] (-0.61250,-0.22950)--(-0.74000,-0.45033);\fill[warn] (-0.61250,-0.22950) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (0.51750,-0.22950)--(0.69250,-0.53261);\fill[warn] (0.51750,-0.22950) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (0.25250,0.22950)--(0.56000,0.76210);\fill[warn] (0.25250,0.22950) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (-0.34750,0.22950)--(-0.60750,0.67983);\fill[warn] (-0.34750,0.22950) circle[radius=1.25pt];\end{tikzpicture} & {\bfseries T5} & \texttt{SRNL}\\[8pt]
+\end{tabular}
+\end{center}
+
+{\small\color{sea}The drawings show incidence and direction. They impose no area equalities.}
+
+The preceding four-cycle analysis gives 81 sign cells. Removing the cases already proved impossible leaves 64 cells at each of $10,11,17$ and 65 at $13$. Each surviving cell must carry an ordered sum of five positive integers equal to $k$. We use one proof per cell across all relevant values of $k$.
+\entry{Weave.atlas \quad / \quad Ring65.layouts \quad / \quad Ring65.survivors}
+\newpage
+\head{2 \quad Keeping the strict inequalities}
+Write $s>0$ for the side. In oblique coordinates the outer hexagon has
+\[
+   |x|\le s,\qquad |y|\le s,\qquad |x+y|\le s.
+\]
+Put $\delta=0$ for P and $\delta=1$ for T. In the order of the four rays the vertices of the center are
+\[
+ (a,b),\quad (u,b),\quad (c,d),\quad (a,d),
+ \qquad u=c+\delta(d-b).
+\]
+Eight quantities must be strictly positive.
+\[
+ c-a,\ d-b,\ s+a,\ s-u,\ s+b,\ s-d,\ s+a+b,\ s-c-d.
+\]
+Each of four additional signs contributes a linear inequality. For a signed form $L$, use $-L>0$ on the negative side and $L\ge0$ on the other side. Equality thus belongs to exactly one branch.
+
+\sub{From geometry to integer weights}
+Let $w=(i,j,r,t,l)$ give the numbers of original tiles in the center, bottom, right, top and left regions. Their doubled coordinate areas $Q_\nu$ are homogeneous quadratics on each sign cell. They satisfy
+\[
+     kQ_\nu=6s^2w_\nu,\qquad i+j+r+t+l=k.
+\]
+A useful certificate has the form
+\[
+     g\sum_{\nu=1}^{5} u_\nu Q_\nu
+       =\sum_{\alpha\le\beta} n_{\alpha\beta} L_\alpha L_\beta ,
+\]
+where $g>0$, the $n_{\alpha\beta}$ are nonnegative integers and the $L_\alpha$ are the twelve nonnegative forms above. It proves $u\cdot w\ge0$. The inequality is strict if a positive coefficient joins two strictly positive forms.
+
+Lean checks 529 such identities. In 518 it uses a strict inequality. The remaining eleven retain the equality case. The independent program also expands both sides in all fifteen quadratic monomials.
+\entry{Gate66.passLt \quad / \quad Gate66.passLe \quad / \quad Gate66.wallsP10101}
+\newpage
+\head{3 \quad An example and the entire count}
+For P1 with sign code 0101, we have $a,c\ge0$ and $b,d<0$. One certificate proves $3l>3i+j+r+3t$. Indeed, ordering the five subscripts by region, the identity is
+\begin{align*}
+3Q_5-3Q_1-Q_2-Q_3-3Q_4
+  &=6(c-a)a+4(d-b)(s-c)\\
+  &\quad+8(d-b)a+4(s-c)a\\
+  &\quad+6(s-d)a+4(s+a+b)(-b)\\
+  &\quad+2(s-c-d)a .
+\end{align*}
+All terms are nonnegative. The second is strictly positive. The four filters of this cell together leave just three ordered weights at ten.
+
+\sub{What was checked}
+There are $\binom{k-1}{4}$ ordered weights per cell. Each row below starts after the earlier sign exclusions. A kept input passes every weight inequality. An exceptional input has at least one rational height left by the factor test on page 7.
+\begin{center}\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{r|rrrrr}
+$k$ & Cells & Inputs & Kept & Exceptional & Heights\\\hline
+10&64&8,064&671&10&11\\
+11&64&13,440&1,228&0&0\\
+13&65&32,175&2,864&1&2\\
+17&64&116,480&10,107&23&26\\\hline
+Total&257&170,159&14,870&34&39\\
+\end{tabular}
+\end{center}
+The second column sums cell occurrences at the four sizes. It uses 65 distinct cells. Exactly 155,289 inputs fail a necessary inequality. Each list of kept weights is proved equal to the filtered list in its original order. This establishes coverage even for empty lists. The proof checks 480 batches of at most 48 weights.
+
+The full problem before earlier exclusions has 214,731 inputs. Its first 44,572 exclusions and the current 170,159 checks account for all of them.
+\entry{Gate66.together \quad / \quad Gate66.inventory \quad / \quad Gate66.clearTable}
+\newpage
+\head{4 \quad Projecting onto the height}
+Use the normalized height $H=(d-b)/s$. It is rational and $0<H<2$. The center has doubled area $(2(c-a)+\delta(d-b))(d-b)$. Hence
+\[
+    U=\frac{c-a}{s}=\frac{3i}{kH}-\frac{\delta H}{2}.
+\]
+For $H=x/y$ with $x,y>0$, rescale the side and the two offsets to
+\[
+ S=2kxy,\qquad C-A=6iy^2-\delta kx^2,\qquad D-B=2kx^2 .
+\]
+Choosing $x=d-b$, $y=s$ and scaling the original coordinates by $2kx$ gives exactly these values. The three equations for the bottom, right and top become conics in $A,B$. For a region of weight $w$ the new doubled area is $24kwx^2y^2$. Every geometric solution supplies a common zero.
+
+\sub{A necessary polynomial in each cell}
+The leading binary quadratic parts have rank one, two or three. In rank one, two combinations are lines. Their cross product is zero or proportional to the solution in homogeneous coordinates. Evaluating the conic there gives a necessary equation even when the lines coincide.
+
+In rank two, intersect the remaining line with the pencil of the two conics. The discriminant of the restricted determinant vanishes at a common point. In four cells the leading terms vanish identically, and eliminating between the remaining linear expressions gives a lower degree. In rank three, eliminate $A^2,AB,B^2$ first and apply the two-line argument to their compatibility relations.
+
+\begin{center}\renewcommand{\arraystretch}{1.22}
+\begin{tabular}{lrr}
+\hline
+Elimination & Cells & Homogeneous degree\\\hline
+Two lines & 5 & 12\\
+Pencil with degree drop & 4 & 14\\
+Ordinary pencil & 32 & 16\\
+Three leading terms & 24 & 20\\\hline
+\end{tabular}
+\end{center}
+\entry{Gate66.makePosition \quad / \quad Ring65.pencil \quad / \quad Ring65.rankThree}
+\newpage
+\head{5 \quad Why a single large value suffices}
+Each projection yields a homogeneous polynomial $P(x,y)$ of known degree. The proof must check the proposed factorization exactly. To do this economically, use the integer $R=2^{192}$. Alongside an expression carry the pair
+\[
+          \bigl(P(R,1),B_P\bigr),
+       \qquad \sum_j |p_j|\le B_P
+\]
+for $P(x,y)=\sum_j p_jx^jy^{d-j}$. Bounds add under addition and multiply under multiplication. For subtraction use the sum of the bounds.
+
+\sub{Uniqueness lemma}
+Suppose $P,Q$ are homogeneous of the same degree, with $B_P+B_Q<R$ and $P(R,1)=Q(R,1)$. Then $P=Q$.
+
+\emph{Proof.} The constant coefficient of $(P-Q)(X,1)$ is divisible by $R$. Its absolute value is strictly less than $R$, so it vanishes. Remove that term and divide by $X$. The residual polynomial still vanishes at $R$ and has the same bound. Induction gives the zero polynomial. Homogeneity recovers every coefficient of $P-Q$.\hfill$\square$
+
+\sub{The formal version}
+The predicate \id{Enc} records an induction on degree. It relates the value at a variable pair $(x,y)$ to the integer evaluation and the norm bound. The induction step uses
+\[
+ z=xz_0+a y^{d+1},\qquad v=Rv_0+a,\qquad B_0+|a|\le B.
+\]
+The lemma \id{encExact} gives equality at $(x,y)$ directly. Each use checks the size inequality as part of the certificate, so there is no numerical tolerance.
+
+A degree deficit on the factored side is filled with a power of $y$. The comparison keeps the signed scalar and powers of $x$ as well. The proof that these may be discarded later uses $x,y>0$ and a nonzero scalar.
+\entry{Gate66.encSmall \quad / \quad Gate66.encExact \quad / \quad Gate66.same}
+\newpage
+\head{6 \quad Certificates for the rational roots}
+Write a proposed factorization as
+\[
+       P(x,y)=c\,x^\alpha y^\beta\prod_j F_j(x,y),\qquad c\ne0 .
+\]
+A root with $0<x<2y$ must come from a factor. For a linear factor $Ax+by$ with $A>0$, either the root is outside the open interval or the certificate lists the exact pair $(-b,A)$.
+
+\sub{Excluding a nonlinear factor}
+Let the leading coefficient of $F(X,1)$ be $A$. Supply a modulus $m>1$ and an inverse of $A$ modulo $m$. Check every residue $z$ and require $F(z,1)\not\equiv0\pmod m$. If $a/b$ were a root in lowest terms, the rational root theorem would give $b\mid A$. Thus $b$ is invertible modulo $m$ and $ab^{-1}$ would be a forbidden residue. This argument works without a primality premise.
+
+The certificates contain 15,767 factors checked by a residue scan, with moduli up to 79, and 664 linear factors. These figures count occurrences, including repeated factors.
+
+\sub{A surviving height at seventeen}
+For P1, sign cell 1000 and weights $(3,8,3,1,2)$, the projection at $y=1$ has the factorization
+\begin{align*}
+P(X,1) &= 10947264512\, X^6(3230X-1593)F(X),\\
+F(X)&=1615X^3-1428X^2-2136X+1728 .
+\end{align*}
+The inverse of $1615$ modulo 23 is 14, and $F$ is nonzero on all 23 residues. This leaves only $H=1593/3230$. It remains essential to use the location of the center.
+
+Of the 14,870 inputs, 14,836 have no surviving height. The other 34 yield 39 input-height pairs, as some have two possible heights.
+\entry{Gate66.noMod \quad / \quad Gate66.sound \quad / \quad Gate66.exceptional}
+\newpage
+\head{7 \quad The last 39 height incidences}
+For $H=m/n$, the width follows from the center equation in integer form,
+\[
+       2kmn(c-a)=(6in^2-\delta km^2)s .
+\]
+The following cases exhaust the height records. The numbers in parentheses count an input once for each of its possible heights.
+
+\sub{T3, code 1100 \quad (26)}
+At $H=3/2$ the width is $-11/20$. At $H=8/5$ it is $-17/40$, and at $H=24/17$ it is $-79/136$. Each value contradicts $a<c$.
+
+\sub{P3, code 0011 \quad (10)}
+At thirteen and seventeen the cell forces $b\ge0$, $a+d<0$, $b+c<0$. Height one gives $d\ge s$, which is forbidden. Height $1/5$ gives $U=30/k>1$ while $c\le0$ and $a>-s$ force $U<1$. This settles eight incidences.
+
+At ten the weights are $(1,3,3,2,1)$. For the two heights $4/5$ and $2/5$, exact polynomial combinations of the equations give respectively
+\[
+    8944580292\,s^4=0,\qquad 1156769214\,s^4=0 .
+\]
+Both contradict $s>0$. The expanded combinations are recorded in \id{height2} and \id{height3}.
+
+\sub{P1 and T2 \quad (3)}
+At seventeen, in P1 with sign code 1000, the surviving height from page 7 gives $U=190/177$. Eliminating from the other equations forces $19380(a+b)=-5663s$. Thus $c+d=(5113/4012)s>s$. The companion code 1101 forces $a+b=-(5113/4012)s<-s$.
+
+At ten, T2 with sign code 1000 gives $H=1$ and $U=2/5$. The equations force $a+b=-s$. Equality lies on the outer side and violates the strict interior condition. This accounts for the last record.
+\begin{center}\begin{tabular}{@{}cl@{\hspace{15mm}}cl@{}}
+\begin{tikzpicture}[x=1.19cm,y=1.19cm,baseline=(current bounding box.center)]\draw[fill=shade,draw=ink,line width=.72pt] (1.000000,0.000000)--(0.500000,0.866025)--(-0.500000,0.866025)--(-1.000000,0.000000)--(-0.500000,-0.866025)--(0.500000,-0.866025)--cycle;\draw[fill=sand,draw=sea,line width=1pt] (-0.413261,0.209669)--(0.660185,0.209669)--(0.906780,0.636783)--(-0.166667,0.636783)--cycle;\fill[warn] (0.906780,0.636783) circle[radius=2.5pt];\end{tikzpicture}&{\small P1, exterior}&\begin{tikzpicture}[x=1.19cm,y=1.19cm,baseline=(current bounding box.center)]\draw[fill=shade,draw=ink,line width=.72pt] (1.000000,0.000000)--(0.500000,0.866025)--(-0.500000,0.866025)--(-1.000000,0.000000)--(-0.500000,-0.866025)--(0.500000,-0.866025)--cycle;\draw[fill=sand,draw=sea,line width=1pt] (-0.850000,-0.259808)--(0.550000,-0.259808)--(0.050000,0.606218)--(-0.350000,0.606218)--cycle;\fill[warn] (-0.850000,-0.259808) circle[radius=2.5pt];\end{tikzpicture}&{\small T2, on a side}\\
+\end{tabular}\end{center}
+\entry{Gate66.topPositive \quad / \quad Gate66.height0 through Gate66.height12}
+\newpage
+\head{8 \quad Returning to the dissection}
+For each size the formal proof compares the ordered labels against the entire residual list. Each weight appears in the unfiltered list of ordered positive compositions. The inequalities then either exclude it or force it into one of the verified batches. The exceptional cases on page 8 finish the argument. There is no admissible five-region system.
+
+\sub{Connectivity}
+Together with the previous two-, three- and four-region exclusions, this gives \id{NoSmall}. The component argument already verified in \id{Weave.ifNoSmall} now gives $0<n$ and $1+5n\le k$. At ten we get $n=1$ and a direct walk between any two active interior sites. At eleven, thirteen and seventeen we get the asserted upper bounds. This proves the theorem on page 1.
+
+\sub{How to audit the result}
+See \id{Gate66Result.lean} under \id{verification/src/Plus}. The three statements take a perfect dissection with its size restriction. They use the geometric conditions furnished by the input. This avoids classifying every solution of the bare equations. The earlier theorem \id{Ring65.finiteReduction} retains its original premise.
+
+The independent audit reads the shipped Lean files. For every retained input it recomputes the projected polynomial at the integers $-10$ through $10$. A polynomial of degree at most 20 is determined by these values. All 312,270 comparisons agree. Rational back-substitution gives two positions beyond a diagonal and one exactly on a side, all excluded on page 8. The earlier table of 21 records concerns the broader enumeration before the filters.
+
+\small
+\textbf{Reproduction.} In the verification directory run \id{python3 -B audit/gate\_check.py} for the exact checks. The files \id{gate\_rows.csv} and \id{gate\_heights.csv} give the detailed counts. Run \id{bash verify.sh} for the full build, kernel replays, declaration reports and independent calculations.
+\entry{Gate66.exclude \quad / \quad Gate66.resolved \quad / \quad Gate66.componentBound}
+\end{document}

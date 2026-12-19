@@ -1,0 +1,52 @@
+Private verification 912   2026-12-18
+Lean 4.28.0, x86_64-unknown-linux-gnu
+The 857 prior non-root module hashes and all 1235 previously cited signatures
+and axiom reports agree with the previous edition.
+55 added source modules, 4040 lines and 187 explicit theorem headers.
+Lake build completed successfully (916 jobs). All 25 warnings are in older sources.
+Poly and Plus are root modules separate from the source count.
+Kernel replay records for the 857 unchanged modules are retained.
+The 55 additions passed leanchecker --verbose in this run.
+In a second directory the additions and Plus were compiled again,
+reusing the 857 earlier compiled modules and the Poly entry.
+All 55 additions passed a second kernel replay. Both root replays passed.
+The Claims and AuditAll outputs match byte for byte across directories.
+1454 references to 1424 distinct declarations, spanning 86 items.
+69819 environment entries include 51273 theorem entries and 18546 other entries.
+Only propext, Quot.sound and Classical.choice occur as dependencies.
+The recheck log retains the original 32 records for unchanged audit programs.
+The new sectors.py run confirms all eight rational paths, 1112 core polygons,
+the parallel-strip witness data and the alternate exterior counts.
+11.03 covers the eight rows in section 12 under the recursive rule.
+11.04 covers the rational narrow trapezoid criterion in the Branch model.
+15.03 proves the global isolation of each box of 139 shapes in its sector.
+11.01, 11.02, 15.02, 16.01 and 17.01 gained partial proofs.
+The program counts are distinct from the Lean existence constructions.
+70 proved, 15 partial, 1 conditional count and 36 open. Total 122.
+Conformity to the manuscripts and independent review remain separate.
+
+SHA-256 for cross-checks
+76a8d34af3eff5b0896052e0750b585e4aa500661fd35549efba76af53b717d7  index/replay.csv
+65226c9306d385665de019c8ad61159c3e55577275027ae926b4c5d51b1854dc  index/Claims.txt
+207c88eba7c76491cb0ff3d319d9bfdae7570aad0062ffcbe34e47596e9baf14  index/declarations.csv
+9abbff004e872c169561954b7f15422a94291194675e555b711eb1785c712922  index/statements.csv
+7b85ad9bc4a5d6330e5e2abcefe94e792e3c080225342c8f9a37b98f7a1be233  index/outstanding-zh.csv
+b74ee6d5f7620407d43102dd291f08d077807cc7ce1ce552854f90179809ab07  index/release-zh.csv
+f771ad2db94024e247a47a2f92dd90cbe5c625fdc443d7954015c71e2aa53830  logs/replay58.log
+af9ad9be0568ef0d18b81f6a7fcf36c16d187a21a44051edd0401e69194e5fb0  logs/second58.log
+4524d7c1c6396231b921a4de4fea4528d392a9751242c3228188061a80008712  logs/recheck58.log
+b4980e42466921ad9ca28d12e8ed2535fb3d21cee90702bd47167f2e397d2ae1  logs/axioms58.log
+8c1ad8c56f8d86c26306f881fce25f8a8c153f55748e557a39f08b738b16614e  audit/Study11-15-Sectors.pdf
+dc5aec5bb232f96026b043b7c3417d2a3005a3375ba93f0bcef0fc37d1a8eb55  audit/Study11-15-Sectors.tex
+c24156afb1f95a0b4f0ff298422ffaa35eb317fd5516590abb926c0afd40823b  audit/SECTORS.md
+650872cd3340f8841d2001904f139028bf375945e2f1a4e54b482f73cc2d71f8  audit/sectors.py
+7fe07c16b2fc7a357c9bc1639d55ddef7c1286a91916bf42861f90549c8c0001  audit/sector15/eight.txt
+7e216c6f1c0d2a9368068bec5ad17d65a60d429c76084fc4624fec41fce7e614  audit/sector15/paths.txt
+b1bd2ffb159f33814dba97f04c97a6c59071c2ad7b97d55842ffee6a539dc3a3  audit/sector15/strips.txt
+e3db791b226a7df2303a632297485d30ec5a50426d5ca74921a2aacd06b02815  index/AuditAll.lean
+892652de9f61bc9fd2e1e8b69c8873d337ccb113af7fe2870b013a4dde2f5c69  index/Claims.lean
+0a29a2536b79f94ba07e073c300016ae8f0144d5dcc34bdd428d9e54eaf5055c  index/papers-zh.csv
+8d62f3ff829f477df4ab61ad4aaaab5be06b502013baba8973caf38f681c30ba  index/matched.tsv
+04e06d8b2b0e9ae25d12a907abb458f86cd12f2602daa1afca7b79ea300e57a1  src/Plus.lean
+15782426e18772dd08e99d161665bfb8e185426f2941fab66d0a48c5d88bce9d  src/Poly.lean
+363ae39d003b5c06b6fb4a373a04eb732189a72cdda8b356bf91a8d038ba66cf  verify.sh

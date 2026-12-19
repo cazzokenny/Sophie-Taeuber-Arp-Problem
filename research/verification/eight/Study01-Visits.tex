@@ -1,0 +1,186 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[left=23mm,right=23mm,top=24mm,bottom=23mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor,fancyhdr,tikz}
+\usepackage[T1]{fontenc}
+\usepackage[expansion=false]{microtype}
+\usepackage[bookmarks=false,hidelinks]{hyperref}
+\hypersetup{pdftitle={Arithmetic exclusions for eight tiles},pdfauthor={Hexagon Studies, private supplement}}
+\definecolor{fog}{HTML}{D6E5E4}\definecolor{clay}{HTML}{EB9D59}
+\definecolor{sand}{HTML}{F7E6C6}\definecolor{leaf}{HTML}{5AB887}
+\definecolor{water}{HTML}{5DA8E0}
+\definecolor{ink}{HTML}{183346}\definecolor{sea}{HTML}{006A61}
+\definecolor{warn}{HTML}{964A1F}\definecolor{shade}{HTML}{ECF5F1}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{sea} HEXAGON STUDIES \quad / \quad STUDY 01}
+\fancyhead[R]{\small\sffamily\color{ink} SUPPLEMENT \quad / \quad 19 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{warn} Private review \quad / \quad 5181-module edition}
+\fancyfoot[R]{\small\sffamily\bfseries\color{sea}\thepage\quad / \quad 6}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}\linespread{1.15}
+\newcommand{\head}[1]{\par{\Large\sffamily\bfseries\color{ink}#1\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\large\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\R}{\mathbb Z_{(p)}}
+\newcommand{\dx}{d_x}\newcommand{\dz}{d_z}
+\newcommand{\entry}[1]{\par\vfill{\color{sea}\hrule}\vspace{4pt}{\footnotesize\sffamily\color{sea} Lean 4.28.0 \quad #1\par}}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\newcommand{\boxx}{\mathcal{R}}
+\newcommand{\cf}[1]{{\color{sea}\bfseries #1}}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\raggedbottom
+\begin{document}
+\color{ink}
+\head{Arithmetic exclusions for eight tiles}
+{\large\sffamily\color{sea}Study 01 \quad / \quad Which tables have all their proofs?}\par
+\smallskip
+A regular hexagon of positive integral side is cut along triangular lattice lines into at least two convex lattice polygons of equal area. Congruent pairs, including reflected pairs, are forbidden. Earlier kernel proofs rule out two through six pieces and give a construction with nine. Here we continue the exclusion work at orders seven and eight.
+
+\sub{What has changed}
+The previous edition supplied proofs for every arithmetic request in the seven-tile list and $8{,}930$ in the eight-tile list. We add $1{,}751$ different eight-tile systems. Each now has a Lean proof excluding rational solutions. The count refers to positions in the fixed archive, starting at zero.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{lrrr}
+\hline
+ & Seven tiles & Eight tiles & Both\\ \hline
+Requested indices & $1{,}304$ & $15{,}056$ & $16{,}360$\\
+With proofs & $1{,}304$ & $10{,}681$ & $11{,}985$\\
+Still required & $0$ & $4{,}375$ & $4{,}375$\\
+Visits covered & $4{,}459$ & $27{,}469$ & $31{,}928$\\
+All visits & $4{,}459$ & $36{,}893$ & $41{,}352$\\ \hline
+\end{tabular}
+\end{center}
+
+\sub{A second count}
+A direction table may need several arithmetic entries. We prove a criterion for retaining a successful check when some of those entries are erased. The criterion lets us count tables for which every branch has arithmetic support. We also carry fourteen specific two-branch tables through the full geometric exclusion proof in the kernel.
+
+\sub{The remaining claim}
+For the least possible order $K$, the unconditional bounds remain
+$7\le K\le 9$. The two complete geometric checks still need kernel proofs. The side-$504$ realization is available. Its optimality is a separate question in Study 02.
+
+\entry{\id{Filter106.exactGap} and \id{Filter106.minimum}}
+\newpage
+\head{One reduction can serve several systems}
+A seven-variable entry encodes ordered area polynomials. To prove that they have no common rational zero it suffices to use selected consequences. The certificate must also show how the selected rows relate to the ordered system. Merely recognizing the shape of an equation would leave a gap.
+
+\sub{The transfer argument}
+Let $P_1,\dots,P_7$ denote the rows of one entry and put $P_8=-\sum_{i=1}^7P_i$. Another certificate excludes the simultaneous vanishing of $Q_1,\dots,Q_6$ on $\mathbb Q^6$. We choose an affine map $T\colon\mathbb Q^7\to\mathbb Q^6$ and six indices $i_j$ from $1,\dots,8$ and check the coefficient identities
+\[
+                 P_{i_j}(x)=Q_j(T(x))\qquad(1\le j\le 6).
+\]
+If $x$ were a zero of the original seven rows, then $T(x)$ would be a zero of all six reduced rows. This proves exclusion. The argument places no rank requirement on $T$. In particular it can ignore a coordinate.
+
+\sub{How the rows are checked}
+The extended list sums to zero, so replacing one row by the negative sum of the other seven recovers the missing equation. The checker reconstructs the archive order, including the omitted rows and variable order. An independent reader expands each substitution by multiplying out the homogeneous quadratic monomials.
+
+\begin{center}\renewcommand{\arraystretch}{1.28}
+\begin{tabular}{lrr}
+\hline
+Method & Elimination plans & New indices\\ \hline
+Six-variable reductions & $1{,}064$ & $1{,}712$\\
+Original ordered systems & $39$ & $39$\\ \hline
+Both & $1{,}103$ & $1{,}751$\\ \hline
+\end{tabular}\end{center}
+The reduced group uses $1{,}322$ affine substitutions. Row exchange occurs in $1{,}156$ reconstructions. All plans are checked in the kernel, including those selected after changing coordinates or permuting rows.
+
+\entry{\id{Pack104.family}, \id{Pack104.registerOk} and \id{L105.excludes}}
+\newpage
+\head{Two entries that travel together}
+The eight-tile trace for representative 84, ordinal 2715, uses a sign split. The full tree has two arithmetic leaves. Their archive indices are 10807 and 10808. Both entries admit a reduction that takes the last six coordinates in the ordered input. The resulting polynomials in one projection variable have degree 13.
+
+\sub{A short obstruction modulo five}
+Write $F_i(t)=\sum_{j=0}^{13}c_{ij}t^j$ for the resulting polynomials. Their coefficient vectors modulo five, in increasing order, are
+\[
+\begin{aligned}
+c_{1,*}&=(4,2,2,4,1,0,2,1,0,3,2,3,4,3),\\
+c_{2,*}&=(4,0,1,4,2,0,2,2,3,3,3,3,4,3).
+\end{aligned}
+\]
+Put $H_i(a,b)=\sum_j c_{ij}a^j b^{13-j}$. The projective line over the field of five elements has the six representatives in the header below.
+\begin{center}
+\renewcommand{\arraystretch}{1.37}\setlength{\tabcolsep}{8pt}
+\begin{tabular}{lcccccc}
+\hline
+ & $(0,1)$ & $(1,1)$ & $(2,1)$ & $(3,1)$ & $(4,1)$ & $(1,0)$\\ \hline
+$H_1$ & $4$ & $1$ & $3$ & $3$ & $4$ & $3$\\
+$H_2$ & $4$ & $4$ & $1$ & $3$ & $4$ & $3$\\ \hline
+\end{tabular}\end{center}
+A rational root in lowest terms would give a pair $(a,b)$ with $H_i(a,b)=0$ and at least one coordinate nonzero modulo five. Rescaling would force a zero in the table. The last column deals with denominators divisible by five. Neither branch admits a rational root.
+
+\sub{Connection to the original problem}
+The two reduction certificates use 27 and 29 row instructions. They prove that the selected polynomial vanishes at the projection of any solution. The table above verifies the last step of that argument. Lean checks both the elimination and the transfer to each original system.
+
+\entry{\id{Pack104.Swift005.core0}, \id{core1} and \id{Controls106.residues}}
+\newpage
+\head{An exact test for deleting entries}
+Write $B(i)$ for a database lookup, which may return no entry. For a predicate $f$ on archive indices define $B_f$ to agree with $B$ when $f(i)$ holds and to return no entry elsewhere. The matching test checks the complete area equations of a returned entry.
+
+\sub{Proposition}
+Fix the symmetry list, previously excluded tables, representative, direction table and ticket $p$. Let $K(p)$ be the list of indices at all arithmetic leaves of its decoded tree. A ticket for a linear calculation or a previously stored case contributes the empty list. Write $C(B,p)$ for acceptance with database $B$. Then
+\[
+  C(B_f,p)\quad\Longleftrightarrow\quad
+  C(B,p)\ \land\ \bigl(\forall i\in K(p),\ f(i)\bigr).
+\]
+
+\sub{Proof}
+At a leaf the matcher must find an entry. It can do this after restriction exactly when the original lookup succeeds, the original matching tests pass and the index is retained. A terminal inequality uses no entry. A forced sign step preserves its own test and takes the list of its child. At a split the matcher requires both children. Concatenating their lists expresses precisely that conjunction. This proves the assertion for the tree by induction.
+
+All preliminary geometry checks are independent of the database. A failed decoding is rejected by either checker, even though it has no readable keys. This accounts for the first conjunct on the right. The linear and stored cases follow directly from their definitions.
+
+Applying the equivalence at each row gives the analogous statements for an ordered block and a complete catalog, with concatenated lists of indices. The length tests on both sides agree. An extra ticket or a missing table still causes rejection. \hfill$\square$
+
+\sub{Consequence}
+For a successful ticket one may discard all entries except those actually visited. Exclusion proofs for the retained entries therefore suffice. The proof does not assume that all possible unrelated entries are correct.
+
+\entry{\id{Filter106.singleIff}, \id{diskIff}, \id{catalogIff} and \id{oneCatalog}}
+\newpage
+\head{From archive indices to direction tables}
+In edition 4492, the $214$ most frequently requested missing indices each occurred fourteen times. The new bank covers all of them. The independent trace reader finds $212$ singleton patterns and the one pair of indices on page 3. Each pattern occurs fourteen times. Hence
+\[
+\begin{aligned}
+\text{leaf visits}&=214\cdot 14=2{,}996,\\
+\text{distinct tables}&=(212+1)\cdot14=2{,}982.
+\end{aligned}
+\]
+Counting one table per visit would duplicate the fourteen instances of the pair. The full trace for each of those fourteen has now been proved in the kernel. Together with the previous 65 cases this gives 79 distinct direction tables with individual geometric proofs.
+
+\sub{Compiled cross-check}
+We replayed the complete catalogs with the new compact entries and the remaining external entries. On every area ticket we then removed all external entries, repeated the matching test, and compared the result with the condition on visited indices. Each result agreed with that condition. Of the $35{,}993$ eight-tile tables using arithmetic, $26{,}762$ retain all their entries, up from $20{,}622$.
+
+\begin{center}\renewcommand{\arraystretch}{1.27}
+\begin{tabular}{lrr}
+\hline
+Missing distinct indices & Edition 4492 & Edition 5181\\ \hline
+Zero & $20{,}622$ & $26{,}762$\\
+One & $15{,}204$ & $9{,}115$\\
+Two & $108$ & $77$\\
+Three & $0$ & $1$\\
+Four & $59$ & $38$\\ \hline
+\end{tabular}\end{center}
+Four other eight-tile area tickets use no arithmetic entry. Including these gives $26{,}766$ successful restricted checks in $35{,}997$ area tickets. The seven-tile run retains all $4{,}388$ area tickets and $4{,}459$ visits. These totals come from the archived traces.
+
+\entry{\id{Filter106.pairKeys}, \id{different}, \id{commonKeys} and \id{matchOne}}
+\newpage
+\head{What a proof of the minimum still needs}
+Let $R_7,R_8$ be the fixed request lists, $L$ the combined local bank and $M$ the new list of $4{,}375$ outstanding indices. The following equivalence is proved for every natural number $i$.
+\[
+ i\in M\quad\Longleftrightarrow\quad
+ i\in R_7\cup R_8\ \land\ i\notin\operatorname{dom}(L).
+\]
+The bank contains $12{,}005$ entries, including twenty outside the two lists. The $11{,}985$ entries in use cover $31{,}928$ visits. The remaining indices are all seven-variable systems with seven original equations. Of these indices $1{,}284$ occur once, $2{,}112$ twice and $979$ four times.
+
+\sub{Grouping the arithmetic conditions}
+The 180 masks in \id{RegionKeys} partition the eight-tile request list. Intersecting with $M$ leaves 35 nonempty groups, down from 38. Representatives 84, 2 and 11 have no remaining keys. In particular the 482 distinct requests of representative 84 include exactly the 214 frequent entries missing in edition 4492. The masks are compared with the full traces by an independent reader.
+
+\sub{Using the result}
+The first formulation asks for exclusion proofs for each entry supplied at an index of $M$, along with acceptance of both complete geometric catalogs. An absent reply cannot pass a leaf that requires it.
+
+The second formulation lets each representative use its own list of tickets. It suffices to prove the outside exclusions for the intersection of the visited indices with $M$ on that representative.
+
+\sub{Reproduction and attribution}
+The 5181-module package includes kernel logs, a theorem index and regeneration scripts. Executing the checks on $525{,}819$ tables across 198 representatives supplies a separate cross-check.
+
+{\small CazzoKenny directed the project and contributed the side-$504$ lead. GPT-6.3 Astra assisted with computation, Lean formalization and drafting. GPT-6.2 Sol contributed discussion and reading support.}
+
+\entry{\id{Filter106.exactBank}, \id{byTrace}, \id{minimum} and \id{byGroup}}
+\end{document}

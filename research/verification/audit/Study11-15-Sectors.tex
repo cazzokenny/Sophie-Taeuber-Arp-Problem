@@ -1,0 +1,189 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=23mm,right=23mm,top=24mm,bottom=23mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor,fancyhdr,tikz}
+\usepackage[T1]{fontenc}
+\usepackage[expansion=false]{microtype}
+\usepackage[bookmarks=false,hidelinks]{hyperref}
+\hypersetup{pdftitle={Narrow sectors and a box of 139 tiles},pdfauthor={Hexagon Studies, private supplement}}
+\definecolor{fog}{HTML}{D6E5E4}\definecolor{clay}{HTML}{EB9D59}
+\definecolor{sand}{HTML}{F7E6C6}\definecolor{leaf}{HTML}{5AB887}
+\definecolor{water}{HTML}{5DA8E0}
+\definecolor{ink}{HTML}{183346}\definecolor{sea}{HTML}{006A61}
+\definecolor{warn}{HTML}{964A1F}\definecolor{shade}{HTML}{ECF5F1}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{sea} HEXAGON STUDIES \quad / \quad STUDIES 11 AND 15}
+\fancyhead[R]{\small\sffamily\color{ink} PROOF SUPPLEMENT \quad / \quad 18 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{warn} Private review \quad / \quad 912-module edition}
+\fancyfoot[R]{\small\sffamily\bfseries\color{sea}\thepage\quad / \quad 5}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\linespread{1.22}
+\newcommand{\head}[1]{\par{\Large\sffamily\bfseries\color{ink}#1\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\large\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\R}{\mathbb Z_{(p)}}
+\newcommand{\dx}{d_x}\newcommand{\dz}{d_z}
+\newcommand{\entry}[1]{\par\vfill{\color{sea}\hrule}\vspace{4pt}{\footnotesize\sffamily\color{sea} Lean 4.28.0 \quad #1\par}}
+\newcommand{\note}[1]{\par{\small\sffamily\color{warn}#1\par}}
+\newcommand{\tagline}[1]{\par{\small\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\Pp}{119\,989\,756\,886\,297}
+\newcommand{\tile}{\mathcal A}
+\newcommand{\code}[1]{\texttt{#1}}
+\begin{document}
+\color{ink}
+\head{A narrow sector and a box of 139 tiles}
+\tagline{Study 11, Sections 10--15 \qquad Study 15, Sections 2 and 9--10}
+A recursive cut divides a single current region by a grid chord or by three rays at \(120^\circ\) from an interior point. In this supplement a box is a parallelogram with sides in two grid directions. Its coordinates use unit vectors at \(60^\circ\), so its coordinate area is the product of the side lengths.
+
+\sub{Two questions with different answers}
+Take the eight cycles listed in Study 11 and mark the sector of least depth in each. How small can the outer side \(N\) be if only this sector has to split recursively into equal units? And what happens if two congruent units are forbidden?
+\begin{center}
+\renewcommand{\arraystretch}{1.38}
+\begin{tabular}{@{}lr@{}}
+\hline
+\textbf{Condition on the marked sector}&\textbf{Outer side}\\\hline
+Repetitions allowed, exact minimum &\(122\,266\,682\,512\,971\,371\,872\)\\
+All shapes distinct, necessary lower bound &\(17\,057\,310\,915\,913\,135\,760\,424\)\\\hline
+\end{tabular}
+\end{center}
+The two numbers come from different rows. The first is attained on row one. The second is the smallest of eight necessary bounds. Its attainability remains open here.
+
+\sub{Where the sector comes from}
+Put \(P=\Pp\) and \(D=4P\). In the local frame of a side, let \(a,b,c\) be the preceding, current and following support depths at outer side \(s\). The sector is the intersection of three strips
+\[
+ s-b\le x\le s,\qquad
+ \max(-s,a-b-s)\le y\le b-c,\qquad
+ a-b\le x+y\le\min(s,s+b-c).
+\]
+Rotate the six such regions and add the central hexagon. For each row, the signed boundary check gives an exact seven-region cover at \(D\). Each area is a positive integral multiple of \(3D^2/P\). The sixth sector, in its own coordinates, has width \(48k\) and long base \(P+24k\).
+
+Positive integral dilation preserves coverage and weights. The same argument on the two original witnesses proves existence at every positive multiple of \(4P\) or \(5P\).
+\note{The converse in Study 11 A and the exhaustiveness assertion in B remain separate obligations. Every row-specific bound below uses the eight displayed inputs.}
+\entry{\code{Cycle11.construct} \quad \code{Cycle11.allFans} \quad \code{Narrow.checkedRow}}
+\newpage
+
+\head{When can a rational trapezoid split?}
+\tagline{11.04 \quad A criterion uniform in the prime and the weight}
+Let \(p\ge11\) be prime. Take even \(0<n<p\), integral \(1\le k<n/3\) and set
+\[
+ u=n/p,\qquad r=3k/n+n/(2p)>u,\qquad
+ T=\{0\le x\le u,\ 0\le y\le r-x\}.
+\]
+A unit has area \(3/p\). A compatible step assigns positive integral weights to its children. In the normalized rational cut model, no parallel base cut or full Y is compatible. A recursive refinement into units exists exactly when \(n^2<6p\).
+
+\sub{Two obstructions}
+A cut parallel to the bases would make
+\((6pk+n^2)^2-24pin^2\) a square for \(0<i<k\). Choose its square root with residue \(n^2\) modulo \(p\) and write it as \(n^2+2pv\). The bounds and divisibility give the integer
+\[
+ a=(v^2-9k^2)/n^2,\qquad -1<a<3,\qquad pa=3k-v-6i.
+\]
+Parity forces \(a\) even. Value zero gives an endpoint. Value two contradicts the equation modulo three.
+
+For a Y with apex \((s,t)\), first suppose \(t\le r-u\). The area equations force \(s=v/p\) for an integer \(0<v<n\), then \(p\mid v^2(n-v)\), impossible. Otherwise put \(U=pns,\ V=pn(r-t)\). The integrality lemma gives two integers
+\(X=V+U\) and \(Y=3(V-U)\). The equations become
+\[
+ XY=18jpn^2,\qquad
+ (3X-Y)(12pk+2n^2-X-Y)=72ipn^2 .
+\]
+Exactly one of \(X,Y\) is divisible by \(p\). In either order write the two factors as \(pL,2n^2-pZ\). The bounds \(0<Y<3X\) and \(3X+Y<6n^2\) give \(-2n^2<LZ<4n^2\). Since \(2n^2\mid LZ\), only two cases remain. For \(LZ=2n^2\), \(L=p+9j\) leads to a contradiction modulo three. The remaining possibility forces \(j=2e\) and \(n^2\mid27e(2k-3e)\), whose right side lies in \((0,9k^2]\).
+
+\sub{The surviving branch}
+A triangular child would require a rational square \(6i/p\) with \(0<i<p\). Thus a leg cut peels a box, preserving the height of the trapezoid. At weight one we need \(3/n+n/(2p)>n/p\). Conversely, this strict inequality permits \(k-1\) successive unit strips of width \(3/n\).
+\entry{\code{Narrow.narrow} \quad \code{Narrow.scaled} \quad \code{Narrow.exit} \quad \code{Narrow.terminal}}
+\newpage
+
+\head{Why repeated pieces become unavoidable}
+\tagline{11.03 \quad Theorem C on the eight cycles of Study 11, Section 12}
+A primitive depth forces \(N=4PR\) for some positive integer \(R\). Write \(W=48kR\), \(L=48R^2\) and \(\tile=LP\). At weight \(m\) a surviving trapezoid of height \(W\) and long base \(r\) satisfies
+\[
+ W(2r-W)=2m\tile .
+\]
+At \(m=1\), the integer \(r-W/2=RP/k\) forces \(k\mid R\). Conversely, if \(R=kS\), taking \(k-1\) strips with dimensions \(W\) and \(PS\) leaves a unit trapezoid. Thus the allowed sides for row \(k\), with repetitions, are precisely \(4PkS\), \(S\ge1\).
+
+\sub{Assume \(2kR<P\) and distinct terminal shapes}
+For a detached box, induction on its weight shows that it must be a unit. The two side-cut cases would give two unit boxes with a common side and equal areas. A third-direction chord gives two trapezoids with the same height. The local bounds exclude both Y positions and any subsequent parallel base cut. Following the leg cuts on both sides then leaves two terminal trapezoids of the same height and area, hence congruent.
+
+For example, at a candidate parallel cut the two area factorizations of twice the long base give
+\[
+ aP+2gL/a=cP+2iL/c,\qquad 0<i<g<k,\quad 0<a,c\le2R.
+\]
+The divisibility \(P\mid gc-ia\) and \(|gc-ia|<2kR<P\) force \(gc=ia\), hence \(a=c\) and \(g=i\). The impossible cases are excluded from their necessary equations alone. Their descendants may be arbitrary in the proof.
+
+Returning to the original trapezoid, two peeled unit boxes have equal dimensions. A nonrepeating tree would therefore have weight at most two, whereas every listed \(k\) is greater than three. Since \(P\) is odd, a nonrepeating refinement requires
+\[
+ \boxed{\quad N=4PkS,\qquad S\ge\left\lfloor P/(2k^2)\right\rfloor+1.\quad}
+\]
+\note{The proof only needs equal recorded dimensions to imply congruence. It applies to recursive cuts in the marked sector. The remaining six regions need no prescribed refinement.}
+\entry{\code{Narrow.eightScales} \quad \code{Narrow.Small.box} \quad \code{Narrow.frameBound} \quad \code{Narrow.theoremC}}
+\newpage
+
+\head{An isolated set of 139 shapes}
+\tagline{15.03 \quad The same construction method works on all eight inputs}
+At outer side one put \(\tile=3/P\). Peel a box of weight \(k-1\) and keep the unit trapezoid. The recorded steps reduce the box to weight 139. A step from \(m\) to \(z\) multiplies one side by \(z/m\) and sets aside a band of weight \(m-z\). Inside the distinguished box, take 136 alternating unit strips. The last box has weight three.
+
+\begin{center}
+\begin{minipage}{.43\linewidth}
+\centering
+\begin{tikzpicture}[x={(1.52cm,0)},y={(.76cm,1.31636cm)},line width=.85pt,line join=round]
+\filldraw[fill=sand] (0,0)--(1,0)--(1,2)--(0,3)--cycle;
+\filldraw[fill=fog] (1,0)--(2.25,0)--(2.25,2)--(1,2)--cycle;
+\filldraw[fill=shade] (1,2)--(2.25,2)--(2.25,3.33333)--(0,3.33333)--(0,3)--cycle;
+\draw[sea,line width=1.5pt] (0,3)--(1,2)--(2.25,2) (1,2)--(1,0);
+\fill[warn] (1,2) circle[radius=2pt];
+\node at (.46,1.22) {\small \(T\)};
+\node at (1.63,1) {\small \(B\)};
+\node at (1.36,2.7) {\small \(G\)};
+\node[below] at (1,0) {\small \(s\)};
+\node[right] at (2.25,2) {\small \(t\)};
+\end{tikzpicture}
+\end{minipage}
+\hfill
+\begin{minipage}{.53\linewidth}
+\textbf{The final Y.} For a recorded positive rational \(z_0\) use
+\[
+ s=12z_0/P,\quad t=\tile/s-s/2,
+\]
+\[
+ x=s+\tile/t,\qquad y=3\tile/x.
+\]
+The strict tests are \(0<s<x,\ t>0,\ s+t<y\). The trapezoid \(T\) has area \(st+s^2/2\), the box \(B\) has area \((x-s)t\), and the pentagon \(G\) occupies the remainder.
+\end{minipage}
+\end{center}
+\note{The illustration uses \(s=1,\ t=2,\ x=9/4,\ y=10/3\) for readability. All three displayed areas equal \(5/2\). The eight witnesses use their recorded rational dimensions.}
+
+\sub{Testing every outside piece}
+Split each outside band into equal parallel strips, choosing a direction that avoids the 137 inner box shapes. Clear all denominators. The invariant uses half-perimeter for boxes, height for trapezoids and a separate tag for the pentagon. A collision-free residue check modulo \(20011\) proves distinctness of the required labels. Each outside band contributes one representative to this check.
+
+The proof places the distinguished box inside the sector. It certifies recursive cuts, exact coverage of elementary triangles and equal cell counts for all \(k\) leaves. Each of the 139 inner shapes occurs exactly once in the whole sector. An outside band with at least two units gives a congruent pair.
+
+\entry{\code{Patch15.allDifferent} \quad \code{Lattice15.exactBox} \quad \code{Lattice15.actual139}}
+\newpage
+
+\head{Three ways to finish the sector}
+\tagline{Different outer cuts give different counts at the same weight}
+The previous construction isolates 139 shapes. An independent calculation also checks the original alternating cuts from Study 15, Section 10. Each of the \(b\) discarded bands then contributes exactly one surplus copy. The number of shapes in that construction is \(k-b\).
+\begin{center}
+\renewcommand{\arraystretch}{1.28}
+\setlength{\tabcolsep}{7pt}
+\begin{tabular}{@{}rrrrr@{}}
+\hline
+\textbf{Weight \(k\)}&\textbf{First \(S\)}&\textbf{Digits of \(N\)}&\textbf{Bands \(b\)}&\textbf{Classes \(k-b\)}\\\hline
+254\,744 &925&168&25&254\,719\\
+289\,779 &715&170&25&289\,754\\
+716\,677 &117&182&23&716\,654\\
+833\,152 &87&167&23&833\,129\\
+1\,198\,076 &42&163&23&1\,198\,053\\
+1\,575\,863 &25&186&21&1\,575\,842\\
+1\,657\,303 &22&181&21&1\,657\,282\\
+1\,692\,338 &21&164&21&1\,692\,317\\\hline
+\end{tabular}
+\end{center}
+\note{Column two gives the first \(S\) allowed by the necessary inequality on page 3. Column three gives the size of the parallel-strip witness on page 4. The last column is the separate alternating calculation. These columns describe different questions.}
+
+\sub{A third construction gives exactly \(k-1\) classes}
+Use \(S=(k-1)!\). Keep one unit trapezoid and alternately peel unit strips from the box of weight \(k-1\). The factorial supplies the divisibilities at every step. Initially precisely one side is divisible by \(P\). The two sides keep their divisibility types, since the shrinking factors have numerators and denominators strictly below \(P\).
+
+Two boxes of equal area and equal half-perimeter have the same unordered pair of side lengths. An earlier strip spans a side that is shortened at the next step. A later box cannot match that span in the same direction. Matching after a swap is excluded by divisibility. The final bisection leaves the only pair of copies.
+
+\sub{Which upper bounds remain?}
+Count full Ys and chords parallel to trapezoid bases. The factorial construction uses zero counted steps. A separate induction excludes perfection in the zero-step model after triangular children have been ruled out. The upper bounds allowing one, two or three counted steps remain open in the formalization of 15.02, 16.01 and 17.01.
+\entry{\code{Strip.zeroCase} \quad \code{Strip.sharp} \quad \code{Lattice15.almost} \quad Python \code{audit/sectors.py}}
+\end{document}

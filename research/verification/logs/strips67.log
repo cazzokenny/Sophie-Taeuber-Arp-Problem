@@ -1,0 +1,7 @@
+Square-class tests 512 survive mod 32 16 survive both 0
+All indexed width positions including the enlarged end 12326892
+Short root exclusions 12900 affine residues 305704
+Long bands 837 prime occurrences 61604 least endpoint slack 6
+General Y widths 144 batches 566 unpruned divisor count 7703960
+Divisors checked 467059 solvable congruences 307131 in-range numerators 0
+All strip checks passed.

@@ -1,0 +1,2 @@
+PASS. All rational roots, orders 3 through 34. {'spoke': 160, 'rim': 32, 'paired': 16}
+Finite check via the original balance equations. The rim polynomial uses the hub directly.

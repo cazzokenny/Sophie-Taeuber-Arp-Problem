@@ -1,0 +1,5 @@
+equal rank all within-group factors identical True instances 87
+strict all within-group factors identical False instances 197
+strict all within-group factors identical True instances 66
+PASS. Exact support matrix instances 350
+These test the linear algebra only. They need not be geometrically realizable tilings.

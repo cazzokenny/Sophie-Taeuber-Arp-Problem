@@ -1,0 +1,229 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[left=23mm,right=23mm,top=24mm,bottom=23mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor,fancyhdr,tikz}
+\usepackage[T1]{fontenc}
+\usepackage[expansion=false]{microtype}
+\usepackage[bookmarks=false,hidelinks]{hyperref}
+\hypersetup{pdftitle={Point addition and the two-descent table},pdfauthor={Hexagon Studies, private supplement}}
+\definecolor{fog}{HTML}{D6E5E4}\definecolor{clay}{HTML}{EB9D59}
+\definecolor{sand}{HTML}{F7E6C6}\definecolor{leaf}{HTML}{5AB887}
+\definecolor{water}{HTML}{5DA8E0}
+\definecolor{ink}{HTML}{183346}\definecolor{sea}{HTML}{006A61}
+\definecolor{warn}{HTML}{964A1F}\definecolor{shade}{HTML}{ECF5F1}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{sea} HEXAGON STUDIES \quad / \quad TWO-DESCENT}
+\fancyhead[R]{\small\sffamily\color{ink} SUPPLEMENT \quad / \quad 19 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{warn} Private review \quad / \quad 1070-module edition}
+\fancyfoot[R]{\small\sffamily\bfseries\color{sea}\thepage\quad / \quad 8}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\linespread{1.20}
+\newcommand{\head}[1]{\par{\Large\sffamily\bfseries\color{ink}#1\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\large\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\R}{\mathbb Z_{(p)}}
+\newcommand{\dx}{d_x}\newcommand{\dz}{d_z}
+\newcommand{\entry}[1]{\par\vfill{\color{sea}\hrule}\vspace{4pt}{\footnotesize\sffamily\color{sea} Lean 4.28.0 \quad #1\par}}
+\newcommand{\note}[1]{\par{\small\sffamily\color{warn}#1\par}}
+\newcommand{\tagline}[1]{\par{\small\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\Pp}{119\,989\,756\,886\,297}
+\newcommand{\tile}{\mathcal A}
+\newcommand{\code}[1]{\texttt{#1}}
+\begin{document}
+\color{ink}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\dd}{\mathcal D}
+\newcommand{\set}[1]{\left\{#1\right\}}
+\newcommand{\units}{\{1,2,3,6\}}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\Fq}{\mathbb F_q}
+\newcommand{\Dset}{\mathcal D}
+\newcommand{\sign}{\operatorname{sgn}}
+\tagline{STUDY 05 \qquad SECOND PROOF SUPPLEMENT \qquad 05.03--05.05, 05.08--05.09}
+\head{Point addition and the two-descent table}
+Fix a prime \(p\ge11\) and \(i,j\in\{1,2\}\). Write \(D=6p,\ A=iD,\ B=(i+j)D\).
+Two finite sets enter the argument for the curve
+\[
+ E=E_{ij}\colon\qquad Y^2=F(X)=X(X+A)(X+B).
+\]
+One is the quotient of its rational points by doubles. The other is a set of everywhere locally soluble diagonal coverings. We obtain an upper bound for the first set and an exact count for the second. Both results use the same table on page 7.
+
+\sub{The minimum in the plane}
+In lattice coordinates the regular hexagon \(H\) has area three. A rational parallelogram may be recursively cut by full chords parallel to the three grid directions. Let \(g(p)\) be the minimum number of pieces, at least two, when each has area \(3/p\) and no two are congruent. Nothing is required of the region outside this parallelogram. Then
+\[
+ \boxed{\quad g(p)=\min\{\,1+i+j:\operatorname{rank} E_{ij}(\QQ)>0\,\}.\quad}
+\]
+The empty set has minimum \(+\infty\). Requiring containment in \(H\) gives the same minimum for \(p\ge19\). The first supplement proved the geometric threshold in terms of three rational squares. Pages 2 and 3 supply the point group, the rank criterion and the bound on its quotient.
+
+\sub{What an entry means}
+An entry of four forces rank zero. An entry of eight bounds the rational quotient and counts eight locally soluble classes. Deducing positive rank from it requires a further hypothesis. The last page specifies that hypothesis and the outstanding identification with the cohomological Selmer group.
+
+\note{This supplement augments the private 39-study collection. It preserves the statements and attribution of the original manuscript. Proof names at the foot of each page refer to the bundled Lean sources.}
+\entry{Curve05.minFormula \quad Curve05.quotientBound \quad Local05.descentOrder}
+\newpage
+\head{1 \quad A chord law that includes tangencies}
+Let \(A,B\in\QQ\) with \(AB(A-B)\ne0\). Adjoin \(\OO\) as identity and reflect in the horizontal axis for inversion. Opposite points sum to \(\OO\). For other finite points \(P=(a,u)\), \(Q=(b,v)\), the slope \(m\) satisfies
+\[
+ m(b-a)=v-u,\qquad
+ m(u+v)=a^2+ab+b^2+(A+B)(a+b)+AB.
+\]
+For \(a\ne b\) the second equation follows by subtracting the cubic equations. For \(a=b\) it is the tangent rule, with \(2u\ne0\). Put
+\[
+ X_U=m^2-A-B-a-b,\qquad Y_U=-u-m(X_U-a).
+\]
+Factoring the cubic minus the squared line verifies \(U=P+Q\) on the curve. Rotating the three intersections and reflecting gives \((P+Q)+(-P)=Q\), including when the intersections coincide.
+
+\sub{The two parenthesizations}
+Write \(R=(c,w)\), \(V=Q+R\), with second slope \(n\). Identity and inverse cases follow from cancellation. If \(a=c\), use \(R=P\) or \(R=-P\). Suppose both inner sums are finite and \(a\ne c\). The two slope equations give
+\[
+ (n-m)\bigl(v+m(c-b)+w\bigr)=(c-a)(c-X_U).
+\]
+When \(m=n\), we get \(U=-R\) and \(V=-P\). Otherwise put \(s=(c-a)/(n-m)\). The two final slopes are \(s-m\) and \(s-n\). To justify the first when \(X_U=c\), the identity gives \(Y_U=w\). Substitution yields
+\[
+ 2sw=(c-a)(c-b),\qquad F'(c)=-2mw+(c-a)(c-b).
+\]
+Hence \(2w(s-m)=F'(c)\), precisely the missing tangent equation. The second collision follows by reversal. Both final abscissas equal \(b+s(s-m-n)\). Substitution into the two lines gives equal ordinates. This proves associativity without assuming the curve group law.
+\entry{Curve05.incidence \quad Curve05.collision \quad Curve05.commonHit \quad Curve05.associative}
+\newpage
+\head{2 \quad Rank, halving and the rational quotient}
+For the four curves of Study 05, the earlier doubling argument excludes finite order away from \(Y=0\). With the preceding law this leaves exactly
+\(\OO,(0,0),(-A,0),(-B,0)\), all killed by two. An infinite-order point embeds \(\ZZ\) by signed multiplication. Conversely an injection of a nonzero free abelian group supplies an infinite-order point. Thus positive rank is equivalent to the existence of a point with \(Y\ne0\), hence by the first supplement to a positive rational triple
+\[
+ y^2-x^2=A,\qquad z^2-x^2=B.
+\]
+When such triples exist, the possible first coordinates are dense in the positive reals. The geometric threshold at every integer bound now gives the minimum on page 1, including nonexistence.
+
+\sub{A rational half}
+Allow the three square roots either sign. The point
+\[
+ Q=\big((x+y)(x+z),\ (x+y)(x+z)(y+z)\big)
+\]
+satisfies \(X_{2Q}=x^2\). Its three shifted abscissas are the pairwise products of \(x+y,x+z,y+z\), all nonzero. In particular, a point with three square factors is a double, allowing a final negation. For a nonvertical line through \(P,Q\), evaluation at \(-r\), for \(r=0,A,B\), gives
+\[
+ (X_P+r)(X_Q+r)(X_{P+Q}+r)=\ell(-r)^2 .
+\]
+Thus equal nonzero squareclasses in the three positions imply \(P+Q\) is a double. The inverse case is immediate. Hence the two points agree modulo doubles.
+
+\sub{Why the bound has a factor of four}
+For each nontorsion \(P\) start with the three square factors of \(2P\). Reduce the common denominator of this particular triple and align the signs modulo \(p\). The three half-sums give an oriented code \((d,f,g)\) from the first supplement. The point \(Q\) above has labels \(df,dg,fg\). As \(2Q=\pm2P\), the class of \(P\) is that of \(Q\) plus a torsion class. Each code therefore covers at most four classes. The unit code covers torsion, whose four classes are distinct since no point has order four.
+\entry{Curve05.fullTorsion \quad Curve05.rankGaps \quad Curve05.image \quad Curve05.listed}
+\newpage
+\head{3 \quad Coverings with no bound on the coefficients}
+Use \(X/D\) as coordinate. Let \(\Dset_{ij}(p)\) consist of signed squarefree integers \((d,e,f)\) satisfying
+\[
+ de>0,\qquad f>0,\qquad def=6p\,b^2\quad(b\in\ZZ_{>0})
+\]
+and the following local condition. At every prime \(q\), for every \(n\ge1\), there are integers \(t,u,v,w\), at least one a unit modulo \(q\), satisfying
+\[
+ d u^2+i t^2=e v^2,\qquad
+ d u^2+(i+j)t^2=f w^2\pmod {q^n}.
+ \tag{1}
+\]
+The signs come from the two real components. In the scaled coordinate use \(1/2\) or \(-i-j/2\) as an interior witness. The product condition records the change by \(D\) in each of three coordinates. For squarefree coefficients it says that the sum of the three divisibility bits at each prime is odd exactly at \(2,3,p\). The Lean proof establishes both directions for locally soluble triples.
+
+\sub{Excluding every other prime}
+Suppose \(q\notin\{2,3,p\}\) divides a coefficient. It must divide exactly two. If \(t\) is a unit, reduction of (1) forces \(q\) to divide one of \(i,j,i+j\), impossible for \(q\ge5\). Otherwise the three terms \(du^2,ev^2,fw^2\) agree modulo \(q^2\). The coefficient prime to \(q\) forces its variable to be divisible by \(q\). All terms then vanish modulo \(q^2\), forcing the two remaining variables to be divisible by \(q\) as well. This contradicts primitivity.
+
+\sub{Completeness and uniqueness}
+The first two magnitudes are divisors of \(6p\), with the same sign. Parity determines the third magnitude. This gives \(2\cdot8^2=128\) candidates. Every solution recovers a unique candidate by dividing out \(p\) where it occurs. Distinct signed squarefree numbers represent distinct rational squareclasses. Indeed if \(d(a/b)^2=e\) in lowest terms, a prime dividing \(b\) forces its square to divide \(d\). Reversing the roles gives the same conclusion for the numerator.
+\entry{Local05.solubleIff \quad Local05.noFactors \quad Local05.parametrize \quad Local05.uniqueSquarefree}
+\newpage
+\head{4 \quad The two charts at \(2,3,p\)}
+Let \(q\) be one of these three primes. At least one coefficient is divisible by \(q\). If \(t\) is a unit, divide the three variables by \(t\) modulo every required power. In this chart we seek
+\[
+ X=d u^2,\qquad X+i=e v^2,\qquad X+i+j=f w^2.
+\]
+Here \(X\) denotes the scaled coordinate. If \(t\) is divisible by \(q\), the three terms agree modulo \(q^2\) and vanish modulo \(q\). They cannot vanish modulo \(q^2\) by primitivity and squarefreeness. All three coefficients are then divisible by \(q\) and \(u,v,w\) are units. This is the second chart. If unit-\(t\) solutions fail at any one precision, all higher precisions must use this second chart.
+
+\sub{The second chart}
+At \(2\), odd squares are \(1\bmod8\) and \(t^2\) is \(0\) or \(4\bmod16\). The test for even \(d,e,f\) is therefore
+\[
+ (e,f)\equiv(d,d)\quad\text{or}\quad
+ (e,f)\equiv(d+4i,d+4(i+j))\pmod {16}.
+\]
+At \(3\) the test is \(3\mid d\) and \(d\equiv e\equiv f\bmod9\). For sufficiency choose \(u=1\), with \(t=0\) or \(2\) at the first prime and \(t=0\) at the second. After cancelling the prime, lift the unit squares. No denominator bound is imposed in (1).
+
+\sub{The test at \(p\)}
+With just one multiple of \(p\), the first chart forces \(X\) to be the corresponding root modulo \(p\). Choose that root exactly and lift the two unit equations. The targets in the other positions are respectively
+\[
+ (i,i+j),\qquad (-i,j),\qquad (-(i+j),-j).
+\]
+The unit symbols must match the respective coefficients. When \(p\) divides all three, the first chart fails. In the second chart the three coefficients divided by \(p\) must have the same quadratic character. Taking \(t=0,\ u=1\) then suffices. The required symbols reduce to those of \(-1,2,3\).
+\entry{Local05.charts \quad Local05.modTwo \quad Local05.modThree \quad Local05.atP}
+\newpage
+\head{5 \quad Why finite precision suffices}
+For the first chart at 2, test \(X\) modulo \(128\). Apply the following rule to each coefficient and target pair \((d,x)\). Always accept \(x\equiv0\bmod32\) provisionally. Otherwise the permitted alternatives are
+\[
+\begin{array}{ll}
+ d\text{ odd}&x\equiv d\pmod 8,\quad x\equiv4d\pmod{32},
+                       \quad x\equiv16d\pmod{128},\\[2pt]
+ d\text{ even}&x\equiv d\pmod{16},\quad x\equiv4d\pmod{64}.
+\end{array}
+\]
+These follow by removing powers of four from the square of the variable. Away from the provisional case, division leaves a unit square condition modulo eight. A solution lifts one binary digit at a time. For an odd square root \(s\) correct its square by replacing \(s\) with \(s+2^{k-1}\) when lifting from \(2^k\) to \(2^{k+1}\), for \(k\ge3\).
+
+At 3 enumerate \(X\bmod9\). Provisionally accept \(x\equiv0\bmod9\). For a unit coefficient require \(x\equiv d\bmod3\), and otherwise require \(x\equiv d\bmod9\). The nonzero cases reduce to nonsingular unit equations. At any odd prime, the linear correction is possible because the derivative of the unit equation is invertible.
+
+\sub{Moving a near-root target}
+At most one target can be provisional. Replace it by zero, translating the other two by the same amount. At 2 their distances from the root are among \(\pm1,\pm2,\pm3,\pm4\). A change by a multiple of 32 preserves their valuations and their odd parts modulo 8. At 3 a change by a multiple of 9 preserves the corresponding unit information modulo 3. Thus the other two still lift, while the zero target has an exact solution.
+
+\sub{Why \(p\bmod24\) determines the row}
+An odd coefficient needs only its value modulo 8, an even one its value modulo 16. In the latter case the even multiplier absorbs the extra factor of two. Likewise a multiple of 3 needs its value modulo 9 and all others only modulo 3. Substituting \(p\bmod24\) for \(p\) preserves these tests. The symbols on page 5 depend on the same residue.
+\entry{Local05.liftTwo \quad Local05.center2 \quad Local05.center3 \quad Local05.attached}
+\newpage
+\head{6 \quad All other primes and the exact count}
+For a prime \(q\ge5\) outside the support, let \(\chi\) be the quadratic character on \(\Fq\), with \(\chi(0)=0\). Put \((a,b,c)=(\chi(d),\chi(e),\chi(f))\), and \(s=abc\). When all three signs agree use \(t=0\) in (1) and lift the unit equations. For mixed signs form the nonnegative weight
+\[
+ W_{abc}(x)=(1+a\chi(x))(1+b\chi(x+i))(1+c\chi(x+i+j)).
+\]
+For distinct shifts \(h,k\) we have \(\sum_x\chi(x+h)\chi(x+k)=-1\). Indeed translation and scaling give a common value \(C\) for distinct shifts. Summing over the second shift gives zero. The diagonal contributes \(q-1\), so \(C=-1\). The vanishing of the single character sum follows by multiplication by a nonsquare, whose existence follows from the monic polynomial root bound.
+
+The cubic terms for \(W_{abc}\) and \(W_{sss}\) agree. The pair coefficients sum to \(-1\) and \(3\), respectively. It follows that
+\[
+ \sum_x W_{abc}(x)=4+\sum_x W_{sss}(x)>0.
+\]
+Choose an \(x\) of positive weight. If a target vanishes modulo \(q\), take the corresponding integer root exactly. Every nonzero target now lifts, proving local solubility at every remaining prime.
+
+\sub{One table, two statements}
+Each entry \(N\) satisfies \(4\le\#(E(\QQ)/2E(\QQ))\le N=\#\Dset_{ij}(p)\). The code count on page 3 and the covering enumeration on pages 4--7 were evaluated separately in Lean.
+\[
+\renewcommand{\arraystretch}{1.08}
+\begin{array}{c|rrrr}
+ p\bmod24 &(1,1)&(2,2)&(1,2)&(2,1)\\ \hline
+1&32&16&16&16\\
+5&8&8&16&4\\
+7&4&8&8&8\\
+11&4&4&8&8\\
+13&8&8&4&4\\
+17&8&4&4&4\\
+19&4&4&8&8\\
+23&16&8&8&8
+\end{array}
+\]
+\entry{Local05.separate \quad Local05.mixed \quad Local05.allPrimes \quad Local05.descentExact}
+\newpage
+\head{7 \quad The comparison still needed}
+The finite counts above concern an explicit set defined over the integers. The original Proposition 05.08 names the cohomological group \(\operatorname{Sel}_2(E/\QQ)\). For any proposed family of groups \(S_{ij}\), the Lean theorem \code{withComparison} transfers the count given bijections
+\[
+ \Dset_{ij}(p)\longrightarrow S_{ij}.
+\]
+For the Selmer application, one must connect primitive solutions at every precision with local field points, identify the diagonal coverings with the corresponding cohomology classes, and check the local Kummer images. These comparisons remain outside the present formalization. The count alone does not supply them.
+
+\sub{The conditional corollary}
+The external hypothesis of 05.09 is used in the following form. For \(n=0,1\), order \(4\cdot2^n\) implies rank \(n\). The factor four accounts for the rational two-torsion. With this hypothesis for the explicit model, or with it for \(S_{ij}\) and the comparison above, Lean proves
+\[
+\begin{array}{c|c|l}
+ p\bmod24&g(p)&\text{reason}\\ \hline
+ 5,13,17 & 3 & N_{11}=8\\
+ 7,11,19 & 4 & N_{11}=4,\ N_{12}=8\\
+ 23 & 3\text{ or }4 & N_{12}=8\\
+ 1 & \text{no conclusion} & \text{all entries exceed eight}.
+\end{array}
+\]
+The contained version has the same alternatives except that \(p=11\) has no solution. The order-four exclusions are unconditional. The six explicit instances in the first supplement need no rank hypothesis.
+
+\sub{Independent computations}
+A separate program compares the original cubic and the scaled quadrics at 16 primes. All 24,576 local decisions agree. At \(p=73,\ i=j=1\) the first chart alone retains 15 candidates, while the complete count is 32. The program also checks 24,000 rational associativity examples and 240 character sums. These finite samples complement the general proofs.
+
+\note{Private work of CazzoKenny. GPT-6.3 Astra contributed proof development, formalization and drafting. GPT-6.2 Sol contributed ideas and reading support. All reviews recorded here are internal. The external criterion is the one cited in the original Study 05.}
+\entry{Local05.withComparison \quad Local05.conditionalChart \quad Local05.explicitChart}
+\end{document}

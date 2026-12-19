@@ -1,0 +1,513 @@
+study_items,module,theorem,line
+01.01 / 02.01,LinearForms,Linear78.valBasis,27
+01.01 / 02.01,LinearForms,Linear78.valAdd,33
+01.01 / 02.01,LinearForms,Linear78.termBound,42
+01.01 / 02.01,LinearForms,Linear78.valBound,53
+01.01 / 02.01,LinearForms,Linear78.valFixed,77
+01.01 / 02.01,LinearForms,Linear78.valCoord,78
+01.01 / 02.01,LinearForms,Linear78.valPlus,79
+01.01 / 02.01,LinearForms,Linear78.valSub,81
+01.01 / 02.01,LinearForms,Linear78.valTimes,83
+01.01 / 02.01,LinearForms,Linear78.holdsZero,99
+01.01 / 02.01,LinearForms,Linear78.positiveSum,102
+01.01 / 02.01,LinearForms,Linear78.impossible,117
+01.01 / 02.01,ReadCoordinates,Linear78.locEq,18
+01.01 / 02.01,ReadCoordinates,Linear78.interior,21
+01.01 / 02.01,ReadCoordinates,Linear78.xCoord,31
+01.01 / 02.01,ReadCoordinates,Linear78.yCoord,35
+01.01 / 02.01,ReadCoordinates,Linear78.valNormal,39
+01.01 / 02.01,ReadCoordinates,Linear78.flattenCongr,56
+01.01 / 02.01,ReadCoordinates,Linear78.locateAll,64
+01.01 / 02.01,ReadCoordinates,Linear78.siteAt,76
+01.01 / 02.01,ReadCoordinates,Linear78.valUpper,81
+01.01 / 02.01,ReadCoordinates,Linear78.valOffset,89
+01.01 / 02.01,ReadCoordinates,Linear78.valArc,98
+01.01 / 02.01,ReadCoordinates,Linear78.arcValid,102
+01.01 / 02.01,ReadCoordinates,Linear78.capValid,108
+01.01 / 02.01,ReadCoordinates,Linear78.segmentValid,115
+01.01 / 02.01,MixedCuts,Linear78.liftEdge,10
+01.01 / 02.01,MixedCuts,Linear78.liftDot,13
+01.01 / 02.01,MixedCuts,Linear78.liftArea,16
+01.01 / 02.01,MixedCuts,Linear78.evalTangent,19
+01.01 / 02.01,MixedCuts,Linear78.tangentBound,29
+01.01 / 02.01,MixedCuts,Linear78.atScale,43
+01.01 / 02.01,MixedCuts,Linear78.tangentValid,48
+01.01 / 02.01,MixedCuts,Linear78.widthBound,57
+01.01 / 02.01,MixedCuts,Linear78.spanValid,73
+01.01 / 02.01,Certificates,Linear78.pairResult,12
+01.01 / 02.01,Certificates,Linear78.givenSome,22
+01.01 / 02.01,Certificates,Linear78.safe,26
+01.01 / 02.01,Certificates,Linear78.safeSum,58
+01.01 / 02.01,Certificates,Linear78.reject,73
+01.01 / 02.01,Certificates,Linear78.retain,80
+01.01 / 02.01,Certificates,Linear78.remainder,91
+01.01 / 02.01,Certificates,Linear78.discharge,112
+01.01,Certificates,Linear78.smaller,120
+02.01,Certificates,Linear78.ninth,124
+02.01,GridProjection,Window80.project,15
+02.01,GridProjection,Window80.reduced,43
+02.01,GridProjection,Window80.gap,57
+02.01,GridProjection,Window80.index,78
+02.01,IntervalSound,Window80.possibleFence,8
+02.01,IntervalSound,Window80.impossible,21
+02.01,IntervalSound,Window80.valid,30
+02.01,IntervalSound,Window80.necessary,39
+02.01,IntervalSound,Window80.sufficient,54
+01.01 / 02.01,CycleRename,Rename79.place,20
+01.01 / 02.01,CycleRename,Rename79.labelAt,29
+01.01 / 02.01,CycleRename,Rename79.labelLt,33
+01.01 / 02.01,CycleRename,Rename79.unique,39
+01.01 / 02.01,CycleRename,Rename79.shiftLabel,44
+01.01 / 02.01,CycleRename,Rename79.cyclic,49
+01.01 / 02.01,CycleRename,Rename79.allNames,59
+01.01 / 02.01,CycleRename,Rename79.allBoxes,74
+01.01 / 02.01,CycleRename,Rename79.permute,80
+01.01 / 02.01,CycleRename,Rename79.sizePos,86
+01.01 / 02.01,CycleRename,Rename79.reindex,89
+01.01 / 02.01,CycleRename,Rename79.labels,107
+01.01 / 02.01,CycleRename,Rename79.happens,116
+01.01 / 02.01,CycleRename,Rename79.edgesSame,121
+01.01 / 02.01,CycleRename,Rename79.regular,132
+01.01 / 02.01,Branches,Batch79.branches,22
+01.01 / 02.01,Branches,Batch79.locate,30
+01.01 / 02.01,Branches,Batch79.findProof,43
+01.01 / 02.01,Branches,Batch79.assemble,61
+01.01 / 02.01,Branches,Batch79.direct,68
+01.01 / 02.01,Relabel,Rename79.transport,18
+01.01 / 02.01,Relabel,Rename79.run,55
+01.01 / 02.01,Relabel,Rename79.another,71
+01.01 / 02.01,DivideSearch,Batch79.prefixCover,15
+01.01 / 02.01,DivideSearch,Batch79.sections,44
+01.01 / 02.01,DivideSearch,Batch79.eitherWay,64
+01.01 / 02.01,DivideSearch,Batch79.usesPart,78
+01.01 / 02.01,DivideSearch,Batch79.pieces,88
+01.01 / 02.01,DivideSearch,Batch79.collect,96
+01.01 / 02.01,RimReduction,Rename79.checkSound,31
+01.01 / 02.01,RimReduction,Rename79.checkedCover,48
+01.01 / 02.01,RimReduction,Rename79.screen,51
+01.01 / 02.01,RimReduction,Rename79.eliminate,59
+01.01 / 02.01,RimReduction,Rename79.raiseFloor,66
+01.01,SevenCover,FourRim79.mapped,58
+01.01,SevenCover,FourRim79.cover,61
+01.01,K7D036,Cases79.K7D036.batch,324
+01.01,K7D036,Cases79.K7D036.clear,326
+01.01,K7D037Root,Cases79.K7D037Root.count,9
+01.01,K7D037P0C0,Cases79.K7D037P0C0.batch,452
+01.01,K7D037P0C2,Cases79.K7D037P0C2.batch,780
+01.01,K7D037P0C3,Cases79.K7D037P0C3.batch,418
+01.01,K7D037P0C4,Cases79.K7D037P0C4.batch,266
+01.01,K7D037P0,Cases79.K7D037P0.passed,13
+01.01,K7D037P1C0,Cases79.K7D037P1C0.batch,640
+01.01,K7D037P1C1,Cases79.K7D037P1C1.batch,493
+01.01,K7D037P1C2,Cases79.K7D037P1C2.batch,306
+01.01,K7D037P1C3,Cases79.K7D037P1C3.batch,333
+01.01,K7D037P1C4,Cases79.K7D037P1C4.batch,460
+01.01,K7D037P1C7,Cases79.K7D037P1C7.batch,447
+01.01,K7D037P1C8,Cases79.K7D037P1C8.batch,462
+01.01,K7D037P1,Cases79.K7D037P1.passed,16
+01.01,K7D037P2,Cases79.K7D037P2.batch,12
+01.01,K7D037P3C0,Cases79.K7D037P3C0.batch,453
+01.01,K7D037P3C2,Cases79.K7D037P3C2.batch,457
+01.01,K7D037P3C3,Cases79.K7D037P3C3.batch,349
+01.01,K7D037P3,Cases79.K7D037P3.passed,12
+01.01,K7D037P4,Cases79.K7D037P4.batch,12
+01.01,K7D037P5,Cases79.K7D037P5.batch,12
+01.01,K7D037P6,Cases79.K7D037P6.batch,12
+01.01,K7D037,Cases79.K7D037.clear,17
+01.01,K7D038Root,Cases79.K7D038Root.count,9
+01.01,K7D038P0,Cases79.K7D038P0.batch,12
+01.01,K7D038P1,Cases79.K7D038P1.batch,12
+01.01,K7D038P2,Cases79.K7D038P2.batch,12
+01.01,K7D038P3C0,Cases79.K7D038P3C0.batch,379
+01.01,K7D038P3C5,Cases79.K7D038P3C5.batch,419
+01.01,K7D038P3C9,Cases79.K7D038P3C9.batch,349
+01.01,K7D038P3C10,Cases79.K7D038P3C10.batch,304
+01.01,K7D038P3C11,Cases79.K7D038P3C11.batch,294
+01.01,K7D038P3C12,Cases79.K7D038P3C12.batch,464
+01.01,K7D038P3C13,Cases79.K7D038P3C13.batch,163
+01.01,K7D038P3C14,Cases79.K7D038P3C14.batch,503
+01.01,K7D038P3C15,Cases79.K7D038P3C15.batch,603
+01.01,K7D038P3C16,Cases79.K7D038P3C16.batch,250
+01.01,K7D038P3C19,Cases79.K7D038P3C19.batch,345
+01.01,K7D038P3,Cases79.K7D038P3.passed,20
+01.01,K7D038P4C0,Cases79.K7D038P4C0.batch,569
+01.01,K7D038P4C1,Cases79.K7D038P4C1.batch,542
+01.01,K7D038P4C2,Cases79.K7D038P4C2.batch,613
+01.01,K7D038P4C3,Cases79.K7D038P4C3.batch,391
+01.01,K7D038P4C4,Cases79.K7D038P4C4.batch,593
+01.01,K7D038P4,Cases79.K7D038P4.passed,14
+01.01,K7D038P5,Cases79.K7D038P5.batch,12
+01.01,K7D038P6C0,Cases79.K7D038P6C0.batch,404
+01.01,K7D038P6C1,Cases79.K7D038P6C1.batch,605
+01.01,K7D038P6C2,Cases79.K7D038P6C2.batch,748
+01.01,K7D038P6C3,Cases79.K7D038P6C3.batch,301
+01.01,K7D038P6C5,Cases79.K7D038P6C5.batch,460
+01.01,K7D038P6C8,Cases79.K7D038P6C8.batch,263
+01.01,K7D038P6,Cases79.K7D038P6.passed,15
+01.01,K7D038,Cases79.K7D038.clear,17
+01.01,K7D039,Cases79.K7D039.batch,67
+01.01,K7D039,Cases79.K7D039.clear,69
+01.01,K7D040,Cases79.K7D040.batch,779
+01.01,K7D040,Cases79.K7D040.clear,781
+01.01,FourRim,FourRim79.allClear,18
+01.01,FourRim,FourRim79.fiveOuter,29
+01.01,FourRim,FourRim79.twoInner,32
+01.01,FourRim,FourRim79.sevenJunctions,40
+01.01,FourRim,FourRim79.residual,48
+01.01,FourRim,FourRim79.enough,76
+01.01 / 02.01,SpokeBalance,Flux82.singleAxis,20
+01.01 / 02.01,SpokeBalance,Flux82.localCap,28
+01.01 / 02.01,SpokeBalance,Flux82.times,39
+01.01 / 02.01,SpokeBalance,Flux82.entry,45
+01.01 / 02.01,SpokeBalance,Flux82.ports,76
+01.01 / 02.01,SpokeBalance,Flux82.across,84
+01.01 / 02.01,SpokeBalance,Flux82.spoke,91
+01.01 / 02.01,SpokeBalance,Flux82.contribution,96
+01.01 / 02.01,SpokeBalance,Flux82.balance,112
+01.01 / 02.01,SpokeBalance,Flux82.cap,116
+01.01 / 02.01,JunctionBounds,Flux82.saturated,8
+01.01 / 02.01,JunctionBounds,Flux82.limits,19
+01.01 / 02.01,JunctionBounds,Flux82.atLeastFour,26
+02.01,JunctionBounds,Flux82.nineCase,35
+02.01,JunctionBounds,Flux82.coreEverywhere,56
+01.01 / 02.01,JunctionBounds,Flux82.countLabels,70
+02.01,QuadWords,Quads83.eqLen,6
+02.01,QuadWords,Quads83.rotate,35
+02.01,QuadWords,Quads83.centered,39
+02.01,QuadWords,Quads83.inLinks,61
+02.01,QuadWords,Quads83.cycleAll,69
+02.01,QuadWords,Quads83.consecutiveEverywhere,85
+02.01,K9D517,Cases79.K9D517.batch,90
+02.01,K9D517,Cases79.K9D517.clear,92
+02.01,QuadParity,Quads83.chainCons,10
+02.01,QuadParity,Quads83.startIn,13
+02.01,QuadParity,Quads83.noConsecutive,24
+02.01,QuadParity,Quads83.present,38
+02.01,QuadParity,Quads83.parity,54
+02.01,QuadParity,Quads83.sameCycle,72
+02.01,QuadParity,Quads83.transfer,83
+02.01,QuadParity,Quads83.even,99
+02.01,QuadParity,Quads83.odd,102
+02.01,QuadParity,Quads83.normal,105
+02.01,NineJunctions,Quads83.hasLabel,13
+02.01,NineJunctions,Quads83.allRim,22
+02.01,NineJunctions,Quads83.allQuads,41
+02.01,NineJunctions,Quads83.impossible,51
+02.01,NineJunctions,Quads83.fiveNodes,59
+02.01,NineJunctions,Quads83.nine,76
+01.01,SpanSearch,Blocks84.nextPair,32
+01.01,SpanSearch,Blocks84.menuOf,38
+01.01,SpanSearch,Blocks84.matchesRest,58
+01.01,SpanSearch,Blocks84.fromData,75
+01.01,SpanProof,Blocks84.spin3,9
+01.01,SpanProof,Blocks84.spin5,11
+01.01,SpanProof,Blocks84.origin,14
+01.01,SpanProof,Blocks84.edgePerm,45
+01.01,SpanProof,Blocks84.size,49
+01.01,SpanProof,Blocks84.lengthSum,58
+01.01,SpanProof,Blocks84.inside,74
+01.01,SpanProof,Blocks84.exactArcs,86
+01.01,SpanProof,Blocks84.covered,100
+01.01,SpanProof,Blocks84.transfer,115
+01.01 / 02.01,Excess,Flux82.refined,15
+01.01 / 02.01,Excess,Flux82.wordsTotal,28
+01.01 / 02.01,Excess,Flux82.bound,38
+01.01 / 02.01,Excess,Flux82.totalSize,45
+01.01 / 02.01,Excess,Flux82.smallValence,55
+01.01,CoreFour,Blocks84.hasLabel,14
+01.01,CoreFour,Blocks84.allRim,21
+01.01,CoreFour,Blocks84.shape,43
+01.01,CoreFour,Blocks84.reduction,68
+01.01,CoreFour,Blocks84.discard,82
+01.01,CoreFour,Blocks84.alternative,96
+01.01,K7D700Root,Cases79.K7D700Root.count,9
+01.01,K7D701Root,Cases79.K7D701Root.count,9
+01.01,K7D702Root,Cases79.K7D702Root.count,9
+01.01,Via7,Via7.encoded,31
+01.01,Via7,Via7.proof,33
+01.01,K8D700Root,Cases79.K8D700Root.count,9
+01.01,K8D701Root,Cases79.K8D701Root.count,9
+01.01,K8D702Root,Cases79.K8D702Root.count,9
+01.01,K8D703Root,Cases79.K8D703Root.count,9
+01.01,Via8,Via8.encoded,45
+01.01,Via8,Via8.proof,47
+01.01,K7D700P0,Cases79.K7D700P0.batch,12
+01.01,K7D700P1,Cases79.K7D700P1.batch,23
+01.01,K7D700P2,Cases79.K7D700P2.batch,23
+01.01,K7D700,Cases79.K7D700.clear,12
+01.01,K7D701P0,Cases79.K7D701P0.batch,12
+01.01,K7D701P1,Cases79.K7D701P1.batch,55
+01.01,K7D701P2,Cases79.K7D701P2.batch,12
+01.01,K7D701P3,Cases79.K7D701P3.batch,59
+01.01,K7D701P4,Cases79.K7D701P4.batch,66
+01.01,K7D701P5,Cases79.K7D701P5.batch,29
+01.01,K7D701P6,Cases79.K7D701P6.batch,17
+01.01,K7D701P7,Cases79.K7D701P7.batch,38
+01.01,K7D701P8,Cases79.K7D701P8.batch,112
+01.01,K7D701,Cases79.K7D701.clear,18
+01.01,K7D702P0,Cases79.K7D702P0.batch,12
+01.01,K7D702P1,Cases79.K7D702P1.batch,45
+01.01,K7D702P2,Cases79.K7D702P2.batch,12
+01.01,K7D702P3,Cases79.K7D702P3.batch,46
+01.01,K7D702P4,Cases79.K7D702P4.batch,66
+01.01,K7D702P5,Cases79.K7D702P5.batch,39
+01.01,K7D702P6,Cases79.K7D702P6.batch,12
+01.01,K7D702P7,Cases79.K7D702P7.batch,38
+01.01,K7D702P8,Cases79.K7D702P8.batch,73
+01.01,K7D702,Cases79.K7D702.clear,18
+01.01,K8D700P0,Cases79.K8D700P0.batch,12
+01.01,K8D700P1,Cases79.K8D700P1.batch,14
+01.01,K8D700P2,Cases79.K8D700P2.batch,20
+01.01,K8D700,Cases79.K8D700.clear,12
+01.01,K8D701P0,Cases79.K8D701P0.batch,12
+01.01,K8D701P1,Cases79.K8D701P1.batch,20
+01.01,K8D701P2,Cases79.K8D701P2.batch,14
+01.01,K8D701,Cases79.K8D701.clear,12
+01.01,K8D702P0,Cases79.K8D702P0.batch,12
+01.01,K8D702P1,Cases79.K8D702P1.batch,12
+01.01,K8D702P2,Cases79.K8D702P2.batch,12
+01.01,K8D702,Cases79.K8D702.clear,12
+01.01,K8D703P0,Cases79.K8D703P0.batch,12
+01.01,K8D703P1,Cases79.K8D703P1.batch,44
+01.01,K8D703P2,Cases79.K8D703P2.batch,12
+01.01,K8D703P3,Cases79.K8D703P3.batch,48
+01.01,K8D703P4,Cases79.K8D703P4.batch,43
+01.01,K8D703P5,Cases79.K8D703P5.batch,12
+01.01,K8D703P6,Cases79.K8D703P6.batch,12
+01.01,K8D703P7,Cases79.K8D703P7.batch,24
+01.01,K8D703P8,Cases79.K8D703P8.batch,58
+01.01,K8D703,Cases79.K8D703.clear,18
+01.01,SmallJunctions,Blocks84.sevenClear,15
+01.01,SmallJunctions,Blocks84.eightClear,23
+01.01,SmallJunctions,Blocks84.seven,34
+01.01,SmallJunctions,Blocks84.eight,42
+01.01,SmallJunctions,Blocks84.allOuter,50
+01.01 / 02.01,Filters,Screening85.complete,23
+02.01,ContactCheck,Ledger81.matched,25
+02.01,ContactCheck,Ledger81.every,37
+02.01,ContactCheck,Ledger81.finish,50
+02.01,Terminals00,Ledger81.valid0,12
+02.01,Terminals00,Ledger81.valid1,20
+02.01,Terminals00,Ledger81.valid2,28
+02.01,Terminals01,Ledger81.valid3,12
+02.01,Terminals01,Ledger81.valid4,20
+02.01,Terminals01,Ledger81.valid5,28
+02.01,Terminals02,Ledger81.valid6,12
+02.01,Terminals02,Ledger81.valid7,20
+02.01,Terminals02,Ledger81.valid8,28
+02.01,Terminals03,Ledger81.valid9,12
+02.01,Terminals03,Ledger81.valid10,20
+02.01,Terminals03,Ledger81.valid11,28
+02.01,Terminals04,Ledger81.valid12,12
+02.01,Terminals04,Ledger81.valid13,20
+02.01,Terminals04,Ledger81.valid14,28
+02.01,Terminals05,Ledger81.valid15,12
+02.01,Terminals05,Ledger81.valid16,20
+02.01,Terminals05,Ledger81.valid17,28
+02.01,Terminals06,Ledger81.valid18,12
+02.01,Terminals06,Ledger81.valid19,20
+02.01,Terminals06,Ledger81.valid20,28
+02.01,Terminals07,Ledger81.valid21,12
+02.01,Terminals07,Ledger81.valid22,20
+02.01,RecordLedger,Ledger81.counted,17
+02.01,RecordLedger,Ledger81.allSeen,19
+02.01,RecordLedger,Ledger81.used,22
+02.01,RecordLedger,Ledger81.confirmed,27
+02.01,RecordLedger,Ledger81.matchesAll,31
+02.01,RecordLedger,Ledger81.certificate,33
+02.01,RecordLedger,Ledger81.minimum,36
+01.01 / 02.01,FilteredSearch,Screening85.fourCase,16
+01.01 / 02.01,FilteredSearch,Screening85.survivesFilter,26
+01.01 / 02.01,FilteredSearch,Screening85.realized,51
+01.01 / 02.01,FilteredSearch,Screening85.search,74
+01.01,FilteredSearch,Screening85.smaller,84
+02.01,FilteredSearch,Screening85.coverage,97
+02.01,FilteredSearch,Screening85.nine,109
+02.01,IntervalExamples,Intervals86.passed0,46
+02.01,IntervalExamples,Intervals86.passed1,109
+02.01,IntervalExamples,Intervals86.passed2,172
+02.01,IntervalExamples,Intervals86.passed3,237
+02.01,IntervalExamples,Intervals86.passed4,302
+02.01,IntervalExamples,Intervals86.passed5,367
+02.01,IntervalExamples,Intervals86.passed6,430
+02.01,IntervalExamples,Intervals86.passed7,494
+02.01,IntervalExamples,Intervals86.passed8,575
+02.01,IntervalExamples,Intervals86.passed9,656
+02.01,IntervalExamples,Intervals86.passed10,737
+02.01,IntervalExamples,Intervals86.passed11,814
+02.01,IntervalExamples,Intervals86.passed12,894
+02.01,IntervalExamples,Intervals86.passed13,969
+02.01,IntervalExamples,Intervals86.passed14,1045
+02.01,IntervalExamples,Intervals86.passed15,1118
+02.01,IntervalExamples,Intervals86.passed16,1187
+02.01,IntervalExamples,Intervals86.passed17,1267
+02.01,IntervalExamples,Intervals86.passed18,1345
+02.01,IntervalExamples,Intervals86.passed19,1418
+02.01,IntervalExamples,Intervals86.passed20,1495
+02.01,IntervalExamples,Intervals86.passed21,1573
+02.01,IntervalExamples,Intervals86.passed22,1650
+02.01,IntervalExamples,Intervals86.passed23,1727
+02.01,IntervalExamples,Intervals86.allPassed,1731
+02.01,IntervalExamples,Intervals86.excluded,1735
+02.01,IntervalExamples,Intervals86.incomplete,1740
+02.01,IntervalExamples,Intervals86.otherHalf,1742
+02.01,ExtraLedger,Orbit87.valid0,13
+02.01,ExtraLedger,Orbit87.valid1,21
+02.01,ExtraLedger,Orbit87.valid2,29
+02.01,ExtraLedger,Orbit87.valid3,37
+02.01,ExtraLedger,Orbit87.valid4,43
+02.01,ExtraLedger,Orbit87.counted,46
+02.01,ExtraLedger,Orbit87.passed,48
+02.01,ExtraLedger,Orbit87.matchesAll,52
+02.01,ExtraLedger,Orbit87.both,54
+02.01,ExtraLedger,Orbit87.nine,57
+02.01,ExtraIntervals,Intervals87.passed0,78
+02.01,ExtraIntervals,Intervals87.passed1,143
+02.01,ExtraIntervals,Intervals87.passed2,205
+02.01,ExtraIntervals,Intervals87.passed3,267
+02.01,ExtraIntervals,Intervals87.passed4,329
+02.01,ExtraIntervals,Intervals87.passed5,411
+02.01,ExtraIntervals,Intervals87.passed6,494
+02.01,ExtraIntervals,Intervals87.passed7,577
+02.01,ExtraIntervals,Intervals87.passed8,660
+02.01,ExtraIntervals,Intervals87.passed9,743
+02.01,ExtraIntervals,Intervals87.passed10,826
+02.01,ExtraIntervals,Intervals87.passed11,900
+02.01,ExtraIntervals,Intervals87.passed12,974
+02.01,ExtraIntervals,Intervals87.passed13,1049
+02.01,ExtraIntervals,Intervals87.allPassed,1053
+02.01,ExtraIntervals,Intervals87.excluded,1057
+01.01,K8D037,Cases79.K8D037.batch,45
+01.01,K8D037,Cases79.K8D037.clear,47
+01.01,K8D041,Cases79.K8D041.batch,69
+01.01,K8D041,Cases79.K8D041.clear,71
+01.01,K8D043,Cases79.K8D043.batch,57
+01.01,K8D043,Cases79.K8D043.clear,59
+01.01,K8D045,Cases79.K8D045.batch,27
+01.01,K8D045,Cases79.K8D045.clear,29
+01.01,K8D046,Cases79.K8D046.batch,15
+01.01,K8D046,Cases79.K8D046.clear,17
+01.01,K8D047,Cases79.K8D047.batch,22
+01.01,K8D047,Cases79.K8D047.clear,24
+01.01,K8D048,Cases79.K8D048.batch,19
+01.01,K8D048,Cases79.K8D048.clear,21
+01.01,K8D049,Cases79.K8D049.batch,24
+01.01,K8D049,Cases79.K8D049.clear,26
+01.01,K8D051,Cases79.K8D051.batch,23
+01.01,K8D051,Cases79.K8D051.clear,25
+01.01,K8D053,Cases79.K8D053.batch,18
+01.01,K8D053,Cases79.K8D053.clear,20
+01.01,K8D054,Cases79.K8D054.batch,43
+01.01,K8D054,Cases79.K8D054.clear,45
+01.01,K8D055,Cases79.K8D055.batch,47
+01.01,K8D055,Cases79.K8D055.clear,49
+01.01,K8D057,Cases79.K8D057.batch,42
+01.01,K8D057,Cases79.K8D057.clear,44
+01.01,K8D058,Cases79.K8D058.batch,47
+01.01,K8D058,Cases79.K8D058.clear,49
+01.01,K8D059,Cases79.K8D059.batch,67
+01.01,K8D059,Cases79.K8D059.clear,69
+01.01,K8D329,Cases79.K8D329.batch,42
+01.01,K8D329,Cases79.K8D329.clear,44
+01.01,K8D333,Cases79.K8D333.batch,66
+01.01,K8D333,Cases79.K8D333.clear,68
+01.01,K8D335,Cases79.K8D335.batch,57
+01.01,K8D335,Cases79.K8D335.clear,59
+01.01,K8D337,Cases79.K8D337.batch,27
+01.01,K8D337,Cases79.K8D337.clear,29
+01.01,K8D338,Cases79.K8D338.batch,23
+01.01,K8D338,Cases79.K8D338.clear,25
+01.01,K8D339,Cases79.K8D339.batch,19
+01.01,K8D339,Cases79.K8D339.clear,21
+01.01,K8D340,Cases79.K8D340.batch,24
+01.01,K8D340,Cases79.K8D340.clear,26
+01.01,K8D341,Cases79.K8D341.batch,18
+01.01,K8D341,Cases79.K8D341.clear,20
+01.01,K8D342,Cases79.K8D342.batch,42
+01.01,K8D342,Cases79.K8D342.clear,44
+01.01,K8D343,Cases79.K8D343.batch,62
+01.01,K8D343,Cases79.K8D343.clear,64
+01.01,TreeBase,Tree88.size,37
+01.01,TreeBase,Tree88.allGroups,39
+01.01,TreeCover00,Tree88.batch0,8
+01.01,TreeCover01,Tree88.batch1,8
+01.01,TreeCover02,Tree88.batch2,8
+01.01,TreeCover03,Tree88.batch3,8
+01.01,TreeCover04,Tree88.batch4,8
+01.01,TreeCover05,Tree88.batch5,8
+01.01,TreeCover06,Tree88.batch6,8
+01.01,TreeCover07,Tree88.batch7,8
+01.01,TreeCover08,Tree88.batch8,8
+01.01,TreeCover09,Tree88.batch9,8
+01.01,TreeCover10,Tree88.batch10,8
+01.01,TreeCover11,Tree88.batch11,8
+01.01,TreeCover12,Tree88.batch12,8
+01.01,TreeCover13,Tree88.batch13,8
+01.01,TreeCover14,Tree88.batch14,8
+01.01,TreeCover15,Tree88.batch15,8
+01.01,TreeCover16,Tree88.batch16,8
+01.01,TreeCover17,Tree88.batch17,8
+01.01,TreeCover18,Tree88.batch18,8
+01.01,TreeCover19,Tree88.batch19,8
+01.01,TreeCover20,Tree88.batch20,8
+01.01,TreeCover21,Tree88.batch21,8
+01.01,TreeCover,Tree88.full,27
+01.01,TreeClear,Tree88.clear,30
+01.01,TreeProof,Tree88.impossible,10
+01.01,TreeProof,Tree88.fiveNodes,20
+01.01,TreeProof,Tree88.eight,37
+01.01,TreeProof,Tree88.reduce,46
+01.01,K7D004,Cases79.K7D004.batch,194
+01.01,K7D004,Cases79.K7D004.clear,196
+01.01,K7D005,Cases79.K7D005.batch,138
+01.01,K7D005,Cases79.K7D005.clear,140
+01.01,K7D006,Cases79.K7D006.batch,229
+01.01,K7D006,Cases79.K7D006.clear,231
+01.01,K7D007,Cases79.K7D007.batch,164
+01.01,K7D007,Cases79.K7D007.clear,166
+01.01,K7D008,Cases79.K7D008.batch,242
+01.01,K7D008,Cases79.K7D008.clear,244
+01.01,K7D009,Cases79.K7D009.batch,145
+01.01,K7D009,Cases79.K7D009.clear,147
+01.01,SevenEdge,Twin89.rightArea,12
+01.01,SevenEdge,Twin89.leftArea,18
+01.01,SevenEdge,Twin89.monotone,24
+01.01,SevenEdge,Twin89.unequal,30
+01.01,SevenEdge,Twin89.level,38
+01.01,SevenEdge,Twin89.impossible,49
+01.01,SevenPair,Twin89.split,14
+01.01,SevenPair,Twin89.decodePair,23
+01.01,SevenPair,Twin89.excluded,48
+01.01,K7D010,Cases79.K7D010.batch,180
+01.01,K7D010,Cases79.K7D010.clear,183
+01.01,K7D048,Cases79.K7D048.batch,177
+01.01,K7D048,Cases79.K7D048.clear,179
+01.01,K7D049,Cases79.K7D049.batch,140
+01.01,K7D049,Cases79.K7D049.clear,142
+01.01,K7D050,Cases79.K7D050.batch,226
+01.01,K7D050,Cases79.K7D050.clear,228
+01.01,K7D051,Cases79.K7D051.batch,159
+01.01,K7D051,Cases79.K7D051.clear,161
+01.01,K7D052,Cases79.K7D052.batch,227
+01.01,K7D052,Cases79.K7D052.clear,229
+01.01,LeafBase,Leaf89.size,24
+01.01,LeafBase,Leaf89.allGroups,26
+01.01,LeafCover00,Leaf89.batch0,8
+01.01,LeafCover01,Leaf89.batch1,8
+01.01,LeafCover02,Leaf89.batch2,8
+01.01,LeafCover03,Leaf89.batch3,8
+01.01,LeafCover04,Leaf89.batch4,8
+01.01,LeafCover05,Leaf89.batch5,8
+01.01,LeafCover06,Leaf89.batch6,8
+01.01,LeafCover,Leaf89.full,12
+01.01,LeafClear,Leaf89.fromDirect,19
+01.01,LeafClear,Leaf89.clear,24
+01.01,LeafProof,Leaf89.impossible,10
+01.01,LeafProof,Leaf89.fiveNodes,21
+01.01,LeafProof,Leaf89.seven,38
+01.01,LeafProof,Leaf89.reduce,47
+01.01 / 02.01,NodeFloor,NodeFloor90.minimum,10
+01.01 / 02.01,NodeFloor,NodeFloor90.contacts,19
+01.01 / 02.01,NodeFloor,NodeFloor90.trivalent,30
+01.01,NodeFloor,NodeFloor90.sevenRim,49
+01.01 / 02.01,NodeFloor,NodeFloor90.ranges,61

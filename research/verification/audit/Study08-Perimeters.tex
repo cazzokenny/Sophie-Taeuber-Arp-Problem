@@ -1,0 +1,202 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=23mm,right=23mm,top=24mm,bottom=23mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor,fancyhdr,tikz}
+\usepackage[T1]{fontenc}
+\usepackage[expansion=false]{microtype}
+\usepackage[bookmarks=false,hidelinks]{hyperref}
+\hypersetup{pdftitle={Perimeter coordinates and exchange ranks},pdfauthor={Hexagon Studies, private supplement}}
+\definecolor{fog}{HTML}{D6E5E4}\definecolor{clay}{HTML}{EB9D59}
+\definecolor{sand}{HTML}{F7E6C6}\definecolor{leaf}{HTML}{5AB887}
+\definecolor{water}{HTML}{5DA8E0}
+\definecolor{ink}{HTML}{183346}\definecolor{sea}{HTML}{006A61}
+\definecolor{warn}{HTML}{964A1F}\definecolor{shade}{HTML}{ECF5F1}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{sea} HEXAGON STUDIES \quad / \quad PERIMETER COORDINATES}
+\fancyhead[R]{\small\sffamily\color{ink} SUPPLEMENT \quad / \quad 18 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{warn} Private review \quad / \quad 960-module edition}
+\fancyfoot[R]{\small\sffamily\bfseries\color{sea}\thepage\quad / \quad 6}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\linespread{1.22}
+\newcommand{\head}[1]{\par{\Large\sffamily\bfseries\color{ink}#1\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\large\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\R}{\mathbb Z_{(p)}}
+\newcommand{\dx}{d_x}\newcommand{\dz}{d_z}
+\newcommand{\entry}[1]{\par\vfill{\color{sea}\hrule}\vspace{4pt}{\footnotesize\sffamily\color{sea} Lean 4.28.0 \quad #1\par}}
+\newcommand{\note}[1]{\par{\small\sffamily\color{warn}#1\par}}
+\newcommand{\tagline}[1]{\par{\small\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\Pp}{119\,989\,756\,886\,297}
+\newcommand{\tile}{\mathcal A}
+\newcommand{\code}[1]{\texttt{#1}}
+\begin{document}
+\color{ink}
+\head{A basis from the junctions}
+\tagline{Study 08.01 \quad Dimension of the signed support space}
+
+A dissection with \(n\) faces has \(n\) free signed readings after the junction equations have been imposed. The proof constructs coordinates over any field. Each column of the reconstruction uses integers only.
+
+\sub{Which diagram is the input?}
+Use coordinates \((x,y,-x-y)\) on the triangular grid. Keep distinct labels for distinct runs even when their lines coincide. Continue a straight run through each T. In the resolved disk, internal runs have two ends, a T supplies one stem end and a Y supplies three ends. The six corners have degree two. Let \(s,t,y\) count internal runs, stems and Y vertices. Slot zero is the common outer scale \(L\).
+
+\begin{center}
+\begin{tikzpicture}[scale=.87]
+\foreach \x/\ang/\pick/\name in {0/0/0/east,5.6/180/60/north}{
+\begin{scope}[shift={(\x,0)}]
+\foreach \a in {0,120,240} \draw[ink,very thick] (0,0)--(\a+\ang:1.26);
+\draw[sea,line width=2pt,->] (0,0)--(\pick:1.4);
+\fill[ink] (0,0) circle(2.3pt);
+\node[sea,right] at (\pick:1.48) {\small\sffamily \name};
+\end{scope}}
+\end{tikzpicture}
+
+{\small The highlighted ray in each of the two possible Ys increases \(2x+y\).}
+\end{center}
+Euler incidence gives \(6+y+t+n=6+s+t+1\). Counting the paired ends gives \(2s=3y+t\). Thus \(s+1=y+n\). These are integer equalities on a finite incidence list.
+
+\sub{Elimination without a rank assumption}
+Order Ys by decreasing height \(2x+y\), breaking ties arbitrarily. Only the order matters, so rational height labels suffice. Pick the increasing ray shown above. At its other end any Y has strictly greater height. The chosen run cannot occur in a later row. In particular all \(y\) chosen labels are distinct.
+
+Remove them, then visit the equations in reverse order. At each step set the pivot to minus the sum of the other two entries. Restriction to the \(n\) remaining labels and reconstruction are inverse linear maps. Filling a unit vector uses only negation and addition, which gives the integral basis.
+
+\note{Scope. The Lean input records a resolved disk with incidence and ordered ends. Constructing that record from raw polygons remains a separate geometric task.}
+\entry{\code{Perim08.Diagram.count}, \code{Diagram.coordinates}, \code{Diagram.dimension}}
+
+\newpage
+\head{Why the perimeters are coordinates}
+\tagline{Study 08.02 \quad From signed edges to the matrices used in 08.03}
+
+Let \(t_j\) be the upper readings in cyclic order \(x,x+y,y,-x,-x-y,-y\). The intersection of the neighbours at a missing direction sets \(t_j=t_{j-1}+t_{j+1}\). Write \(\ell_j=t_{j-1}+t_{j+1}-t_j\) for the directed side length. Indices are cyclic. For a single face set
+\[
+ w_j=t_j+t_{j+3},\quad P=w_0+w_1+w_2,\quad
+ u=(w_0+w_1-2w_2,w_0-w_1,\ell_0-\ell_3).
+\]
+Subtracting consecutive intersections recovers the lengths. The shoelace sum is \(2A=\sum_j t_j\ell_j\). Expansion in the six readings gives
+\[
+ 6(2A)+\|u\|_D^2=P^2,\qquad D=\operatorname{diag}(1,3,3).
+\]
+
+\sub{Cancellation with contacts}
+Each bank is an ordered chain of whole face edges on one support. Its signed lengths telescope to the directed displacement between the first and last endpoint. The opposite bank has the reverse endpoints and reverse parameter, and the support reading changes sign. Their two contributions to \(2A\) cancel even when the subdivisions differ. Each outer bank contributes \(L^2\). Summing gives
+\[
+                 \sum_i P_i^2=(6L)^2+\sum_i\|u_i\|_D^2.
+\]
+
+If all \(P_i=0\), every term on the right vanishes. The six length formulas force every whole side to collapse. The two banks have common endpoints. Each T is an endpoint on at least one bank, so paths of whole edges suffice to carry the collapsed boundary corner to every support. Its reading must be zero.
+
+\sub{Rationality and the complex equations}
+The input and output dimensions coincide. Elimination constructs the inverse, using only field operations on the entries. Thus rational inputs have rational inverse coordinates. Let \(A_iP=u_i\) and \(bP=6L\). Polarizing the displayed identity gives
+\[
+                  \sum_i A_i^{\mathsf T}D A_i+b^{\mathsf T}b=I_n .
+\]
+The resulting matrix data feed the existing theorem on real, simple roots for positive targets. This step imposes no geometric admissibility on a signed root.
+\note{Input. Signed readings must have the bank incidences and support paths recorded in \code{Atlas.fits}. No isometry, inverse or area sum is postulated.}
+\entry{\code{Perim08.Atlas.isometry}, \code{polarization}, \code{Atlas.signedArea}, \code{Atlas.realAndSimple}}
+
+\newpage
+\head{What crosses a cut}
+\tagline{Study 08.05 \quad An exact rank computation in split load coordinates}
+
+Choose a reference tile on each side of a nontrivial cut \(I\mid J\). Use a scalar mode \(\alpha\) transferring area between the references. Let \(u,v\) denote the remaining loads against their respective reference tiles. Write the motion as \(U+V\) with loads on \(I,J\) separately, normalizing \(L(U)=\alpha\), \(L(V)=-\alpha\). Write \(B_I\) for the bank difference on side \(I\) and \(M_I\) for the support pairing. Its diagonal is the sum of twice-areas.
+
+\sub{Stationary faces}
+For a positive face \(X\), stationarity of the area in direction \(W\) gives
+\(P_X P_W=\langle u_X,u_W\rangle_D\).
+Cauchy--Schwarz and \(P_X^2>\|u_X\|_D^2\) imply \(P_W^2\le\|u_W\|_D^2\), strictly if \(P_W\ne0\). Thus \(2A(W)\le0\) and equality forces \(P_W=u_W=0\), so all six length variations vanish. This argument works directly in rational coordinates.
+
+\sub{The kernel}
+Suppose \(B_I(U+V)=0\). Pair with \(U\) and \(V\) and cancel the common mixed entry by symmetry. The two diagonal entries agree. Since \(U\) has zero area derivatives on \(J\) and \(V\) on \(I\),
+\[
+ 0\le 6\alpha^2\le 6\alpha^2-\sum_{j\in J}2A_j(U)
+       =\sum_{i\in I}2A_i(V)\le0 .
+\]
+Consequently \(\alpha=0\) and both responses on the opposite side vanish. Conversely the two frozen lists give zero bank changes. For \(U\) this also uses cancellation of the complete boundary at fixed frame.
+
+\sub{A rank certificate and a witness}
+If the two response quotients have \(m,n\) independent coordinates, concatenate them after \(\alpha\). The resulting map is onto and has exactly the bank kernel. This proves \(\rho_I=1+m+n\). If every reference-pair exchange were silent, only the scalar column could survive. The nonzero minor on the next page therefore gives a pairwise exchange changing the other side.
+
+\sub{Exact checks on the recorded examples}
+The independent computation reconstructs the support and perimeter matrices from twelve nine-piece layouts of side 504 and one eleven-piece layout with a corner contact. The isometry holds on all thirteen. Two exact row reductions agree on all \(3\,060+1\,023=4\,083\) unordered cuts. The nine-piece tests use composite order and check the rank identity directly.
+\note{Still required. Build the split load data, signed pairing identities and path records for an arbitrary resolved dissection. This entry is kept partial.}
+\entry{\code{Cut08.Fits.kernel}, \code{Fits.rank}, \code{Fits.witness}, \code{Fits.cut}}
+
+\newpage
+\head{Two contacts and a prime divisor}
+\tagline{Study 36.01 \quad The lower bound in Study 08.05}
+
+Let the prime order be \(p\ge11\), let the integer weights have sum \(S\) and range \(D\), and suppose \(2D<p\). Assume the weighted response matrix on fixed-frame motions has rank at most one. Write \(K\) for its symmetric pairing and \(F\) for the unit frame. We prove \(p\mid S\) from the path records described below.
+
+\sub{The pole argument}
+Assume \(p\nmid S\). Choose any integral motion \(x\) with nonzero response. All columns are proportional to this response, including the response of \(X-F\). For its rational coefficient \(t\), symmetry and the weighted total area give
+\[
+ 6S=p(at^2+2bt+c),\quad
+ a=K(x,x),\quad b=M_w(F,x),\quad c=M_w(F,F).
+\]
+The coefficients are integral. Write \(t=u/v\) in lowest terms. Clearing denominators gives \(p\mid v\). Divide the cleared equation by \(p\) and reduce modulo \(p\) to obtain \(p\mid a\). For any other integral path motion \(y\), the vanishing minor gives \(K(x,y)^2=aK(y,y)\). Hence the integral mixed entry is divisible by \(p\) too.
+
+\sub{Path contacts}
+A contact of two paths occurs at an endpoint of one projected interval on the other. It lies at an extreme of their overlap. Distinct contact levels therefore give at most two signed weight differences. The same bound holds for translation against one path by the outer endpoint rule. Each pairing has magnitude at most \(2D<p\) and must vanish. Subtract the other paths from the translation to obtain \(K(x,x)=0\). If \(K\ne0\), a detecting path exists by the branch and run tests, contradicting rank one.
+
+\sub{The flat case}
+If \(K=0\), a weight change strictly inside a frame side forces the other endpoint onto a parallel side by the two translation equations. The first leg enters the disk, so the inward displacement must be two. The omitted coordinate starts strictly above \(-1\), increases by the path length and ends at most at one. This is impossible. Each of the six weighted lengths is integral, so \(6S/p=2M_w(F,X)-c\) is integral, a contradiction.
+\note{Still required. Realize the path incidences, unit speeds and outer translation equations from the resolved diagram. Indicator weights then give a nonzero minor.}
+\entry{\code{Boundary36.pole}, \code{Counter.forcedFlat}, \code{Resolved.weighted}, \code{Resolved.indicator}}
+
+\newpage
+\head{Scaling a single exchange}
+\tagline{Study 37.01 \quad Integral quadratic values and a common multiplier}
+
+Let \(H=S\cup T\) be neighbouring receivers with \(s\) tiles in total. Work in the three-dimensional rational quotient by the two internal motion spaces. Unit cycles span this quotient. Two independent boundary pairing rows \(f,g\) vanish on the exchange. Write \(a=Q_S(W)\) and \(b=M_S(X,W)\ne0\).
+
+\sub{Local constants with missing directions}
+On one face let \(\epsilon_j\) equal one at a missing direction and zero elsewhere. The two unit readings \(u_j,v_j\) are integral, each of magnitude at most \(1+\epsilon_j\). At a missing direction the length is zero. At each present direction bound the two neighbouring readings and subtract the centre reading. Together these give
+\[
+ |u_j(v_{j-1}+v_{j+1}-v_j)|
+ \le 3+\epsilon_{j-1}+\epsilon_{j+1}-3\epsilon_j.
+\]
+Summing the right side gives \(18-\sum_j\epsilon_j\). For the mixed pairing with \(X\), an actual length is at most two and a missing length is zero. Its contribution over a face is at most twelve in absolute value.
+
+\sub{A single multiplier for both estimates}
+Select three unit cycles by testing the span successively against linear functionals. The determinant is nonzero. Cramer's rule transfers the exchange to this basis and the two pairing rows remain independent. In this basis both rows have integer entries bounded by \(18s\) in magnitude.
+
+Their cross product is nonzero, with integral coefficients bounded by \(2(18s)^2=648s^2\). It lies on the same rational line as \(W\), so it equals \(tW\) for one nonzero rational \(t\). The sum of absolute coefficients is at most \(1944s^2\). Applying the local estimates to the Gram entries and mixed row gives
+\[
+ \begin{aligned}
+  t^2 a &\in\mathbb Z,& |t^2 a| &\le18s(1944s^2)^2=68\,024\,448s^5,\\
+  && |t b| &\le12s(1944s^2)=23\,328s^3 .
+ \end{aligned}
+\]
+Both coefficients are below \(10^8\). The argument includes \(a=0\).
+\note{Still required. Derive the three-dimensional quotient, cycle generation and independent pairing rows from the hypotheses on receivers. The bound on the full induced path is a separate statement.}
+\entry{\code{Exchange37.Piece.eighteen}, \code{spans.select}, \code{QuotientData.integerWitness}}
+
+\newpage
+\head{How one counted cut is tested}
+\tagline{Studies 15--17 \quad The finite premise and the early positions}
+
+Take any of the eight sector weights \(k\) from Study 15, with \(P=\Pp\). Count full Ys and cuts parallel to the bases of a trapezoid. At zero counted cuts the old construction attains \(k-1\) classes. At one such cut the new proof assumes all labels distinct and follows the unique active branch of the normalized trace.
+
+\sub{Six tests per position}
+The zero-count subtrees force a box starting at \(m=k-1\) or \(k-2\) and alternating unit strips. The width parameter \(a/b\) starts at \(k/1\). When a step shortens the width at remaining weight \(r\), multiply the parameter by \((r-1)/r\). The other direction leaves it unchanged. Put \(D=24a^2\) and \(C=Pb^2\). The last counted event requires a fraction \(0<z<1\) satisfying one of
+\[
+\begin{array}{lll}
+ \text{full Y}& Dz^2(1-z)=C(j-(1+j)z),&j=1,2,\\
+ \text{base cut}& Dz(1-z)=C(i-(i+j)z),&i,j=1,2 .
+\end{array}
+\]
+At a prime \(q>\max(k,24)\) with \(q\nmid P\), the leading coefficient is a unit. The denominator of a reduced solution cannot vanish modulo \(q\). Lean proves that failure of the corresponding residue test therefore excludes a rational solution.
+
+\sub{What the separate computation checked}
+All 32 paths together have \(32\,871\,648\) positions, or \(197\,229\,888\) tests per run. A bit tracks each case while additional primes remove possibilities.
+\begin{center}
+\begin{tabular}{rrrr}
+\hline
+Start above & Primes used & Last prime & Positions left\\ \hline
+\(1\,800\,000\)&47&\(1\,800\,637\)&0\\
+\(2\,250\,000\)&51&\(2\,250\,923\)&0\\ \hline
+\end{tabular}
+\end{center}
+\note{The two runs use the same C++ implementation on disjoint prime ranges. The finite premise \code{Cleared} has no Lean certificate yet.}
+
+\sub{A separate unrestricted prefix bound}
+For a first Y with positive child weights and arbitrary later cuts, write \(z=u/v\) in lowest terms. The cubic forces \(P\mid(v-u)\) and \(v^2\mid24a^2\). Thus \(P^2<24a^2\) for any such prefix. This rules out prefixes with zero or one shortening. At least three strips must precede that Y, or four if the first preserves the width. The full interval test is outstanding.
+\entry{\code{Count15.criterion}, \code{Count15.early}, \code{Count15.firstY}}
+\end{document}

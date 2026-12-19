@@ -1,0 +1,16 @@
+\head{Verification and provenance \quad / \quad 3 of 3}
+{\Large\bfseries The outer sides provide the obstruction\par}
+
+There is a way to see the obstruction without eliminating any internal line intercept. Orient the boundary cyclically. At each of its three contact points let the preceding boundary arc have signed length $b_{i-1}$ and the next arc have length $a_i$, in the unit of the corresponding side vector. Translating an intercept changes these two numbers by opposite amounts. Hence the three sums are equal, even for the negative frame. The three linear functionals in the proof have coefficient vectors whose signed sum vanishes on precisely these variations and also vanishes on a uniform rescaling.
+
+For a separate check, in the basis of the two outer directions write the third edge as a scalar multiple of $r_{i+1}$. Imposing closure and calculating the area by a diagonal gives, in order,
+\[
+ 9Q_i=-5a^2+8ab+4b^2,\quad
+ -20a^2+8ab+b^2,\quad
+ -2a^2+2ab+4b^2 .
+\]
+The determinants of the pairs of linear forms, omitting the harmless factor two, have absolute values $12,12,3$. Their inverse images of the first and third quadrants are nonempty convex open sets, and no continuous path of positive area can move between them. This explains why a sign test on a single factor detects the orientation of an entire closed path, even if its vertices cross.
+
+Each forbidden corner pattern leaves two formal choices for the centre. Thus at least four of the sixteen labels are impossible. We need no assertion about how many of the other labels occur. Kenyon's statement refers to maximal segments and the bounded quadrilateral faces of the incidence graph. The counterexample concerns existence in Conjecture 4.5 as printed on p.~100. No priority claim is intended.
+
+\par\vfill{\small\textbf{Contributions and review.} CazzoKenny directed the investigation, set the research questions and requested an audit. GPT-6.3 Astra developed the project arguments and initial drafts. GPT-6.2 Sol in Chat mode suggested ideas and helped him interpret the drafts. The review here is a second AI-assisted derivation of the stated steps. It carries no claim of external peer review. See the accompanying ledger for the precise Lean statements.\par}

@@ -1,0 +1,5 @@
+All 4376 raw rotations and solutions matched, including manifest indices.
+Order counts [(7, 8), (10, 3), (11, 24), (12, 5), (13, 8), (14, 8), (15, 36), (16, 37), (17, 75), (18, 100), (19, 220), (20, 374), (21, 573), (22, 1070), (23, 1835)]
+Verified 4376 packed layouts. Unaligned [(20, 10), (20, 10), (22, 18)]
+Nine-tile step, 2006-digit scale, all vertical slabs verified.
+This checks the supplied list. Generation completeness is a separate statement.

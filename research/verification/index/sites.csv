@@ -1,0 +1,652 @@
+study,file,line,type,heading
+01,revision/papers/01-Nine.tex,42,section,The minimum number of pieces
+01,revision/papers/01-Nine.tex,69,subsection,Coordinates
+01,revision/papers/01-Nine.tex,88,section,An explicit upper bound
+01,revision/papers/01-Nine.tex,166,section,Structure of a hypothetical partition
+01,revision/papers/01-Nine.tex,185,subsection,Counting interfaces
+01,revision/papers/01-Nine.tex,233,subsection,Opposite regions of a double Y
+01,revision/papers/01-Nine.tex,253,section,Two separators that cannot occur
+01,revision/papers/01-Nine.tex,347,subsection,At least four spokes
+01,revision/papers/01-Nine.tex,391,section,Enumeration of the connected maps
+01,revision/papers/01-Nine.tex,449,subsection,Linear parameters and boundary arcs
+01,revision/papers/01-Nine.tex,479,section,Mixed area and congruence
+01,revision/papers/01-Nine.tex,523,subsection,Rigidity for a fixed map
+01,revision/papers/01-Nine.tex,600,subsection,Integer certificates for inequalities
+01,revision/papers/01-Nine.tex,624,section,Exact equations and the finite counts
+01,revision/papers/01-Nine.tex,682,section,Rational obstructions and verification
+01,revision/papers/01-Nine.tex,690,subsection,Producing consequences
+01,revision/papers/01-Nine.tex,707,subsection,One variable
+01,revision/papers/01-Nine.tex,717,subsection,An eigenvalue test
+01,revision/papers/01-Nine.tex,748,subsection,Positivity certificates
+01,revision/papers/01-Nine.tex,783,section,A worked eight-piece elimination
+01,revision/papers/01-Nine.tex,844,section,Reproduction and cross-checks
+01,revision/papers/01-Nine.tex,864,subsection,What the verifier reads
+01,revision/papers/01-Nine.tex,875,subsection,A second test of the exceptional systems
+01,revision/papers/01-Nine.tex,884,subsection,Scope
+02,revision/papers/02-Side504.tex,42,section,Statement and coordinates
+02,revision/papers/02-Side504.tex,78,section,The twelve constructions
+02,revision/papers/02-Side504.tex,147,subsection,Direct verification
+02,revision/papers/02-Side504.tex,158,section,Separators and junctions
+02,revision/papers/02-Side504.tex,173,subsection,The interface graph
+02,revision/papers/02-Side504.tex,249,section,Reduction to one connected component
+02,revision/papers/02-Side504.tex,269,subsection,Costs three and five
+02,revision/papers/02-Side504.tex,292,subsection,Costs four and four
+02,revision/papers/02-Side504.tex,299,subsection,The number of spokes
+02,revision/papers/02-Side504.tex,325,section,Enumerating the layouts
+02,revision/papers/02-Side504.tex,326,subsection,A disk with the cells as vertices
+02,revision/papers/02-Side504.tex,347,subsection,Enumerating disks by recursion
+02,revision/papers/02-Side504.tex,375,subsection,Directions and turns
+02,revision/papers/02-Side504.tex,393,subsection,Boundary arcs
+02,revision/papers/02-Side504.tex,419,section,Necessary inequalities
+02,revision/papers/02-Side504.tex,449,subsection,Mixed areas
+02,revision/papers/02-Side504.tex,491,section,Excluding rational coordinates
+02,revision/papers/02-Side504.tex,522,subsection,Finding the integer combinations
+02,revision/papers/02-Side504.tex,536,subsection,Results
+02,revision/papers/02-Side504.tex,600,subsection,Scope and provenance
+02,revision/papers/02-Side504.tex,606,section,The minimizers and reproducibility
+02,revision/papers/02-Side504.tex,615,subsection,Reproducing the proof
+03,revision/papers/03-Quadratic.tex,44,section,The set of possible piece counts
+03,revision/papers/03-Quadratic.tex,79,section,The geometry of the five regions
+03,revision/papers/03-Quadratic.tex,127,subsection,Choice of parameters for the uniform construction
+03,revision/papers/03-Quadratic.tex,144,subsection,How the parameters arise
+03,revision/papers/03-Quadratic.tex,155,section,Alternating cuts and their validity
+03,revision/papers/03-Quadratic.tex,230,section,Why the pieces do not repeat
+03,revision/papers/03-Quadratic.tex,296,subsection,An explicit scale for the uniform case
+03,revision/papers/03-Quadratic.tex,313,section,A separate certificate for 27 pieces
+03,revision/papers/03-Quadratic.tex,396,section,Examples and checks
+04,revision/papers/04-Coarsenings.tex,47,section,The piece counts
+04,revision/papers/04-Coarsenings.tex,93,section,Four constructions
+04,revision/papers/04-Coarsenings.tex,133,section,The geometry of small coarsenings
+04,revision/papers/04-Coarsenings.tex,172,subsection,Two linked junctions
+04,revision/papers/04-Coarsenings.tex,191,section,Classification of compatible double Ys
+04,revision/papers/04-Coarsenings.tex,363,section,Which interface graphs must be tested?
+04,revision/papers/04-Coarsenings.tex,445,section,"Reduction for 10, 11 and 13 pieces"
+04,revision/papers/04-Coarsenings.tex,459,subsection,Excluding a full Y
+04,revision/papers/04-Coarsenings.tex,486,subsection,Excluding a chord in the hexagon
+04,revision/papers/04-Coarsenings.tex,499,subsection,Finishing the reduction
+04,revision/papers/04-Coarsenings.tex,518,section,Exact enumeration
+04,revision/papers/04-Coarsenings.tex,523,subsection,Directions and faces
+04,revision/papers/04-Coarsenings.tex,554,subsection,Area equations
+04,revision/papers/04-Coarsenings.tex,580,subsection,The small parents
+04,revision/papers/04-Coarsenings.tex,608,subsection,Five weighted regions in the hexagon
+04,revision/papers/04-Coarsenings.tex,649,section,Rational cutting instructions
+05,revision/papers/05-PrimeCuts.tex,51,section,The problem and the normalization
+05,revision/papers/05-PrimeCuts.tex,88,section,An adjacency condition at every prime
+05,revision/papers/05-PrimeCuts.tex,141,section,The parallelogram problem
+05,revision/papers/05-PrimeCuts.tex,164,subsection,Three squares
+05,revision/papers/05-PrimeCuts.tex,200,subsection,From a cut tree to a triple
+05,revision/papers/05-PrimeCuts.tex,269,section,A squareclass sieve modulo 24
+05,revision/papers/05-PrimeCuts.tex,394,subsection,When the table proves existence
+05,revision/papers/05-PrimeCuts.tex,456,subsection,The congruent number problem detects a difference
+05,revision/papers/05-PrimeCuts.tex,505,subsection,What changes if a junction is allowed?
+05,revision/papers/05-PrimeCuts.tex,528,section,Junctions spanning the hexagon
+05,revision/papers/05-PrimeCuts.tex,546,subsection,One or two junctions
+05,revision/papers/05-PrimeCuts.tex,716,subsection,Three junctions
+05,revision/papers/05-PrimeCuts.tex,895,section,Parallelograms in a full Y
+05,revision/papers/05-PrimeCuts.tex,940,section,Which interface graphs must be tested?
+05,revision/papers/05-PrimeCuts.tex,1047,section,The count seventeen
+05,revision/papers/05-PrimeCuts.tex,1106,section,Exact enumeration
+05,revision/papers/05-PrimeCuts.tex,1111,subsection,Directions and faces
+05,revision/papers/05-PrimeCuts.tex,1142,subsection,Area equations
+05,revision/papers/05-PrimeCuts.tex,1167,subsection,The small parents
+05,revision/papers/05-PrimeCuts.tex,1191,subsection,Five weighted regions in the hexagon
+05,revision/papers/05-PrimeCuts.tex,1247,section,Scope and reproducibility
+06,revision/papers/06-RestrictedCuts.tex,36,section,Why the cutting rule matters
+06,revision/papers/06-RestrictedCuts.tex,48,section,A perfect arm at the target area for 139
+06,revision/papers/06-RestrictedCuts.tex,103,section,Successive three-way cuts
+06,revision/papers/06-RestrictedCuts.tex,203,section,An obstruction for zigzag subdivisions
+06,revision/papers/06-RestrictedCuts.tex,307,section,Checks and scope
+07,revision/papers/07-Coprime.tex,9,section,The count of pieces
+07,revision/papers/07-Coprime.tex,21,section,The four regions
+07,revision/papers/07-Coprime.tex,58,section,The two repetitions
+07,revision/papers/07-Coprime.tex,109,section,Inserting two copies of a rectangle tiling
+07,revision/papers/07-Coprime.tex,129,section,A numerical threshold
+07,revision/papers/07-Coprime.tex,162,section,The smallest input and the scope of verification
+08,revision/papers/08-Area.tex,9,section,The space of signed realizations
+08,revision/papers/08-Area.tex,25,section,An identity in perimeter coordinates
+08,revision/papers/08-Area.tex,47,section,Real and simple solutions
+08,revision/papers/08-Area.tex,83,section,Removing diverging branches
+08,revision/papers/08-Area.tex,101,section,Area exchange across a cut
+09,revision/papers/09-Frame.tex,10,section,The question
+09,revision/papers/09-Frame.tex,27,section,The frame and its supports
+09,revision/papers/09-Frame.tex,55,section,Minimality without a classification of frames
+09,revision/papers/09-Frame.tex,68,section,From rank equality to an averaging operator
+09,revision/papers/09-Frame.tex,81,section,The integral certificate
+09,revision/papers/09-Frame.tex,120,section,Reproducing the arithmetic
+10,revision/papers/10-Counting.tex,9,section,Counting shapes before imposing adjacency
+10,revision/papers/10-Counting.tex,51,section,What a side bound additionally requires
+11,revision/papers/11-Cycle.tex,48,key,Setting.
+11,revision/papers/11-Cycle.tex,50,key,Theorem A.
+11,revision/papers/11-Cycle.tex,55,captext,"Two exact constructions. The central region is C. The numbers identify sectors, with weights given on page 3. The small side at the bottom of C in the left drawing has positive length."
+11,revision/papers/11-Cycle.tex,57,key,Theorem B.
+11,revision/papers/11-Cycle.tex,59,key,Theorem C.
+11,revision/papers/11-Cycle.tex,62,captext,"Both classifications are computer-assisted and have no search cutoff on $p$ or $N$. A recursive step uses a grid chord or a full Y in one current region, with all vertices on the lattice. The other six regions in Theorem B are left intact. Paper 07 gives perfect prime partitions by a different layout."
+11,revision/papers/11-Cycle.tex,66,head,1\quad From geometry to six quadratics
+11,revision/papers/11-Cycle.tex,78,key,Sector area.
+11,revision/papers/11-Cycle.tex,96,sect,Why this layout matters
+11,revision/papers/11-Cycle.tex,99,head,2\quad Two constructions and the small primes
+11,revision/papers/11-Cycle.tex,121,sect,Two useful exclusions
+11,revision/papers/11-Cycle.tex,130,head,3\quad A finite certificate for unbounded sizes
+11,revision/papers/11-Cycle.tex,149,key,Certificate lemma.
+11,revision/papers/11-Cycle.tex,157,key,How to check.
+11,revision/papers/11-Cycle.tex,159,head,4\quad The pole at the target prime
+11,revision/papers/11-Cycle.tex,170,sect,Two kinds of projective root
+11,revision/papers/11-Cycle.tex,173,key,Two large fields.
+11,revision/papers/11-Cycle.tex,190,captext,The prime $P$ enters as a factor of the polynomial certificates. Section 9 eliminates all the other exceptional possibilities. The explicit examples on page 3 show that this factor is necessary.
+11,revision/papers/11-Cycle.tex,192,head,5\quad The regular roots in characteristic at least 11
+11,revision/papers/11-Cycle.tex,208,key,Proof.
+11,revision/papers/11-Cycle.tex,210,key,Rows 0 and 1.
+11,revision/papers/11-Cycle.tex,212,key,Rows 2 and 3.
+11,revision/papers/11-Cycle.tex,214,key,Row 4.
+11,revision/papers/11-Cycle.tex,216,key,Row 5.
+11,revision/papers/11-Cycle.tex,218,key,Rows 6 and 7.
+11,revision/papers/11-Cycle.tex,220,head,6\quad Why the prime occurs only once
+11,revision/papers/11-Cycle.tex,225,key,The signed vectors.
+11,revision/papers/11-Cycle.tex,232,key,A single pair.
+11,revision/papers/11-Cycle.tex,238,key,Two pairs.
+11,revision/papers/11-Cycle.tex,242,head,7\quad The other primes in the denominators
+11,revision/papers/11-Cycle.tex,249,key,Odd primes.
+11,revision/papers/11-Cycle.tex,257,key,The prime 2.
+11,revision/papers/11-Cycle.tex,259,key,Combining the residues.
+11,revision/papers/11-Cycle.tex,265,head,8\quad Excluding the remaining directions
+11,revision/papers/11-Cycle.tex,266,key,Signed lines.
+11,revision/papers/11-Cycle.tex,274,key,Planes.
+11,revision/papers/11-Cycle.tex,289,captext,These counts are for the superset of §7. They include all actual cases with $p\nmid D$. They complete the exclusion of the regular roots. The next section handles the exceptional roots.
+11,revision/papers/11-Cycle.tex,291,head,9\quad Why the exceptional prime survives
+11,revision/papers/11-Cycle.tex,292,key,Finite fields of order at most 2531.
+11,revision/papers/11-Cycle.tex,302,sect,A local minimum gives a much smaller test
+11,revision/papers/11-Cycle.tex,309,key,"At $B$, row 2."
+11,revision/papers/11-Cycle.tex,311,key,"At $P$, row 0."
+11,revision/papers/11-Cycle.tex,319,head,10\quad The narrow trapezoid
+11,revision/papers/11-Cycle.tex,327,key,Lemma.
+11,revision/papers/11-Cycle.tex,329,key,Base cut.
+11,revision/papers/11-Cycle.tex,340,captext,"A leg cut and two full Ys. Reflection lets us choose the rays $(1,0),(-1,1),(0,-1)$. In both Y drawings, each coloured sector gives an area equation."
+11,revision/papers/11-Cycle.tex,342,key,First Y position.
+11,revision/papers/11-Cycle.tex,348,head,11\quad The second Y position
+11,revision/papers/11-Cycle.tex,355,key,If $V\equiv U\bmod p$.
+11,revision/papers/11-Cycle.tex,361,key,If $V\equiv-U\bmod p$.
+11,revision/papers/11-Cycle.tex,375,head,12\quad The eight cycles
+11,revision/papers/11-Cycle.tex,387,captext,"Labels give $k$, the weight of sector 5. The orange edge marks its location. The lattice height of that sector is less than $2\times10^{-7"
+11,revision/papers/11-Cycle.tex,389,key,Exact scale.
+11,revision/papers/11-Cycle.tex,397,head,13\quad A compulsory repetition at small scales
+11,revision/papers/11-Cycle.tex,400,key,Theorem C.
+11,revision/papers/11-Cycle.tex,405,key,Proof.
+11,revision/papers/11-Cycle.tex,415,sect,What remains true after side cuts
+11,revision/papers/11-Cycle.tex,424,head,14\quad The two alternatives in a box
+11,revision/papers/11-Cycle.tex,425,key,Full Ys.
+11,revision/papers/11-Cycle.tex,443,key,Base cuts.
+11,revision/papers/11-Cycle.tex,453,head,15\quad Scale bounds and verification
+11,revision/papers/11-Cycle.tex,470,key,Scope.
+11,revision/papers/11-Cycle.tex,472,sect,Reproducing the checks
+11,revision/papers/11-Cycle.tex,479,captext,"[1] É. Roldán, \emph{The Sophie Taeuber-Arp Problem: Partitioning Hexagons into Non-Congruent Convex Polyiamonds"
+11,revision/papers/11-Cycle.tex,480,captext,[2] \emph{Three cutting directions and two forced repetitions in recursive hexagon partitions
+11,revision/papers/11-Cycle.tex,484,captext,\textbf{Contributions.
+12,revision/papers/12-Rectangles.tex,40,head,Repeated rectangles in rational tilings
+12,revision/papers/12-Rectangles.tex,41,key,Question.
+12,revision/papers/12-Rectangles.tex,45,captext,The same seven-edge network produces both squares. Letters mark equal widths. The right-hand realization allows a four-way junction. Section 5 gives the exact lengths.
+12,revision/papers/12-Rectangles.tex,46,sect,Three results
+12,revision/papers/12-Rectangles.tex,47,key,"A. Finite, computer-assisted."
+12,revision/papers/12-Rectangles.tex,49,key,"B. Location, computer-assisted."
+12,revision/papers/12-Rectangles.tex,51,key,"C. All sizes, analytic."
+12,revision/papers/12-Rectangles.tex,53,captext,Research draft with reproducible code. A and B allow arbitrary junctions and arbitrary rational denominators. C is proved without the enumeration. Paper 07 uses the independent 24-rectangle square of platers and contributors.
+12,revision/papers/12-Rectangles.tex,58,sect,The horizontal segments
+12,revision/papers/12-Rectangles.tex,73,sect,A slightly larger problem
+12,revision/papers/12-Rectangles.tex,86,key,Face potential.
+12,revision/papers/12-Rectangles.tex,94,sect,Reading both projections
+12,revision/papers/12-Rectangles.tex,105,captext,"From left to right, $k=4,5,6$. The dashed spoke is the marked edge. The equations use only solid edges. The terminals are $s$ at the hub and $t$ on the rim."
+12,revision/papers/12-Rectangles.tex,107,key,Theorem C.
+12,revision/papers/12-Rectangles.tex,109,sect,Eliminate the interior levels
+12,revision/papers/12-Rectangles.tex,157,captext,The rational solutions. A common colour within a square denotes a common width.
+12,revision/papers/12-Rectangles.tex,159,sect,The seven-tile example on page 1
+12,revision/papers/12-Rectangles.tex,186,key,Counting edges in a class.
+12,revision/papers/12-Rectangles.tex,195,key,Bound the run lengths.
+12,revision/papers/12-Rectangles.tex,199,sect,A quick check on a published example
+12,revision/papers/12-Rectangles.tex,210,sect,Finding a smaller piece
+12,revision/papers/12-Rectangles.tex,224,key,The two attachment vertices.
+12,revision/papers/12-Rectangles.tex,228,key,Scaling.
+12,revision/papers/12-Rectangles.tex,234,sect,Conclusion of the reduction
+12,revision/papers/12-Rectangles.tex,240,key,Generation.
+12,revision/papers/12-Rectangles.tex,249,key,Removing duplicates.
+12,revision/papers/12-Rectangles.tex,253,sect,Size check
+12,revision/papers/12-Rectangles.tex,263,sect,Unique lifting
+12,revision/papers/12-Rectangles.tex,276,key,Stopping rule.
+12,revision/papers/12-Rectangles.tex,312,key,No map was unresolved.
+12,revision/papers/12-Rectangles.tex,314,sect,Checks on the computation
+12,revision/papers/12-Rectangles.tex,318,key,Theorem A.
+12,revision/papers/12-Rectangles.tex,322,sect,Forbidding identical projection intervals
+12,revision/papers/12-Rectangles.tex,326,captext,"Same letter means equal width. In each square no two horizontal projection intervals coincide, and no two vertical ones coincide. The two J tiles on the left are shifted."
+12,revision/papers/12-Rectangles.tex,328,key,Theorem B.
+12,revision/papers/12-Rectangles.tex,333,captext,"Each tile is labelled by the two vertices defining its height. DI and EJ are the only congruent pair, even after allowing width and height to be interchanged. Complete rational coordinates are given in \texttt{data/near.log"
+12,revision/papers/12-Rectangles.tex,340,key,No smaller box.
+12,revision/papers/12-Rectangles.tex,342,key,No pole-preserving symmetry.
+12,revision/papers/12-Rectangles.tex,345,key,Local obstruction.
+12,revision/papers/12-Rectangles.tex,349,sect,Using the earlier two-pentagon reduction
+12,revision/papers/12-Rectangles.tex,359,key,Consequences conditional on this geometry.
+12,revision/papers/12-Rectangles.tex,364,key,Short audit.
+12,revision/papers/12-Rectangles.tex,366,key,Full audit.
+12,revision/papers/12-Rectangles.tex,368,key,Arithmetic.
+12,revision/papers/12-Rectangles.tex,370,sect,Context
+12,revision/papers/12-Rectangles.tex,373,sect,References
+12,revision/papers/12-Rectangles.tex,384,captext,\textbf{Contributions.
+13,companion/papers/13-Orientations/paper.tex,11,head,CazzoKenny \quad / \quad 1 of 3
+13,companion/papers/13-Orientations/paper.tex,32,sect,The graph.
+13,companion/papers/13-Orientations/paper.tex,36,head,Prescribed orientations \quad / \quad 2 of 3
+13,companion/papers/13-Orientations/paper.tex,39,sect,Area calculation.
+13,companion/papers/13-Orientations/paper.tex,50,sect,Obstruction.
+14,companion/papers/14-ThreeDirections/paper.tex,40,key,Model.
+14,companion/papers/14-ThreeDirections/paper.tex,42,key,Theorem 1 \enspace / \enspace computer-assisted.
+14,companion/papers/14-ThreeDirections/paper.tex,45,captext,"At $p=17$ the first full Y creates regions of weights $5,5,7$. In the completed partition each highlighted colour identifies one congruent pair. Every other tile has a distinct shape."
+14,companion/papers/14-ThreeDirections/paper.tex,47,key,Theorem 2 \enspace / \enspace uniform.
+14,companion/papers/14-ThreeDirections/paper.tex,49,key,Exceptional arms.
+14,companion/papers/14-ThreeDirections/paper.tex,52,captext,Theorem 5 also treats two linked Y junctions inside an arm for every prime $p\ge11$. It gives the only possible position of the connecting segment and proves that a pair is forced under recursive refinement of just two of the four sectors. For unrestricted constructions see Paper 07.
+14,companion/papers/14-ThreeDirections/paper.tex,54,head,1\quad What the first cut forces
+14,companion/papers/14-ThreeDirections/paper.tex,61,key,No first chord.
+14,companion/papers/14-ThreeDirections/paper.tex,63,key,The first full Y.
+14,companion/papers/14-ThreeDirections/paper.tex,77,sect,Two finite lemmas used for Theorem 1
+14,companion/papers/14-ThreeDirections/paper.tex,78,key,Arm lemma.
+14,companion/papers/14-ThreeDirections/paper.tex,80,key,Remainder lemma.
+14,companion/papers/14-ThreeDirections/paper.tex,83,captext,"For nonexceptional $m\ge2$ each arm gives one pair. For $m=1$ the arms form one pair and $G_c$ gives another. In either exceptional size, an imperfect arm and $G_c$ suffice, or two perfect arms share at least two shapes. This proves the upper bound on shapes. Section 4 supplies equality."
+14,companion/papers/14-ThreeDirections/paper.tex,85,head,2\quad A trapezoid that keeps its height
+14,companion/papers/14-ThreeDirections/paper.tex,88,key,Lemma 3.
+14,companion/papers/14-ThreeDirections/paper.tex,90,key,Base cut.
+14,companion/papers/14-ThreeDirections/paper.tex,100,key,Two positions of a Y.
+14,companion/papers/14-ThreeDirections/paper.tex,102,captext,"The two coloured sectors supply the two area equations. The letters $i,j$ give their weights. The position of the endpoint of the horizontal ray distinguishes the cases."
+14,companion/papers/14-ThreeDirections/paper.tex,104,key,First case.
+14,companion/papers/14-ThreeDirections/paper.tex,113,captext,The base-cut and box calculations follow Proposition 14 of [2]. The second Y position needs a different argument.
+14,companion/papers/14-ThreeDirections/paper.tex,115,head,3\quad The other Y and the uniform obstruction
+14,companion/papers/14-ThreeDirections/paper.tex,116,key,Second case of Lemma 3.
+14,companion/papers/14-ThreeDirections/paper.tex,128,key,Case $V\equiv U\pmod p$.
+14,companion/papers/14-ThreeDirections/paper.tex,130,key,Case $V\equiv-U\pmod p$.
+14,companion/papers/14-ThreeDirections/paper.tex,136,key,Proof of Theorem 2.
+14,companion/papers/14-ThreeDirections/paper.tex,140,head,4\quad Explicit partitions and a sharp threshold
+14,companion/papers/14-ThreeDirections/paper.tex,141,key,Corollary 4.
+14,companion/papers/14-ThreeDirections/paper.tex,145,sect,Attaining $p-2$ shapes
+14,companion/papers/14-ThreeDirections/paper.tex,154,sect,Why the third direction matters at 139
+14,companion/papers/14-ThreeDirections/paper.tex,156,captext,A perfect subdivision of $R_{18
+14,companion/papers/14-ThreeDirections/paper.tex,161,head,5\quad Finite exclusion for the arms
+14,companion/papers/14-ThreeDirections/paper.tex,162,key,What the computation proves.
+14,companion/papers/14-ThreeDirections/paper.tex,164,key,Boxes.
+14,companion/papers/14-ThreeDirections/paper.tex,172,key,Trapezoids.
+14,companion/papers/14-ThreeDirections/paper.tex,183,head,6\quad Exact roots and clipped boxes
+14,companion/papers/14-ThreeDirections/paper.tex,184,key,No precision cutoff.
+14,companion/papers/14-ThreeDirections/paper.tex,190,key,"Chords of $P(w,h,d)$."
+14,companion/papers/14-ThreeDirections/paper.tex,192,key,Full Y in $P$.
+14,companion/papers/14-ThreeDirections/paper.tex,206,key,The special branch at 79.
+14,companion/papers/14-ThreeDirections/paper.tex,208,head,7\quad Closing the remaining cases
+14,companion/papers/14-ThreeDirections/paper.tex,215,key,Full Ys.
+14,companion/papers/14-ThreeDirections/paper.tex,224,key,Chords of $G_c$.
+14,companion/papers/14-ThreeDirections/paper.tex,226,key,The asymmetric region $J$.
+14,companion/papers/14-ThreeDirections/paper.tex,233,head,11\quad Verification record and scope
+14,companion/papers/14-ThreeDirections/paper.tex,234,key,Arm calculation.
+14,companion/papers/14-ThreeDirections/paper.tex,241,key,Other checks.
+14,companion/papers/14-ThreeDirections/paper.tex,243,key,Positive checks.
+14,companion/papers/14-ThreeDirections/paper.tex,246,captext,The first two layouts are allowed steps. The third illustrates the incidences of a cycle with neither a chord nor a full Y. The diagrams make no claim about area compatibility.
+14,companion/papers/14-ThreeDirections/paper.tex,248,key,What is left.
+14,companion/papers/14-ThreeDirections/paper.tex,252,captext,"[1] É. Roldán, \emph{The Sophie Taeuber-Arp Problem: Partitioning Hexagons into Non-Congruent Convex Polyiamonds"
+14,companion/papers/14-ThreeDirections/paper.tex,253,captext,[2] \emph{Prime piece counts in perfect hexagon partitions and four families of elliptic curves
+14,companion/papers/14-ThreeDirections/paper.tex,254,captext,[3] \emph{Equal-area hexagon partitions at prime counts with only two repeated pairs
+14,companion/papers/14-ThreeDirections/linked.tex,1,head,8\quad Beyond recursion\enspace /\enspace two linked junctions
+14,companion/papers/14-ThreeDirections/linked.tex,4,key,Theorem 5.
+14,companion/papers/14-ThreeDirections/linked.tex,7,captext,"A compatible example at $p=71$, $m=7$. Left, the four weights. Right, a strip has been removed from each middle trapezoid. The coloured tiles are congruent. The outer regions are left unchanged. Here the half-turn relating the trapezoids is about the midpoint of their shared edge."
+14,companion/papers/14-ThreeDirections/linked.tex,9,key,Diagonal connector.
+14,companion/papers/14-ThreeDirections/linked.tex,18,key,Side-parallel connector.
+14,companion/papers/14-ThreeDirections/linked.tex,21,captext,"Consequence for Theorem 1. In either arm one can also allow this four-region step as its first move, with arbitrary refinements of the two outer regions and recursive refinements of the two middle ones. Each arm using it is imperfect. The proof of §1 still applies, with the original recursion in the remainder."
+14,companion/papers/14-ThreeDirections/linked.tex,23,head,9\quad Where the sloping rays end
+14,companion/papers/14-ThreeDirections/linked.tex,24,key,Both hit vertical sides.
+14,companion/papers/14-ThreeDirections/linked.tex,46,head,10\quad The only surviving position
+14,companion/papers/14-ThreeDirections/linked.tex,47,key,Mixed ends.
+14,companion/papers/14-ThreeDirections/linked.tex,61,key,Both hit horizontal sides.
+14,companion/papers/14-ThreeDirections/linked.tex,67,key,Why refinement still repeats a shape.
+14,companion/papers/14-ThreeDirections/linked.tex,72,captext,"As a check on the converse, \texttt{linked.py"
+15,companion/papers/15-PrimePowers/paper.tex,48,captext,"Left, the eighth cycle with its thinnest sector marked in orange. Right, a reachable box in that sector, enlarged and reoriented. This separate three-tile example is drawn to scale. Its trapezoid, parallelogram and pentagon have exactly equal areas. See §9."
+15,companion/papers/15-PrimePowers/paper.tex,50,sect,Results
+15,companion/papers/15-PrimePowers/paper.tex,53,key,1 \enspace Scale.
+15,companion/papers/15-PrimePowers/paper.tex,59,key,2 \enspace Cut structure.
+15,companion/papers/15-PrimePowers/paper.tex,61,key,3 \enspace Constructions.
+15,companion/papers/15-PrimePowers/paper.tex,64,captext,Computer-assisted research draft. The scale and cut obstructions require recursion only in the marked sector. Neither the existence nor the impossibility of a perfect refinement at all scales is proved here.
+15,companion/papers/15-PrimePowers/paper.tex,67,head,1\quad The eight inputs and the local question
+15,companion/papers/15-PrimePowers/paper.tex,72,key,Normalized form.
+15,companion/papers/15-PrimePowers/paper.tex,86,key,Recursive rule.
+15,companion/papers/15-PrimePowers/paper.tex,89,captext,"A side cut, a third-direction chord in a box, a full Y, and a base-parallel chord in a trapezoid. We count the last two types together in Result 2. A box means a grid parallelogram."
+15,companion/papers/15-PrimePowers/paper.tex,92,head,2\quad Where distinct shapes first become possible
+15,companion/papers/15-PrimePowers/paper.tex,99,key,Before a counted step.
+15,companion/papers/15-PrimePowers/paper.tex,103,key,Box dimensions.
+15,companion/papers/15-PrimePowers/paper.tex,110,key,Which step to test.
+15,companion/papers/15-PrimePowers/paper.tex,112,key,Exactly one repeated pair.
+15,companion/papers/15-PrimePowers/paper.tex,114,head,3\quad How much of the scale can a cut use?
+15,companion/papers/15-PrimePowers/paper.tex,121,key,A full Y.
+15,companion/papers/15-PrimePowers/paper.tex,138,head,4\quad Two large coprime factors for a Y
+15,companion/papers/15-PrimePowers/paper.tex,146,key,Splitting the prime powers.
+15,companion/papers/15-PrimePowers/paper.tex,161,key,A very large threshold.
+15,companion/papers/15-PrimePowers/paper.tex,173,head,5\quad A chord parallel to the bases
+15,companion/papers/15-PrimePowers/paper.tex,182,key,Denominators.
+15,companion/papers/15-PrimePowers/paper.tex,191,key,The original trapezoid.
+15,companion/papers/15-PrimePowers/paper.tex,193,head,6\quad From three factors to a scale bound
+15,companion/papers/15-PrimePowers/paper.tex,196,key,Arithmetic of a base cut.
+15,companion/papers/15-PrimePowers/paper.tex,206,key,Finite lemma.
+15,companion/papers/15-PrimePowers/paper.tex,208,key,Conclusions.
+15,companion/papers/15-PrimePowers/paper.tex,219,head,7\quad Proof of the finite lemma
+15,companion/papers/15-PrimePowers/paper.tex,232,key,A short interval.
+15,companion/papers/15-PrimePowers/paper.tex,243,key,Exact iteration.
+15,companion/papers/15-PrimePowers/paper.tex,248,head,8\quad One counted step cannot suffice
+15,companion/papers/15-PrimePowers/paper.tex,251,key,Forced strip sequence.
+15,companion/papers/15-PrimePowers/paper.tex,254,captext,A schematic alternating sequence. The retained box is amber. At weight $m$ a cut shortening its first side multiplies that side by $(m-1)/m$. The other direction leaves that side unchanged.
+15,companion/papers/15-PrimePowers/paper.tex,256,key,Only six possibilities.
+15,companion/papers/15-PrimePowers/paper.tex,265,key,Finite test without a scale bound.
+15,companion/papers/15-PrimePowers/paper.tex,267,head,9\quad Constructing a perfect box inside each sector
+15,companion/papers/15-PrimePowers/paper.tex,270,key,The final Y.
+15,companion/papers/15-PrimePowers/paper.tex,283,key,The 139-tile boxes.
+15,companion/papers/15-PrimePowers/paper.tex,296,head,10\quad Results and reproducibility
+15,companion/papers/15-PrimePowers/paper.tex,311,captext,The second column is necessary for perfection by (6). The last two columns concern specific subdivisions with a perfect 139-tile box at a sufficiently large scale. They are not optimality bounds.
+15,companion/papers/15-PrimePowers/paper.tex,313,key,Completing the sector.
+15,companion/papers/15-PrimePowers/paper.tex,317,key,Computation.
+15,companion/papers/15-PrimePowers/paper.tex,323,captext,[1] \emph{A six-junction cycle in the regular hexagon and the single prime it admits
+15,companion/papers/15-PrimePowers/paper.tex,324,captext,[2] \emph{Three cutting directions and two forced repetitions in recursive hexagon partitions
+16,companion/papers/16-TwoJunctions/paper.tex,50,captext,Schematic layouts. The second Y is orange. On the right it lies in one child of the green Y. The drawings illustrate incidence only.
+16,companion/papers/16-TwoJunctions/paper.tex,52,sect,A stronger statement
+16,companion/papers/16-TwoJunctions/paper.tex,55,key,Theorem.
+16,companion/papers/16-TwoJunctions/paper.tex,61,key,A restriction independent of the cut count.
+16,companion/papers/16-TwoJunctions/paper.tex,63,key,What remains.
+16,companion/papers/16-TwoJunctions/paper.tex,65,captext,Computer-assisted research draft. The theorem concerns one specified trapezoid in each of eight layouts. Paper 07 treats $P$ by a different construction.
+16,companion/papers/16-TwoJunctions/paper.tex,83,key,Rules.
+16,companion/papers/16-TwoJunctions/paper.tex,86,captext,"From left to right, a box side cut, a third-direction chord, a full Y, and a trapezoid base cut. Only the last two count towards $C$. Trapezoid leg cuts also have cost zero."
+16,companion/papers/16-TwoJunctions/paper.tex,88,key,Sharpness.
+16,companion/papers/16-TwoJunctions/paper.tex,93,key,Zero counted cuts.
+16,companion/papers/16-TwoJunctions/paper.tex,97,key,From a box to the next event.
+16,companion/papers/16-TwoJunctions/paper.tex,100,captext,Alternating strips in a box. The amber region continues the path. Its fractional change in a shortened dimension depends only on the two weights.
+16,companion/papers/16-TwoJunctions/paper.tex,102,key,The two cases.
+16,companion/papers/16-TwoJunctions/paper.tex,109,key,No split before the cut.
+16,companion/papers/16-TwoJunctions/paper.tex,116,key,One split before the cut.
+16,companion/papers/16-TwoJunctions/paper.tex,132,key,Full Y.
+16,companion/papers/16-TwoJunctions/paper.tex,141,key,Base cut.
+16,companion/papers/16-TwoJunctions/paper.tex,150,key,Allowed weights in the tests.
+16,companion/papers/16-TwoJunctions/paper.tex,160,key,Cancellation bound.
+16,companion/papers/16-TwoJunctions/paper.tex,171,key,Nonsquares.
+16,companion/papers/16-TwoJunctions/paper.tex,185,key,Interval certificate.
+16,companion/papers/16-TwoJunctions/paper.tex,209,key,Forbidden primes.
+16,companion/papers/16-TwoJunctions/paper.tex,215,key,Large powers of two.
+16,companion/papers/16-TwoJunctions/paper.tex,221,key,Long sequences in (1).
+16,companion/papers/16-TwoJunctions/paper.tex,229,key,Base cuts in (2).
+16,companion/papers/16-TwoJunctions/paper.tex,245,key,Base cut.
+16,companion/papers/16-TwoJunctions/paper.tex,255,key,Full Y.
+16,companion/papers/16-TwoJunctions/paper.tex,267,key,Base cut scores.
+16,companion/papers/16-TwoJunctions/paper.tex,294,key,Interval arithmetic.
+16,companion/papers/16-TwoJunctions/paper.tex,303,key,Short sequences.
+16,companion/papers/16-TwoJunctions/paper.tex,311,key,Split sequences.
+16,companion/papers/16-TwoJunctions/paper.tex,317,key,An additional consequence.
+16,companion/papers/16-TwoJunctions/paper.tex,319,key,Conclusion.
+16,companion/papers/16-TwoJunctions/paper.tex,323,key,Proposition.
+16,companion/papers/16-TwoJunctions/paper.tex,329,key,Proof.
+16,companion/papers/16-TwoJunctions/paper.tex,349,key,Before a split.
+16,companion/papers/16-TwoJunctions/paper.tex,362,key,After a split.
+16,companion/papers/16-TwoJunctions/paper.tex,374,captext,[1] \emph{A six-junction cycle in the regular hexagon and the single prime it admits
+16,companion/papers/16-TwoJunctions/paper.tex,375,captext,[2] \emph{Prime-power dilations and local perfect partitions in eight hexagon cycles
+17,companion/papers/17-ThreeCuts/paper.tex,50,captext,"Left, a green Y followed by two orange cuts. Right, a split into two boxes, each requiring two counted cuts. The drawings show incidence only. The second drawing gives a necessary pattern whose feasibility remains open."
+17,companion/papers/17-ThreeCuts/paper.tex,52,sect,A sharp bound at every permitted scale
+17,companion/papers/17-ThreeCuts/paper.tex,55,key,Theorem.
+17,companion/papers/17-ThreeCuts/paper.tex,61,key,A stronger restriction on the first Y.
+17,companion/papers/17-ThreeCuts/paper.tex,64,captext,Computer-assisted research draft. The result concerns the specified recursive refinements. Paper 07 gives unrestricted partitions at $P$. Perfect refinements at higher cut counts remain a separate question.
+17,companion/papers/17-ThreeCuts/paper.tex,82,key,Rules.
+17,companion/papers/17-ThreeCuts/paper.tex,85,captext,"From left to right, a box side cut, a third-direction chord, a full Y, and a trapezoid base cut. Only the last two count towards $C$. Trapezoid leg cuts also have cost zero."
+17,companion/papers/17-ThreeCuts/paper.tex,87,key,Sharpness.
+17,companion/papers/17-ThreeCuts/paper.tex,92,key,Zero counted cuts.
+17,companion/papers/17-ThreeCuts/paper.tex,96,key,From a box to the next event.
+17,companion/papers/17-ThreeCuts/paper.tex,99,captext,Alternating strips in a box. The amber region continues the path. Its fractional change in a shortened dimension depends only on the two weights.
+17,companion/papers/17-ThreeCuts/paper.tex,101,key,Three arithmetic tests.
+17,companion/papers/17-ThreeCuts/paper.tex,111,key,No split before the cut.
+17,companion/papers/17-ThreeCuts/paper.tex,118,key,One split before the cut.
+17,companion/papers/17-ThreeCuts/paper.tex,134,key,Full Y.
+17,companion/papers/17-ThreeCuts/paper.tex,143,key,Base cut.
+17,companion/papers/17-ThreeCuts/paper.tex,152,key,Weight ranges.
+17,companion/papers/17-ThreeCuts/paper.tex,162,key,Cancellation bound.
+17,companion/papers/17-ThreeCuts/paper.tex,173,key,Nonsquares.
+17,companion/papers/17-ThreeCuts/paper.tex,187,key,Interval certificate.
+17,companion/papers/17-ThreeCuts/paper.tex,211,key,Forbidden primes.
+17,companion/papers/17-ThreeCuts/paper.tex,217,key,Large powers of two.
+17,companion/papers/17-ThreeCuts/paper.tex,223,key,Long sequences in (1).
+17,companion/papers/17-ThreeCuts/paper.tex,231,key,Base cuts in (2).
+17,companion/papers/17-ThreeCuts/paper.tex,247,key,Base cut.
+17,companion/papers/17-ThreeCuts/paper.tex,257,key,Full Y.
+17,companion/papers/17-ThreeCuts/paper.tex,269,key,Base cut scores.
+17,companion/papers/17-ThreeCuts/paper.tex,296,key,Interval arithmetic.
+17,companion/papers/17-ThreeCuts/paper.tex,305,key,Base cut with one small child in (1).
+17,companion/papers/17-ThreeCuts/paper.tex,309,key,Split sequences.
+17,companion/papers/17-ThreeCuts/paper.tex,315,key,Verification counts.
+17,companion/papers/17-ThreeCuts/paper.tex,328,key,Two congruences.
+17,companion/papers/17-ThreeCuts/paper.tex,334,key,Choosing components.
+17,companion/papers/17-ThreeCuts/paper.tex,344,key,Finite test.
+17,companion/papers/17-ThreeCuts/paper.tex,355,key,Extra information at 2.
+17,companion/papers/17-ThreeCuts/paper.tex,365,key,Generating the two lists.
+17,companion/papers/17-ThreeCuts/paper.tex,372,key,Pairs.
+17,companion/papers/17-ThreeCuts/paper.tex,381,key,The initial chain.
+17,companion/papers/17-ThreeCuts/paper.tex,391,key,After a third-direction chord.
+17,companion/papers/17-ThreeCuts/paper.tex,394,captext,"Schematic weights. A third-direction chord makes two trapezoids. Outside the trapezoid of weight $g$ about to receive a base cut, the other chain can leave a unit trapezoid and there can be one peeled unit box. The orange chord would give weights $i$ and $j$ with $i+j=g$."
+17,companion/papers/17-ThreeCuts/paper.tex,402,key,Checking the totals.
+17,companion/papers/17-ThreeCuts/paper.tex,406,key,Case 1. Several nonunit boxes on the initial chain.
+17,companion/papers/17-ThreeCuts/paper.tex,408,key,Case 2. A single nonunit box of weight $k-1$ or $k-2$.
+17,companion/papers/17-ThreeCuts/paper.tex,410,key,Case 3. A third-direction chord before a split.
+17,companion/papers/17-ThreeCuts/paper.tex,414,key,Conclusion.
+17,companion/papers/17-ThreeCuts/paper.tex,419,key,New calculations.
+17,companion/papers/17-ThreeCuts/paper.tex,432,key,Other calculations.
+17,companion/papers/17-ThreeCuts/paper.tex,437,captext,[1] \emph{A six-junction cycle in the regular hexagon and the single prime it admits
+17,companion/papers/17-ThreeCuts/paper.tex,438,captext,[2] \emph{Two full Ys still leave a congruent pair in eight hexagon sectors
+17,companion/papers/17-ThreeCuts/paper.tex,439,captext,Prepared with ChatGPT. The mathematics and the code have not undergone independent review or formal verification.
+18,companion/papers/18-FixedPositions/paper.tex,47,captext,"Left, $T$ and $G$ force the orange tile $J$, including the dashed seam. The 136 other tiles lie outside the three-tile corner. Right, in rescaled coordinates, four further strips are forced. Orange labels give the weight before each original cut. The grey region contains 132 tiles. Both drawings are schematic."
+18,companion/papers/18-FixedPositions/paper.tex,49,sect,What the boundary forces
+18,companion/papers/18-FixedPositions/paper.tex,50,key,Theorem A.
+18,companion/papers/18-FixedPositions/paper.tex,52,key,Theorem B.
+18,companion/papers/18-FixedPositions/paper.tex,54,key,Theorem C.
+18,companion/papers/18-FixedPositions/paper.tex,56,key,Theorem E.
+18,companion/papers/18-FixedPositions/paper.tex,59,captext,A research draft for the prime $P=\pp$. These local results do not rule out perfect partitions of the entire hexagon. The examples on this page already have 139 distinct shapes.
+18,companion/papers/18-FixedPositions/paper.tex,75,key,Counting lemma.
+18,companion/papers/18-FixedPositions/paper.tex,81,key,Proof.
+18,companion/papers/18-FixedPositions/paper.tex,83,key,Why the length of a run matters.
+18,companion/papers/18-FixedPositions/paper.tex,87,key,Two-tile test.
+18,companion/papers/18-FixedPositions/paper.tex,89,key,Proof.
+18,companion/papers/18-FixedPositions/paper.tex,93,sect,Proof of Theorem C
+18,companion/papers/18-FixedPositions/paper.tex,107,key,Theorem D.
+18,companion/papers/18-FixedPositions/paper.tex,114,key,Positive exponent.
+18,companion/papers/18-FixedPositions/paper.tex,119,key,Negative exponent.
+18,companion/papers/18-FixedPositions/paper.tex,125,key,Equality fixes the counts.
+18,companion/papers/18-FixedPositions/paper.tex,127,key,Proof of Theorem B.
+18,companion/papers/18-FixedPositions/paper.tex,149,key,Reduction to two directions.
+18,companion/papers/18-FixedPositions/paper.tex,151,key,Exactly one exception.
+18,companion/papers/18-FixedPositions/paper.tex,165,key,Outer strip 139.
+18,companion/papers/18-FixedPositions/paper.tex,167,key,Outer strip 138.
+18,companion/papers/18-FixedPositions/paper.tex,169,key,Outer strip 137.
+18,companion/papers/18-FixedPositions/paper.tex,171,key,Inner strip 4.
+18,companion/papers/18-FixedPositions/paper.tex,175,key,Width counts.
+18,companion/papers/18-FixedPositions/paper.tex,183,sect,An extension to the entire thin sector
+18,companion/papers/18-FixedPositions/paper.tex,193,key,Geometry.
+18,companion/papers/18-FixedPositions/paper.tex,207,key,Reproducibility.
+18,companion/papers/18-FixedPositions/paper.tex,209,key,Context.
+18,companion/papers/18-FixedPositions/paper.tex,212,captext,"P. Monsky, On dividing a square into triangles, Amer. Math. Monthly 77 (1970), 161--164."
+18,companion/papers/18-FixedPositions/paper.tex,213,captext,"S. Stein, A generalized conjecture about cutting a polygon into triangles of equal areas, Discrete Comput. Geom. 24 (2000), 141--145."
+18,companion/papers/18-FixedPositions/paper.tex,214,captext,"D. Rudenko, A property of trivalent graphs related to equidissections, arXiv:1411.0285v3."
+18,companion/papers/18-FixedPositions/paper.tex,215,captext,"D. Krachun, A proof of Stein's equidissection conjecture, arXiv:2611.20240v1 (2026), preprint."
+18,companion/papers/18-FixedPositions/paper.tex,216,captext,"Project input: Prime-power dilations and local perfect partitions in eight hexagon cycles, §9, 14 December 2026. This research note has not undergone independent review."
+18,companion/papers/18-FixedPositions/paper.tex,218,key,Extremal side lemma.
+18,companion/papers/18-FixedPositions/paper.tex,226,sect,The terminal shape of an alternating dissection
+18,companion/papers/18-FixedPositions/paper.tex,234,captext,"Example with seven tiles. The labels indicate the weight before a cut. Left, the final pair marked $F$. Right, the remaining six positions may be redesigned. One of them must reproduce $F$."
+18,companion/papers/18-FixedPositions/paper.tex,238,key,A stronger statement for the project.
+18,companion/papers/18-FixedPositions/paper.tex,243,key,The two boxes.
+18,companion/papers/18-FixedPositions/paper.tex,250,key,Matching the directions.
+18,companion/papers/18-FixedPositions/paper.tex,252,key,If odd steps shortened $W$.
+18,companion/papers/18-FixedPositions/paper.tex,254,key,If odd steps shortened the other side.
+18,companion/papers/18-FixedPositions/paper.tex,260,key,Scope.
+19,companion/papers/19-BoundaryCounts/paper.tex,49,captext,Exact example at 17 tiles. The orientation condition of §2 is assumed. The two orange pentagons are distinct. Each of the two dark colours marks one congruent pair in this particular filling.
+19,companion/papers/19-BoundaryCounts/paper.tex,51,sect,What follows from the boundary
+19,companion/papers/19-BoundaryCounts/paper.tex,52,key,Without a prescribed tile.
+19,companion/papers/19-BoundaryCounts/paper.tex,54,key,With the pentagon $C$ of §2 fixed.
+19,companion/papers/19-BoundaryCounts/paper.tex,56,key,At $P=\pp$.
+19,companion/papers/19-BoundaryCounts/paper.tex,59,captext,"Paper 07 resolves existence for primes at least 73. In particular, the argument does not require a general tiling to contain $C$. The results include arbitrary subdivisions with partial edge contacts. "
+19,companion/papers/19-BoundaryCounts/paper.tex,72,key,Three counts.
+19,companion/papers/19-BoundaryCounts/paper.tex,79,sect,At least two non-parallelograms
+19,companion/papers/19-BoundaryCounts/paper.tex,97,captext,In the middle picture the uncoloured part is $E$. The right picture is one possible filling. The proof will deduce the boundaries of $U$ and $V$ without assuming a first cut.
+19,companion/papers/19-BoundaryCounts/paper.tex,99,key,Separation theorem.
+19,companion/papers/19-BoundaryCounts/paper.tex,109,key,Existence.
+19,companion/papers/19-BoundaryCounts/paper.tex,119,key,A capacity constraint at $z=d$.
+19,companion/papers/19-BoundaryCounts/paper.tex,123,key,Following the horizontal edges.
+19,companion/papers/19-BoundaryCounts/paper.tex,143,sect,A second use of the horizontal edges
+19,companion/papers/19-BoundaryCounts/paper.tex,152,key,The second arm.
+19,companion/papers/19-BoundaryCounts/paper.tex,163,captext,"Local $(\xi,\eta)$ coordinates drawn at right angles. Left, a box with lower clip $h$ and upper clip $e$. Right, a schematic of the required incidences for three tiles. It does not assert existence of a filling of the grey region."
+19,companion/papers/19-BoundaryCounts/paper.tex,165,key,Why branching is impossible.
+19,companion/papers/19-BoundaryCounts/paper.tex,192,sect,The case of just one further non-parallelogram
+19,companion/papers/19-BoundaryCounts/paper.tex,200,key,Distinction between the two results.
+19,companion/papers/19-BoundaryCounts/paper.tex,219,key,Frame lemma.
+19,companion/papers/19-BoundaryCounts/paper.tex,231,key,The arms.
+19,companion/papers/19-BoundaryCounts/paper.tex,237,key,The remaining region.
+19,companion/papers/19-BoundaryCounts/paper.tex,248,key,An extremal side.
+19,companion/papers/19-BoundaryCounts/paper.tex,252,sect,Application to the entire hexagon
+19,companion/papers/19-BoundaryCounts/paper.tex,265,key,Forced repetitions.
+19,companion/papers/19-BoundaryCounts/paper.tex,271,key,Equivalence at $P$.
+19,companion/papers/19-BoundaryCounts/paper.tex,279,key,From 1 to 3.
+19,companion/papers/19-BoundaryCounts/paper.tex,281,key,From 3 to 2.
+19,companion/papers/19-BoundaryCounts/paper.tex,290,key,Transfer theorem.
+19,companion/papers/19-BoundaryCounts/paper.tex,296,key,Preparation.
+19,companion/papers/19-BoundaryCounts/paper.tex,305,key,No collisions with earlier strips.
+19,companion/papers/19-BoundaryCounts/paper.tex,325,key,A finite consequence.
+19,companion/papers/19-BoundaryCounts/paper.tex,327,sect,Verification and limits
+19,companion/papers/19-BoundaryCounts/paper.tex,333,captext,Project background. The initial construction appears in \emph{Two repeated pairs and a reduction to rational rectangle tilings
+19,companion/papers/19-BoundaryCounts/paper.tex,334,captext,This note is a proposed proof. The examples do not replace independent review.
+20,companion/papers/20-TwoExceptions/paper.tex,52,captext,Three exact 29-tile examples. The numbers count the tiles on each side of the orange seam in the middle region. Each darker colour on the right marks a congruent pair. None of the orange pentagons is the former prescribed tile.
+20,companion/papers/20-TwoExceptions/paper.tex,54,sect,Results
+20,companion/papers/20-TwoExceptions/paper.tex,55,key,A denominator forced by the whole hexagon.
+20,companion/papers/20-TwoExceptions/paper.tex,57,key,Two pentagons with parallel unpaired sides.
+20,companion/papers/20-TwoExceptions/paper.tex,59,key,The old pentagon is avoidable.
+20,companion/papers/20-TwoExceptions/paper.tex,62,captext,Research draft. No perfect prime partition or general impossibility is asserted. The counts above are proved symbolically. The code checks constants and examples.
+20,companion/papers/20-TwoExceptions/paper.tex,69,key,Opposite sides.
+20,companion/papers/20-TwoExceptions/paper.tex,82,key,Counting.
+20,companion/papers/20-TwoExceptions/paper.tex,103,sect,Every orientation actually occurs
+20,companion/papers/20-TwoExceptions/paper.tex,121,key,Theorem A.
+20,companion/papers/20-TwoExceptions/paper.tex,129,key,Excluding several poles.
+20,companion/papers/20-TwoExceptions/paper.tex,158,sect,Specializing to two pentagons
+20,companion/papers/20-TwoExceptions/paper.tex,163,key,Goal.
+20,companion/papers/20-TwoExceptions/paper.tex,166,key,Theorem B.
+20,companion/papers/20-TwoExceptions/paper.tex,174,captext,Here $p=17$. The two short orange segments on the outer boundary in the first two drawings are forced at equality. The split case uses $l=2$.
+20,companion/papers/20-TwoExceptions/paper.tex,176,key,Arithmetic of a horizontal-sided tile.
+20,companion/papers/20-TwoExceptions/paper.tex,189,key,Labels.
+20,companion/papers/20-TwoExceptions/paper.tex,197,captext,"Left, exact paths at equality. Centre, two limiting paths separating and meeting again. Right, schematic geometry for $c>\rho/p$ only, with illustrative lengths."
+20,companion/papers/20-TwoExceptions/paper.tex,199,key,Rank matching.
+20,companion/papers/20-TwoExceptions/paper.tex,204,key,Gap lemma.
+20,companion/papers/20-TwoExceptions/paper.tex,212,key,Recovered paths.
+20,companion/papers/20-TwoExceptions/paper.tex,215,key,Excluding insertion first.
+20,companion/papers/20-TwoExceptions/paper.tex,221,sect,Geometry when removal comes first
+20,companion/papers/20-TwoExceptions/paper.tex,233,key,Which arms can be extended?
+20,companion/papers/20-TwoExceptions/paper.tex,237,key,No extensions.
+20,companion/papers/20-TwoExceptions/paper.tex,239,key,Extensions.
+20,companion/papers/20-TwoExceptions/paper.tex,252,sect,What can happen just above the minimum?
+20,companion/papers/20-TwoExceptions/paper.tex,270,key,Theorem C.
+20,companion/papers/20-TwoExceptions/paper.tex,276,key,Necessity.
+20,companion/papers/20-TwoExceptions/paper.tex,278,key,Full frame observation.
+20,companion/papers/20-TwoExceptions/paper.tex,280,key,Placing the arms.
+20,companion/papers/20-TwoExceptions/paper.tex,290,captext,"The orange seam is the first cut within $G$ in each construction. The left and right parts both start by shortening the vertical dimension in the $(X,Z)$ chart."
+20,companion/papers/20-TwoExceptions/paper.tex,294,key,The twin prime separates directions and regions.
+20,companion/papers/20-TwoExceptions/paper.tex,302,key,A parity test.
+20,companion/papers/20-TwoExceptions/paper.tex,308,key,Within either part.
+20,companion/papers/20-TwoExceptions/paper.tex,310,sect,A construction with just two repeated pairs
+20,companion/papers/20-TwoExceptions/paper.tex,325,key,Recognizing the split.
+20,companion/papers/20-TwoExceptions/paper.tex,333,key,Theorem D.
+20,companion/papers/20-TwoExceptions/paper.tex,344,key,Proof.
+20,companion/papers/20-TwoExceptions/paper.tex,350,key,At threshold two.
+20,companion/papers/20-TwoExceptions/paper.tex,357,key,A full seam rules out the unit case.
+20,companion/papers/20-TwoExceptions/paper.tex,359,sect,The two terminal shapes from the original arms
+20,companion/papers/20-TwoExceptions/paper.tex,372,key,Theorem E.
+20,companion/papers/20-TwoExceptions/paper.tex,377,key,Lemma.
+20,companion/papers/20-TwoExceptions/paper.tex,383,sect,Interpretation
+20,companion/papers/20-TwoExceptions/paper.tex,391,sect,Which assumptions are used?
+20,companion/papers/20-TwoExceptions/paper.tex,392,key,"Exactly two exceptional tiles, otherwise unrestricted."
+20,companion/papers/20-TwoExceptions/paper.tex,394,key,Two pentagons with parallel unpaired sides.
+20,companion/papers/20-TwoExceptions/paper.tex,396,key,At the minimum for twin primes.
+20,companion/papers/20-TwoExceptions/paper.tex,398,key,What is still open here.
+20,companion/papers/20-TwoExceptions/paper.tex,401,captext,Project background. This develops the boundary method of \emph{Three boundary counts in a regular hexagon
+21,companion/papers/21-Projections/paper.tex,20,section,The distinction between position and size
+21,companion/papers/21-Projections/paper.tex,30,section,The reduction
+21,companion/papers/21-Projections/paper.tex,37,section,Finite test and independent readback
+21,companion/papers/21-Projections/paper.tex,53,section,Sharpness
+22,companion/papers/22-Seams/paper.tex,20,section,A seam comparison
+22,companion/papers/22-Seams/paper.tex,39,section,One top tile across an interior line
+22,companion/papers/22-Seams/paper.tex,46,section,Two arithmetic filters
+22,companion/papers/22-Seams/paper.tex,51,section,A fixed 22-edge calculation
+23,companion/papers/23-ThreeTiles/paper.tex,20,section,The frames
+23,companion/papers/23-ThreeTiles/paper.tex,27,section,Classification by the final seams
+23,companion/papers/23-ThreeTiles/paper.tex,40,section,Degree of a junction
+23,companion/papers/23-ThreeTiles/paper.tex,55,section,Comparing the two arms
+24,companion/papers/24-Forms/paper.tex,20,section,A shape dictionary
+24,companion/papers/24-Forms/paper.tex,39,section,The determinant gap
+24,companion/papers/24-Forms/paper.tex,57,section,Two refinements
+25,companion/papers/25-Separation/paper.tex,20,section,The perimeter model
+25,companion/papers/25-Separation/paper.tex,32,section,The precise scope of quadratic comparison
+25,companion/papers/25-Separation/paper.tex,53,section,A local branch count
+25,companion/papers/25-Separation/paper.tex,66,section,One invariant for the whole diagram
+25,companion/papers/25-Separation/paper.tex,76,section,An effective denominator independent of the diagram
+25,companion/papers/25-Separation/paper.tex,101,section,Certification without listing all real branches
+26,companion/papers/26-ThinSectors/paper.tex,20,section,A two-tile obstruction without a cutting order
+26,companion/papers/26-ThinSectors/paper.tex,55,section,Three different trapezoids
+26,companion/papers/26-ThinSectors/paper.tex,60,paragraph,The branch $k=289779$.
+26,companion/papers/26-ThinSectors/paper.tex,72,section,A weighted count in the forward case
+27,companion/papers/27-Propagation/paper.tex,20,section,A rigid core at order 79
+27,companion/papers/27-Propagation/paper.tex,27,section,Recursive exceptional counts
+27,companion/papers/27-Propagation/paper.tex,35,section,An exact formula with fixed arms
+27,companion/papers/27-Propagation/paper.tex,46,section,What survives the propagation argument
+28,companion/papers/28-TwoPentagons/paper.tex,20,section,What is being maximized
+28,companion/papers/28-TwoPentagons/paper.tex,33,section,The seam reductions
+28,companion/papers/28-TwoPentagons/paper.tex,36,paragraph,Boundary and chain lemmas.
+28,companion/papers/28-TwoPentagons/paper.tex,39,paragraph,Continuous networks.
+28,companion/papers/28-TwoPentagons/paper.tex,42,paragraph,Coarsening.
+28,companion/papers/28-TwoPentagons/paper.tex,45,paragraph,Parallelism.
+28,companion/papers/28-TwoPentagons/paper.tex,48,section,From parallel sides to a finite computation
+28,companion/papers/28-TwoPentagons/paper.tex,53,paragraph,Compatibility and terminal scan.
+28,companion/papers/28-TwoPentagons/paper.tex,68,section,The narrower double-L branch
+29,companion/papers/29-Terminals/paper.tex,20,section,Straightening
+29,companion/papers/29-Terminals/paper.tex,31,section,An exceptional network
+29,companion/papers/29-Terminals/paper.tex,51,section,Two independent changes
+29,companion/papers/29-Terminals/paper.tex,58,section,An exact local cost at 139
+29,companion/papers/29-Terminals/paper.tex,70,section,Larger tails
+30,companion/papers/30-Supports/paper.tex,20,section,Six junctions around a hexagon
+30,companion/papers/30-Supports/paper.tex,41,section,A sparse contact graph
+30,companion/papers/30-Supports/paper.tex,48,section,Poles and marks
+30,companion/papers/30-Supports/paper.tex,53,section,The cost of three equal residues
+30,companion/papers/30-Supports/paper.tex,61,section,What the outside fixes
+31,companion/papers/31-Residues/paper.tex,20,section,Two different cancellation tests
+31,companion/papers/31-Residues/paper.tex,30,section,The symmetric corner matrix
+31,companion/papers/31-Residues/paper.tex,39,section,Two reductions modulo one
+31,companion/papers/31-Residues/paper.tex,48,section,Continuous supports and three directions
+31,companion/papers/31-Residues/paper.tex,53,section,A single boundary circuit
+32,companion/papers/32-Flux/paper.tex,20,section,Support coordinates
+32,companion/papers/32-Flux/paper.tex,41,section,Exchanging the two indices
+32,companion/papers/32-Flux/paper.tex,62,section,A boundary estimate and its correction
+32,companion/papers/32-Flux/paper.tex,92,section,Local arithmetic
+32,companion/papers/32-Flux/paper.tex,117,section,Consequences for integral sides
+33,companion/papers/33-Mass/paper.tex,20,section,Candidate classes
+33,companion/papers/33-Mass/paper.tex,69,section,Individual denominators
+33,companion/papers/33-Mass/paper.tex,89,section,A symmetry constraint on actual neighbours
+34,companion/papers/34-Rank/paper.tex,20,section,Resolution and missing arms
+34,companion/papers/34-Rank/paper.tex,31,section,Which rank is being measured?
+34,companion/papers/34-Rank/paper.tex,44,section,Planarity controls actual lengths
+34,companion/papers/34-Rank/paper.tex,69,section,The prime-free part of the side
+35,companion/papers/35-Rows/paper.tex,20,section,An unconditional row estimate
+35,companion/papers/35-Rows/paper.tex,59,section,A local potential and the precise analytic dependency
+35,companion/papers/35-Rows/paper.tex,71,paragraph,Local input H.
+35,companion/papers/35-Rows/paper.tex,93,section,Several rows and a second input
+35,companion/papers/35-Rows/paper.tex,101,paragraph,Band input B.
+36,companion/papers/36-Cuts/paper.tex,20,section,Support coordinates and ranks
+36,companion/papers/36-Cuts/paper.tex,35,section,The weighted obstruction
+36,companion/papers/36-Cuts/paper.tex,55,section,Dimension bounds at small order
+36,companion/papers/36-Cuts/paper.tex,68,section,Uncrossing
+36,companion/papers/36-Cuts/paper.tex,82,section,One tree for all minimum cuts
+37,companion/papers/37-Paths/paper.tex,20,section,A recurrence on an induced path
+37,companion/papers/37-Paths/paper.tex,61,section,Four formal slots
+37,companion/papers/37-Paths/paper.tex,68,section,Comparing groups in a clique
+37,companion/papers/37-Paths/paper.tex,77,section,Singleton components
+38,companion/papers/38-Cube/paper.tex,20,section,Free support positions
+38,companion/papers/38-Cube/paper.tex,40,section,Minimal groups
+38,companion/papers/38-Cube/paper.tex,51,section,Five tiles
+38,companion/papers/38-Cube/paper.tex,69,section,The three exclusions
+38,companion/papers/38-Cube/paper.tex,94,section,Descent and endpoint tests
+39,companion/papers/39-Skew/paper.tex,20,section,One elimination across all levels
+39,companion/papers/39-Skew/paper.tex,52,section,A quadrilateral frame
+39,companion/papers/39-Skew/paper.tex,62,section,A rank criterion and an algorithm
+39,companion/papers/39-Skew/paper.tex,88,paragraph,Finite-field test.
+39,companion/papers/39-Skew/paper.tex,95,section,The spread of denominator exponents
+39,companion/papers/39-Skew/paper.tex,109,section,Which layers must carry a pole?

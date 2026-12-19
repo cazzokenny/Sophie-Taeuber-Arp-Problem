@@ -1,0 +1,680 @@
+% Compile twice with xelatex from the directory containing this file.
+\documentclass[11pt,a4paper,reqno]{amsart}
+\usepackage[no-math]{fontspec}
+\setmainfont{Latin Modern Roman}[SmallCapsFont=Latin Modern Roman Caps]
+\usepackage{amsmath,amssymb,mathtools,booktabs,graphicx}
+
+\usepackage{fancyvrb}
+\usepackage[a4paper,textwidth=156mm,textheight=239mm,heightrounded,centering,headheight=14pt,headsep=14pt]{geometry}
+\usepackage{xcolor}
+\definecolor{links}{HTML}{125B63}
+\usepackage[colorlinks,linkcolor=links,citecolor=links,urlcolor=links,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={Perfect hexagon partitions and their convex coarsenings},pdfauthor={}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\A}{\mathcal A}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\bd}{\partial H}
+\newcommand{\file}[1]{\nolinkurl{#1}}
+\newcommand{\dd}{\det}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\allowdisplaybreaks[1]
+\newcommand{\val}{\nu_p}
+\newcommand{\pos}[1]{(#1)_+}
+\newcommand{\K}{\mathcal K}
+\title[Perfect hexagon partitions and convex coarsenings]{Perfect hexagon partitions with 14, 16, 18 and 24 pieces\\ and obstructions to convex coarsening}
+\date{Research manuscript 04 $\cdot$ Revised 17 December 2026}
+\begin{document}
+\begin{abstract}
+We give four rational constructions for the Sophie Taeuber-Arp
+problem. Each yields a partition of a regular lattice hexagon into
+pairwise noncongruent convex polyiamonds of equal area. We also
+give a prime factor criterion for a four-region configuration at
+squarefree piece counts.
+For counts of the form $p,2p,3p$ with $p\ge5$ prime, the only
+compatible configuration of this type occurs at 14 pieces. Its
+region weights are $3,3,1,7$. Finally, an exact finite calculation
+shows that a perfect partition with 10, 11 or 13 pieces could not be
+coarsened to between two and five convex regions. Existence for these
+three counts is left undecided.
+\end{abstract}
+\maketitle
+
+
+\section{The piece counts}
+A perfect partition in the problem of Rold\'an~\cite{R} divides a
+regular hexagon on the triangular lattice into convex unions of
+elementary triangles of equal total area. The pieces must be
+pairwise noncongruent, including under reflections. Let $\K$ denote
+the attainable piece counts $k\ge2$, with the integer side length
+$n$ free to vary. A motivating example is the 32-piece construction
+of Agent~113~\cite{S}. Here we study how the choice of larger
+regions constrains the possible counts.
+
+\begin{theorem}\label{exists}
+The set $\K$ contains $14,16,18,24$. The following side lengths
+suffice, as do all their positive integer multiples. Here $f_i$ counts tiles with $i$ sides.
+\[
+\begin{array}{r@{\qquad}r@{\qquad}l@{\qquad}c}
+\toprule
+ k& n &\text{Group sizes}
+   &(f_3,f_4,f_5)\\
+\midrule
+14&619\,968\,496& 3,1,1,3,1,3,2 &(0,9,5)\\
+16&221\,956\,762\,720&1,1,1,3,4,6 &(0,12,4)\\
+18&314\,954\,640&1,2,2,6,7 &(0,15,3)\\
+24&685\,299\,631\,272\,416\,160&1,1,2,5,6,9 &(1,19,4)\\
+\bottomrule
+\end{array}
+\]
+\end{theorem}
+
+In particular, an attainable count can be squarefree with two
+prime factors and coprime to $3$. A construction that retains one
+rhombus as a final tile requires $k=3n^2/s^2$ for an integer
+rhombus side $s$. In lowest terms $n/s$ must be integral, so such a
+construction cannot account for any of the four counts above.
+
+Call a partition into convex unions of whole pieces a
+\emph{convex coarsening}. Its regions need not be mutually
+incongruent or of equal size.
+\begin{theorem}\label{obstruction}
+For $k\in\{10,11,13\}$ a perfect partition has no convex
+coarsening into $2,3,4$ or $5$ regions.
+\end{theorem}
+The second result is conditional. It imposes no bound on $n$.
+Its proof combines a structural reduction with finite calculations
+over $\Q$. Neither theorem asserts minimality of any side length.
+
+
+\section{Four constructions}\label{construct}
+Take unit lattice vectors meeting at $60^\circ$ as a basis. Set
+$z=x+y$ and normalize the hexagon to
+$H=\{(x,y):\max(|x|,|y|,|z|)\le1\}$.
+Throughout, $\A$ denotes twice the area in these coordinates. Thus
+$\A(H)=6$, and a triangle of lattice side $s$ has $\A=s^2$.
+Every cut lies on a line of constant $x$, $y$ or $z$.
+A rational partition gives a lattice partition on multiplying by
+the least common multiple of the vertex denominators.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=.83\linewidth]{plate.pdf}
+\caption{The four constructions at unit scale. Bold lines mark the
+groups in Theorem~\ref{exists}. Within a group we cut off one
+piece at a time.}
+\label{plate}
+\end{figure}
+
+\begin{proof}[Proof of Theorem~\ref{exists}]
+Use the rational intervals and cuts in Appendix~\ref{cuts}. Here are
+the exact tests on the resulting dilated polygons. In a
+counterclockwise vertex list $P$, for each edge $ab$ we check that
+every other vertex $v$ satisfies $\det(b-a,v-a)>0$. Its difference
+$(u,v)$ satisfies $uv(u+v)=0$, hence its length is
+$\max(|u|,|v|)$. All vertices lie in $nH$ and are integral.
+The shoelace sum is $6n^2/k$ for every polygon.
+For each pair, a line through an edge of one polygon places the
+other in the exterior closed half-plane. This verifies disjoint
+interiors for $91,120,153,276$ pairs, respectively. Equality of
+the total area with $\A(nH)$ gives coverage, since the complement
+of a finite closed union in $nH$, if nonempty, contains a relative
+neighborhood of positive area. Finally the sorted lists of edge
+lengths are distinct within each example, which rules out every
+congruence. The checks are implemented in \file{verify.py} using
+integer arithmetic on the final vertices. Uniform dilation preserves
+all required properties.
+\end{proof}
+
+
+\section{The geometry of small coarsenings}
+Say a rational subdivision is \emph{compatible with $k$} if each
+region has area $6j/k$ for a positive integer $j$, its
+\emph{weight}. This necessary condition for a coarsening uses only
+area. A \emph{chord} is a straight internal interface running from
+boundary to boundary. A \emph{full Y} consists of three straight
+rays, $120^\circ$ apart, from an interior point to the boundary.
+These paths may pass through other junctions. They divide $H$ into
+convex regions, so their weights must be integral.
+
+\begin{lemma}\label{little}
+Suppose $k$ is squarefree. A compatible chord in $H$ is central.
+A compatible full Y cuts out two congruent parallelograms, each
+of sides $1$ and $3m/k$ for some integer $1\le m\le k/3$.
+\end{lemma}
+\begin{proof}
+The cap on the smaller side of a chord has depth $0<r\le1$ in a
+lattice coordinate. Its area is $r(2+r)=6j/k$.
+The rational square $(1+r)^2$ has reduced denominator dividing
+$k$. Hence $1+r$ is an integer, which gives $r=1$.
+
+By symmetry take the ray directions $(1,0),(-1,1),(0,-1)$
+and the center $(p,q)$ in the sector $p,q\ge0$, $p+q<1$.
+The first two regions are given by $y\ge q,\ z\ge p+q$ and
+$x\ge p,\ y\le q$ inside $H$. Their areas and the remaining area are
+\[
+ A=2(1-q)(1-p-q),\quad B=2(1-p)(1+q)-q^2,\quad
+ C=2+4p+2q-q^2 .
+\]
+Writing $A=6i/k$ and $C=6l/k$, eliminate $p$ to obtain
+\[
+ k(q^3+q^2-8q+6)=6l(1-q)+12i.
+\]
+For $q=a/d$ in lowest terms the numerator of the cubic over $d^3$
+is congruent to $a^3$ modulo $d$. Thus $d^2\mid k$, forcing
+$q=0$. Now $A=B=2(1-p)$ and the two parallelograms are related by
+reflection. Take $m=i$.
+\end{proof}
+
+\subsection{Two linked junctions}
+A \emph{double Y} joins two interior trivalent junctions by one
+straight segment. All angles at each junction are $120^\circ$ and
+the other four rays go straight to the outer boundary.
+In the 14-piece construction the two congruent ends are each cut
+into three tiles in different ways. The trapezoid of weight one is
+retained. The large region has weight seven.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{fourteen.pdf}
+\caption{From four regions to fourteen pieces. In the notation of
+Appendix~\ref{cuts} the large region consists of $A,B,C,G$.
+The reflection $(x,y)\mapsto(x,-x-y)$ takes the two junctions to
+$(-3/7,4/7)$ and $(-1/7,4/7)$ in the normal form below.}
+\label{progression}
+\end{figure}
+
+
+\section{Classification of compatible double Ys}\label{double}
+By symmetry place the connecting segment at $y=b=1-h\ge0$,
+with endpoints of abscissae $u-1$ and $h-v$. Reflecting by
+$(x,y)\mapsto(-x-y,y)$ exchanges the ends. Thus
+\[
+ 0<h\le1,\qquad 0<v\le u,\qquad u+v<1+h.
+\]
+The left end occupies $x\le u-1,\ z\le u-h$ in $H$. With
+$t_+=\max(t,0)$ define
+\[
+ F(t)=2t(t+1-h)-\pos{t-h}^2-\pos{t-1}^2 .
+\]
+The two end areas and the area above the segment are
+\begin{equation}\label{area}
+ L=F(u),\quad R=F(v),\quad
+ T=2h+h^2-\sum_{t=u,v}\big(t^2-\pos{t-h}^2\big).
+\end{equation}
+Indeed the left end is a box in $(x,z)$ of widths $u,u+1-h$
+clipped by $|z-x|\le1$. In the cap $b\le y\le1$, the widths
+removed at height $b+s$ are $(u-s)_+$ and $(v-s)_+$.
+This gives~\eqref{area} by integration, with both terms counted
+when $u=v$.
+
+\begin{theorem}\label{class}
+For squarefree $k$, a double Y is compatible with $k$ precisely
+in the following two cases, up to symmetry.
+\begin{enumerate}
+\item $u=U/k,\ v=V/k,\ h=(U+V)/k$, where
+$1\le V\le U$, $U+V\le k$, and
+\[
+ U,V,m=UV/k\text{ are integers},\qquad U\equiv V\equiv m\pmod3.
+\]
+\item $h=3/7,\ u=v=4/7$, and $14\mid k$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Write $(L,R,T)=6(i,j,w)/k$. Separate an end parameter $t$
+into ranges I ($t\le h$), II ($h<t\le1$) and III ($t>1$).
+The four possible pairs in descending order of parameters are
+I--I, III--I, II--I and II--II.
+
+For a prime $p$ write $\val(a)$ for its exponent in a rational
+number, with $\val(0)=+\infty$. We call $a$ integral at $p$ if
+$\val(a)\ge0$ and say it has a pole of order $e$ if
+$\val(a)=-e<0$. Each of $L,R,T$ has valuation at least $-1$,
+and at least zero for $p=2,3$. We repeatedly use that a sum with
+a unique term of lowest valuation cannot vanish.
+
+\smallskip
+\noindent\textit{I--I.}
+Put $r=u+v+b$ and $d=u-v$. Equation~\eqref{area} gives
+\[
+ L+R=r^2+d^2-b^2,\qquad (L-R)/2=rd,\qquad
+ 3-T-(L+R)/2=b(4-r).
+\]
+If $r$ had a pole, the last two identities would make both $d$
+and $b$ integral there. The first identity would then give a pole of
+order at least two for $L+R$. Hence $r$ is an integer and $0<r<2$
+forces $r=1$. Thus $u+v=h$. We obtain
+\[
+ \begin{gathered}
+ U=ku=2i-j+w,\qquad V=kv=2j-i+w,\\
+ i=(U-m)/3,\quad j=(V-m)/3,\quad w=(U+V+m)/3
+ \end{gathered}
+\]
+with $m=UV/k$. This proves the conditions in part 1. Conversely
+the same expressions give positive integer weights, the last
+region having weight $k-i-j-w>0$ by the geometry.
+
+\smallskip
+\noindent\textit{III--I.}
+Here $L=4u-1-h^2$, $R=2v(v+1-h)$ and
+\[
+ 2T=4h+4h^2-h(L+1+h^2)-2v^2.
+\]
+If $h$ has a pole of order $e$, then $v$ cannot have a pole
+of larger order since $\val(R/2)\ge-1$. The cubic term $-h^3$
+would have uniquely lowest valuation. Thus $h$ is integral and
+equals one. Now $R=2v^2$ forces $v$ to be integral at all odd
+primes and also at $2$ since $R$ is integral there. This contradicts
+$0<v<1$.
+
+
+\noindent\textit{II--I.}
+With $X=1+u$ we obtain
+\[
+ X^2=1+h^2+L,\qquad R=2v(v+1-h),\qquad
+ T=4h+2h^2-2hX-v^2.
+\]
+Suppose $\val(v)=-e<0$. Then $\val(v+1-h)\ge e-1$,
+so $h$ and $X$ have the same pole order $e$. For $p=2$ the
+term $-v^2$ has uniquely lowest valuation in the equation for $T$.
+For odd $p$ we have
+\[
+ v=h-1+\delta,\qquad X=\sigma h+\epsilon,\qquad
+ \sigma\in\{1,-1\},\qquad \val(\delta),\val(\epsilon)\ge e-1.
+\]
+Indeed $(X-h)(X+h)=1+L$, and at least one factor has valuation
+$-e$ by taking the difference. At $p=3$ both error bounds improve
+to $e$. Substitution gives
+\[
+ T=(1-2\sigma)h^2+6h+E,\qquad
+ \val(E)\ge-1,\qquad \nu_3(E)\ge0\ \text{if }p=3.
+\]
+For $p\ne3$ the quadratic term has valuation $-2e$. At $p=3$
+its valuation is at most $1-2e$, strictly below that of $6h$
+and below zero. Both cases are impossible. Hence $v$ is integral,
+contrary to $0<v\le h<1$.
+
+\smallskip
+\noindent\textit{II--II.}
+Write $X=1+u$ and $Y=1+v$. This time
+\[
+ X^2=1+h^2+L,\qquad Y^2=1+h^2+R,\qquad
+ T=6h+3h^2-2h(X+Y).
+\]
+At any pole of $h$ of order $e$ both $X,Y$ have pole order $e$.
+The prime $2$ is impossible by the term $3h^2$. For odd primes the
+factorization just used gives signs $\sigma,\tau$ and
+\[
+ T=6h+\big(3-2(\sigma+\tau)\big)h^2+E
+\]
+with the same bounds on $E$. The coefficient is $-1$, $3$ or $7$.
+As above, $p=3$ is excluded. The only possible pole is at $7$,
+with $\sigma=\tau=-1$ and $e=1$, since $1-2e<-e$ for $e>1$.
+
+As $0<h<1$, we have $h=t/7$ with $1\le t\le6$. The square
+equations make $X,Y$ integral away from $7$, while at $7$ the
+two negative signs give integral $X+h,Y+h$. Both lie strictly
+between one and three, so $u=v=1-h$. The inequalities $h<u$ and
+$2u<1+h$ imply $1/3<h<1/2$, giving $t=3$.
+The four areas are $(9/7,9/7,3/7,3)$, which give integral weights
+exactly when $14\mid k$. This proves part 2 and the converse.
+\end{proof}
+
+\begin{corollary}\label{prime}
+For squarefree $k\ge2$ a compatible double Y exists exactly when
+one of the following conditions holds.
+\begin{enumerate}
+\item $3\mid k$ and $k/3$ is composite.
+\item $3\nmid k$ and $k$ has at least two distinct odd prime factors.
+\item $k=14$.
+\end{enumerate}
+In particular, among counts $p,2p,3p$ for primes $p\ge5$, only
+$14$ admits a compatible double Y. It occurs in a perfect partition.
+\end{corollary}
+\begin{proof}
+First consider part 1 of Theorem~\ref{class}. If $k=3n$, the
+congruences imply $3\mid U,3\mid V$ since $3\mid UV$. Write
+$U=3a,V=3b$. The conditions become $n\mid ab$ and $a+b\le n$
+for positive integers $a,b$, up to interchanging the ends.
+This is impossible for $n=1$ or $n$ prime. Conversely,
+any factorization $n=ab$ with $a,b\ge2$ works.
+
+If $3\nmid k$ and $k$ is prime, neither $U$ nor $V$ can be
+divisible by $k$. For $k=2p$ with $p\ge5$ prime, one factor
+must equal $p$ and the other $2a$, with $m=a$. Then
+$2a\equiv a\equiv p\pmod3$ is impossible. In all remaining
+cases write $k=rs$ with $r,s\ge5$ by separating one odd prime
+from the others. Take $a,b\in\{1,2\}$ congruent to $s,r$ modulo
+three, respectively. Put $U=ra,V=sb$, interchanging if needed.
+Then $m=ab\equiv U\equiv V\pmod3$ and
+$U+V\le2(r+s)<rs$.
+
+Part 2 of Theorem~\ref{class} adds just $14$ to this list, since
+every larger squarefree multiple of $14$ already qualifies.
+Figure~\ref{progression} supplies the perfect refinement at $14$.
+\end{proof}
+
+
+
+\section{Which interface graphs must be tested?}\label{graphs}
+Consider a convex parent polygon subdivided into convex regions along
+lattice directions. In the graph of internal interfaces suppress
+straight degree-two vertices, and regard each edge ending on the
+outer boundary as a spoke. We assume there is no chord. Every
+interior vertex has degree at least three, with all successive
+angular gaps at most $180^\circ$ by convexity.
+
+\begin{lemma}\label{components}
+After removing the outer boundary, let a connected component have
+$v$ interior vertices, $e$ internal edges, $r$ spokes and
+$g=e-v+1$. Then $r\ge3$ and $v\le r+2g-2$. Its interfaces alone
+give a convex coarsening into $r+g$ regions. The sum of $r+g-1$
+over components equals the number of regions minus one.
+\end{lemma}
+\begin{proof}
+If the outward spoke directions lay in a closed half-plane, choose
+a nonzero linear functional nonpositive on them. At an interior
+vertex maximizing the functional the gap bound forces both tangent
+directions. Continuing along that level line in both directions must
+therefore produce a chord. This proves $r\ge3$. Counting degrees
+gives $3v\le2e+r$.
+
+Shrink the parent slightly about an interior point so that all
+interior vertices remain inside, each spoke meets the new boundary
+separately and all regions survive. For a single component add the
+new boundary cycle. The resulting graph has no cut vertex. Indeed
+removing a boundary vertex leaves the connected interior and the
+remaining boundary attached. If deleting an interior vertex $a$
+detached a part from the boundary, choose a generic linear
+functional larger at some vertex of this part than at $a$. At its
+unique maximum in the detached part all incident edges would be
+strictly decreasing, violating the gap bound. Thus face boundaries
+are simple, and each face is convex by its angles. Euler's formula
+gives $r+g$ inner faces. With all components present the same count
+adds $e+r-v$ for each component to the initial one face.
+Each single-component face is a union of the clipped original
+regions. As the shrinkage tends to zero, the corresponding unions
+of whole regions are convex by passage to the limit. Equivalently,
+one may pass to a subsequence with the grouping fixed.
+\end{proof}
+
+\begin{lemma}\label{list}
+Suppose there is no chord, no full Y and no triangular union of regions.
+For a subdivision into at most five regions the only possible
+interior graphs are as follows. Degrees include spokes.
+\begin{center}
+\begin{tabular}{cll}
+\toprule
+Regions & Interior graph & Degrees\\
+\midrule
+4 & one edge (double Y) & $3,3$\\
+5 & one edge & $3,4$\\
+5 & three-vertex path & $3,3,3$\\
+5 & four-cycle & $3,3,3,3$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here a nontrivial subdivision is understood.
+\end{lemma}
+\begin{proof}
+A component contributing two in Lemma~\ref{components} has one
+trivalent vertex, necessarily a full Y in the absence of a chord.
+All contributions are therefore at least three, so there is just
+one component. The interior graph is simple. A triangular cycle
+would enclose a triangular union of regions.
+
+If $g=0$, then $r=4$ or $5$ and $v\le r-2$. A single vertex of
+degree at least four forces a chord. With two trivalent vertices,
+a straight angle at either continues the joining line to the boundary
+or gives a chord directly. The other vertex then gives a full Y or
+a chord. This leaves the double Y. The other trees have the stated
+degrees by summing degrees. If $g=1$, then $v\le r\le4$, leaving
+the four-cycle. If $g=2$, then $r=3$ and $v\le5$. A triangle-free
+simple graph with $e=v+1$ in this range can only be $K_{2,3}$
+(a four-cycle with the fifth vertex joined to opposite vertices).
+Its two inner quadrilaterals share a two-edge path. Convexity on
+both sides would make the path straight, leaving triangular faces.
+Larger $g$ is impossible.
+\end{proof}
+
+
+\section{Reduction for 10, 11 and 13 pieces}\label{reduce}
+Fix $k\in\{10,11,13\}$ and put $a=6/k$. No proper union of
+tiles is a triangle. Such a triangle would be equilateral with
+rational side, whereas $ja$ is never a rational square for
+$1\le j<k$. For $k=11,13$ this follows from the denominator.
+For $k=10$ only $j=5$ removes the factor $5$ in the denominator,
+and the result is $3$.
+
+Write $R(w,h)=[0,w]\times[0,h]$ in lattice coordinates.
+Any cut of a centrally symmetric convex polygon into two convex
+equal-area parts passes through the center, since translating a
+line across the interior varies the area strictly. Its two parts
+are then congruent. We use this fact for subregions of weight two.
+
+\subsection{Excluding a full Y}
+The two equal parallelograms of Lemma~\ref{little} would each
+have weight $m\le4$. Weight one repeats a tile, and weight two
+fails by central symmetry. At weight three the parallelogram is
+$R_k=R(9/k,1)$. A chord parallel to a side leaves a parallelogram
+of weight two. For a chord of constant $z$, the smaller part has
+area $a<(9/k)^2$ and is necessarily triangular. To see this, a
+cut $z=t$ from the origin removes a triangle up to
+$t=\min(w,h)$, of area $t^2$. The opposite corner is symmetric.
+Thus a three-piece subdivision would require a full Y, excluded
+in Table~\ref{smalltable}.
+
+Weight four occurs only for $k=13$, giving $R_{13A}=R(12/13,1)$.
+A side-parallel chord leaves a parallelogram of weight two or
+a triple $R_{13}$ or $R_{13B}=R(12/13,3/4)$. The same chord
+argument applies to $R_{13B}$ since $6/13<(3/4)^2$.
+A diagonal chord splitting off one piece gives a triangle.
+For a $2+2$ split the lower trapezoid is
+$0\le x\le12/13$, $0\le y\le25/26-x$. To bisect by a line of
+constant $x$, the intermediate height must be
+$\sqrt{(25^2+1)/2}/26=\sqrt{313}/26$. In the other two directions
+a bisection would either create a triangle or require a strip of
+width $1/4$ in a range of width $1/26$. The two directions are
+exchanged by $(x,y)\mapsto(x,25/26-x-y)$. This excludes every
+chord. Full Ys and the remaining four-region graphs are excluded
+by Table~\ref{smalltable}.
+
+\subsection{Excluding a chord in the hexagon}
+By Lemma~\ref{little} only $k=10$ is possible. Each half is a
+copy of $T_5=\{0\le x\le2,\ 0\le y\le1,\ x+y\le2\}$ of weight five.
+A chord $y=t$ would give $(2-t)^2=4-3j/5$ for $j=1,2,3,4$,
+none rational squares. A chord of constant $x$ or $z$ cuts off a
+triangle or a parallelogram of height one and width $3j/10\le1$.
+Indeed the two directions are exchanged by
+$(x,y)\mapsto(2-x-y,y)$. The cases $j=2,3$ are excluded by
+central symmetry and $R_{10}$, respectively. So any half with
+a chord contains a copy of $R(3/10,1)$. A half without a chord
+is excluded by Table~\ref{smalltable} and Lemma~\ref{list}.
+Thus the two halves would repeat a tile.
+
+\subsection{Finishing the reduction}
+Any coarsening inherits the absence of chords, full Ys and
+triangular unions. A double Y is impossible by
+Corollary~\ref{prime}. The remaining five-region possibilities
+of Lemma~\ref{list} are excluded by the computation in
+Section~\ref{five}. This proves Theorem~\ref{obstruction}
+subject to the finite checks below.
+
+\begin{corollary}
+In a perfect partition with ten pieces the interior interfaces,
+with the outer boundary removed, must be connected. For eleven
+or thirteen pieces there can be at most two components.
+\end{corollary}
+\begin{proof}
+Each component contributes at least five to $k-1$ by
+Lemma~\ref{components} and Theorem~\ref{obstruction}.
+\end{proof}
+
+
+\section{Exact enumeration}\label{exact}
+We give the algorithm for the two finite checks used above. The
+files \file{small.py} and \file{five.py} implement the steps in
+this section. All elimination uses rational coefficients.
+
+\subsection{Directions and faces}
+Let $D_0=(1,0)$, $D_1=(0,1)$, $D_2=(-1,1)$,
+$D_{i+3}=-D_i$ and $N_i=(-D_{i,y},D_{i,x})$. Indices are taken
+modulo six. A layout assigns each edge a direction at one end and
+the opposite direction at the other. At each vertex choose the
+remaining spokes from the unused directions so that every cyclic
+gap is one, two or three steps. For the four-cycle traverse the
+inner face counterclockwise, requiring turns of one or two steps
+summing to six and placing each spoke outside. A straight turn
+would leave a triangle. In graphs other than the single Y, discard
+a layout if continuing straight to the boundary yields opposite rays
+or three alternating rays at a vertex. Remove duplicates by vertex
+permutations. For $H$ also divide by its twelve symmetries.
+
+For an edge $P_iP_j$ in direction $D_d$ solve the linear equations
+$N_d\cdot(P_j-P_i)=0$. Require $N_{d-1}\cdot(P_j-P_i)>0$ and
+all junctions strictly inside the parent. The free coordinates
+$\mathbf x$ from row reduction are a subset of the junction
+coordinates. For $H$ each therefore has absolute value below one.
+
+A face is given by six bounds $N_d\cdot P\le b_d$. Start with
+the parent bounds. The sector from direction $d$ to the next
+direction $t$ counterclockwise at $P_i$ sets the bounds for
+$d+3,t$ equal to $N_{d+3}\cdot P_i,N_t\cdot P_i$. Continue across
+the edge in direction $t$, using its reverse as the next starting
+direction. Start open walks at spokes, then trace any closed walk.
+In a valid convex face all occurrences of a given outer normal
+agree if they come from internal edges. Additional restrictions
+against crossings are unnecessary for exclusion, since every actual
+subdivision satisfies the retained conditions.
+
+\subsection{Area equations}
+The tight support values of a positive-area face are
+\[
+ s_d=\min(b_d,b_{d-1}+b_{d+1}).
+\]
+Indeed a supporting edge gives $b_d$ and a missing direction
+between consecutive edges must lie between $d-1$ and $d+1$,
+since the turn is strictly below $180^\circ$. In the latter case
+use $N_d=N_{d-1}+N_{d+1}$. Intersecting consecutive support lines
+gives the side lengths $(Cs)_d=s_{d-1}+s_{d+1}-s_d$, with zeros
+allowed. Summing edge determinants gives $\A=s^\top Cs$.
+
+Branch on each minimum. For an equality one choice suffices.
+Fourier--Motzkin elimination checks linear feasibility, retaining
+strictness whenever a strict bound is combined with another bound.
+One may relax a strict sign to weak after assigning its branch.
+For prescribed face weights $w_i$ solve
+$k\,s_i^\top Cs_i=6w_i$ simultaneously. For each system the
+computed Gr\"obner basis over $\Q$ gives the unit ideal or a
+zero-dimensional ideal. In the latter case convert to lexicographic
+order and successively enumerate rational roots of a univariate
+polynomial after substitution. Test the equations and sign
+conditions on all resulting tuples. A positive-dimensional ideal
+or missing elimination polynomial stops the checker.
+
+
+\subsection{The small parents}
+For a full Y test all ordered triples of positive weights summing
+to the parent weight. Other graphs in this table have one tile
+per face. The positive control uses target area $49/81$ in
+$R(49/54,1)$. Its solutions check the ability to retain rational
+positions.
+\begin{table}[ht]
+\centering\small
+\caption{Small-parent checks. Layout counts precede sign branching.
+The last column counts distinct surviving tuples of face bounds.}
+\label{smalltable}
+\begin{tabular}{llrrr}
+\toprule
+Parent & Graph & Layouts & Branches & Survivors\\
+\midrule
+$R_{10},R_{11},R_{13}$ (each)& Y & 2&6&0\\
+$R_{13A}$ & Y & 2&6&0\\
+$R_{13A}$ & one edge, $3,3$ &3&15&0\\
+$R_{13B}$ & Y &2&6&0\\
+$T_5$ & Y &2&6&0\\
+$T_5$ & one edge, $3,4$ &0&0&0\\
+$T_5$ & path &66&402&0\\
+$T_5$ & cycle &78&318&0\\
+Control & Y &2&6&2\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Five weighted regions in the hexagon}\label{five}
+There are six path layouts and eight cycle layouts up to symmetry.
+The degree-$3,4$ pair has no surviving directions. For each layout
+test all ordered weight vectors, in total
+\[
+ \binom94+\binom{10}4+\binom{12}4=831.
+\]
+To shorten the calculation we use certified linear inequalities.
+Let $y$ be any integer six-vector with $\ell=Cy\ge0$ and
+$B=y^\top Cy>0$. For a face of area $A=6w/k$ we have
+\begin{equation}\label{mix}
+ \ell^\top b\ \ge\ \ell^\top s\ \ge\ \sqrt{AB}.
+\end{equation}
+The first inequality uses $b\ge s$. The eigenvalues of $C$ are
+$2\cos(2\pi j/6)-1$, $0\le j<6$, with just one positive
+eigenvalue, in the constant direction. The sums of the entries of
+$s$ and $y$ are positive because $C$ preserves sums and $Cs,Cy$
+are nonnegative and nonzero. After rescaling the negative
+eigendirections and discarding the nullspace, the bilinear form is
+$t t'-u\cdot u'$ with $t>\|u\|$, $t'>\|u'\|$. Cauchy's inequality
+and $(t\|u'\|-t'\|u\|)^2\ge0$ give the second inequality.
+
+Take $S=10^6$. Each certificate combines the strict geometry rows,
+optionally one weak branch sign, and rows
+$S\ell^\top b-\lfloor S\sqrt{AB}\rfloor\ge0$
+with positive integer multipliers. The floor uses an integer square
+root. A sum $c+q\cdot\mathbf x$ with $c+\|q\|_1<0$, or an
+identically zero sum using a strict row, proves infeasibility.
+The program checks the trial vectors, multipliers and contradictions
+directly. Floating-point optimization in \file{screen.py} only
+proposes witnesses. No floating-point output is trusted.
+
+Of $11\,634$ layout--weight pairs, $5\,674$ are eliminated before
+branching. The layouts have $498$ feasible linear branches in total
+before assigning weights. After the certificates for individual
+signs, $7\,390$ branch--weight systems require polynomial
+elimination. None has a rational solution satisfying the tests.
+This completes the finite checks for Theorem~\ref{obstruction}.
+
+
+\appendix
+\section{Rational cutting instructions}\label{cuts}
+For each group take the three listed closed intervals for $x,y,z$
+simultaneously, with $z=x+y$. Starting with that region, take the
+part satisfying the first inequality as one piece. Keep the closed
+part on the other side and repeat the remaining instructions in
+order. After the last cut, keep the remainder as one more piece.
+A dash means to keep the whole region. Letters restart for each
+piece count. All numbers refer to the unit hexagon.
+
+\input{tables.tex}
+
+\clearpage\subsection*{Verification and scope}
+Run \texttt{python3 verify.py} to reconstruct all four partitions
+and compare them with the supplied integer vertex lists.
+Running \texttt{bash verify.sh} also performs the exclusion checks
+with SymPy. The accompanying log records the layout counts and
+eliminations. The given side lengths are convenient exact
+certificates. The existence of a partition for every sufficiently
+large piece count remains undecided by these arguments.
+
+\smallskip
+\smallskip
+\noindent\textbf{Verification.} Lean checks the four constructions (Poly.Count14, 16, 18 and 24). The exclusions require the reductions and exact programs described here.
+\par\smallskip\noindent\textbf{Contributions.} CazzoKenny directed the search for attainable counts outside the quadratic family and for obstructions to combining pieces. GPT-6.3 Astra developed the constructions and proof arguments, wrote the original verification programs and drafted the text. In Chat mode GPT-6.2 Sol contributed ideas and helped him read and interpret the drafts. The present revision and Lean companion were prepared with further AI assistance. This is a research draft awaiting external review.
+\begin{thebibliography}{9}
+\bibitem{R} \'E. Rold\'an, \emph{The Sophie Taeuber-Arp problem:
+partitioning hexagons into non-congruent convex polyiamonds},
+\href{https://arxiv.org/abs/2612.12915v1}{arXiv:2612.12915v1} (2026).
+\bibitem{S} Agent 113, \href{https://github.com/FlareZ123/sniper/blob/main/problems/sophie-taeuber-arp-perfect-partitions/im-results/perfect-32-piece-agent113.md}{\emph{A perfect 32-piece Sophie Taeuber-Arp partition}},
+FlareZ123/sniper, December 11, 2026.
+\end{thebibliography}
+\end{document}

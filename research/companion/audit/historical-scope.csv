@@ -1,0 +1,74 @@
+archive,status,scope,command_from_package_working_directory
+Eight-Exclusion-Checkpoint.zip,ARCHIVE,superseded by Minimum-Nine,
+Eight-or-Nine-source.zip,PASS,entry point or selected scripts,python3 nine.py  && python3 separators.py  && python3 verify.py 6 7 -j 2
+FivePieces-source.zip,PASS,entry point or selected scripts,python3 verification/check_certificates.py  && python3 verification/verify_hex5.py --details && python3 verification/crosscheck_hex5.py 
+Hexagon-73-checks.zip,PASS,full supplied suite,sh verify.sh
+Hexagon-Anchor-checks.zip,PASS,entry point or selected scripts,bash run.sh
+Hexagon-Bands-checks.zip,PASS,entry point or selected scripts,bash verify.sh
+Hexagon-Chains-checks.zip,PASS,entry point or selected scripts,python3 testall.py  && python3 balance.py  && python3 stress.py 
+Hexagon-Core-checks.zip,PASS,entry point or selected scripts,bash verify.sh
+Hexagon-Corner-checks.zip,PASS,saved records / quick check only,python3 layout.py && python3 corners.py && python3 verify.py
+Hexagon-Counts-proof.zip,PASS,entry point or selected scripts,bash verify.sh
+Hexagon-Cross-checks.zip,PASS,entry point or selected scripts,bash verify.sh
+Hexagon-Cuts-checks.zip,PASS,entry point or selected scripts,bash verify.sh
+Hexagon-Defect-checks.zip,PASS,entry point or selected scripts,bash run.sh
+Hexagon-Descent-checks.zip,PASS,entry point or selected scripts,bash verify.sh
+Hexagon-Faces-checks.zip,PASS,entry point or selected scripts,python3 faces.py 
+Hexagon-Forms-proof.zip,PASS,entry point or selected scripts,python3 verify.py 192 && python3 aggregate.py 
+Hexagon-Gate-checks.zip,PASS,entry point or selected scripts,bash verify.sh
+Hexagon-Heights-checks.zip,PASS,entry point or selected scripts,python3 verify.py
+Hexagon-Hermitian-checks.zip,PASS,entry point or selected scripts,bash verify.sh
+Hexagon-Inside-checks.zip,PASS,entry point or selected scripts,bash run.sh
+Hexagon-Join-checks.zip,PASS,entry point or selected scripts,python3 verify.py && g++ -O3 -std=c++17 sieve.cpp -o vr && ./vr > reread.log && diff sieve.log reread.log
+Hexagon-Junction-checks.zip,PASS,entry point or selected scripts,python3 verify.py
+Hexagon-Link-checks.zip,PASS,entry point or selected scripts,bash run.sh
+Hexagon-Lock-checks.zip,PASS,entry point or selected scripts,python3 reportchecks.py  && python3 family.py  && python3 extra.py  && python3 gap.py 
+Hexagon-Mondrian-proof.zip,PASS,entry point or selected scripts,g++ -std=c++17 -O2 verify.cpp -lgmpxx -lgmp -o vr && ./vr 2000
+Hexagon-Patch-checks.zip,PASS,entry point or selected scripts,bash verify.sh
+Hexagon-Path-checks.zip,PASS,entry point or selected scripts,bash run.sh
+Hexagon-Peel-checks.zip,PASS,entry point or selected scripts,python3 small_groups.py  && python3 bridge.py  && python3 controls/real.py 
+Hexagon-Period-checks.zip,PASS,entry point or selected scripts,bash verify.sh
+Hexagon-Pocket-checks.zip,PASS,entry point or selected scripts,python3 pocket.py 
+Hexagon-Polar-checks.zip,PASS,entry point or selected scripts,bash verify.sh
+Hexagon-Ports-checks.zip,PASS,entry point or selected scripts,python3 ports.py  && python3 fans.py 
+Hexagon-Propagation-checks.zip,PASS,entry point or selected scripts,bash run.sh
+Hexagon-Quota-checks.zip,PASS,entry point or selected scripts,python3 quota.py  && python3 extra.py  && python3 identities.py 
+Hexagon-Rail-checks.zip,PASS,entry point or selected scripts,python3 rectangles.py 16 1 --check > reread.log && diff rectangles.log reread.log && g++ -std=c++17 -O3 verify_points.cpp -o vr && ./vr > reind.log && diff points.log reind.log && python3 examples.py && python3 audit.py && python3 countcheck.py
+Hexagon-Rank-checks.zip,PASS,entry point or selected scripts,bash verify.sh
+Hexagon-Residue-checks.zip,PASS,entry point or selected scripts,bash verify.sh
+Hexagon-Shift-checks.zip,PASS,entry point or selected scripts,bash verify.sh
+Hexagon-Skew-checks.zip,PASS,entry point or selected scripts,bash verify.sh
+Hexagon-Step-checks.zip,PASS,entry point or selected scripts,python3 audit.py  && python3 cross.py 
+Hexagon-Stress-checks.zip,PASS,entry point or selected scripts,bash verify.sh
+Hexagon-Structure-proof.zip,PASS,entry point or selected scripts,python3 verify.py
+Hexagon-Support-proof.zip,PASS,entry point or selected scripts,python3 verify.py
+Hexagon-Switch-checks.zip,PASS,entry point or selected scripts,python3 sweep.py  && python3 networks.py 
+Hexagon-Three-checks.zip,PASS,entry point or selected scripts,python3 verify.py  && python3 check_shapes.py 
+Hexagon-Twin-checks.zip,PASS,quick check,bash quick.sh
+Hexagon-Upper-checks.zip,PASS,entry point or selected scripts,python3 verify.py
+Hexagon-Width-checks.zip,PASS,entry point or selected scripts,bash verify.sh
+Minimum-Nine-proof.zip,PASS,full supplied suite plus worked example,sha256sum -c SHA256SUMS && sh verify.sh && python3 worked.py
+Mondrian-Mod8-proof.zip,PASS,entry point or selected scripts,python3 audit.py  && python3 replay.py  && python3 records.py 
+Mondrian-Prime-Link-proof.zip,PASS,entry point or selected scripts,bash run.sh
+Mondrian-Rigidity-proof.zip,PASS,saved records / quick check only,python3 check.py | diff data/check.log - && python3 positions.py | diff data/positions.log - && python3 near.py | diff data/near.log -
+Mondrian-Seam-proof.zip,PASS,quick check,python3 quick.py 
+Perfect-3N2-proof.zip,PASS,entry point or selected scripts,bash verify.sh
+Prime-Cycle-proof.zip,PASS,entry point or selected scripts,bash verify.sh
+Prime-Flow-proof.zip,PASS,entry point or selected scripts,python3 check_flow.py  && python3 check_pair.py  && python3 blocks.py 
+Prime-Flow-proof-v2.zip,PASS,entry point or selected scripts,python3 check_flow.py  && python3 check_pair.py  && python3 blocks.py 
+Prime-Gap-proof.zip,PASS,entry point or selected scripts,python3 verify.py
+Prime-Gate-proof.zip,PASS,entry point or selected scripts,bash run.sh
+Prime-Lift-proof.zip,PASS,entry point or selected scripts,bash run.sh
+Prime-Partitions-proof.zip,PASS,entry point or selected scripts,bash verify.sh
+Prime-Relay-proof.zip,PASS,entry point or selected scripts,bash run.sh
+Prime-Return-proof.zip,PASS,entry point or selected scripts,bash run.sh
+Prime-Rows-proof.zip,PASS,entry point or selected scripts,python3 verify.py
+Prime-Scale-proof.zip,PASS,entry point or selected scripts,bash verify.sh
+Prime-Span-proof.zip,PASS,entry point or selected scripts,bash run.sh
+Prime-Third-Direction-proof.zip,PASS,entry point or selected scripts,bash verify.sh
+Prime-Three-Cuts-proof.zip,PASS,saved records / quick check only,sh verify.sh --quick && sh verify.sh --quick-alt
+Prime-Three-Flows-proof.zip,PASS,entry point or selected scripts,python3 verify.py
+Prime-Two-Y-proof.zip,PASS,entry point or selected scripts,bash verify.sh
+Prime-Unanchored-proof.zip,PASS,entry point or selected scripts,python3 check.py 
+Prime-Width-checks.zip,PASS,entry point or selected scripts,bash run.sh
+Side-504-proof.zip,PASS,standard and UBSan runs,sha256sum -c SHA256SUMS && bash verify.sh && bash verify.sh checked

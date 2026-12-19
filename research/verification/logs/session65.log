@@ -1,0 +1,56 @@
+Private verification 1500   2026-12-19
+Lean 4.28.0   x86_64-unknown-linux-gnu   7e01a1bf5c70fc6167d49c345d3bf80596e9a79b
+The 83 new non-root modules have 5245 lines, with 349 theorem headers including auxiliaries.
+The 1417 old module hashes and the 2910 old signatures with their dependency reports agree.
+Non-root source lines 212949. The two root files add 551 lines.
+Lake build Plus succeeded, 1504 jobs. All 25 warnings came from older files.
+The kernel replay covered all 1500 non-root modules in this session.
+replay65.log lists the successful verbose leanchecker invocations in module order.
+The 1417 previous modules and 83 new modules were replayed in batches and compared with the source inventory.
+The two root replays passed. A successful run leaves roots65.log empty.
+The separate compilation reused only older prerequisites and rebuilt all additions and the Plus root.
+second65.log gives their source hashes in module order. Both builds have byte-identical outputs for Roots, AuditAll and Claims.
+3181 references, 3009 distinct names and 103 of 122 indexed statements with one or more references.
+125887 environment declarations include 94836 theorem entries and 31051 other entries.
+Counts include Lean auxiliaries and generated terms. They do not measure the number of independent mathematical results.
+Theorem and other dependencies each use only propext, Quot.sound and Classical.choice.
+All 43 independent calculation commands succeeded. The optional interpolation grid rerun also passed.
+The four-cycle reduction covers 8 layouts, 81 sign cases and 2651 ordered weight vectors over four values of k.
+Lean removes 44572 out of 214731 inputs and proves the remaining table has 170159 entries with no duplicates at each k.
+The exact arithmetic run found 1060 rational heights and 21 coordinate records, 17 outside and 4 with failed signs.
+The full grid rerun checked all projections at 21 points and recovered controls in all 81 sign cases.
+All 21 rows are rejected in Lean. Completeness for the surviving table remains an explicit hypothesis.
+Items 04.02, 04.08 and 05.18 stay partial. The manuscript index remains at 81 proved, 21 partial, 1 conditional count and 19 open.
+SHA-256 for cross-checks
+77d5b93ea981db1955fab6c894bb87102356767b4a83aa38689a9ad09b838033  README.md
+dc9d1e02fd65817be51abcc8844ce4c2e64b6fbbf4f6232520e6e95c5c7dd918  说明.md
+d17633c52c0036a52643cf9b8568ac043c58b1b6317cbab18b33dd50f448a1ff  verify.sh
+7a4bcbbdef88957858235511b8bb2c8933204b644de63978e75e588fdd0ab9a1  src/Plus.lean
+15782426e18772dd08e99d161665bfb8e185426f2941fab66d0a48c5d88bce9d  src/Poly.lean
+6269e1ed72511dbf60c8af5b370402cfa70e3683dece7aecdf523b07dd24089f  audit/FOUR_CYCLES.md
+74bea5986ddc68619d0c41016adbd988e0b954c749f87d528bff0b6515599b71  audit/Study04-05-FourCycles.pdf
+4b1ba99ade4d43239eeea125196062d1fb93916d13efa0b50915df45af718874  audit/Study04-05-FourCycles.tex
+ca53631f6cfc28c6ad601c387fd90989bba58256c73a5f39a170a9261a92bfaa  audit/ring_base.py
+dac3d30325d761052fe553fc2b199122b548a9345c2e846328f1b70fd648eb11  audit/ring_candidates.csv
+b1d12b3b6e76d731a88fb0dd96897d03c27dae4d3a9eff02806074e11c8be074  audit/ring_check.py
+32c1c08c4d363fc6c4cc96efc3d86da71be7027aef08c69dd94a6c2393e33fc2  audit/ring_resultant.py
+a9e95d5767e0d7a5a5053ff08e93c1c8c450fd54696a1e7de4de3d275e182a1b  audit/ring_roots.py
+e43f6878b7446979116e00209c6edc35e68e09a06176f7951f1bfa1a7c4dd418  index/AuditAll.lean
+582ec794d9e33603756cb74d7731f22a37eaba73065d5c5ad5aa45e00676826e  index/Claims.lean
+ca6b68eb670ea97ce5220de8ae57b2bcc8f9a6b3c4184dde1ec005abdef548e6  index/Claims.txt
+6b5333ba0d73d00ab2ba2b598252fb1cbac6ad23e308540316469e69714222df  index/Roots.lean
+97e5b368d413087e0a80d614f31ef351f174651df5ab40524e46d8cbd52df05b  index/declarations.csv
+fe36fc851dd8ffacb66296bd17da50874b69df5287294ef64255f538da87c8fa  index/edition.csv
+f3ee610edf0cf31c3022692d44fecba0a247ec63a32347eba4e71b715b8e67b6  index/matched.tsv
+62fafc10a66adfa7257274fc90d953429f3b82be22030cde5d61264a6705dea6  index/outstanding-zh.csv
+a3832de92a5b8f1a7d312283a01b2a1eaa6d15108f1e686f9671156d6c859b90  index/papers-zh.csv
+008ed204dcc16a1e8c0eb06877e7fa56ad368a3a0535770b6dc2a57e7adf1422  index/release-zh.csv
+0de1657d10faf4c8525bc5ff1ce9e6a5814f346300e15bbc1042f3a599b7c2ac  index/replay.csv
+fc3dca8d21391920d4d76df636be050105f5bbdcee7a8622c19d6fd10b413b9a  index/sites.csv
+518e607df091d19a9a1fd609b5c452eabb99d1b6cc71e5f776c36389fe27c58c  index/statements.csv
+e62e79e2ab0cab0571ae12ee41bba47528f1752f5e2636a84ca128f07f53186d  logs/axioms65.log
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  logs/roots65.log
+99d17c8e0fec9e672cf519a6fb777449b9158545a8c77e39972e68a25af9ff50  logs/grid65.log
+8fe2128acdb8197f02bf1ccb515d59e201d20da5d1de08bd8d329d8c0233a95e  logs/replay65.log
+1769cd9d3509de0e71026d6da7b019b37a7a7be6a6ad9b75a54ddbeb14f2d393  logs/recheck65.log
+a04e141075cf82a82f480fc854fd089aad77c85e211c053edd7e64775141d4bd  logs/second65.log

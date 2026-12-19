@@ -1,0 +1,266 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[left=23mm,right=23mm,top=24mm,bottom=23mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor,fancyhdr,tikz}
+\usepackage[T1]{fontenc}
+\usepackage[expansion=false]{microtype}
+\usepackage[bookmarks=false,hidelinks]{hyperref}
+\hypersetup{pdftitle={Smaller systems for seven and eight tiles},pdfauthor={Hexagon Studies, private supplement}}
+\definecolor{fog}{HTML}{D6E5E4}\definecolor{clay}{HTML}{EB9D59}
+\definecolor{sand}{HTML}{F7E6C6}\definecolor{leaf}{HTML}{5AB887}
+\definecolor{water}{HTML}{5DA8E0}
+\definecolor{ink}{HTML}{183346}\definecolor{sea}{HTML}{006A61}
+\definecolor{warn}{HTML}{964A1F}\definecolor{shade}{HTML}{ECF5F1}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{sea} HEXAGON STUDIES \quad / \quad STUDY 01}
+\fancyhead[R]{\small\sffamily\color{ink} SUPPLEMENT \quad / \quad 19 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{warn} Private review \quad / \quad 3980-module edition}
+\fancyfoot[R]{\small\sffamily\bfseries\color{sea}\thepage\quad / \quad 8}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}\linespread{1.15}
+\newcommand{\head}[1]{\par{\Large\sffamily\bfseries\color{ink}#1\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\large\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\R}{\mathbb Z_{(p)}}
+\newcommand{\dx}{d_x}\newcommand{\dz}{d_z}
+\newcommand{\entry}[1]{\par\vfill{\color{sea}\hrule}\vspace{4pt}{\footnotesize\sffamily\color{sea} Lean 4.28.0 \quad #1\par}}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\newcommand{\boxx}{\mathcal{R}}
+\newcommand{\cf}[1]{{\color{sea}\bfseries #1}}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\raggedbottom
+\begin{document}
+\color{ink}
+\head{Smaller systems for seven and eight tiles}
+{\large\sffamily\color{sea}Study 01 \quad / \quad arithmetic of the minimum problem}\par
+\smallskip
+A regular hexagon of positive integral side is divided along triangular lattice lines into at least two convex lattice polygons. All areas must agree and no two tiles may be congruent, even after reflection. The kernel proofs exclude two through six tiles and give nine-tile constructions. This supplement addresses the two orders between these bounds.
+
+\sub{Which arithmetic cases have been proved?}
+A geometric case can split into several branches. A leaf asks for the exclusion of a specific system of equations, sometimes with a strict inequality. We count each requested archive position once, even if several branches request it.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.30}
+\begin{tabular}{lrrrr}
+\hline
+Tiles & Requests & Proved & Remaining & Proved share\\
+\hline
+Seven &1,304&1,144&160&87.73\%\\
+Eight &15,056&7,369&7,687&48.94\%\\
+\hline
+Both &16,360&8,513&7,847&52.04\%\\
+\hline
+\end{tabular}
+\end{center}
+
+Each of the $8{,}513$ entries has a kernel proof of rational infeasibility under its stated hypotheses. The proof lists also contain $20$ unused entries. A separate comparison with the original traces verifies the requested positions. The quoted fraction measures the number of keys alone. Different keys can require very different amounts of work.
+
+\sub{Change since the previous edition}
+The earlier univariate library handles $993$ requested positions. The present work adds $7{,}505$ matrix systems and $15$ systems requiring strict positivity. The $7{,}847$ residual entries all belong to the matrix class. These totals concern the shared database. Standalone table proofs can overlap this accounting.
+
+\sub{Scope}
+The compiled Lean programs again accepted all $525{,}819$ tables after changing the arithmetic database. The kernel has proved the general implication and $65$ concrete table exclusions. The proof of a minimum of nine still requires the remaining arithmetic entries and both complete geometric checks.
+
+\entry{\id{Pack104.allDemand}, \id{Pack104.knownAvailable}, \id{Pack104.minimum}}
+\newpage
+\head{A one-way reduction suffices}
+Let $P_1,\ldots,P_m$ be the normalized area differences. Scale all coordinates by the positive side length. The variables are now rational, and every realization must make each difference zero. One area row is redundant because total area is fixed. If the stored equations are $P_1,\ldots,P_{m-1}$, the omitted row is
+\[
+ P_m=-\sum_{i=1}^{m-1} P_i.
+\]
+Adding this row and deleting any one of the others preserves the common zero set. The implementation also proves this for its coordinate lists, with no rank hypothesis.
+
+\sub{Transfer lemma}
+Choose a list $Q$ of necessary rows. Suppose a system $F$ in $d$ variables has no rational zero and that a polynomial map $Y$ satisfies the ordered coefficient identities
+\[
+                  Q_j(X)=F_j\bigl(Y(X)\bigr)\quad\text{for all }j.
+\]
+Then the original system has no rational zero. Indeed, any such zero $X$ gives a rational point $Y(X)$ annihilating all of $F$. This contradiction requires neither injectivity nor surjectivity of $Y$.
+
+\sub{From coefficient arrays to the archive}
+The general proof permits arbitrary polynomial maps. Here the substitutions are affine. For a quadratic row, augment the ordered variables by $1$ and take upper triangular products with the diagonal included. Multiply by the stored coefficients and sum. Cross terms occur once in this encoding.
+
+For each record the proof adds the unused rows, permutes the equations, performs the indicated exchange of the omitted row if needed, and restores the variable order. The reverse implication from the restored system to the selected rows is what the proof uses. Exactly $3{,}432$ records use an exchange.
+
+For example, with two variables $x,y$ the coefficient order is
+\[
+             (x^2,xy,x,y^2,y,1).
+\]
+A linear map may leave out its final zero constant. The independent comparison restores that zero before expanding the quadratic in the original variables.
+
+\entry{\id{Pack104.pullBan}, \id{Pack104.exchangeOk}, \id{Pack104.matrixOk}}
+\newpage
+\head{What the smaller systems cover}
+A family consists of an infeasible system, a collection of substitutions and the groups of records to which those substitutions apply. The following counts separate the number of base proofs from their use in the archive.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.28}
+\begin{tabular}{lrrrr}
+\hline
+Method & Bases & Maps & Records & Requested\\
+\hline
+One square &101&101&853&852\\
+Three variables &3&46&438&438\\
+Four variables &55&741&2,275&2,275\\
+Five variables &674&2,398&3,940&3,940\\
+\hline
+All matrix families &833&3,286&7,506&7,505\\
+\hline
+\end{tabular}
+\end{center}
+
+\sub{The square cases}
+For an affine form $L$, an integer $c$ and the selected row $P$, the checker proves a polynomial identity
+\[
+              L(X)^2-M=cP(X),\qquad M\in\{168,192\}.
+\]
+A solution would make $M$ a rational square. Modulo $5$, the two constants have residues $3$ and $2$, while the squares are $0,1,4$. If the denominator of a reduced fraction were divisible by $5$, clearing denominators would force the numerator to be divisible by $5$ as well. This rules out the remaining projective direction.
+
+For instance, take archive position $238$ with zero-based coordinates $x_0,\ldots,x_5$. Put $w=x_2+x_3-x_4$. A single row gives
+\[
+ P=7w^2-14w+1,\qquad 28P=\bigl(14(w-1)\bigr)^2-168 .
+\]
+The very same selected row occurs for positions $447$ and $657$.
+
+\sub{The other families}
+The $732$ multivariable base systems each have an elimination proof. Together with $22$ separate systems using a strict condition, this gives $754$ checked elimination plans. A second derivation for one three-variable base is given on the next two pages. Its records are counted once in the table.
+
+\entry{\id{Pack104.squareBan}, \id{Pack104.family}, \id{Pack104.FullRecords.distinct}}
+\newpage
+\head{An example with 390 archived instances}
+One base system appears through $33$ substitutions. Here is a separate proof that needs no general elimination procedure. The three equations are
+\begin{align*}
+ 16y^2+16yz-32y-16z+10&=0,\\
+ 16x^2+16xz+32x+16z+10&=0,\\
+ -8x^2-16xz-16x-8y^2+16y+16z+2&=0.
+\end{align*}
+Set $u=x+1$ and $v=1-y$. After rescaling the rows, we have
+\begin{align*}
+  8u(u+z)=8v(v-z)&=3,\\
+  4\bigl(u^2+v^2+2(u-2)z\bigr)&=9.
+\end{align*}
+Subtract the first two expressions and factor. This gives precisely the disjunction
+\[
+                   (u+v)(u-v+z)=0 .
+\]
+
+\sub{Case 1. \enspace $u=-v$}
+The last equation becomes $8v(v-z)-16z=9$. Since $8v(v-z)=3$, we get $8z=-3$ and hence
+\[
+                       A(v)=8v^2+3v-3=0 .
+\]
+
+\sub{Case 2. \enspace $z=v-u$}
+Now $8uv=3$. Substitution in the last equation gives
+\[
+                 2v^2-2u^2+8u-8v-3=0 .
+\]
+Multiplying by $32v^2$ and using $8uv=3$ eliminates $u$ without division. The resulting equation is
+\[
+             B(v)=64v^4-256v^3-96v^2+96v-9=0 .
+\]
+
+\entry{\id{Pack104.Worked.original}, \id{Pack104.Worked.splitCases}}
+\newpage
+\head{The two branches meet the same eliminant}
+Write a putative root as $v=a/b$ in lowest terms. Clear the denominator of the quadratic or quartic. Since $11$ cannot divide both $a$ and $b$, their residues give a direction in $\mathbb{P}^1(\mathbb F_{11})$. Homogeneity reduces the check to $(t,1)$ for $t=0,\ldots,10$, together with $(1,0)$.
+
+\begin{center}
+\small
+\setlength{\tabcolsep}{5.4pt}
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{lrrrrrrrrrrrr}
+\hline
+Direction &0&1&2&3&4&5&6&7&8&9&10&$\infty$\\
+\hline
+$A$ &8&8&2&1&5&3&6&3&5&1&2&8\\
+$B$ &2&8&7&8&5&10&9&6&1&1&9&9\\
+\hline
+\end{tabular}
+\end{center}
+
+The last column gives the leading coefficients modulo $11$. Every entry is nonzero, so neither polynomial has a rational root. Both alternatives for $u,v,z$ are impossible. Applying the transfer lemma to the $33$ substitutions gives the separate proof for the same $390$ records.
+
+\sub{A check against the general computation}
+The stored plan uses the coordinate $y$. It produces a sixth-degree polynomial $E$, written in ascending powers in the archive. The kernel verifies the exact factorization
+\begin{align*}
+E(y)&=512y^6-1216y^5-3328y^4+13984y^3\\
+    &\quad -17000y^2+8683y-1608\\
+    &=A(1-y)\,B(1-y).
+\end{align*}
+Thus the two elementary branches account for every factor needed by this elimination step. The direct proof obtains the disjunction from the original three rows. The general proof derives the vanishing of $E$ by polynomial identities. They share the rational-root test and substitution lemmas.
+
+\entry{\id{Pack104.Worked.factorization}, \id{Pack104.Worked.directAll}}
+\newpage
+\head{Checking an identity with signed coefficients}
+A large calculation repeatedly combines the same shifted polynomials. Fix an ordered dictionary of monomials $M_i$. For an integer coefficient vector $c$, choose a base $B=2^s$ and write
+\[
+ W(c)=\sum_i c_i B^i,\qquad L_X(c)=\sum_i c_i M_i(X).
+\]
+Along with $W$ carry an upper bound $N$ for every $|c_i|$. The invariant asserts that some finite coefficient list realizes the integer, respects the bound and evaluates to the intended value at $X$.
+
+\sub{Exact zero test}
+Assume $N<B$ and $W(c)=0$. The lowest coefficient is divisible by $B$, so its absolute bound forces $c_0=0$. Remove it, divide by $B$, and repeat. All coefficients vanish. In particular $L_X(c)=0$. The argument works with either sign and only applies the size test to the combination whose vanishing is being asserted.
+
+For a combination $ac+d$ the new bound is $|a|N_c+N_d$. Integer linear operations therefore maintain the invariant. A failed size check gives no conclusion.
+
+\sub{Checking the dictionary}
+A proposed slot for a monomial is admissible only when the monomial decoded at that slot agrees exactly with the input. A mismatch assigns the upper bound $B$. Any nonzero contribution from that lookup makes the final bound at least $B$. This guards against collisions and malformed proposals even when the corresponding packed integer happens to be zero.
+
+The checker stores requested monomial multiples of previously proved rows. Their values vanish at every common zero, so future identities can reuse them directly.
+
+\entry{\id{Pack104.readZero}, \id{Pack104.unitFits}, \id{Pack104.buildOk}}
+\newpage
+\head{From a polynomial identity to a contradiction}
+Suppose the current equations vanish at $X$. Each cached row $R_j$ also vanishes there. For a new row $T$ the checker verifies an identity
+\[
+                     gT=\sum_j a_jR_j,\qquad g\ne0 .
+\]
+Every accepted row therefore vanishes. This only requires identities for the rows used by a particular derivation.
+
+\sub{Evaluating the eliminant}
+Let $H$ be the projected form. Process a univariate polynomial in descending order by Horner's rule. Write the previous value as $N/d$, starting at $0/1$. For coefficient $c$ the next numerator and denominator must satisfy
+\begin{align*}
+    gd'&=ad,\qquad g\ne0,\quad d'\ne0,\\
+    gN'&=a(cd+HN)+\sum_j b_j R_j.
+\end{align*}
+The scalar identity and the polynomial identity imply
+\[
+                \frac{N'(X)}{d'}=c+H(X)\frac{N(X)}d .
+\]
+An empty final numerator forces the polynomial to vanish at $H(X)$.
+
+\sub{Why the product cannot vanish}
+Each factor either passes a projective modular test or has the form $c+aH$ with $c\ge0$ and $a>0$ under the verified hypothesis $H(X)>0$. The latter option needs the strict geometric inequality. The product is nonzero, a contradiction.
+
+All $22$ strict entries are proved. The two covers use $15$ of them across $31$ tables. The kernel verifies every one of these tables from its geometric input. One was already among the $35$ earlier table proofs, so the new total is $65$.
+
+\entry{\id{Pack104.transitionOk}, \id{Pack104.excludes}, \id{Pack104.SignedTables.verified}}
+\newpage
+\head{Exactly what remains}
+Let $K_j$ be the certified keys used at order $j$ and $R_j$ the remaining list. The checked lists have no repeated keys. Their union at each order agrees with the corresponding request mask. Independent parsing compares those masks with the recorded traces. Every key in $K_j$ returns a proved entry independently of the outside database.
+
+\sub{A precise residual condition}
+On $R_j$ the lookup uses an external database. Elsewhere it uses the local bank. For the combined lookup, requiring exclusion of every returned entry on $K_j\cup R_j$ is equivalent to requiring exclusion for the external lookup on $R_j$. A missing entry cannot certify a geometric leaf. The geometric checker requires a successful lookup and a match with its reconstructed equations and strict condition.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.26}
+\begin{tabular}{lrrr}
+\hline
+Arithmetic coverage & Seven & Eight & Total\\
+\hline
+Leaf visits with a proved key &4,059&16,773&20,832\\
+All leaf visits &4,459&36,893&41,352\\
+Tables with every key proved &4,002&16,252&20,254\\
+Tables with only some keys proved &0&94&94\\
+All tables using area equations &4,388&35,993&40,381\\
+\hline
+\end{tabular}
+\end{center}
+
+\sub{The conditional minimum theorem}
+It suffices to prove the two residual obligations and the complete table checks for the $18$ and $180$ representative disks. These four premises imply that the minimum is nine, with constructions at all positive multiples of $504$ or $4788$. The compiled replay and the coverage statistics do not discharge those premises. The least side for nine tiles is a separate question.
+
+For all $160$ residual seven-tile positions, the Lean interpreter accepted newly generated elimination plans with $4{,}885$ derived rows and $6{,}155$ Horner stages. These evaluations are recorded separately. Their kernel proofs are still pending.
+
+\entry{\id{Pack104.exactRequests}, \id{Pack104.exactBank}, \id{Pack104.minimum}}
+\end{document}

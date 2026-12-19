@@ -1,0 +1,197 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype,xcolor,fancyhdr}
+\usepackage[margin=25mm,top=25mm,bottom=24mm,headheight=15pt]{geometry}
+\definecolor{teal}{HTML}{075F60}
+\definecolor{ink}{HTML}{152D3E}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{teal}\textsc{Hexagon studies}\quad /\quad Verification addenda}
+\fancyhead[R]{\footnotesize Private draft\quad 18 December 2026}
+\fancyfoot[L]{\footnotesize CazzoKenny\quad $\cdot$\quad Studies 01, 24 and 14}
+\fancyfoot[R]{\small\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}
+\newcommand{\heading}[2]{\textcolor{teal}{\small\bfseries #1}\par{\LARGE\bfseries\color{ink}#2\par}\vspace{3pt}}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\adj}{\operatorname{adj}}
+\newcommand{\im}{\operatorname{Im}}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\len}{\ell}
+\newcommand{\form}[2]{\langle #1,#2\rangle}
+\newcommand{\claim}[1]{\par\textcolor{teal}{\bfseries #1}\enspace}
+\begin{document}
+\heading{01\quad A second proof of the five-piece obstruction}{Separation inequalities and rational perimeters}
+\textbf{Theorem 1.} A regular hexagon of positive integral side length has no partition into five pairwise noncongruent convex polyiamonds of equal area. Consequently the minimum nontrivial count in the grid problem lies between six and nine.
+
+The five-piece obstruction was the subject of the project's earlier \emph{Five pieces do not suffice}. We give a different proof. It records just one separating direction for each pair. Its polynomial certificates need neither a list of junction graphs nor a proof that a proposed reference configuration is realizable.
+
+\claim{The support form.} Write $s$ for the side of the outer hexagon. In triangular coordinates the three closed strips of a tile are $[a,b]$, $[c,d]$ and $[e,f]$ in $x,y,x+y$, respectively. With tight bounds put
+\[
+ u=(b,f,d,-a,-e,-c),\quad (Cu)_i=u_{i-1}+u_{i+1}-u_i,\quad
+ \ell(u)=\sum_{i\bmod 6}u_i .
+\]
+The six entries of $Cu$ are side lengths, including zeros. Their sum is $\ell(u)$. In units of one elementary triangle the area is
+$A(u)=\form{u}{u}$, where $\form{u}{v}=(Cu)\cdot v$. In fact
+\[
+ A(u)=2(b-a)(d-c)-(e-a-c)^2-(b+d-f)^2.
+\]
+For $w_i=u_i+u_{i+3}$, direct expansion gives
+\[
+ \ell(u)^2-6A(u)=2\sum_{i=0}^{2}(w_i-w_{i+1})^2
+       +3\Big(\sum_{i=0}^5(-1)^iu_i\Big)^2.
+\]
+Apply this to $\ell(v)u-\ell(u)v$ to obtain
+\begin{equation}
+ \ell(v)^2 A(u)+\ell(u)^2 A(v)
+ \ \le\ 2\ell(u)\ell(v)\form{u}{v}. \tag{1}
+\end{equation}
+
+\claim{A finite reduction.} Each pair $i<j$ of disjoint tile interiors gives a direction $d$ with $u_{i,d}+u_{j,d+3}\le0$. This follows by intersecting the three integral strips and testing for a common elementary triangle. If several choices work, any one suffices. Process the pairs in increasing order of $j$, then $i$. Relabel the tiles, apply the dihedral symmetries and use transitivity on each axis. A branch ends early if it forces a directed cycle, a forbidden chord or complete Y, or an inconsistent set of support bounds.
+
+The proofs in \id{FiveWall00} through \id{FiveWall13} make 131 such area exclusions, bounding linear combinations of supports by (1) with fixed integer test vectors. The 411 branch lemmas in \id{FiveTree00} through \id{FiveTree10} yield 74 remaining words. The theorem \id{Five.fiveReduction} proves this disjunction for every putative dissection. These words are necessary alternatives and may overlap.
+
+\claim{Independent census.} Sort the four directions incident at the first tile, up to the dihedral action. This gives 16 stars, each with $6^6$ assignments on the other pairs. For every star a separate program closes each directed relation under transitivity and tests the terminal inequalities directly. Restoring multiplicities accounts for all $6^{10}$ assignments. Of these, 46,945,296 meet a geometric exclusion, 13,420,800 more meet an area exclusion and 100,080 remain for the 74 words.
+\newpage
+\heading{01\quad Proof of Theorem 1, continued}{How the certificates rule out a word}
+\claim{The irrational cases.} For 73 words take a positive integer $B$, an integral polynomial $P$ changing sign on $[0,1]$ and six-vectors $H_i(t)$ of integer polynomials. Put $Y_i=\ell(H_i)$ and $X_i=\ell(u_i)>0$. The certificates verify
+\[
+ Y_i\ge1,\qquad 5A(H_i)-6B^2=P Q_i,\qquad
+ Y_j=\alpha+\beta t\quad\text{for one }j,\quad\beta>0 .
+\]
+Each chosen pair has a polynomial weight $W_{ij}$, charged once to each of its two separating slots. Subtract these charges from the entries of $CH_i$ and call the residuals $Z_{id}$. All charges and residuals are nonnegative on the interval, and $\sum_{i,d}Z_{id}=6B$. A sufficient check for nonnegativity is that the constant term dominates the sum of the absolute values of all later coefficients.
+
+Set $D_i=5\form{H_i}{u_i}-6sB$. The separating inequalities remove the paired charges. Each exterior support is at most $s$, so $\sum_iD_i\le0$. Substituting $5A(u_i)=6s^2$ into (1) gives
+\[
+ 6(sY_i-BX_i)^2+X_i^2P Q_i\le2X_iY_iD_i .
+\]
+At a zero of $P$ in the interval every $D_i$ is nonnegative. All vanish, so the zero equals $(BX_j-s\alpha)/(s\beta)$ and is rational. But the homogenization of $P$ has no nonzero projective representative modulo the specified prime. Reducing a primitive numerator and denominator gives a contradiction.
+
+The Lean proof works over $\Q$ throughout. A rational mesh produces arbitrarily small $|P|$. The displayed inequality bounds the negative part of each $D_i$ by a constant times $|P|$, and the sum bound controls its positive part. Thus the selected squared discrepancy tends to zero. A polynomial Lipschitz bound forces the stated rational number to be a root. For example, word $0000011112$ has $B=230000$, $Y_1=746603+23t$ and $P=120857-356326t+17t^2$. The modulus is 13.
+
+\claim{The repeated pair.} For word $0000131122$ the five integer test vectors in \id{FiveEqual} have area $6(1120)^2/5$. The sum bound forces equality in each tangent inequality. For the first tile and the reflected fifth, write $x=b-a$, $z=f-e$. The resulting equation $5x+3z=6s$ and the area formula give
+\[
+ (5x-3z)^2+30(c+b-e)^2+30(f-a-d)^2=0 .
+\]
+Both are parallelograms with $x=3s/5$ and $z=s$, identical up to translation after reflection. This contradicts perfection and proves the five-piece claim. The earlier exclusions of two through four and the nine-piece construction give the stated interval.\hfill$\square$
+
+The certificate audit evaluates the area identities at distinct integers, using one more point than the degree bound for each identity. It checks 370 identities in total. Among the 73 sign-changing polynomials, the degrees range from 2 to 16.
+
+\small\textbf{Scope.} The interval records the currently formalized bounds. The remaining cases six through eight and the side-length minimum require separate proofs.
+\newpage
+\heading{24\quad A proof by trace minimization}{Hermitian forms and Euclidean congruence}
+Normalize a tile by translation to the strips $0\le x\le s$, $0\le y\le t$ and $a\le x+y\le s+t-d$, with $0\le a,d\le\min(s,t)$ and positive area. Put
+\[
+ u=(a+d)/2,\quad v=(a-d)/2,\quad r=s+t-2u,\qquad
+ H=\begin{pmatrix}s&u+iv\\u-iv&t\end{pmatrix}.
+\]
+Then $2\det H$ is the area in triangle units. We allow real supports on this page.
+
+\textbf{Theorem 2.} Two such regions are Euclidean congruent if and only if their forms are equivalent under Gaussian unimodular changes of basis and complex conjugation. Every positive definite binary Hermitian form has a tile representative.
+
+\claim{Geometry.} The Euclidean squared length in our coordinates is $x^2+xy+y^2$. Interchanging $x,y$, making a half-turn and applying $(x,y)\mapsto(x,s+t-u+v-x-y)$ interchange $s,t$, negate $v$ and interchange $t,r$, respectively. The last map replaces $u$ by $s-u$. On forms these operations use conjugation and the bases with columns $(0,1),(1,0)$ or $(1,0),(1,-1)$, as appropriate. We can therefore arrange
+\begin{equation}
+       0<s\le t,\qquad 0\le v\le u\le s/2 . \tag{2}
+\end{equation}
+
+For completeness, any affine isometry carrying a region in (2) onto another tile must respect the three directions. The top horizontal edge has length $s-u+v>0$. If both image coordinates and their sum varied along this edge, all three strip constraints would be strict at its midpoint. A small movement outwards would still map inside, a contradiction. Compose with the displayed generators to send the first coordinate vector to itself. The second vector is then $(0,1)$ or $(1,-1)$ by its length and inner product with the first. The latter reflection is also a product of the generators. A translation between normalized regions fixes both minima and hence is zero. Their six tight bounds agree.
+
+\claim{Uniqueness.} In (2), evaluate $H$ on a Gaussian column $(\alpha,\beta)$. On the two coordinate lines the least nonzero values are $s,t$. Off the axes the value is at least $r$. Indeed, if $|\beta|^2\ge2$, completing the square gives the lower bound $2(t-(u^2+v^2)/s)\ge2(t-u)\ge r$. When $\beta$ is a unit we can take $\beta=1$. For $\alpha=m+in\ne0$ the value is at least $t+(s-2u)(|m|+|n|)\ge r$.
+
+The columns $(1,0),(0,1),(-1,1)$ realize $s,t,r$. Under a basis change they remain pairwise independent. At most one lies on the first axis, and at most two on the union of both axes. Comparing in both directions proves equality of the ordered triples, including ties. The determinant and $v\ge0$ then fix $v$. This proves uniqueness.
+
+\claim{Formal model.} In the development a Gaussian column is a quadruple of real scalars with integral coordinates. Its evaluation is
+\[
+ s|\alpha|^2+t|\beta|^2+2\re\big(\bar\alpha(u+iv)\beta\big).
+\]
+For columns $x,y$, a change of basis requires $|\det(x,y)|^2=1$. Polarizing the evaluation and expanding the determinant gives
+\[
+  H[x]H[y]-|x^*Hy|^2=\det(H)|\det(x,y)|^2.
+\]
+The adjugate gives the inverse up to a unit, which has no effect on form values. Thus both comparisons of triples are valid even at reduced forms with extra symmetries.
+\newpage
+\heading{24\quad Existence and an integral consequence}{A sharp determinant gap}
+\claim{Existence.} Minimize the trace over the Gaussian unimodular orbit with conjugation. Below any fixed trace, both columns have bounded form value. For a column of value $q$, completing the square in each variable gives
+\[
+       (\det H)|\alpha|^2\le tq,\qquad (\det H)|\beta|^2\le sq .
+\]
+Thus a finite box contains every relevant Gaussian column, and the minimum exists. Exchange the columns to arrange $s\le t$. Units and conjugation give $0\le v\le u$ without changing the trace. Replacing the second column by the first minus the second gives trace $s+r$, so minimality implies $2u\le s$. In (2) the cuts $a=u+v$, $d=u-v$ are legal and $\det H>0$ ensures positive area. This completes Theorem 2.\hfill$\square$
+
+\claim{A sharp gap.} Let $X,Y$ be forms of equal-area integral tiles. Their difference $W=X-Y$ has Gaussian integer entries since $a+d$ and $a-d$ each have the parity of the area. Write $D=-\det W$. For $X=(s,t,u,v)$ and $Y=(s',t',u',v')$, the identity
+\[
+ ss'D=(su'-s'u)^2+(sv'-s'v)^2+(s-s')^2\det X
+\]
+shows that $D>0$ when $X\ne Y$. If $g>0$ divides all four coordinate differences, $D/g^2$ is integral. The matrix identity $W\adj(X)W=DY$ shows that $D/g^2=1$ would give a unimodular equivalence between $\adj(X)$ and $Y$ via $W/g$. The adjugate itself is equivalent to $X$. Thus noncongruent tiles have $D\ge2g^2$. The two tuples $(s,t,a,d)=(5,7,3,1),(4,8,2,0)$ have area 60 and gap two. Their widths distinguish them.
+
+\claim{Total length.} Let $M=\sum_i H_i$ for a perfect $n$-tile partition of outer side $L$. Polarization gives $\det M-3nL^2=\sum_{i<j}D_{ij}\ge n(n-1)$. Since $12\det M\le(s_M+t_M+r_M)^2$, the length $J$ defined as half the total tile perimeter in excess of $6L$ satisfies
+\[
+               (J+3L)^2\ge 9nL^2+3n(n-1).
+\]
+\small
+\textbf{Provenance and verification.} CazzoKenny directed the project, requested stronger bounds and commissioned verification. GPT-6.3 Astra developed the original arguments, computations and drafts. GPT-6.2 Sol contributed ideas and helped him interpret the work in Chat mode. The verification assistant prepared the alternative proofs, Lean code and checks. The checks are internal. No external referee report is implied.
+
+\textbf{Sources.} Studies 01, 24 and 14 of \emph{Hexagon studies} and the project's 13 December five-piece manuscript. Study 01 credits \'E. Rold\'an with the problem and the exclusions through four. See its bibliography [R]. The verification directory records the proof dependencies, data and scope of the independent computations.
+\newpage
+\heading{14\quad Two linked junctions}{The position of the connecting segment}
+\textbf{Theorem 3 (Study 14, Theorem 5).} Take a prime $p\ge11$, $2\le m<p/3$ and a parallelogram with sides $1,3m/p$ in the triangular lattice directions. Link two interior Y junctions, extending all free rays to the boundary. Suppose the vertices are rational and each region has coordinate area a positive integral multiple of $3/p$. The link is parallel to the long side and halfway between the two long sides. The two regions sharing it are congruent trapezoids. Recursive unit refinements of these two regions always share a shape.
+
+\claim{Coordinates.} A diagonal link would be a single step of the excluded zigzag in Study 06, with end heights and intervening rise summing to $3m/p<1$ (\id{Link.diagonal}). Otherwise let $w,h$ be the dimensions with $w$ along the link. Its ends are $(s,t),(w-r,t)$ with $s,r,t>0$, $s+r<w$ and $t<h$. Write
+\[
+ C(d,y)=d^2-(d-y)_+^2,\qquad L=C(s,h-t),\quad R=C(r,t).
+\]
+Integrating the width of a corner cut off by a diagonal gives $C$. Twice the left, right, lower and upper areas are
+\[
+ 2st+L,\qquad 2r(h-t)+R,\qquad 2(w-s)t-R,\qquad 2(w-r)(h-t)-L.
+\]
+Denote their weights by $a,b,c,e$. Thus each displayed value is $6/p$ times its weight.
+
+\claim{Mixed ends.} By turning the box through $180^\circ$, assume $s\le h-t$, $r\ge t$. Set $U=ps$, $V=pt$, $H=ph$. Eliminating the right offset gives
+\[
+ U(U+2V)=6pa,\qquad V^2(V-H)+2UVH=6p((m-b)V-cH).
+\]
+If $V$ has a pole at a prime $q$, at least one of $U,U+2V$ is integral at $q$, so $U/V$ is integral there. Division of the second equation by $V^2$ now forces $V$ integral at $q$, a contradiction. Thus $V$ is an integer, and so is $U$ by the monic equation. For $H=p$ reduction modulo $p$ gives $p\mid V$ although $0<V<p$. For $H=3m$ reduction modulo three gives $3\mid V$. Since $U+V\le H<p$, the first equation forces $U+2V=p$ and $U=6a$, again impossible.
+
+\claim{Both rays hit the horizontal sides.} Now $s\ge h-t$ and $r\ge t$, so $w>h$ and $H=3m$. With $Z=2pt$, the equation becomes
+\[
+ Z(2H-Z)(Z-H)=12p\bigl(2cH-(m-a-b)Z\bigr).
+\]
+This monic equation up to sign makes $Z$ integral. Modulo three we get $3\mid Z$. Neither $Z$ nor $2H-Z$ can be $p$ since both are multiples of three strictly between $0$ and $2p$. Thus $p\mid Z-H$ and $Z=H$. The remaining endpoint pattern is excluded overleaf.
+\begin{center}
+\setlength{\unitlength}{1bp}
+\begin{picture}(350,82)
+\put(0,0){\pdfliteral{q 1 J 1 j 0.65 w .07 .2 .25 RG .92 .95 .96 rg 0.000 0.000 m 141.991 0.000 l 164.544 39.063 l 141.991 78.125 l 45.106 78.125 l h B .92 .95 .96 rg 251.686 0.000 m 305.000 0.000 l 350.106 78.125 l 251.686 78.125 l 229.134 39.063 l h B .58 .86 .80 rg 141.991 0.000 m 251.686 0.000 l 229.134 39.063 l 164.544 39.063 l h B .58 .86 .80 rg 164.544 39.063 m 229.134 39.063 l 251.686 78.125 l 141.991 78.125 l h B 2 w 0 .32 .34 RG 164.544 39.063 m 229.134 39.063 l S Q}}
+\put(98.73,39.06){\makebox(0,0){\color{ink}\small\bfseries 3}}
+\put(277.52,39.06){\makebox(0,0){\color{ink}\small\bfseries 2}}
+\put(196.84,19.53){\makebox(0,0){\color{ink}\small\bfseries 1}}
+\put(196.84,58.59){\makebox(0,0){\color{ink}\small\bfseries 1}}
+\end{picture}\\[4pt]
+\begin{minipage}{.89\linewidth}\footnotesize\color{ink}
+At $p=71$, $m=7$ the labels give the four weights. The dark segment joins the junctions. Its midpoint is the centre of the half-turn exchanging the two shaded tiles. The parameter choice $s=3/7+h/8$, $r=2/7+h/8$ is checked by \id{Link.witness}.
+\end{minipage}
+\end{center}
+
+\newpage
+\heading{14\quad Local integrality and refinement}{Why a shared shape survives}
+\claim{Both rays hit the vertical sides.} Here $s\le h-t$, $r\le t$. Put $T=2t$, $S=s+r$. Each of
+\[
+ s(s+T),\quad r(r+2h-T),\quad s^2-r^2+wT,\quad r^2-s^2+w(2h-T)
+\]
+is $6/p$ times an integer. At any prime, say that a quantity is mild if it has at worst a simple pole. A pole of $s$ makes $s+T$ integral and $T$ nonintegral. If $r$ is integral there, $T^2-s^2=(s+T)^2-2s(s+T)$ is mild, so $T(T+w)$ is mild. Hence $T+w$ and $s-w$ are integral. The argument reverses on exchanging the ends.
+
+Away from $p$, $w,h$ are integral, so $s,r$ have poles together or neither does. Consequently $S$ is integral there. At $p$ both must have poles. Otherwise one of $S,w-S$ is integral at every prime by the preceding argument, yet lies in $(0,1)$. Hence $S+2h$ is an integer. This excludes $h=1$ and leaves $w=1$, $S+2h\in\{1,2\}$. A common pole at $q\ne p$ would make both $(s+T)/(2q)$ and $(r+2h-T)/(2q)$ integral at $q$ by the first two products, which their sum forbids. Thus $s,r$ are integral away from $p$, as is $T$ by the third expression. The two integers $s+T,r+2h-T$ lie strictly between zero and two. Each equals one, giving $2p=6(a+b+m)$, impossible.
+
+\claim{The surviving trapezoids.} For $2t=h$ the half-turn $(x,y)\mapsto(1+s-r-x,h-y)$ exchanges the middle regions. Each has height $t$ and longer base $d=1-s-r+t$, with $4pmd=3m^2+8pc$ and $2c=m-a-b$. A cut along a leg leaves the same equation at the reduced weight. Lemma 3 of Study 14 applies directly for even $m$ with parameter $m/2$.
+
+For odd $m$, double both coordinates and quadruple all weights. At weight $n\le c$, an intermediate parallel cut would give $-4n-m<v<4n$ and $3m^2\mid16n^2-v^2$. The quotient is $-2,-1,0$ or $1$. Squares modulo eight force zero, a degenerate cut. The first Y orientation reduces to the box obstruction. 
+For the sloping orientation use the variables of Study 14, §10. Let $s_0$ be the horizontal offset and $q$ the width at the junction. With $U=2pms_0$, $V=2pmq$, the two area equations read
+\[
+ U(8pn+3m^2-2V+U)=24ipm^2,\qquad V^2-U^2=24jpm^2.
+\]
+Here $0<U<V<3m^2$ and $0<j<n$. The product argument in §10 gives $3(V-U)=6m^2$ and $V+U=12pj$ (see \id{Link.wider}). Substitution gives $(6pj-m^2)(4n-3j)=12im^2$. As $m$ is odd and coprime to $p$, this forces $m^2\mid3j(4n-3j)$. The right side lies in $(0,4n^2]$, below $m^2$. Thus only leg cuts remain. At weight one the common height determines the longer base uniquely, proving the assertion.
+
+\claim{A separate existence check for Theorem 1.} The only two arm sizes retained by the finite search at $p=139$ are $18$ and $19$. Each is genuinely attainable. The certificates \id{Arm14.exceptional18} and \id{Arm14.exceptional19} record each cut, coverage at every node, the common area and pairwise noncongruence. The larger arm contains the smaller one together with a single strip of width $3/139$. This checks existence without relying on the rejection of other sizes.
+
+\claim{Checks.} The companion proof \id{Link.linked} allows unrelated refinements in the discarded boxes. An independent polygon computation checked all 14,495 parameter choices with $a\le b$ through $p=199$. This result leaves the two finite lemmas of Study 14, Theorem 1 open in Lean.
+\end{document}

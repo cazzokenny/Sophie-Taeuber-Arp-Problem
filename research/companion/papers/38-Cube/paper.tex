@@ -1,0 +1,114 @@
+\input{common}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\deficit}{\Delta}
+\newcommand{\vpp}{v_p}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\setlength{\parskip}{2pt}
+\title[Hexagon studies \quad / \quad 38]{Quadrilateral receivers and the five-tile cube}
+\author{CazzoKenny}
+\date{Research manuscript \quad\textbullet\quad December 2026}
+\begin{document}
+\begin{abstract}
+A receiver consisting of tiles with four formal slots fills one or more bands with common parallel supports. A minimal such receiver of size at least three contains five or at least seven tiles. In the five-tile case a finite descent calculation leaves a parallelogram frame and exactly three shapes, including two disjoint congruent pairs. Existence of this subconfiguration in a given dissection is a separate question.
+\end{abstract}
+\maketitle
+
+\section{Free support positions}
+Use the assumptions of Paper 36, in particular $A=3/p$ for a prime $p\ge11$. Preserve all labels inserted by the trivalent resolution. For a proper nonempty set $S$ of $k$ tiles let $E$ be the direct sum of independently closed slot spaces, $G$ the twice-area pairing, $D$ the signed run-sum map, and $N=\ker D$. With $m_i$ slots put $\delta=\sum_{i\in S}(m_i-4)$. Each tile space has dimension $m_i-2$ and contains a positive vector in a Lorentz space, giving $G$ inertia $(k,k+\delta,0)$. By prefix integration with exterior changes zero, $N$ consists exactly of internal motions in the shape coordinates. It is totally isotropic. Put $d=\dim N$ and $a=k-d$.
+
+Allow each support an arbitrary reading, filling missing slots by adjacent support sums. If $P$ maps readings to lengths, symmetry gives $G(Pq,u)=q^\top Du$ for every independently closed $u$, since one can reconstruct local supports by integration. Thus the free matrix is $\widehat K=DG^{-1}D^\top$. Its nonzero inertia is $(a,a+\delta)$ by splitting off the $d$ hyperbolic pairs for $N\subset N^\perp$. In particular for four-slot tiles, rank two is equivalent to reception. Indeed its restriction has rank at least two by Paper 36, and this forces both rank two and $a=1$.
+
+\begin{theorem}[Bands]
+A four-slot set is a receiver precisely when it fills alternating bands bounded by two common parallel runs and disjoint ordered transverse segments. Every band is a parallelogram or trapezoid, with a single run per side, direct contact at each corner and no additional zero turns in the resolved boundary.
+\end{theorem}
+\begin{proof}
+Distinct labels interact only at direct contacts in the resolved diagram. A turn by a tile with interior angle $60^\circ$ contributes $+1$ to the off-diagonal pairing, one with $120^\circ$ contributes $-1$. At a branch shared by both included sectors these cancel. Same-direction labels have zero cross entry. Three pairwise contacts must coincide, since a genuine three-direction triangle would enclose a positive whole number of tiles of area $3/p$ and have twice-area a rational square, impossible by valuation. A triple of nonzero entries is thus at a genuine three-obtuse junction with all three signs negative.
+
+Represent a rank-two matrix by spanning vectors in a plane of signature $(1,1)$. The three directional sums are a common vector $h$ by translation invariance. In each direction vectors are mutually orthogonal, so $v^2=\langle v,h\rangle$. Here $h^2=0$ since in each direction the diagonal contributions cancel, with opposite signs for the two bases of each trapezoid. If $h=0$, every active vector is on a null line and each direction uses only one such line. The interaction graph is complete bipartite with at least two labels on each side and one side all parallel. If $h\ne0$ take a null $n$ with $\langle n,h\rangle=1$. A direction is either on the line of $h$ or a pair $h/2\pm cn$ with $c>0$. Two paired directions would give a positive entry between positive-norm members and a triangle by taking a positive-norm member or a multiple of $h$ in the third. Thus precisely one direction is paired.
+
+Parallel labels in one part are distinct in position, as coincident runs with disjoint interiors have at most one common direct neighbour, the through line at their shared end. If more than two are parallel, every transverse must pass through the middle one and the latter must end there. Hence there are exactly two transverse labels, parallel by the zero directional sums in this case. After interchanging parts the graph is $K_{2,t}$ with the pair parallel.
+
+For each run, the inside indicator on one bank minus that on the other is a sum of signed interval indicators. Its jumps are exactly the unsigned-size-one contacts of the matrix, with orientation determined by the other direction, by expanding each interval as two step functions. Each transverse thus spans the parallel pair. Two transverses cannot meet within the strip, even on its edge, by triangle exclusion. Generic parallel slices toggle membership at successive transverses and nowhere else. Closure recovers the alternating filled bands. Conversely on such a boundary internal terms cancel, leaving the common width times the sum of the base lengths, of rank at most two. For a four-slot group there are no interior three-obtuse junctions in a filled quadrilateral, by the angle count below. Thus the free pairing really is the stated boundary product. Apply the lower bound.
+\end{proof}
+
+For a general set one may add $\lambda_Y\lambda_Y^\top$ at each three-obtuse junction with at least two included sectors, where $\lambda_Y$ is the incidence vector of its three runs. This removes the internal contacts or retains the reentrant boundary pair. The restriction on admissible motions is unchanged. For either matrix $K$, $\rank K-\rho_S=\dim(\im K\cap V_0^\perp)$ by restriction of rows. The corrected matrix loses no rank if deleting its active internal labels keeps all junctions connected to the root and its active exterior labels are at most two with independent normals. Indeed a combination of junction rows vanishing on the undeleted edges has constant potential up to signs and is zero from the root. The remaining exterior combination vanishes by testing translations.
+
+\section{Minimal groups}
+Call a four-slot receiver minimal if it has at least two tiles and no proper receiving subset of size at least two. If it has at least three, multiple bands would either give a proper nonsingleton band or allow two singleton bands to be grouped. It therefore fills one frame. Conversely a proper multiband subset with only singleton bands gives a smaller quadrilateral by taking one band with the gap to the next.
+
+In a frame with $k$ tiles the counts of branch and three-obtuse junctions satisfy $t+y=2k-2$, $4k=4+2t+3y$ by Euler and the turn count, hence $y=0$. Contract each run to a vertex and represent contacts by edges. This gives a simple spherical quadrangulation with $k+1$ faces including the outside, $2k+2$ edges and $k+3$ vertices. Every four-cycle has two opposite parallel runs and two transverses. The preceding triangle test and separation show it bounds a physical quadrilateral. Expanding its vertices back to segments in small neighbourhoods avoiding one marked point inside every face preserves the enclosed faces. Thus minimality excludes separating four-cycles. A degree-two vertex would produce such a cycle from its two adjacent quadrilaterals, unless the whole sphere consisted of those two faces. The graph is bipartite by its even faces. Consequently
+\[
+ 4k+4\ge3(k+3),\qquad k+3\le2\lfloor(2k+2)/3\rfloor.
+\]
+This gives $k=5$ or $k\ge7$. At five each part has four vertices of degree three, giving $K_{4,4}$ minus a perfect matching, the cube.
+
+Label vertices by their three directions. Lift changes modulo three to $\pm1$ on edges. They sum to zero around each face by parity and divisibility by three, giving integral heights on the sphere. Faces of span one are parallelograms. Faces of span two are trapezoids with bases at the middle height. At each height connect the opposite base vertices through every trapezoid. Degrees are even by cycling through the two neighbouring heights. No two vertices can be opposite in two faces of a minimal frame, since three common neighbours give three length-two paths and all three four-cycles must be facial, forcing degree two. Thus the graph at each intermediate height has a cycle of length at least three. A path from minimum to maximum visits every intermediate height with both kinds of neighbour. Hence at least $3(R-1)$ trapezoid faces occur at height span $R$, counting the outer face.
+
+\section{Five tiles}
+\begin{theorem}[With the finite certificates in the supplement]
+If a minimal group has five tiles then its frame is a parallelogram and the five tiles give exactly three shapes. Two disjoint pairs are congruent.
+\end{theorem}
+The following proof separates the geometric reduction from the finite arithmetic input. The six faces include the frame. The labelled cube has 114 proper three-colourings. By height span and number of trapezoid faces the counts are $(1,0):6$, $(2,3):48$, $(2,4):36$, $(3,6):24$. For a direct enumeration fix one colour, write the other seven in base three and discard equal colours across the twelve edges. A face is a parallelogram precisely when both pairs of opposite colours agree. Multiply each count by three.
+
+At span three the extreme vertices are opposite and heights are graph distances from the minimum. Reverse heights so the outer face contains the minimum. Normalize its bases to distance one, writing $0\le X\le1$, $X\le h\le H$ in lattice coordinates. If tile area here is $k$, $H=5k+1/2$. The third run at height one meets the sloping side at $x\in(0,1)$. The two opposite supports of the incident tiles are
+$l=k/x+x/2$, $r=k/(1-x)+(1+x)/2$ by integration. The other two bordering the top have widths $H-l,H-r$. Positive short bases require $w=\sqrt{2k}>\max(x,1-x,H-l,H-r)$. If $x\ge2/5$, $2(H-l-w)=(5-1/x)w^2-2w+1-x$ increases for $w\ge x$ and starts at $5x^2-4x+1>0$. On $[3/10,2/5]$, $(5-1/x)(1-x)>1$ by concavity and endpoint values. For $x<3/10$ set $a=1-x>7/10$. The expression $2(H-r-w)=(5-1/a)w^2-2w-x$ increases from $5a^2-2a-1>0$ at $w=a$. This excludes span three.
+
+At span at most two one bipartition has a common direction by height parity. Normalize those four positions to $0,x,y,1$, $0<x<y<1$ with original width $W$. Write $b_i\in\{0,1\}$ for the slope type of the transverse not meeting position $i$. Each pair $ij$ determines one face, $03$ the outside. The middle slice has order $13,12,02$ up to reversal, since $12$ separates the two continuing tiles. Equating the total side lengths on opposite banks, using the mean base $A/\text{width}$ and slope corrections of half the width, gives, with $t=\pm pW^2/6$ and $F(x,y)=1/x+1/(x-1)+1/(x-y)$,
+\[
+ F(x,y)=t[b_0(y-1)+b_2-b_3y],\quad
+ F(y,x)=t[-b_0(x-1)-b_1+b_3x].
+\]
+Indeed the first correction moved to the left is $(b_3-b_2)x-(b_3-b_0)(x-y)-(b_0-b_2)(x-1)$. The second is obtained by reversing the banks.
+
+If $b_1=b_2$ and $b_0=b_3$, adding gives $x+y=1$ by strict decrease and antisymmetry about $1/2$ of $1/x+1/(x-1)$. Equal slopes everywhere require $(1-2x)^2=1/5$. Otherwise $12$ is a parallelogram, $01,23$ are trapezoids of leg $Wx$ and $02,13$ trapezoids of leg $Wy$. Equal area determines the two bases. This is the asserted outcome.
+
+\section{The three exclusions}
+Write $[a]$ for signed squarefree class. In all remaining cases elementary elimination gives one of
+\begin{align}
+ pW^2&=\left|\frac{9(z^2-25)(z^2-5)}{2z(z^2-9)}\right|,\quad 0<z<3,\tag{P}\\
+ pW^2&=\left|\frac{72z(z^2-5)}{(z^2-9)(z^2-1)}\right|,\quad 1<z<3,\tag{T}\\
+ Y^2&=X(X^2+5X-5),\quad
+ pW^2=\left|\frac{6Y(5-X)}{(X-1)(X+1)}\right| .\tag{M}
+\end{align}
+For P, unequal inner slopes and equal outer slopes give $x/(1-x)+y/(1-y)=3$. Take $z$ their positive difference and substitute $(3\mp z)/(5\mp z)$. For T, equal inner and unequal outer slopes give $F(u,v)=0$ in one order, so $v=u(3u-2)/(2u-1)$ and $z=1/|1-2u|$. For M choose the order satisfying $(u-1)F(u,v)+vF(v,u)=0$. Put $w=u+1-v$, $h=u+v-1$. Then
+$h^2=w(5w^2-10w+4)/(5w-6)$ and $|h|<\min(w,2-w)$. Thus $w<1$ or $6/5<w<3/2$. Substitution $X=5-6/w$, $Y=h(5-X)X/2$ gives M, with $X<-1$ or $0<X<1$.
+
+Write $z=a/b$ reduced with $b>0$. The seven factors in order for P and T are
+\[
+ a,\ b,\ 3b-a,\ 3b+a,\ 
+ \begin{cases}5b-a,\ 5b+a&\text{P},\\a-b,\ a+b&\text{T},\end{cases}
+ \quad |a^2-5b^2|.
+\]
+Their product times two has class $p$. Pairwise common primes divide 30 by the linear determinants and substitution into the quadratic. Exactly one position has odd valuation at $p$ and is marked zero. The sign on each row denotes the sign of $a^2-5b^2$.
+
+\input{firstrows}
+For M write $X=a/b$, $R=a^2+5ab-5b^2$, $c=|Y|b^2$. Then $c^2=abR$ and $[|6cb(5b-a)(a-b)(a+b)|]=p$. Order the factors as $a,b,5b-a,a-b,a+b,R$. The possible unknown position is among $2,3,4$, or absent because $c$ carries the prime.
+\input{mixrows}
+
+Here are reproducible rules for the tables. At $q=2,3,5$ enumerate primitive charts $(j,1),(1,qj)$ modulo $q^{H+d}$ with $d=3,1,1$ and $H=5,3,3$ for P and T, $5,4,4$ for M. Restore all common unit square classes on linear factors. Below $H$ retain valuation parity and the unit class, using residues modulo eight at two. At or above it allow both data to vary freely. In M retain valuation modulo four to test $c$ and require $abR$ locally square. Combine the three tables, testing the indicated product conditions and each known class at all three primes. An unknown index can be tried even if every entry agrees. This yields $18+18+16$ rows, allowing extra cases rather than discarding a possible solution.
+
+\section{Descent and endpoint tests}
+For four selected linear factors normalize the last to one, the other three to $d_i r+e_i$. With $c$ the product class and $K=c\prod d_i$, multiplying the square by $K^2$ gives $y^2=\prod(X+K e_i/d_i)$, $X=Kr$. Shift a root to zero. For two linear factors $L,M$ and a quadratic $H$ write $H\sim fL^2+lLM+mM^2$ by the adjugate substitution, omitting a square. With $c=[LMH]$ and $X=cfL/M$ the model is
+$E(A,B):y^2=X(X^2+AX+B)$ with $A=cl,B=c^2fm$. Remove common square and fourth-power factors from $A,B$ respectively. The 31 resulting models and full prime counts are recorded in \file{calc/raw/cube.txt}.
+
+For each model and its partner $(-2A,A^2-4B)$ bound the two-isogeny image by signed squarefree divisors $d$ of $B$ for which
+$d m^4+A m^2 n^2+(B/d)n^4$ can be a square for a primitive pair. Exclude real sign impossibilities, then test modulo $2^9,3^4,5^4$ in both unit charts, allowing zero. Each product of upper bounds is four. The two-isogeny rank formula [1] gives rank zero. Count $1+\#\{(x,y):y^2=x(x^2+Ax+B)\}$ at good primes from 7 through 43. For each prime divisor of either of the first two counts use the prime-to-characteristic torsion injection at the other characteristics. These bounds give the recorded gcd $g$ as a multiple of the group order. The companion independently recomputes all 341 counts, and Lean checks enough counts per model to recover each displayed gcd. The rank formula and the return from rational points to tile shapes are mathematical inputs to those computations.
+
+For the four-linear rows the three rational roots and infinity exhaust the group when $g=4$. At $g=8$ any extra point doubles to a nonzero two-torsion point. With roots $e,e',e''$ one must have $(X-e)^2=(e-e')(e-e'')$. The three exceptions are P minus 2345 with roots $0,15,16$ and T plus 0134 and T minus 0125 with roots $0,3,4$. Inverting the substitutions gives respectively $0,\infty$, $-1,3$ and $1,-3$ for $z$. The Q and R rows of the first table use factors $2,4,6$ and $0,2,6$ respectively, giving $(-10,20)$ and $(15,-45)$, each with $g=2$.
+
+For row D set $b=n^2$, $5b-a=2m^2$, $r=m/n$. Then $1<r^2$ and $5-2r^2>\sqrt5$. Parity at four and eight forces $m,n$ odd. The coprime factors $2n-m,2n+m$ have classes $d,3/d$ with $d=1,3$. The unknown factor $3b-a=2(m^2-n^2)$ has class $p$. Choose the sign of $m$ to keep $p$ out of $n+m$, whose class $\delta$ lies in $\{\pm1,\pm2\}$. Use $L=2n\pm m$, $M=n+m$, $H_j=5n^2-jm^2$ of classes $1,3$ for $j=1,2$. The table gives the multiplier $X=KL/M$ after scaling.
+\input{eight}
+For $g>2$ a point of order four requires $X^2=B$. Inverting gives only $r=1,5,-3,-5/3$, outside range. For $(7,1)$ an order-eight preimage would require $(x^2-1)^2=4x(x^2+7x+1)$, so $x+1/x$ is $8$ or $-4$, neither possible over the rationals.
+
+In M the Q rows use the two indicated factors with $R$. All have $g=2$ except $(1,-1)$ with $g=6$. A point of order three has $3x^4+4x^3-6x^2-1=0$ with only rational root one. Translation by $(0,0)$ adds the candidate $-1$. Inversion gives $X=5/4,-5/2$ outside the row's positive range. The V rows have $|a|=r^2,b=s^2$ and
+$r^2+s^2=2n^2$ together with $r^2+5s^2=6m^2$ or $5s^2-r^2=m^2$. Coprimality and reduction at $2,3,5$ exclude those primes from $rs$. In these rows the exceptional prime is outside $abR$. Every other prime dividing $rs$ must occur to even order there by the class of $6cb(5b-a)(a-b)(a+b)$ and $c^2=abR$. Hence $r=U^2,s=V^2$ and $U^4+V^4=2n^2$. The substitution $(2U^2/V^2,4Un/V^3)$ lies on $E(0,4)$, with $g=4$. A positive abscissa must square to four. This implies $X=\pm1$ in M, excluded. This completes the finite reduction and the five-tile proof.
+
+\section*{Sources and contributions}
+\small\raggedright
+This article consolidates the project notes \file{Hexagon-Core}, \file{Hexagon-Cube}. Numbered companion papers refer to the two volumes of \emph{Hexagon studies}. [1] T. Fisher, notes by L. Tomczak, \href{https://math.berkeley.edu/~ltomczak/notes/Lent2023/EC_Notes.pdf}{\emph{Elliptic Curves}}, Cambridge Part III (2023), theorem 12.4 and the two-isogeny descent discussion. The tables adapt the project's original local certificates. See \file{Hexagon-Core-checks.zip} in the private archive for the complete substitutions and independent primitive-pair test.
+\par CazzoKenny directed the project, selected the questions and requested the comparisons and verification. GPT-6.3 Astra developed the project derivations, calculations and draft arguments. \AIcredit
+\end{document}

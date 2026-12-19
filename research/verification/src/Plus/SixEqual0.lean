@@ -1,0 +1,83 @@
+import Plus.SixRigid
+import Plus.SixSym
+open Poly Junction Peel Few HalfNet
+namespace SixTiles
+set_option maxHeartbeats 4000000
+variable {s : Int} {a b c d e f : Box}
+namespace Case044
+theorem exclude (g : Table s a b c d e f) (h0 : R 0 a b) (h2 : R 0 b c) (h5 : R 0 c d) (h8 : R 2 c e) (h9 : R 2 d e) (h10 : R 1 a f) (h11 : R 1 b f) (h14 : R 3 e f) : False := by
+  have t0 := tangent g.first 2 1 0 2 1 0 2000000 (by decide) (by decide) (by decide)
+  have u0 := g.first.inside
+  have t1 := tangent g.second 2 1 0 2 1 0 2000000 (by decide) (by decide) (by decide)
+  have u1 := g.second.inside
+  have t2 := tangent g.third 2 0 1 2 0 1 2000000 (by decide) (by decide) (by decide)
+  have u2 := g.third.inside
+  have t3 := tangent g.fourth 2 0 1 2 0 1 2000000 (by decide) (by decide) (by decide)
+  have u3 := g.fourth.inside
+  have t4 := tangent g.fifth 0 2 0 2 0 2 2000000 (by decide) (by decide) (by decide)
+  have u4 := g.fifth.inside
+  have t5 := tangent g.sixth 2 0 2 0 2 0 2000000 (by decide) (by decide) (by decide)
+  have u5 := g.sixth.inside
+  apply g.pabcdef.distinct
+  apply Cong.trans _ (Cong.symm (Cong.refl b))
+  apply rigidity g.first g.r0.second 2 1 0 2 1 0 2 (by decide) (by decide) (by decide)
+  all_goals simp only [charge,R] at *;omega
+end Case044
+namespace Case091
+theorem exclude (g : Table s a b c d e f) (h0 : R 0 a b) (h2 : R 0 b c) (h5 : R 1 c d) (h9 : R 1 d e) (h10 : R 1 a f) (h11 : R 1 b f) (h13 : R 3 d f) (h14 : R 3 e f) : False := by
+  have t0 := tangent g.first 2 1 0 2 1 0 2000000 (by decide) (by decide) (by decide)
+  have u0 := g.first.inside
+  have t1 := tangent g.second 2 1 0 2 1 0 2000000 (by decide) (by decide) (by decide)
+  have u1 := g.second.inside
+  have t2 := tangent g.third 0 2 0 2 0 2 2000000 (by decide) (by decide) (by decide)
+  have u2 := g.third.inside
+  have t3 := tangent g.fourth 1 2 0 1 2 0 2000000 (by decide) (by decide) (by decide)
+  have u3 := g.fourth.inside
+  have t4 := tangent g.fifth 1 2 0 1 2 0 2000000 (by decide) (by decide) (by decide)
+  have u4 := g.fifth.inside
+  have t5 := tangent g.sixth 2 0 2 0 2 0 2000000 (by decide) (by decide) (by decide)
+  have u5 := g.sixth.inside
+  apply g.pabcdef.distinct
+  apply Cong.trans _ (Cong.symm (Cong.refl b))
+  apply rigidity g.first g.r0.second 2 1 0 2 1 0 2 (by decide) (by decide) (by decide)
+  all_goals simp only [charge,R] at *;omega
+end Case091
+namespace Case128
+theorem exclude (g : Table s a b c d e f) (h0 : R 0 a b) (h2 : R 0 b c) (h5 : R 1 c d) (h7 : R 1 b e) (h9 : R 2 d e) (h10 : R 1 a f) (h14 : R 2 e f) : False := by
+  have t0 := tangent g.first 2 1 0 2 1 0 2000000 (by decide) (by decide) (by decide)
+  have u0 := g.first.inside
+  have t1 := tangent g.second 2 1 0 2 1 0 2000000 (by decide) (by decide) (by decide)
+  have u1 := g.second.inside
+  have t2 := tangent g.third 0 2 0 2 0 2 2000000 (by decide) (by decide) (by decide)
+  have u2 := g.third.inside
+  have t3 := tangent g.fourth 2 0 2 0 2 0 2000000 (by decide) (by decide) (by decide)
+  have u3 := g.fourth.inside
+  have t4 := tangent g.fifth 0 1 2 0 1 2 2000000 (by decide) (by decide) (by decide)
+  have u4 := g.fifth.inside
+  have t5 := tangent g.sixth 0 1 2 0 1 2 2000000 (by decide) (by decide) (by decide)
+  have u5 := g.sixth.inside
+  apply g.pabcdef.distinct
+  apply Cong.trans _ (Cong.symm (Cong.refl b))
+  apply rigidity g.first g.r0.second 2 1 0 2 1 0 2 (by decide) (by decide) (by decide)
+  all_goals simp only [charge,R] at *;omega
+end Case128
+namespace Case240
+theorem exclude (g : Table s a b c d e f) (h0 : R 0 a b) (h2 : R 0 b c) (h4 : R 0 b d) (h5 : R 1 c d) (h8 : R 4 c e) (h10 : R 5 a f) (h11 : R 5 b f) (h12 : R 4 c f) (h14 : R 2 e f) : False := by
+  have t0 := tangent g.first 2 0 1 2 0 1 2000000 (by decide) (by decide) (by decide)
+  have u0 := g.first.inside
+  have t1 := tangent g.second 2 0 1 2 0 1 2000000 (by decide) (by decide) (by decide)
+  have u1 := g.second.inside
+  have t2 := tangent g.third 1 2 0 1 2 0 2000000 (by decide) (by decide) (by decide)
+  have u2 := g.third.inside
+  have t3 := tangent g.fourth 1 2 0 1 2 0 2000000 (by decide) (by decide) (by decide)
+  have u3 := g.fourth.inside
+  have t4 := tangent g.fifth 0 1 2 0 1 2 2000000 (by decide) (by decide) (by decide)
+  have u4 := g.fifth.inside
+  have t5 := tangent g.sixth 0 1 2 0 1 2 2000000 (by decide) (by decide) (by decide)
+  have u5 := g.sixth.inside
+  apply g.pabcdef.distinct
+  apply Cong.trans _ (Cong.symm (Cong.refl b))
+  apply rigidity g.first g.r0.second 2 0 1 2 0 1 2 (by decide) (by decide) (by decide)
+  all_goals simp only [charge,R] at *;omega
+end Case240
+end SixTiles

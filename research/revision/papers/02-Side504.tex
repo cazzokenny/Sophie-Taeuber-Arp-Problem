@@ -1,0 +1,634 @@
+% Compile twice with xelatex from the directory containing this file.
+\documentclass[11pt,a4paper,reqno]{amsart}
+\usepackage[no-math]{fontspec}
+\setmainfont{Latin Modern Roman}[SmallCapsFont=Latin Modern Roman Caps]
+\usepackage{amsmath,amssymb,mathtools,booktabs,graphicx}
+
+\usepackage{fancyvrb}
+\usepackage[a4paper,textwidth=156mm,textheight=239mm,heightrounded,centering,headheight=14pt,headsep=14pt]{geometry}
+\usepackage{xcolor}
+\definecolor{links}{HTML}{125B63}
+\usepackage[colorlinks,linkcolor=links,citecolor=links,urlcolor=links,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={Minimum side length for nine pieces in the Sophie Taeuber-Arp problem},pdfauthor={}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\A}{\mathcal A}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\bd}{\partial H}
+\newcommand{\file}[1]{\nolinkurl{#1}}
+\newcommand{\dd}{\det}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\allowdisplaybreaks[1]
+\title[Minimum side length for nine pieces]{Minimum side length for nine pieces\\ in the Sophie Taeuber-Arp problem}
+\date{Research manuscript 02 $\cdot$ Revised 17 December 2026}
+\begin{document}
+\begin{abstract}
+The smallest regular hexagon on the triangular lattice admitting a
+partition into nine pairwise noncongruent convex polyiamonds of equal
+area has side length $504$. There are exactly twelve such partitions at
+this side length, up to symmetries of the hexagon. Three pieces are
+fixed, and three other regions can be bisected independently in two,
+two and three ways. The lower bound and completeness of the list are
+computer-assisted. We use the dual cell structure to enumerate layouts,
+then use mixed areas to bound rational junction coordinates simultaneously
+for every candidate side length.
+\end{abstract}
+\maketitle
+
+
+\section{Statement and coordinates}
+Let $H_n$ be a regular hexagon of side $n$ on the triangular lattice,
+with sides along lattice lines. A polyiamond is an edge-connected union
+of elementary triangles. Following Rold\'an~\cite{R}, call a partition
+\emph{perfect} if its pieces are convex polyiamonds of equal area and
+no two are congruent, even after reflection. We fix the number of
+pieces at nine and minimize the positive integer $n$.
+
+\begin{theorem}\label{main}
+The minimum is $n=504$. Up to rotations and reflections of the hexagon,
+the twelve partitions of Section~\ref{sec:con} are all the minimizers.
+They use three different sets of pieces, each in four arrangements.
+\end{theorem}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=.93\linewidth]{construction.pdf}
+\caption{The common six regions and partition $111$. Each blue region
+is one piece. Each of the other three regions has twice its area.}
+\label{fig:base}
+\end{figure}
+
+Take unit basis vectors at $60^\circ$ and set $z=x+y$. In these
+coordinates $H_n$ is given by $|x|,|y|,|z|\le n$. Write
+$[P,Q]=P_xQ_y-P_yQ_x$. For counterclockwise vertices use the cyclic
+sum $\A=\sum_i[P_i,P_{i+1}]$. This counts elementary triangles, so
+$\A(H_n)=6n^2$. Each piece has area $2n^2/3$, forcing $3\mid n$.
+Thus there are $167$ smaller side lengths to test once $504$ is attained.
+
+Our approach tests these lengths together. We first remove two types
+of separator, then encode the interfaces by a polygonal subdivision
+of a disk. Each resulting layout imposes inequalities on a small set
+of rational coordinates. Exact arithmetic leaves only $42$ systems
+for a direct check of the cells.
+
+
+\section{The twelve constructions}\label{sec:con}
+Work inside $H_{504}$. Set $F=169\,344=2\cdot504^2/3$. The following
+inequalities cut out all six regions in Figure~\ref{fig:base}. In each
+of the last three rows, choose one line and cut the region along it.
+The indices of the three choices, read from top to bottom and starting
+at one, give the three digits of the layout.
+\begin{center}
+\renewcommand{\arraystretch}{1.20}
+\begin{tabular}{cll}
+\toprule
+Region & Additional inequalities & Choices of bisector \\
+\midrule
+$A$ & $y\ge126,\quad x\le-259,\quad z\ge-252$ & \\
+$B$ & $y\ge-210,\quad z\le-252$ & \\
+$C$ & $y\le126,\quad x\ge294,\quad z\ge84$ & \\
+\midrule
+$U$ & $y\ge126,\quad x\ge-259$ & $z=280,\quad x=-35$ \\
+$M$ & $-210\le y\le126,\quad x\le294,\quad z\ge-252$ & $x=42,\quad z=0$ \\
+$L$ & $y\le-210,\quad z\le84$ & $y=-354,\quad z=-216,\quad x=141$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+For $y\ge126$, the successive regions from the left are $B,A,U$,
+with breaks at $z=-252$ and $x=-259$ whenever these lines meet the
+slice. For $-210\le y\le126$ they are $B,M,C$, with breaks at
+$z=-252$ and $x=294$. For $y\le-210$ they are $L,C$, separated
+at $z=84$. This verifies coverage with disjoint interiors. The cells
+are convex, and each pair of nonparallel bounding lines has determinant
+$\pm1$ in lattice coordinates, so every vertex is integral.
+
+The doubled coordinate areas of $A,B,C$ are
+\[
+ 2(245)(378)-126^2,\quad 462^2-210^2,\quad
+ 2(210)(546)-210^2-126^2,
+\]
+each equal to $F$. Those of $U,M,L$ are respectively
+$378(637+259)$, $336(336+672)$ and $2(588)(294)-84^2$, all equal
+to $2F$. Either cut in $U$ or $M$ removes a parallelogram of area
+$2(224)(378)$ or $2(252)(336)$ respectively. In $L$ the first cut
+takes off the upper parallelogram of area $2(588)(144)$, the second
+takes off a parallelogram of area $2(288)(294)$, and the region
+$x\le141$ in the third has area $294(141+435)$. All five expressions
+equal $F$.
+
+\begin{center}
+\small
+\begin{tabular}{lll}
+\toprule
+Region & Sorted side lengths & Second piece, if present \\
+\midrule
+$A$ & $119,126,245,252,378$ & \\
+$B$ & $210,252,252,462$ & \\
+$C$ & $84,126,210,336,420$ & \\
+$U$ & $35,378,378,413$ & $224,224,378,378$\\
+$M$ & $84,336,336,420$ & $252,252,336,336$\\
+$L$, choice 1 & $66,84,150,504,588$ & $144,144,588,588$\\
+$L$, choice 2 & $288,288,294,294$ & $84,210,216,294,300$\\
+$L$, choice 3 & $141,294,294,435$ & $84,153,210,294,363$\\
+\bottomrule
+\end{tabular}
+\end{center}
+All entries differ. The two cuts of each of $U,M$ are exchanged by
+reflections $(x,y)\mapsto(t-x-y,y)$ with $t=245,42$ respectively,
+giving the same pair of shapes.
+An isometry between two of the displayed layouts must preserve $C$.
+Its five unequal sides force every vertex to be fixed. Thus the
+$2\cdot2\cdot3$ layouts are inequivalent. In particular, each of the three sets of pieces admits
+at least four arrangements.
+
+\subsection{Direct verification}
+The inequalities suffice to check the construction without the
+enumeration. In \file{witness.py}, each vertex is obtained by
+intersecting two boundary lines and testing the remaining inequalities.
+The script computes the convex hull, checks the edge directions and the
+area, and separates each of the $36$ pairs of cells by a side line.
+Since the cells are closed and the total area is correct, they cover
+$H_{504}$. A missing point would have a relative neighborhood of
+positive area in the complement.
+
+
+\section{Separators and junctions}\label{sep}
+Divide every coordinate by $n$. Now $H=H_1$, every junction has rational
+coordinates, and every tile has area $T=2/3$. The available unit
+directions, indexed modulo six, are
+\[
+ e_0,\ldots,e_5=(1,0),(0,1),(-1,1),(-1,0),(0,-1),(1,-1).
+\]
+A triangle in these directions is equilateral. Its area would be a
+rational square, so no tile is triangular.
+
+A \emph{chord} is a straight path of interfaces from boundary to
+boundary. A \emph{full Y} has three straight paths from an interior
+point to the boundary, $120^\circ$ apart. Paths may continue through
+intermediate junctions. We use the following count also in subregions.
+
+\subsection{The interface graph}
+Suppress collinear degree-two points. At every interior junction the
+gaps between incident edges are at most $180^\circ$, so its degree is at
+least three. In the absence of chords, each interface edge joins two
+junctions or joins a junction to the boundary. Call the latter a
+\emph{spoke}. Keep coincident ends distinct by shrinking the parent
+slightly about its center, retaining all junctions and some interior
+of each tile. We return to the original parent by a limit.
+
+Consider a connected component of the graph on interior junctions.
+Write $v,e,r$ for the numbers of junctions, edges between junctions
+and spokes, and $g=e-v+1$. The spoke directions cannot lie in a
+closed half-plane through zero. Otherwise maximize on the junctions
+a nonzero linear functional nonpositive on all the spokes. At a
+maximizer the gap bound forces both tangent directions. Following
+both through successive maximizers produces a chord. This argument
+also excludes a component without spokes. Hence $r\ge3$. Adjoining
+the boundary cycle and applying Euler's formula gives
+\[
+ \sum_{\rm components}(r+g-1)=\#\{\text{tiles}\}-1,
+ \qquad v\le r+2g-2.
+\]
+The inequality follows from $3v\le2e+r$. Call $r+g-1$ the cost.
+Cost two forces one junction and three spokes. In the absence of a
+chord the three directions then alternate, giving a full Y.
+
+\begin{lemma}\label{noy}
+A perfect nine-piece partition has neither a chord nor a full Y.
+\end{lemma}
+\begin{proof}
+A chord cuts off a smaller cap of area $h(2+h)=2j/3$, where $h$ is
+the rational depth in a lattice coordinate and $1\le j\le4$.
+None of $1+2j/3$ is a rational square.
+
+Orient a full Y along $e_0,e_2,e_4$. Its symmetries put the apex
+$(p,q)$ in $p,q\ge0$, $p+q<1$. Intersect the first two sectors
+$y\ge q,\ z\ge p+q$ and $x\ge p,\ y\le q$ with $H$. Subtract
+their areas from six to obtain the third. The ordered areas are
+\[
+ A=2(1-q)(1-p-q),\quad B=2(1-p)(1+q)-q^2,\quad
+ C=2+4p+2q-q^2.
+\]
+Here $B-A=q(6-4p-3q)$ and $C-B=2p(3+q)$. Write
+$(A,B,C)=T(a,b,c)$ with $a+b+c=9$.
+
+If $a<b$, eliminate $p$ to get
+\[
+ 3q^3+3q^2+(2c-24)q+2(b-a)=0.
+\]
+The triples are $(1,2,6),(1,3,5),(1,4,4),(2,3,4)$. By the
+rational root test, the only candidates in $(0,1)$ are $1/3,2/3$,
+and direct substitution excludes both in each case.
+
+If $a=b$ then $q=0$ and the first two regions are congruent
+parallelograms. For $a=1$ these repeat a tile. For $a=2$ either
+parallelogram is divided into two equal areas by a line, since two
+convex interiors can be separated by a line. A bisector passes through
+the center by strict monotonicity of the cut area with offset. A
+half-turn interchanges its halves.
+
+
+The remaining case $a=b=c=3$ forces $p=q=0$. Each sector is a unit
+rhombus. Represent one as $[0,1]^2$ in a $60^\circ$ basis. A chord
+parallel to a side leaves one parallelogram to be bisected, and a
+diagonal-direction chord cuts off a triangle of area at most one,
+necessarily $T$, which is impossible. Without a chord the count above
+forces one full Y in this rhombus. A half-turn and the reflection
+$(x,y)\mapsto(1-y,1-x)$ allow the directions $e_0,e_2,e_4$ and an
+apex $(u,v)$ with $u+v\le1$. The lower right and left areas give
+\[
+ 2v(1-u)=u(2v+u)=2/3,\qquad
+ (u+1)(3u^2-6u+2)=0.
+\]
+There is no rational $u$ in $(0,1)$.
+\end{proof}
+
+\section{Reduction to one connected component}\label{comp}
+Costs now sum to eight and are at least three. Thus there are at most two components. If there are two
+components, one lies inside a single region of the other, apart from
+possible contacts on $\partial H$. Indeed, after shrinking, its
+junctions and open spokes form a connected set disjoint from the
+first component. Its spokes reach the boundary of that region.
+
+Retaining just one component gives a convex subdivision. To see
+this, its graph with the shrunken boundary cycle has no cut vertex.
+After removing an interior vertex $P$, any part cut off from the
+boundary would have only $P$ as a possible exit. Maximize a generic
+linear functional on that part with maximum strictly above its value
+at $P$. At its unique maximizer all directions would lie in an open
+half-plane. Removing a boundary vertex also leaves the graph
+connected, since the other spokes still reach the boundary. Thus
+the face boundaries are simple cycles. The gap condition makes
+their polygons convex. Passing to the limit preserves convexity,
+as the retained regions are unions of the same original tiles
+clipped by the shrinking hexagon.
+
+\subsection{Costs three and five}
+With cost three, $r=3,g=1$ forces a three-cycle by simplicity and
+$v\le3$. It encloses one triangle, since no grid ray enters its acute
+corners and no component can be isolated inside. This is impossible.
+For $r=4,g=0$ a single junction gives a chord. The only other case
+has two junctions joined by an edge, with two spokes each. If either
+junction is a T, its bar gives a chord or prolongs the joining edge
+to the boundary. In the latter case there is a chord or a full Y at
+the other junction. Thus both junctions are Y's.
+
+Put the two junctions at $(a,b),(c,b)$ with $a<c$. The end regions
+are $x\le a,z\le a+b$ and $x\ge c,z\ge c+b$, intersected with $H$.
+Reflecting the right one by $(x,y)\mapsto(-x-y,y)$ gives a region
+nested with the left one. Equality of areas forces $a=-c-b$.
+The top region satisfies $y\ge b,z\ge a+b,x\le c$. Reflecting the
+bottom one by $(x,y)\mapsto(x+y,-y)$ gives
+$y\ge-b,z\ge a,x\le c+b$. These are nested with equality of areas
+only for $b=0$. In both comparisons, a displaced line gives strictness
+near an interior junction. Thus equal opposite regions are congruent.
+Only one of the four regions contains the second component, so three
+are single tiles, including an opposite pair. This excludes costs
+three and five.
+
+\subsection{Costs four and four}
+Retain one component. Its five cells have areas $T,T,T,T,5T$.
+The last cell contains the other component and must reach a boundary
+arc after shrinking. We will test this five-cell subdivision with each
+possible choice of the large outer cell. This is a necessary condition
+and needs no analysis of how that cell might be subdivided.
+
+\subsection{The number of spokes}
+Write $k=9$ in the connected case and $k=5$ for the coarsening.
+In both cases $g=k-r$. The junction graph has $g$ bounded faces
+away from the shrunken boundary. Each of the other $r$ faces takes
+exactly one of the $r$ arcs between consecutive spokes.
+
+
+For $k=9$, three arcs would force their three tiles to contain the
+convex hulls of the arcs. Together the hulls have area six minus
+the area of the triangle of endpoints, by passage to the limit.
+An inscribed triangle has area at most three, since the maximum of
+the signed area occurs at a triple of vertices by separate affinity,
+and the alternating vertices maximize it. Thus the hulls have area
+at least three, whereas $3T=2$.
+
+For $k=5$ and $r=3$, the three outer cells would be pairwise adjacent
+across the spokes. The two inner cells would each have at least four
+sides, being unchanged tiles of area $T$. Every side has a neighbor
+along a segment and different sides give different neighbors by
+convexity. Thus each inner cell touches all four other cells along
+segments. The adjacency graph would be the nonplanar graph $K_5$.
+In both cases we have
+\[
+ 4\le r\le k,\qquad g=k-r,\qquad v\le 2k-r-2,\qquad e=v+k-r-1 .
+\]
+
+\section{Enumerating the layouts}\label{maps}
+\subsection{A disk with the cells as vertices}
+Make a vertex for each cell and an edge for each interface segment
+between junctions or along a spoke. This graph is planar. Join an
+interior point of each cell radially to the midpoints of its shared
+segments. The graph is simple, since two convex cells can share at
+most one segment and its relative interior cannot contain a junction.
+The outer cycle consists of the $r$ distinct outer cells in cyclic
+order. The bounded faces are the lists of cells around the $v$ junctions.
+Indeed the radial segments around each junction enclose one such
+face and Euler's formula accounts for all faces. No cell occurs
+twice around a single junction. Each bounded face has length three
+through six. Each inner vertex has degree at least four.
+
+A diagonal in a bounded face can always be added without duplicating
+an edge. Nonconsecutive cells around a junction meet only there.
+Otherwise their intersection contains a segment from that junction,
+forcing consecutive sectors. This also shows that diagonals of distinct
+faces cannot duplicate one another. Thus triangulating all bounded
+faces produces a simple triangulated disk, retaining the lower bound
+on inner degrees.
+
+\subsection{Enumerating disks by recursion}
+The program \file{disks.py} uses the following construction.
+Label the cyclic boundary $0,\ldots,r-1$. Peel the triangle on
+$(r-1,0)$. If its third vertex is internal, it becomes a new boundary
+vertex in a disk with parameters $(r+1,g-1)$. For reconstruction
+require that $(r-1,0)$ is absent from that disk. If the third vertex
+is a boundary vertex $j$, the two remaining disks have boundary
+sizes $j+1,r-j$. Distribute the $g$ interior vertices between them
+in all ways. A two-vertex side represents just one edge and takes
+no interior vertices. These alternatives exhaust the possibilities
+and reduce the number of triangles.
+
+Starting with the resulting triangulations of adequate inner degrees,
+delete an internal edge when its two faces share just the two endpoints,
+the merged face has length at most six, and inner degrees stay at
+least four. The current degrees are numbers of incident bounded faces
+for inner vertices. Reversing the insertion of diagonals of any actual layout
+is such a deletion sequence. After each step try all boundary starts
+and both orientations. Traverse neighboring faces in a fixed order,
+numbering new vertices at first encounter, and keep the least encoding.
+More explicitly, begin with a directed boundary edge, record its face
+starting at that edge, and queue the reversed sides of this face in
+order. Process this queue in first-in, first-out order, skipping the
+exterior and faces already recorded.
+Equal encodings exhibit an isomorphism. This gives four disks for
+$k=5$ and $1\,405$ for $k=9$.
+
+
+\subsection{Directions and turns}
+Measure angles in units of $60^\circ$. At each junction enumerate all
+cyclic lists of gaps in $\{1,2,3\}$ summing to six. Fix one initial
+ray to be $e_0$ by rotation. Since the junction graph is connected,
+directions propagate uniquely by matching opposite rays across every
+internal edge. Reject disagreements and trace every straight continuation
+to exclude the separators of Lemma~\ref{noy}. A cell's turn at a gap
+$s$ is $3-s$. An inner cell must have total turn six with at least
+four positive turns. Outer cells obey the bound derived below.
+
+The program \file{shape.hpp} visits junctions in a connected order
+and prunes partial lists only by these necessary conditions. It also
+compares gap lists under disk automorphisms, found by all dihedral
+boundary permutations and all permutations of the inner vertices
+that respect the oriented faces, reversing every face in the reflected
+case. The least gap list survives. Once these choices are made, the
+five-cell case is still tested with every possible large outer cell.
+
+\subsection{Boundary arcs}
+Put $N_d(X)=[e_d,X]$. A spoke from $P=a e_d+b e_{d+1}$ in direction
+$e_d$ has $b=N_d(P)$ and ends at
+\[
+ Q=(1-\max(b,0))e_d+b e_{d+1}.
+\]
+Its counterclockwise arclength coordinate on $\partial H$, measured
+from $e_0$, is $d+b$ modulo six. Index the $r$ boundary cells cyclically.
+Let the spoke between cells $i$ and $i+1$ have displacement $b_i$,
+and let $\tau_i$ be the total turn of cell $i$ at interior junctions.
+Its outer arc has length
+\begin{equation}\label{arc}
+             \lambda_i=3-\tau_i+b_i-b_{i-1}.
+\end{equation}
+Indeed, walking clockwise along its interfaces from the incoming
+spoke to the outgoing one gives direction change $-\tau_i$. The
+initial direction is opposite that of the incoming spoke. This proves
+\eqref{arc} modulo six. The sum of turns over all junction sectors
+is $3(2e+r)-6v$ and the $g$ inner cells use $6g$, giving
+$\sum_i(3-\tau_i)=6$. Each right side of \eqref{arc} is less than
+five since $|b_i|<1$. The true nonnegative arc lengths are therefore
+at least the stated values, and both sums are six. Apply this argument
+on the shrunken hexagon in side-one units, then take the limit.
+This proves $\lambda_i\ge0$ even at coincident endpoints and gives
+$\tau_i\le4$.
+
+\section{Necessary inequalities}\label{ineq}
+For an edge from junction $P$ to $Q$ with direction $e_d$, impose
+$N_d(Q-P)=0$. Exact elimination in \file{model.hpp} gives all junctions
+as linear functions of free coordinates $u_1,\dots,u_l$ chosen from
+the original coordinates. In every enumerated case $l\le8$ and all
+coefficients are integers, as checked during the computation.
+Thus $|u_j|<1$. For $n\le504$, every positive lattice increment
+in normalized units is at least $1/504$. We have the necessary rows
+\[
+ 1-N_t(P)\ge 1/504\quad(0\le t<6),\qquad
+ N_{d-1}(Q-P)\ge1/504,\qquad \lambda_i\ge0.
+\]
+The first applies at every junction, the second to every directed
+edge between junctions and the third to every outer cell.
+
+For each cell define six affine upper bounds $B_d$. Start with
+$B_d=1$. If an interface with this cell on its right points along
+$e_d$ from a junction $P$, set $B_d=N_d(P)$. The opposite cell
+receives the bound with direction $d+3$. Repeated segments with the
+same outward normal of a convex cell lie on one support line. The
+intersection of $N_d(X)\le B_d$ is exactly the cell in a realization,
+since these inequalities include every side of the cell.
+
+Let $w=1$ for a single tile and $w=5$ for the large cell. Each width
+$B_d+B_{d+3}$ is at least $w/6$. Indeed, the other coordinate of
+a unimodular coordinate pair ranges over at most two units in $H$,
+so the area is at most four times this width. The stronger area
+constraints below are also linear in $u$ once a test vector is chosen.
+
+
+\subsection{Mixed areas}
+For a cell $P$ put $h_d=\max_{X\in P}N_d(X)$, and define the
+symmetric matrix $C$ by $(Ch)_d=h_{d-1}+h_{d+1}-h_d$.
+The length on the supporting line $N_d=h_d$ equals $(Ch)_d$,
+with zero for an absent side. To see this, intersect that line
+with its two neighboring support lines in the basis $(e_d,e_{d+1})$.
+Successive sides turn by one or two units, so a skipped support
+line passes through the common vertex. Decomposing the oriented area
+into triangles from the origin gives $\A(P)=h^tCh$.
+
+\begin{lemma}\label{mix}
+For any integer vector $a$ with $L=Ca\ge0$ coordinatewise and
+$A=a^tCa>0$, every cell of area $2w/3$ satisfies
+\[
+                     L^t B\ge \sqrt{2wA/3}.
+\]
+\end{lemma}
+\begin{proof}
+The six Fourier modes of the cycle give eigenvalues
+$1,0,0,-2,-2,-3$ for $C$. The all-ones vector spans its positive
+eigenspace. Both $h$ and $a$ have positive sum because
+$\sum h_d=\sum(Ch)_d$ is the perimeter and $\sum a_d=\sum L_d>0$.
+Discard the kernel and rescale to $t^2-\|x\|^2$. For two vectors
+$(t,x),(s,y)$ of positive squared norm with $t,s>0$, ordinary
+Cauchy--Schwarz and $(t\|y\|-s\|x\|)^2\ge0$ give
+\[
+ ts-x\cdot y\ \ge\ \sqrt{(t^2-\|x\|^2)(s^2-\|y\|^2)}.
+\]
+Thus $L^tB\ge L^th=a^tCh\ge\sqrt{A\A(P)}$.
+\end{proof}
+
+Taking $a=(1,\ldots,1)$ yields $\sum_d B_d\ge 2\sqrt w$. The code
+uses $2$ for a tile and the weaker integer $4$ for the large cell.
+For finer tests it uses $U=10^6$ and adds the necessary integer row
+\begin{equation}\label{tangent}
+ U L^t B-\left\lfloor\sqrt{\lfloor 2wA U^2/3\rfloor}\right\rfloor\ge0.
+\end{equation}
+The square root is checked by integer squares. To find useful $a$,
+round $10^7 B_d$ at a trial point to integers $b_d$ and try
+$a_d=\min(b_d,b_{d-1}+b_{d+1})$. The two hypotheses of the lemma are
+checked afresh. The trial point need not describe a tiling.
+
+\section{Excluding rational coordinates}\label{arith}
+All rows are now of the form $c+\sum_j a_j u_j\ge0$. A nonnegative
+integer combination is another necessary row. The program
+\file{solve.hpp} uses two consequences, both exact. First, if
+$c+\sum_j |a_j|<0$, this combined row is impossible. Second, holding
+$u_i=p/q$ with $q>0$ would require
+\begin{equation}\label{test}
+ q\left(c+\sum_{j\ne i}|a_j|\right)+p a_i\ \ge0.
+\end{equation}
+The grid of possible coordinates is the sorted set of $51\,659$
+distinct fractions
+\[
+ \mathcal G=\{p/q:3\mid q,\ 3\le q\le504,\ p\in\mathbb Z,\ |p|<q\}.
+\]
+Fractions are reduced after forming this union. Two combinations,
+one with $a_i>0$ and one with $a_i<0$, bound an interval of this
+grid by binary search with~\eqref{test}. A missing sign simply leaves
+that end unrestricted.
+
+If any such interval is empty, discard the system. Each singleton
+interval forces one rational coordinate. The least common multiple
+$m$ of $3$ and all forced reduced denominators must divide the side
+length. Discard if $m>504$. If every interval is a singleton, the
+positions are fixed up to scale. Evaluate the six affine bounds for
+each cell and multiply them by $m$. The result consists of integers.
+Every possible side length for this system is a multiple of $m$, and
+scaling preserves congruence. We can therefore check just this one
+tuple of cells. A system with several possible tuples and no exclusion
+would stop the verifier with an error.
+
+
+\subsection{Finding the integer combinations}
+A floating-point dual simplex proposes multipliers for a contradiction
+or a trial point for~\eqref{tangent}. At a feasible trial point the
+program adds violated test rows and tries again. Near the target areas,
+write $D$ for the matrix of variable coefficients of the most recent
+test rows, up to a common factor. When available, a row $t$ of
+$(D^tD)^{-1}D^t$ suggests isolating a coordinate. The vectors
+$t-\min(t)\mathbf 1$ and $\max(t)\mathbf 1-t$ are nonnegative.
+Scale and round them to obtain two lists of integer multipliers.
+There is no assumption that these isolate the coordinate exactly.
+Equation~\eqref{test} includes the full residual. Floating-point
+decisions select which rows to try. Every rejection or restriction
+of the grid follows from an integer inequality.
+
+\subsection{Results}
+The main run of \file{enumerate.cpp} gives the table below. The first
+two rows test the five-cell coarsening with all $r$ choices of the
+large cell. The last four columns count disjoint outcomes in order of
+termination. The first of these is a contradiction on the real box,
+the next two are arithmetic exclusions, and the last passes to
+\file{audit.py}.
+\begin{center}
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{crrrrrrr}
+\toprule
+$k,r$ & Disks & Layouts & Systems & Box & Empty grid & $m>504$ & Fixed\\
+\midrule
+$5,4$ & 1 & 8 & 32 & 14 & 18 & 0 & 0\\
+$5,5$ & 3 & 6 & 30 & 18 & 12 & 0 & 0\\
+\midrule
+$9,4$ & 298 & 103\,274 & 103\,274 & 103\,274 & 0 & 0 & 0\\
+$9,5$ & 213 & 763\,521 & 763\,521 & 763\,412 & 109 & 0 & 0\\
+$9,6$ & 190 & 2\,301\,142 & 2\,301\,142 & 2\,262\,762 & 38\,378 & 1 & 1\\
+$9,7$ & 186 & 3\,296\,832 & 3\,296\,832 & 3\,206\,010 & 90\,773 & 13 & 36\\
+$9,8$ & 263 & 2\,011\,473 & 2\,011\,473 & 1\,974\,964 & 36\,492 & 12 & 5\\
+$9,9$ & 255 & 295\,592 & 295\,592 & 293\,030 & 2\,560 & 2 & 0\\
+\midrule
+$9$, all & 1\,405 & 8\,771\,834 & 8\,771\,834 & 8\,603\,452 & 168\,312 & 28 & 42\\
+\bottomrule
+\end{tabular}
+\end{center}
+This rules out two components. For each of the $42$ remaining
+systems, the Python audit constructs the nine convex polygons by
+intersecting their support half-planes. It verifies area, containment,
+edge directions and pairwise separation. To compare two cells it
+tries the twelve symmetries of the lattice about zero and translates
+the lexicographically first vertex to the origin. Equality of the
+sorted vertex sets detects congruence. This test is complete because
+an isometry must carry at least one directed edge to a lattice
+direction. For full layouts, omit the translations and sort the
+nine vertex sets, removing any dependence on labels.
+
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{lrrrrrr}
+\toprule
+Least compatible side $m$ & 12 & 30 & 60 & 252 & 390 & 504\\
+\midrule
+Fixed systems & 4 & 1 & 2 & 4 & 5 & 26\\
+Numbers of distinct shapes & $3,4$ & 4 & $4,5$ & 8 & $5,6$ & $8,9$\\
+Perfect layouts & 0 & 0 & 0 & 0 & 0 & 12\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{proof}[Conclusion of the proof of Theorem~\ref{main}]
+The $16$ systems with $m<504$ all contain repeated shapes. For example, at
+$m=252$ each has two translates of a parallelogram with sides $112$
+and $189$. At $504$ another $14$ systems repeat a shape. The remaining
+twelve match the twelve constructions bijectively under the full
+symmetry group of the hexagon. Sections~\ref{sep}--\ref{arith}
+cover every hypothetical perfect partition with $n\le504$. This
+proves minimality and the classification.
+\end{proof}
+
+\subsection{Scope and provenance}
+This computer-assisted result concerns exactly nine pieces. It is
+independent of the piece-count lower bound in~\cite{N}. We adapt the
+separator and mixed-area arguments of that draft. \smallskip
+\noindent\textbf{Verification.} Lean verifies twelve distinct layouts at 504 and the final rejection test on the 42 retained records (Poly.Side and Poly.Candidates). Completeness of the map generation and the preceding eliminations still depend on the argument and programs in this paper.
+\par\smallskip\noindent\textbf{Contributions.} CazzoKenny proposed the bound $504$ and asked for the exact minimum. The classification of all minimizers came from the ensuing computation. GPT-6.3 Astra developed the constructions and proof arguments, wrote the original verification programs and drafted the text. In Chat mode GPT-6.2 Sol contributed ideas and helped him read and interpret the drafts. The present revision and Lean companion were prepared with further AI assistance. This is a research draft awaiting external review.
+\section{The minimizers and reproducibility}
+\begin{figure}[ht]
+\centering
+\includegraphics[width=.75\linewidth]{atlas.pdf}
+\caption{All minimizers in a common orientation. The digits select
+the cuts of $U,M,L$ in that order. Each column uses one set of nine
+pieces. The three blue pieces have the same positions throughout.}
+\end{figure}
+
+\subsection{Reproducing the proof}
+The accompanying archive runs offline with Python 3.9 or later and
+GNU C++17 with OpenMP. Run \texttt{python3 witness.py} for the
+constructions or \texttt{bash verify.sh} for the proof. The latter
+regenerates both disk lists and reproduces \file{candidates.txt}
+from scratch. The optional command \texttt{bash verify.sh redundant}
+rotates the initial direction by $120^\circ$ and omits the gap-list
+symmetry reduction. It checks $11\,543\,964$ nine-cell layouts and
+$263$ weighted systems, recovering the same twelve classes. This
+is a cross-check using the same method. The archive gives arithmetic bounds and a separate run with runtime diagnostics.
+
+\begin{thebibliography}{9}
+\bibitem{R} \'E. Rold\'an, \emph{The Sophie Taeuber-Arp problem:
+partitioning hexagons into non-congruent convex polyiamonds},
+\href{https://arxiv.org/abs/2612.12915v1}{arXiv:2612.12915v1} (2026).
+\bibitem{N} \emph{Nine pieces are necessary and sufficient in the
+Sophie Taeuber-Arp problem}, companion research draft, December 14, 2026.
+\href{https://github.com/cazzokenny/Sophie-Taeuber-Arp-Problem}{Project repository}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,8 @@
+'Poly.Lengths.splitCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Poly.Lengths.widthGap' depends on axioms: [propext, Quot.sound]
+'Poly.Lengths.sameParity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Poly.Lengths.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Poly.Lengths.rejectFromTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Poly.Lengths.CutData.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Separation
+Passed Separation

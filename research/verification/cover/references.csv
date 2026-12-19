@@ -1,0 +1,1392 @@
+study_items,module,theorem,line
+01.01 / 02.01,RimGroup,Canon92.permutation,8
+01.01 / 02.01,RimGroup,Canon92.nameAt,11
+01.01 / 02.01,RimGroup,Canon92.rangeAt,25
+01.01 / 02.01,RimGroup,Canon92.rangeName,28
+01.01 / 02.01,RimGroup,Canon92.neutral,30
+01.01 / 02.01,RimGroup,Canon92.unpack,41
+01.01 / 02.01,RimGroup,Canon92.mulPerm,48
+01.01 / 02.01,RimGroup,Canon92.product,53
+01.01 / 02.01,RimGroup,Canon92.mulGood,59
+01.01 / 02.01,RimGroup,Canon92.invPerm,72
+01.01 / 02.01,RimGroup,Canon92.inverse,84
+01.01 / 02.01,RimGroup,Canon92.invGood,88
+01.01 / 02.01,CyclicKey,Canon92.Turn.refl,12
+01.01 / 02.01,CyclicKey,Canon92.Turn.symm,13
+01.01 / 02.01,CyclicKey,Canon92.Turn.trans,17
+01.01 / 02.01,CyclicKey,Canon92.Turn.map,24
+01.01 / 02.01,CyclicKey,Canon92.legPair,28
+01.01 / 02.01,CyclicKey,Canon92.Turn.edgesPerm,34
+01.01 / 02.01,CyclicKey,Canon92.legsMap,45
+01.01 / 02.01,CyclicKey,Canon92.edgesMap,51
+01.01 / 02.01,CyclicKey,Canon92.best,63
+01.01 / 02.01,CyclicKey,Canon92.spinIff,93
+01.01 / 02.01,CyclicKey,Canon92.turnSpin,109
+01.01 / 02.01,CyclicKey,Canon92.least,111
+01.01 / 02.01,CyclicKey,Canon92.spinEq,113
+01.01 / 02.01,OrderedKey,Canon92.arranged,13
+01.01 / 02.01,OrderedKey,Canon92.sorted,14
+01.01 / 02.01,OrderedKey,Canon92.uniqueSort,23
+01.01 / 02.01,OrderedKey,Canon92.sameForm,27
+01.01 / 02.01,OrderedKey,Canon92.formCongr,30
+01.01 / 02.01,OrderedKey,Canon92.formLength,35
+01.01 / 02.01,OrderedKey,Canon92.actTwice,38
+01.01 / 02.01,OrderedKey,Canon92.twice,44
+01.01 / 02.01,OrderedKey,Canon92.boundedForm,52
+01.01 / 02.01,OrbitKey,Canon92.picksComplete,9
+01.01 / 02.01,OrbitKey,Canon92.ordersIff,19
+01.01 / 02.01,OrbitKey,Canon92.witness,25
+01.01,OrbitKey,Canon92.smaller,33
+01.01 / 02.01,OrbitKey,Canon92.compose,38
+01.01 / 02.01,OrbitKey,Canon92.undo,43
+01.01 / 02.01,OrbitKey,Canon92.invariant,53
+01.01 / 02.01,OrbitKey,Canon92.keyIff,70
+01.01 / 02.01,OrbitKey,Canon92.preKey,81
+01.01 / 02.01,OrbitKey,Canon92.keySize,85
+01.01 / 02.01,Slice,Slice91.extend,14
+01.01 / 02.01,Slice,Slice91.combine,20
+01.01 / 02.01,Slice,Slice91.source,27
+01.01 / 02.01,Slice,Slice91.chunk,32
+01.01 / 02.01,Slice,Slice91.nineEq,35
+01.01 / 02.01,OrbitDomain,Canon92.memCoalesce,10
+01.01 / 02.01,OrbitDomain,Canon92.strictCoalesce,22
+01.01 / 02.01,OrbitDomain,Canon92.memCompact,44
+01.01 / 02.01,OrbitDomain,Canon92.nodupCompact,47
+01.01 / 02.01,OrbitDomain,Canon92.agrees,58
+01.01 / 02.01,OrbitDomain,Canon92.nodup,59
+01.01 / 02.01,OrbitDomain,Canon92.domainIff,62
+01.01 / 02.01,OrbitDomain,Canon92.inDomain,73
+01.01 / 02.01,OrbitDomain,Canon92.extensive,76
+01.01 / 02.01,OrbitDomain,Canon92.keyBound,81
+01.01 / 02.01,OrbitDomain,Canon92.keyFixed,86
+01.01 / 02.01,CertifiedChoice,Canon92.indexed,12
+01.01 / 02.01,CertifiedChoice,Canon92.readKey,20
+01.01 / 02.01,CertifiedChoice,Canon92.chooseRight,25
+01.01 / 02.01,CertifiedChoice,Canon92.inCatalog,41
+01.01 / 02.01,CertifiedChoice,Canon92.noSubstitution,52
+01.01 / 02.01,MatchRecords,Canon92.turnFits,8
+01.01 / 02.01,MatchRecords,Canon92.assign,21
+01.01 / 02.01,MatchRecords,Canon92.align,37
+01.01 / 02.01,ChangeOrder,Canon92.inputBound,13
+01.01 / 02.01,ChangeOrder,Canon92.changeOrder,21
+01.01 / 02.01,ChangeOrder,Canon92.actual,57
+01.01 / 02.01,ChangeOrder,Canon92.exhaustive,83
+01.01,CoverConclusion,Canon92.exclude,14
+02.01,CoverConclusion,Canon92.toLedger,22
+02.01,CoverConclusion,Canon92.nine,34
+01.01 / 02.01,CoverConclusion,Canon92.emptyRegistry,39
+02.01,CoverConclusion,Canon92.emptyNine,42
+01.01 / 02.01,LetterBounds,Canon92.relabelFace,11
+01.01 / 02.01,LetterBounds,Canon92.peelBounds,15
+01.01 / 02.01,LetterBounds,Canon92.turnBounds,34
+01.01 / 02.01,LetterBounds,Canon92.reached,41
+01.01 / 02.01,LetterBounds,Canon92.menuBounds,63
+01.01 / 02.01,LetterBounds,Canon92.selected,83
+01.01 / 02.01,LetterBounds,Canon92.candidateBounds,106
+01.01 / 02.01,LetterBounds,Canon92.sourceBounds,112
+01.01 / 02.01,LetterBounds,Canon92.domainBounds,115
+01.01 / 02.01,ExactlyOnce,Canon92.specification,11
+01.01 / 02.01,ExactlyOnce,Canon92.groupWords,16
+01.01 / 02.01,ExactlyOnce,Canon92.groupSize,23
+01.01 / 02.01,ExactlyOnce,Canon92.groupMember,26
+01.01 / 02.01,ExactlyOnce,Canon92.exactlyOnce,32
+01.01 / 02.01,ExactlyOnce,Canon92.separate,37
+01.01 / 02.01,ExactlyOnce,Canon92.complete,47
+01.01 / 02.01,ExactlyOnce,Canon92.generated,60
+01.04,BoundaryUnits,Balance93.unitsNodup,32
+01.04,BoundaryUnits,Balance93.parameterize,39
+01.04,BoundaryUnits,Balance93.unitIff,45
+01.04,BoundaryUnits,Balance93.size,55
+01.04,BoundaryUnits,Balance93.reversePoint,59
+01.04,BoundaryUnits,Balance93.inside,62
+01.04,BoundaryUnits,Balance93.seam,67
+01.04,SharedLength,Balance93.asPairs,16
+01.04,SharedLength,Balance93.shared,24
+01.04,SharedLength,Balance93.positive,34
+01.04,SharedLength,Balance93.charged,40
+01.04,SharedLength,Balance93.allShares,51
+01.04,SharedLength,Balance93.limit,60
+01.04,SharedLength,Balance93.internal,67
+01.04,TotalWork,Balance93.factor,21
+01.04,TotalWork,Balance93.majorize,27
+01.04,TotalWork,Balance93.reverseSum,42
+01.04,TotalWork,Balance93.totalLE,45
+01.04,TotalWork,Balance93.paired,48
+01.04,TotalWork,Balance93.balance,63
+01.04,TotalWork,Balance93.eachZero,74
+01.04,SupportRigidity,Balance93.asLevel,19
+01.04,SupportRigidity,Balance93.opposite,20
+01.04,SupportRigidity,Balance93.expand,24
+01.04,SupportRigidity,Balance93.translate,29
+01.04,SupportRigidity,Balance93.oppositeLevel,38
+01.04,SupportRigidity,Balance93.inward,43
+01.04,SupportRigidity,Balance93.rigid,60
+01.04,SupportRigidity,Balance93.identical,72
+01.01 / 02.01,ContactReading,Motion94.reflects,14
+01.01 / 02.01,ContactReading,Motion94.reflectsCong,19
+01.01 / 02.01,ContactReading,Motion94.oneContact,31
+01.01 / 02.01,ContactReading,Motion94.captured,52
+01.01 / 02.01,Comparison,Motion94.sameArea,16
+01.01 / 02.01,Comparison,Motion94.compare,42
+01.01 / 02.01,NoMotion,Motion94.indexAt,23
+01.01 / 02.01,NoMotion,Motion94.preserves,27
+01.01 / 02.01,NoMotion,Motion94.noMotion,42
+01.01 / 02.01,NoMotion,Motion94.checked,67
+01.01 / 02.01,NoMotion,Motion94.retrieved,73
+01.01 / 02.01,MirrorCells,Mirror95.twice,12
+01.01 / 02.01,MirrorCells,Mirror95.inj,14
+01.01 / 02.01,MirrorCells,Mirror95.deep,18
+01.01 / 02.01,MirrorCells,Mirror95.touched,20
+01.01 / 02.01,MirrorCells,Mirror95.inner,22
+01.01 / 02.01,MirrorCells,Mirror95.rimCount,25
+01.01 / 02.01,MirrorCells,Mirror95.reflect,35
+01.01 / 02.01,MirrorCells,Mirror95.follows,45
+01.01 / 02.01,MirrorCells,Mirror95.next,54
+01.01 / 02.01,MirrorSites,Mirror95.permBy,13
+01.01 / 02.01,MirrorSites,Mirror95.mapOnce,19
+01.01 / 02.01,MirrorSites,Mirror95.pairedCell,24
+01.01 / 02.01,MirrorSites,Mirror95.reflectedCut,27
+01.01 / 02.01,MirrorSites,Mirror95.threeIff,39
+01.01 / 02.01,MirrorSites,Mirror95.nodeIff,51
+01.01 / 02.01,MirrorSites,Mirror95.sites,64
+01.01 / 02.01,ReverseOrder,Mirror95.idTwice,17
+01.01 / 02.01,ReverseOrder,Mirror95.idInj,21
+01.01 / 02.01,ReverseOrder,Mirror95.ext,25
+01.01 / 02.01,ReverseOrder,Mirror95.below,26
+01.01 / 02.01,ReverseOrder,Mirror95.backward,29
+01.01 / 02.01,ReverseOrder,Mirror95.ordering,53
+01.01 / 02.01,ReverseOrder,Mirror95.atIndex,66
+01.01 / 02.01,MirrorWords,Mirror95.pairsLast,13
+01.01 / 02.01,MirrorWords,Mirror95.pairsRev,24
+01.01 / 02.01,MirrorWords,Mirror95.adjacent,36
+01.01 / 02.01,MirrorWords,Mirror95.member,40
+01.01 / 02.01,MirrorWords,Mirror95.arc,43
+01.01 / 02.01,MirrorWords,Mirror95.atSite,54
+01.01 / 02.01,MirrorWords,Mirror95.rowMap,57
+01.01 / 02.01,MirrorChart,Mirror95.mark,13
+01.01,Atlas74Data,Atlas91.G74.enumerated,13
+01.01,Atlas74Data,Atlas91.G74.size,14
+01.01,Atlas74B000,Atlas91.G74.ok0,8
+01.01,Atlas74B000,Atlas91.G74.batch0,9
+01.01,Atlas74,Atlas91.G74.covers,8
+01.01,Atlas75Data,Atlas91.G75.enumerated,18
+01.01,Atlas75Data,Atlas91.G75.size,19
+01.01,Atlas75B000,Atlas91.G75.ok0,8
+01.01,Atlas75B000,Atlas91.G75.batch0,9
+01.01,Atlas75,Atlas91.G75.covers,8
+01.01,Atlas76Data,Atlas91.G76.enumerated,27
+01.01,Atlas76Data,Atlas91.G76.size,28
+01.01,Atlas76B000,Atlas91.G76.ok0,8
+01.01,Atlas76B000,Atlas91.G76.batch0,9
+01.01,Atlas76B001,Atlas91.G76.ok1,8
+01.01,Atlas76B001,Atlas91.G76.batch1,9
+01.01,Atlas76B002,Atlas91.G76.ok2,8
+01.01,Atlas76B002,Atlas91.G76.batch2,9
+01.01,Atlas76,Atlas91.G76.covers,10
+01.01,Atlas77Data,Atlas91.G77.enumerated,23
+01.01,Atlas77Data,Atlas91.G77.size,24
+01.01,Atlas77B000,Atlas91.G77.ok0,8
+01.01,Atlas77B000,Atlas91.G77.batch0,9
+01.01,Atlas77B001,Atlas91.G77.ok1,8
+01.01,Atlas77B001,Atlas91.G77.batch1,9
+01.01,Atlas77B002,Atlas91.G77.ok2,8
+01.01,Atlas77B002,Atlas91.G77.batch2,9
+01.01,Atlas77B003,Atlas91.G77.ok3,8
+01.01,Atlas77B003,Atlas91.G77.batch3,9
+01.01,Atlas77B004,Atlas91.G77.ok4,8
+01.01,Atlas77B004,Atlas91.G77.batch4,9
+01.01,Atlas77B005,Atlas91.G77.ok5,8
+01.01,Atlas77B005,Atlas91.G77.batch5,9
+01.01,Atlas77,Atlas91.G77.covers,13
+01.01,AtlasSeven,Atlas91.sizeSeven,14
+01.01,AtlasSeven,Atlas91.coversSeven,17
+01.01,AtlasSeven,Atlas91.actualSeven,45
+01.01,AtlasSeven,Atlas91.excludeSeven,56
+01.01,Atlas84Data,Atlas91.G84.enumerated,75
+01.01,Atlas84Data,Atlas91.G84.size,76
+01.01,Atlas84B000,Atlas91.G84.step0_0C,10
+01.01,Atlas84B000,Atlas91.G84.step0_0,11
+01.01,Atlas84B000,Atlas91.G84.step0_1C,15
+01.01,Atlas84B000,Atlas91.G84.step0_1,16
+01.01,Atlas84B000,Atlas91.G84.step0_2C,20
+01.01,Atlas84B000,Atlas91.G84.step0_2,21
+01.01,Atlas84B000,Atlas91.G84.step0_3C,25
+01.01,Atlas84B000,Atlas91.G84.step0_3,26
+01.01,Atlas84B000,Atlas91.G84.step0_4C,30
+01.01,Atlas84B000,Atlas91.G84.step0_4,31
+01.01,Atlas84B000,Atlas91.G84.step0_5C,35
+01.01,Atlas84B000,Atlas91.G84.step0_5,36
+01.01,Atlas84B000,Atlas91.G84.batch0,38
+01.01,Atlas84B001,Atlas91.G84.step1_0C,10
+01.01,Atlas84B001,Atlas91.G84.step1_0,11
+01.01,Atlas84B001,Atlas91.G84.step1_1C,15
+01.01,Atlas84B001,Atlas91.G84.step1_1,16
+01.01,Atlas84B001,Atlas91.G84.batch1,18
+01.01,Atlas84B002,Atlas91.G84.step2_0C,10
+01.01,Atlas84B002,Atlas91.G84.step2_0,11
+01.01,Atlas84B002,Atlas91.G84.step2_1C,15
+01.01,Atlas84B002,Atlas91.G84.step2_1,16
+01.01,Atlas84B002,Atlas91.G84.step2_2C,20
+01.01,Atlas84B002,Atlas91.G84.step2_2,21
+01.01,Atlas84B002,Atlas91.G84.step2_3C,25
+01.01,Atlas84B002,Atlas91.G84.step2_3,26
+01.01,Atlas84B002,Atlas91.G84.batch2,28
+01.01,Atlas84B003,Atlas91.G84.step3_0C,10
+01.01,Atlas84B003,Atlas91.G84.step3_0,11
+01.01,Atlas84B003,Atlas91.G84.step3_1C,15
+01.01,Atlas84B003,Atlas91.G84.step3_1,16
+01.01,Atlas84B003,Atlas91.G84.step3_2C,20
+01.01,Atlas84B003,Atlas91.G84.step3_2,21
+01.01,Atlas84B003,Atlas91.G84.step3_3C,25
+01.01,Atlas84B003,Atlas91.G84.step3_3,26
+01.01,Atlas84B003,Atlas91.G84.step3_4C,30
+01.01,Atlas84B003,Atlas91.G84.step3_4,31
+01.01,Atlas84B003,Atlas91.G84.batch3,33
+01.01,Atlas84B004,Atlas91.G84.step4_0C,10
+01.01,Atlas84B004,Atlas91.G84.step4_0,11
+01.01,Atlas84B004,Atlas91.G84.step4_1C,15
+01.01,Atlas84B004,Atlas91.G84.step4_1,16
+01.01,Atlas84B004,Atlas91.G84.step4_2C,20
+01.01,Atlas84B004,Atlas91.G84.step4_2,21
+01.01,Atlas84B004,Atlas91.G84.step4_3C,25
+01.01,Atlas84B004,Atlas91.G84.step4_3,26
+01.01,Atlas84B004,Atlas91.G84.batch4,28
+01.01,Atlas84B005,Atlas91.G84.step5_0C,10
+01.01,Atlas84B005,Atlas91.G84.step5_0,11
+01.01,Atlas84B005,Atlas91.G84.step5_1C,15
+01.01,Atlas84B005,Atlas91.G84.step5_1,16
+01.01,Atlas84B005,Atlas91.G84.step5_2C,20
+01.01,Atlas84B005,Atlas91.G84.step5_2,21
+01.01,Atlas84B005,Atlas91.G84.batch5,23
+01.01,Atlas84B006,Atlas91.G84.step6_0C,10
+01.01,Atlas84B006,Atlas91.G84.step6_0,11
+01.01,Atlas84B006,Atlas91.G84.step6_1C,15
+01.01,Atlas84B006,Atlas91.G84.step6_1,16
+01.01,Atlas84B006,Atlas91.G84.step6_2C,20
+01.01,Atlas84B006,Atlas91.G84.step6_2,21
+01.01,Atlas84B006,Atlas91.G84.step6_3C,25
+01.01,Atlas84B006,Atlas91.G84.step6_3,26
+01.01,Atlas84B006,Atlas91.G84.step6_4C,30
+01.01,Atlas84B006,Atlas91.G84.step6_4,31
+01.01,Atlas84B006,Atlas91.G84.batch6,33
+01.01,Atlas84B007,Atlas91.G84.step7_0C,10
+01.01,Atlas84B007,Atlas91.G84.step7_0,11
+01.01,Atlas84B007,Atlas91.G84.step7_1C,15
+01.01,Atlas84B007,Atlas91.G84.step7_1,16
+01.01,Atlas84B007,Atlas91.G84.step7_2C,20
+01.01,Atlas84B007,Atlas91.G84.step7_2,21
+01.01,Atlas84B007,Atlas91.G84.batch7,23
+01.01,Atlas84B008,Atlas91.G84.step8_0C,10
+01.01,Atlas84B008,Atlas91.G84.step8_0,11
+01.01,Atlas84B008,Atlas91.G84.step8_1C,15
+01.01,Atlas84B008,Atlas91.G84.step8_1,16
+01.01,Atlas84B008,Atlas91.G84.step8_2C,20
+01.01,Atlas84B008,Atlas91.G84.step8_2,21
+01.01,Atlas84B008,Atlas91.G84.batch8,23
+01.01,Atlas84B009,Atlas91.G84.step9_0C,10
+01.01,Atlas84B009,Atlas91.G84.step9_0,11
+01.01,Atlas84B009,Atlas91.G84.step9_1C,15
+01.01,Atlas84B009,Atlas91.G84.step9_1,16
+01.01,Atlas84B009,Atlas91.G84.step9_2C,20
+01.01,Atlas84B009,Atlas91.G84.step9_2,21
+01.01,Atlas84B009,Atlas91.G84.step9_3C,25
+01.01,Atlas84B009,Atlas91.G84.step9_3,26
+01.01,Atlas84B009,Atlas91.G84.batch9,28
+01.01,Atlas84B010,Atlas91.G84.step10_0C,10
+01.01,Atlas84B010,Atlas91.G84.step10_0,11
+01.01,Atlas84B010,Atlas91.G84.step10_1C,15
+01.01,Atlas84B010,Atlas91.G84.step10_1,16
+01.01,Atlas84B010,Atlas91.G84.step10_2C,20
+01.01,Atlas84B010,Atlas91.G84.step10_2,21
+01.01,Atlas84B010,Atlas91.G84.step10_3C,25
+01.01,Atlas84B010,Atlas91.G84.step10_3,26
+01.01,Atlas84B010,Atlas91.G84.step10_4C,30
+01.01,Atlas84B010,Atlas91.G84.step10_4,31
+01.01,Atlas84B010,Atlas91.G84.step10_5C,35
+01.01,Atlas84B010,Atlas91.G84.step10_5,36
+01.01,Atlas84B010,Atlas91.G84.batch10,38
+01.01,Atlas84B011,Atlas91.G84.step11_0C,10
+01.01,Atlas84B011,Atlas91.G84.step11_0,11
+01.01,Atlas84B011,Atlas91.G84.step11_1C,15
+01.01,Atlas84B011,Atlas91.G84.step11_1,16
+01.01,Atlas84B011,Atlas91.G84.step11_2C,20
+01.01,Atlas84B011,Atlas91.G84.step11_2,21
+01.01,Atlas84B011,Atlas91.G84.step11_3C,25
+01.01,Atlas84B011,Atlas91.G84.step11_3,26
+01.01,Atlas84B011,Atlas91.G84.step11_4C,30
+01.01,Atlas84B011,Atlas91.G84.step11_4,31
+01.01,Atlas84B011,Atlas91.G84.batch11,33
+01.01,Atlas84,Atlas91.G84.covers,19
+01.01,Atlas85Data,Atlas91.G85.enumerated,61
+01.01,Atlas85Data,Atlas91.G85.size,62
+01.01,Atlas85B000,Atlas91.G85.step0_0C,10
+01.01,Atlas85B000,Atlas91.G85.step0_0,11
+01.01,Atlas85B000,Atlas91.G85.step0_1C,15
+01.01,Atlas85B000,Atlas91.G85.step0_1,16
+01.01,Atlas85B000,Atlas91.G85.step0_2C,20
+01.01,Atlas85B000,Atlas91.G85.step0_2,21
+01.01,Atlas85B000,Atlas91.G85.step0_3C,25
+01.01,Atlas85B000,Atlas91.G85.step0_3,26
+01.01,Atlas85B000,Atlas91.G85.step0_4C,30
+01.01,Atlas85B000,Atlas91.G85.step0_4,31
+01.01,Atlas85B000,Atlas91.G85.step0_5C,35
+01.01,Atlas85B000,Atlas91.G85.step0_5,36
+01.01,Atlas85B000,Atlas91.G85.step0_6C,40
+01.01,Atlas85B000,Atlas91.G85.step0_6,41
+01.01,Atlas85B000,Atlas91.G85.step0_7C,45
+01.01,Atlas85B000,Atlas91.G85.step0_7,46
+01.01,Atlas85B000,Atlas91.G85.step0_8C,50
+01.01,Atlas85B000,Atlas91.G85.step0_8,51
+01.01,Atlas85B000,Atlas91.G85.batch0,53
+01.01,Atlas85B001,Atlas91.G85.step1_0C,10
+01.01,Atlas85B001,Atlas91.G85.step1_0,11
+01.01,Atlas85B001,Atlas91.G85.step1_1C,15
+01.01,Atlas85B001,Atlas91.G85.step1_1,16
+01.01,Atlas85B001,Atlas91.G85.step1_2C,20
+01.01,Atlas85B001,Atlas91.G85.step1_2,21
+01.01,Atlas85B001,Atlas91.G85.step1_3C,25
+01.01,Atlas85B001,Atlas91.G85.step1_3,26
+01.01,Atlas85B001,Atlas91.G85.step1_4C,30
+01.01,Atlas85B001,Atlas91.G85.step1_4,31
+01.01,Atlas85B001,Atlas91.G85.step1_5C,35
+01.01,Atlas85B001,Atlas91.G85.step1_5,36
+01.01,Atlas85B001,Atlas91.G85.step1_6C,40
+01.01,Atlas85B001,Atlas91.G85.step1_6,41
+01.01,Atlas85B001,Atlas91.G85.batch1,43
+01.01,Atlas85B002,Atlas91.G85.step2_0C,10
+01.01,Atlas85B002,Atlas91.G85.step2_0,11
+01.01,Atlas85B002,Atlas91.G85.step2_1C,15
+01.01,Atlas85B002,Atlas91.G85.step2_1,16
+01.01,Atlas85B002,Atlas91.G85.step2_2C,20
+01.01,Atlas85B002,Atlas91.G85.step2_2,21
+01.01,Atlas85B002,Atlas91.G85.batch2,23
+01.01,Atlas85B003,Atlas91.G85.step3_0C,10
+01.01,Atlas85B003,Atlas91.G85.step3_0,11
+01.01,Atlas85B003,Atlas91.G85.step3_1C,15
+01.01,Atlas85B003,Atlas91.G85.step3_1,16
+01.01,Atlas85B003,Atlas91.G85.step3_2C,20
+01.01,Atlas85B003,Atlas91.G85.step3_2,21
+01.01,Atlas85B003,Atlas91.G85.step3_3C,25
+01.01,Atlas85B003,Atlas91.G85.step3_3,26
+01.01,Atlas85B003,Atlas91.G85.step3_4C,30
+01.01,Atlas85B003,Atlas91.G85.step3_4,31
+01.01,Atlas85B003,Atlas91.G85.step3_5C,35
+01.01,Atlas85B003,Atlas91.G85.step3_5,36
+01.01,Atlas85B003,Atlas91.G85.step3_6C,40
+01.01,Atlas85B003,Atlas91.G85.step3_6,41
+01.01,Atlas85B003,Atlas91.G85.step3_7C,45
+01.01,Atlas85B003,Atlas91.G85.step3_7,46
+01.01,Atlas85B003,Atlas91.G85.batch3,48
+01.01,Atlas85B004,Atlas91.G85.step4_0C,10
+01.01,Atlas85B004,Atlas91.G85.step4_0,11
+01.01,Atlas85B004,Atlas91.G85.step4_1C,15
+01.01,Atlas85B004,Atlas91.G85.step4_1,16
+01.01,Atlas85B004,Atlas91.G85.step4_2C,20
+01.01,Atlas85B004,Atlas91.G85.step4_2,21
+01.01,Atlas85B004,Atlas91.G85.step4_3C,25
+01.01,Atlas85B004,Atlas91.G85.step4_3,26
+01.01,Atlas85B004,Atlas91.G85.step4_4C,30
+01.01,Atlas85B004,Atlas91.G85.step4_4,31
+01.01,Atlas85B004,Atlas91.G85.step4_5C,35
+01.01,Atlas85B004,Atlas91.G85.step4_5,36
+01.01,Atlas85B004,Atlas91.G85.step4_6C,40
+01.01,Atlas85B004,Atlas91.G85.step4_6,41
+01.01,Atlas85B004,Atlas91.G85.step4_7C,45
+01.01,Atlas85B004,Atlas91.G85.step4_7,46
+01.01,Atlas85B004,Atlas91.G85.step4_8C,50
+01.01,Atlas85B004,Atlas91.G85.step4_8,51
+01.01,Atlas85B004,Atlas91.G85.batch4,53
+01.01,Atlas85B005,Atlas91.G85.step5_0C,10
+01.01,Atlas85B005,Atlas91.G85.step5_0,11
+01.01,Atlas85B005,Atlas91.G85.step5_1C,15
+01.01,Atlas85B005,Atlas91.G85.step5_1,16
+01.01,Atlas85B005,Atlas91.G85.step5_2C,20
+01.01,Atlas85B005,Atlas91.G85.step5_2,21
+01.01,Atlas85B005,Atlas91.G85.step5_3C,25
+01.01,Atlas85B005,Atlas91.G85.step5_3,26
+01.01,Atlas85B005,Atlas91.G85.batch5,28
+01.01,Atlas85B006,Atlas91.G85.step6_0C,10
+01.01,Atlas85B006,Atlas91.G85.step6_0,11
+01.01,Atlas85B006,Atlas91.G85.step6_1C,15
+01.01,Atlas85B006,Atlas91.G85.step6_1,16
+01.01,Atlas85B006,Atlas91.G85.step6_2C,20
+01.01,Atlas85B006,Atlas91.G85.step6_2,21
+01.01,Atlas85B006,Atlas91.G85.step6_3C,25
+01.01,Atlas85B006,Atlas91.G85.step6_3,26
+01.01,Atlas85B006,Atlas91.G85.step6_4C,30
+01.01,Atlas85B006,Atlas91.G85.step6_4,31
+01.01,Atlas85B006,Atlas91.G85.step6_5C,35
+01.01,Atlas85B006,Atlas91.G85.step6_5,36
+01.01,Atlas85B006,Atlas91.G85.step6_6C,40
+01.01,Atlas85B006,Atlas91.G85.step6_6,41
+01.01,Atlas85B006,Atlas91.G85.step6_7C,45
+01.01,Atlas85B006,Atlas91.G85.step6_7,46
+01.01,Atlas85B006,Atlas91.G85.step6_8C,50
+01.01,Atlas85B006,Atlas91.G85.step6_8,51
+01.01,Atlas85B006,Atlas91.G85.batch6,53
+01.01,Atlas85B007,Atlas91.G85.step7_0C,10
+01.01,Atlas85B007,Atlas91.G85.step7_0,11
+01.01,Atlas85B007,Atlas91.G85.step7_1C,15
+01.01,Atlas85B007,Atlas91.G85.step7_1,16
+01.01,Atlas85B007,Atlas91.G85.step7_2C,20
+01.01,Atlas85B007,Atlas91.G85.step7_2,21
+01.01,Atlas85B007,Atlas91.G85.step7_3C,25
+01.01,Atlas85B007,Atlas91.G85.step7_3,26
+01.01,Atlas85B007,Atlas91.G85.step7_4C,30
+01.01,Atlas85B007,Atlas91.G85.step7_4,31
+01.01,Atlas85B007,Atlas91.G85.step7_5C,35
+01.01,Atlas85B007,Atlas91.G85.step7_5,36
+01.01,Atlas85B007,Atlas91.G85.step7_6C,40
+01.01,Atlas85B007,Atlas91.G85.step7_6,41
+01.01,Atlas85B007,Atlas91.G85.step7_7C,45
+01.01,Atlas85B007,Atlas91.G85.step7_7,46
+01.01,Atlas85B007,Atlas91.G85.step7_8C,50
+01.01,Atlas85B007,Atlas91.G85.step7_8,51
+01.01,Atlas85B007,Atlas91.G85.step7_9C,55
+01.01,Atlas85B007,Atlas91.G85.step7_9,56
+01.01,Atlas85B007,Atlas91.G85.step7_10C,60
+01.01,Atlas85B007,Atlas91.G85.step7_10,61
+01.01,Atlas85B007,Atlas91.G85.step7_11C,65
+01.01,Atlas85B007,Atlas91.G85.step7_11,66
+01.01,Atlas85B007,Atlas91.G85.batch7,68
+01.01,Atlas85B008,Atlas91.G85.step8_0C,10
+01.01,Atlas85B008,Atlas91.G85.step8_0,11
+01.01,Atlas85B008,Atlas91.G85.step8_1C,15
+01.01,Atlas85B008,Atlas91.G85.step8_1,16
+01.01,Atlas85B008,Atlas91.G85.step8_2C,20
+01.01,Atlas85B008,Atlas91.G85.step8_2,21
+01.01,Atlas85B008,Atlas91.G85.step8_3C,25
+01.01,Atlas85B008,Atlas91.G85.step8_3,26
+01.01,Atlas85B008,Atlas91.G85.batch8,28
+01.01,Atlas85,Atlas91.G85.covers,16
+01.01,Atlas86Data,Atlas91.G86.enumerated,78
+01.01,Atlas86Data,Atlas91.G86.size,79
+01.01,Atlas86B000,Atlas91.G86.step0_0C,10
+01.01,Atlas86B000,Atlas91.G86.step0_0,11
+01.01,Atlas86B000,Atlas91.G86.step0_1C,15
+01.01,Atlas86B000,Atlas91.G86.step0_1,16
+01.01,Atlas86B000,Atlas91.G86.batch0,18
+01.01,Atlas86B001,Atlas91.G86.step1_0C,10
+01.01,Atlas86B001,Atlas91.G86.step1_0,11
+01.01,Atlas86B001,Atlas91.G86.step1_1C,15
+01.01,Atlas86B001,Atlas91.G86.step1_1,16
+01.01,Atlas86B001,Atlas91.G86.step1_2C,20
+01.01,Atlas86B001,Atlas91.G86.step1_2,21
+01.01,Atlas86B001,Atlas91.G86.step1_3C,25
+01.01,Atlas86B001,Atlas91.G86.step1_3,26
+01.01,Atlas86B001,Atlas91.G86.batch1,28
+01.01,Atlas86B002,Atlas91.G86.step2_0C,10
+01.01,Atlas86B002,Atlas91.G86.step2_0,11
+01.01,Atlas86B002,Atlas91.G86.step2_1C,15
+01.01,Atlas86B002,Atlas91.G86.step2_1,16
+01.01,Atlas86B002,Atlas91.G86.step2_2C,20
+01.01,Atlas86B002,Atlas91.G86.step2_2,21
+01.01,Atlas86B002,Atlas91.G86.step2_3C,25
+01.01,Atlas86B002,Atlas91.G86.step2_3,26
+01.01,Atlas86B002,Atlas91.G86.step2_4C,30
+01.01,Atlas86B002,Atlas91.G86.step2_4,31
+01.01,Atlas86B002,Atlas91.G86.step2_5C,35
+01.01,Atlas86B002,Atlas91.G86.step2_5,36
+01.01,Atlas86B002,Atlas91.G86.step2_6C,40
+01.01,Atlas86B002,Atlas91.G86.step2_6,41
+01.01,Atlas86B002,Atlas91.G86.step2_7C,45
+01.01,Atlas86B002,Atlas91.G86.step2_7,46
+01.01,Atlas86B002,Atlas91.G86.batch2,48
+01.01,Atlas86B003,Atlas91.G86.step3_0C,10
+01.01,Atlas86B003,Atlas91.G86.step3_0,11
+01.01,Atlas86B003,Atlas91.G86.step3_1C,15
+01.01,Atlas86B003,Atlas91.G86.step3_1,16
+01.01,Atlas86B003,Atlas91.G86.step3_2C,20
+01.01,Atlas86B003,Atlas91.G86.step3_2,21
+01.01,Atlas86B003,Atlas91.G86.step3_3C,25
+01.01,Atlas86B003,Atlas91.G86.step3_3,26
+01.01,Atlas86B003,Atlas91.G86.step3_4C,30
+01.01,Atlas86B003,Atlas91.G86.step3_4,31
+01.01,Atlas86B003,Atlas91.G86.step3_5C,35
+01.01,Atlas86B003,Atlas91.G86.step3_5,36
+01.01,Atlas86B003,Atlas91.G86.step3_6C,40
+01.01,Atlas86B003,Atlas91.G86.step3_6,41
+01.01,Atlas86B003,Atlas91.G86.batch3,43
+01.01,Atlas86B004,Atlas91.G86.step4_0C,10
+01.01,Atlas86B004,Atlas91.G86.step4_0,11
+01.01,Atlas86B004,Atlas91.G86.step4_1C,15
+01.01,Atlas86B004,Atlas91.G86.step4_1,16
+01.01,Atlas86B004,Atlas91.G86.batch4,18
+01.01,Atlas86B005,Atlas91.G86.step5_0C,10
+01.01,Atlas86B005,Atlas91.G86.step5_0,11
+01.01,Atlas86B005,Atlas91.G86.step5_1C,15
+01.01,Atlas86B005,Atlas91.G86.step5_1,16
+01.01,Atlas86B005,Atlas91.G86.step5_2C,20
+01.01,Atlas86B005,Atlas91.G86.step5_2,21
+01.01,Atlas86B005,Atlas91.G86.step5_3C,25
+01.01,Atlas86B005,Atlas91.G86.step5_3,26
+01.01,Atlas86B005,Atlas91.G86.step5_4C,30
+01.01,Atlas86B005,Atlas91.G86.step5_4,31
+01.01,Atlas86B005,Atlas91.G86.step5_5C,35
+01.01,Atlas86B005,Atlas91.G86.step5_5,36
+01.01,Atlas86B005,Atlas91.G86.batch5,38
+01.01,Atlas86B006,Atlas91.G86.step6_0C,10
+01.01,Atlas86B006,Atlas91.G86.step6_0,11
+01.01,Atlas86B006,Atlas91.G86.step6_1C,15
+01.01,Atlas86B006,Atlas91.G86.step6_1,16
+01.01,Atlas86B006,Atlas91.G86.step6_2C,20
+01.01,Atlas86B006,Atlas91.G86.step6_2,21
+01.01,Atlas86B006,Atlas91.G86.step6_3C,25
+01.01,Atlas86B006,Atlas91.G86.step6_3,26
+01.01,Atlas86B006,Atlas91.G86.step6_4C,30
+01.01,Atlas86B006,Atlas91.G86.step6_4,31
+01.01,Atlas86B006,Atlas91.G86.batch6,33
+01.01,Atlas86B007,Atlas91.G86.step7_0C,10
+01.01,Atlas86B007,Atlas91.G86.step7_0,11
+01.01,Atlas86B007,Atlas91.G86.step7_1C,15
+01.01,Atlas86B007,Atlas91.G86.step7_1,16
+01.01,Atlas86B007,Atlas91.G86.batch7,18
+01.01,Atlas86B008,Atlas91.G86.step8_0C,10
+01.01,Atlas86B008,Atlas91.G86.step8_0,11
+01.01,Atlas86B008,Atlas91.G86.step8_1C,15
+01.01,Atlas86B008,Atlas91.G86.step8_1,16
+01.01,Atlas86B008,Atlas91.G86.step8_2C,20
+01.01,Atlas86B008,Atlas91.G86.step8_2,21
+01.01,Atlas86B008,Atlas91.G86.step8_3C,25
+01.01,Atlas86B008,Atlas91.G86.step8_3,26
+01.01,Atlas86B008,Atlas91.G86.step8_4C,30
+01.01,Atlas86B008,Atlas91.G86.step8_4,31
+01.01,Atlas86B008,Atlas91.G86.step8_5C,35
+01.01,Atlas86B008,Atlas91.G86.step8_5,36
+01.01,Atlas86B008,Atlas91.G86.batch8,38
+01.01,Atlas86B009,Atlas91.G86.step9_0C,10
+01.01,Atlas86B009,Atlas91.G86.step9_0,11
+01.01,Atlas86B009,Atlas91.G86.step9_1C,15
+01.01,Atlas86B009,Atlas91.G86.step9_1,16
+01.01,Atlas86B009,Atlas91.G86.step9_2C,20
+01.01,Atlas86B009,Atlas91.G86.step9_2,21
+01.01,Atlas86B009,Atlas91.G86.step9_3C,25
+01.01,Atlas86B009,Atlas91.G86.step9_3,26
+01.01,Atlas86B009,Atlas91.G86.step9_4C,30
+01.01,Atlas86B009,Atlas91.G86.step9_4,31
+01.01,Atlas86B009,Atlas91.G86.step9_5C,35
+01.01,Atlas86B009,Atlas91.G86.step9_5,36
+01.01,Atlas86B009,Atlas91.G86.step9_6C,40
+01.01,Atlas86B009,Atlas91.G86.step9_6,41
+01.01,Atlas86B009,Atlas91.G86.step9_7C,45
+01.01,Atlas86B009,Atlas91.G86.step9_7,46
+01.01,Atlas86B009,Atlas91.G86.batch9,48
+01.01,Atlas86B010,Atlas91.G86.step10_0C,10
+01.01,Atlas86B010,Atlas91.G86.step10_0,11
+01.01,Atlas86B010,Atlas91.G86.step10_1C,15
+01.01,Atlas86B010,Atlas91.G86.step10_1,16
+01.01,Atlas86B010,Atlas91.G86.step10_2C,20
+01.01,Atlas86B010,Atlas91.G86.step10_2,21
+01.01,Atlas86B010,Atlas91.G86.step10_3C,25
+01.01,Atlas86B010,Atlas91.G86.step10_3,26
+01.01,Atlas86B010,Atlas91.G86.step10_4C,30
+01.01,Atlas86B010,Atlas91.G86.step10_4,31
+01.01,Atlas86B010,Atlas91.G86.step10_5C,35
+01.01,Atlas86B010,Atlas91.G86.step10_5,36
+01.01,Atlas86B010,Atlas91.G86.batch10,38
+01.01,Atlas86B011,Atlas91.G86.step11_0C,10
+01.01,Atlas86B011,Atlas91.G86.step11_0,11
+01.01,Atlas86B011,Atlas91.G86.step11_1C,15
+01.01,Atlas86B011,Atlas91.G86.step11_1,16
+01.01,Atlas86B011,Atlas91.G86.step11_2C,20
+01.01,Atlas86B011,Atlas91.G86.step11_2,21
+01.01,Atlas86B011,Atlas91.G86.step11_3C,25
+01.01,Atlas86B011,Atlas91.G86.step11_3,26
+01.01,Atlas86B011,Atlas91.G86.step11_4C,30
+01.01,Atlas86B011,Atlas91.G86.step11_4,31
+01.01,Atlas86B011,Atlas91.G86.step11_5C,35
+01.01,Atlas86B011,Atlas91.G86.step11_5,36
+01.01,Atlas86B011,Atlas91.G86.step11_6C,40
+01.01,Atlas86B011,Atlas91.G86.step11_6,41
+01.01,Atlas86B011,Atlas91.G86.step11_7C,45
+01.01,Atlas86B011,Atlas91.G86.step11_7,46
+01.01,Atlas86B011,Atlas91.G86.step11_8C,50
+01.01,Atlas86B011,Atlas91.G86.step11_8,51
+01.01,Atlas86B011,Atlas91.G86.step11_9C,55
+01.01,Atlas86B011,Atlas91.G86.step11_9,56
+01.01,Atlas86B011,Atlas91.G86.step11_10C,60
+01.01,Atlas86B011,Atlas91.G86.step11_10,61
+01.01,Atlas86B011,Atlas91.G86.step11_11C,65
+01.01,Atlas86B011,Atlas91.G86.step11_11,66
+01.01,Atlas86B011,Atlas91.G86.step11_12C,70
+01.01,Atlas86B011,Atlas91.G86.step11_12,71
+01.01,Atlas86B011,Atlas91.G86.batch11,73
+01.01,Atlas86B012,Atlas91.G86.step12_0C,10
+01.01,Atlas86B012,Atlas91.G86.step12_0,11
+01.01,Atlas86B012,Atlas91.G86.step12_1C,15
+01.01,Atlas86B012,Atlas91.G86.step12_1,16
+01.01,Atlas86B012,Atlas91.G86.step12_2C,20
+01.01,Atlas86B012,Atlas91.G86.step12_2,21
+01.01,Atlas86B012,Atlas91.G86.step12_3C,25
+01.01,Atlas86B012,Atlas91.G86.step12_3,26
+01.01,Atlas86B012,Atlas91.G86.step12_4C,30
+01.01,Atlas86B012,Atlas91.G86.step12_4,31
+01.01,Atlas86B012,Atlas91.G86.step12_5C,35
+01.01,Atlas86B012,Atlas91.G86.step12_5,36
+01.01,Atlas86B012,Atlas91.G86.batch12,38
+01.01,Atlas86B013,Atlas91.G86.step13_0C,10
+01.01,Atlas86B013,Atlas91.G86.step13_0,11
+01.01,Atlas86B013,Atlas91.G86.step13_1C,15
+01.01,Atlas86B013,Atlas91.G86.step13_1,16
+01.01,Atlas86B013,Atlas91.G86.step13_2C,20
+01.01,Atlas86B013,Atlas91.G86.step13_2,21
+01.01,Atlas86B013,Atlas91.G86.step13_3C,25
+01.01,Atlas86B013,Atlas91.G86.step13_3,26
+01.01,Atlas86B013,Atlas91.G86.step13_4C,30
+01.01,Atlas86B013,Atlas91.G86.step13_4,31
+01.01,Atlas86B013,Atlas91.G86.step13_5C,35
+01.01,Atlas86B013,Atlas91.G86.step13_5,36
+01.01,Atlas86B013,Atlas91.G86.step13_6C,40
+01.01,Atlas86B013,Atlas91.G86.step13_6,41
+01.01,Atlas86B013,Atlas91.G86.step13_7C,45
+01.01,Atlas86B013,Atlas91.G86.step13_7,46
+01.01,Atlas86B013,Atlas91.G86.step13_8C,50
+01.01,Atlas86B013,Atlas91.G86.step13_8,51
+01.01,Atlas86B013,Atlas91.G86.batch13,53
+01.01,Atlas86,Atlas91.G86.covers,21
+01.01,Atlas87Data,Atlas91.G87.enumerated,118
+01.01,Atlas87Data,Atlas91.G87.size,119
+01.01,Atlas87B000,Atlas91.G87.step0_0C,10
+01.01,Atlas87B000,Atlas91.G87.step0_0,11
+01.01,Atlas87B000,Atlas91.G87.batch0,13
+01.01,Atlas87B001,Atlas91.G87.step1_0C,10
+01.01,Atlas87B001,Atlas91.G87.step1_0,11
+01.01,Atlas87B001,Atlas91.G87.batch1,13
+01.01,Atlas87B002,Atlas91.G87.step2_0C,10
+01.01,Atlas87B002,Atlas91.G87.step2_0,11
+01.01,Atlas87B002,Atlas91.G87.step2_1C,15
+01.01,Atlas87B002,Atlas91.G87.step2_1,16
+01.01,Atlas87B002,Atlas91.G87.batch2,18
+01.01,Atlas87B003,Atlas91.G87.step3_0C,10
+01.01,Atlas87B003,Atlas91.G87.step3_0,11
+01.01,Atlas87B003,Atlas91.G87.step3_1C,15
+01.01,Atlas87B003,Atlas91.G87.step3_1,16
+01.01,Atlas87B003,Atlas91.G87.batch3,18
+01.01,Atlas87B004,Atlas91.G87.step4_0C,10
+01.01,Atlas87B004,Atlas91.G87.step4_0,11
+01.01,Atlas87B004,Atlas91.G87.step4_1C,15
+01.01,Atlas87B004,Atlas91.G87.step4_1,16
+01.01,Atlas87B004,Atlas91.G87.batch4,18
+01.01,Atlas87B005,Atlas91.G87.step5_0C,10
+01.01,Atlas87B005,Atlas91.G87.step5_0,11
+01.01,Atlas87B005,Atlas91.G87.step5_1C,15
+01.01,Atlas87B005,Atlas91.G87.step5_1,16
+01.01,Atlas87B005,Atlas91.G87.step5_2C,20
+01.01,Atlas87B005,Atlas91.G87.step5_2,21
+01.01,Atlas87B005,Atlas91.G87.step5_3C,25
+01.01,Atlas87B005,Atlas91.G87.step5_3,26
+01.01,Atlas87B005,Atlas91.G87.step5_4C,30
+01.01,Atlas87B005,Atlas91.G87.step5_4,31
+01.01,Atlas87B005,Atlas91.G87.step5_5C,35
+01.01,Atlas87B005,Atlas91.G87.step5_5,36
+01.01,Atlas87B005,Atlas91.G87.batch5,38
+01.01,Atlas87B006,Atlas91.G87.step6_0C,10
+01.01,Atlas87B006,Atlas91.G87.step6_0,11
+01.01,Atlas87B006,Atlas91.G87.step6_1C,15
+01.01,Atlas87B006,Atlas91.G87.step6_1,16
+01.01,Atlas87B006,Atlas91.G87.batch6,18
+01.01,Atlas87B007,Atlas91.G87.step7_0C,10
+01.01,Atlas87B007,Atlas91.G87.step7_0,11
+01.01,Atlas87B007,Atlas91.G87.step7_1C,15
+01.01,Atlas87B007,Atlas91.G87.step7_1,16
+01.01,Atlas87B007,Atlas91.G87.step7_2C,20
+01.01,Atlas87B007,Atlas91.G87.step7_2,21
+01.01,Atlas87B007,Atlas91.G87.step7_3C,25
+01.01,Atlas87B007,Atlas91.G87.step7_3,26
+01.01,Atlas87B007,Atlas91.G87.batch7,28
+01.01,Atlas87B008,Atlas91.G87.step8_0C,10
+01.01,Atlas87B008,Atlas91.G87.step8_0,11
+01.01,Atlas87B008,Atlas91.G87.step8_1C,15
+01.01,Atlas87B008,Atlas91.G87.step8_1,16
+01.01,Atlas87B008,Atlas91.G87.step8_2C,20
+01.01,Atlas87B008,Atlas91.G87.step8_2,21
+01.01,Atlas87B008,Atlas91.G87.step8_3C,25
+01.01,Atlas87B008,Atlas91.G87.step8_3,26
+01.01,Atlas87B008,Atlas91.G87.step8_4C,30
+01.01,Atlas87B008,Atlas91.G87.step8_4,31
+01.01,Atlas87B008,Atlas91.G87.step8_5C,35
+01.01,Atlas87B008,Atlas91.G87.step8_5,36
+01.01,Atlas87B008,Atlas91.G87.batch8,38
+01.01,Atlas87B009,Atlas91.G87.step9_0C,10
+01.01,Atlas87B009,Atlas91.G87.step9_0,11
+01.01,Atlas87B009,Atlas91.G87.step9_1C,15
+01.01,Atlas87B009,Atlas91.G87.step9_1,16
+01.01,Atlas87B009,Atlas91.G87.step9_2C,20
+01.01,Atlas87B009,Atlas91.G87.step9_2,21
+01.01,Atlas87B009,Atlas91.G87.batch9,23
+01.01,Atlas87B010,Atlas91.G87.step10_0C,10
+01.01,Atlas87B010,Atlas91.G87.step10_0,11
+01.01,Atlas87B010,Atlas91.G87.step10_1C,15
+01.01,Atlas87B010,Atlas91.G87.step10_1,16
+01.01,Atlas87B010,Atlas91.G87.step10_2C,20
+01.01,Atlas87B010,Atlas91.G87.step10_2,21
+01.01,Atlas87B010,Atlas91.G87.step10_3C,25
+01.01,Atlas87B010,Atlas91.G87.step10_3,26
+01.01,Atlas87B010,Atlas91.G87.batch10,28
+01.01,Atlas87B011,Atlas91.G87.step11_0C,10
+01.01,Atlas87B011,Atlas91.G87.step11_0,11
+01.01,Atlas87B011,Atlas91.G87.step11_1C,15
+01.01,Atlas87B011,Atlas91.G87.step11_1,16
+01.01,Atlas87B011,Atlas91.G87.step11_2C,20
+01.01,Atlas87B011,Atlas91.G87.step11_2,21
+01.01,Atlas87B011,Atlas91.G87.step11_3C,25
+01.01,Atlas87B011,Atlas91.G87.step11_3,26
+01.01,Atlas87B011,Atlas91.G87.batch11,28
+01.01,Atlas87B012,Atlas91.G87.step12_0C,10
+01.01,Atlas87B012,Atlas91.G87.step12_0,11
+01.01,Atlas87B012,Atlas91.G87.step12_1C,15
+01.01,Atlas87B012,Atlas91.G87.step12_1,16
+01.01,Atlas87B012,Atlas91.G87.step12_2C,20
+01.01,Atlas87B012,Atlas91.G87.step12_2,21
+01.01,Atlas87B012,Atlas91.G87.batch12,23
+01.01,Atlas87B013,Atlas91.G87.step13_0C,10
+01.01,Atlas87B013,Atlas91.G87.step13_0,11
+01.01,Atlas87B013,Atlas91.G87.step13_1C,15
+01.01,Atlas87B013,Atlas91.G87.step13_1,16
+01.01,Atlas87B013,Atlas91.G87.step13_2C,20
+01.01,Atlas87B013,Atlas91.G87.step13_2,21
+01.01,Atlas87B013,Atlas91.G87.step13_3C,25
+01.01,Atlas87B013,Atlas91.G87.step13_3,26
+01.01,Atlas87B013,Atlas91.G87.step13_4C,30
+01.01,Atlas87B013,Atlas91.G87.step13_4,31
+01.01,Atlas87B013,Atlas91.G87.step13_5C,35
+01.01,Atlas87B013,Atlas91.G87.step13_5,36
+01.01,Atlas87B013,Atlas91.G87.batch13,38
+01.01,Atlas87B014,Atlas91.G87.step14_0C,10
+01.01,Atlas87B014,Atlas91.G87.step14_0,11
+01.01,Atlas87B014,Atlas91.G87.step14_1C,15
+01.01,Atlas87B014,Atlas91.G87.step14_1,16
+01.01,Atlas87B014,Atlas91.G87.step14_2C,20
+01.01,Atlas87B014,Atlas91.G87.step14_2,21
+01.01,Atlas87B014,Atlas91.G87.batch14,23
+01.01,Atlas87B015,Atlas91.G87.step15_0C,10
+01.01,Atlas87B015,Atlas91.G87.step15_0,11
+01.01,Atlas87B015,Atlas91.G87.step15_1C,15
+01.01,Atlas87B015,Atlas91.G87.step15_1,16
+01.01,Atlas87B015,Atlas91.G87.step15_2C,20
+01.01,Atlas87B015,Atlas91.G87.step15_2,21
+01.01,Atlas87B015,Atlas91.G87.step15_3C,25
+01.01,Atlas87B015,Atlas91.G87.step15_3,26
+01.01,Atlas87B015,Atlas91.G87.batch15,28
+01.01,Atlas87B016,Atlas91.G87.step16_0C,10
+01.01,Atlas87B016,Atlas91.G87.step16_0,11
+01.01,Atlas87B016,Atlas91.G87.step16_1C,15
+01.01,Atlas87B016,Atlas91.G87.step16_1,16
+01.01,Atlas87B016,Atlas91.G87.step16_2C,20
+01.01,Atlas87B016,Atlas91.G87.step16_2,21
+01.01,Atlas87B016,Atlas91.G87.step16_3C,25
+01.01,Atlas87B016,Atlas91.G87.step16_3,26
+01.01,Atlas87B016,Atlas91.G87.batch16,28
+01.01,Atlas87B017,Atlas91.G87.step17_0C,10
+01.01,Atlas87B017,Atlas91.G87.step17_0,11
+01.01,Atlas87B017,Atlas91.G87.step17_1C,15
+01.01,Atlas87B017,Atlas91.G87.step17_1,16
+01.01,Atlas87B017,Atlas91.G87.step17_2C,20
+01.01,Atlas87B017,Atlas91.G87.step17_2,21
+01.01,Atlas87B017,Atlas91.G87.step17_3C,25
+01.01,Atlas87B017,Atlas91.G87.step17_3,26
+01.01,Atlas87B017,Atlas91.G87.step17_4C,30
+01.01,Atlas87B017,Atlas91.G87.step17_4,31
+01.01,Atlas87B017,Atlas91.G87.batch17,33
+01.01,Atlas87B018,Atlas91.G87.step18_0C,10
+01.01,Atlas87B018,Atlas91.G87.step18_0,11
+01.01,Atlas87B018,Atlas91.G87.step18_1C,15
+01.01,Atlas87B018,Atlas91.G87.step18_1,16
+01.01,Atlas87B018,Atlas91.G87.step18_2C,20
+01.01,Atlas87B018,Atlas91.G87.step18_2,21
+01.01,Atlas87B018,Atlas91.G87.step18_3C,25
+01.01,Atlas87B018,Atlas91.G87.step18_3,26
+01.01,Atlas87B018,Atlas91.G87.step18_4C,30
+01.01,Atlas87B018,Atlas91.G87.step18_4,31
+01.01,Atlas87B018,Atlas91.G87.step18_5C,35
+01.01,Atlas87B018,Atlas91.G87.step18_5,36
+01.01,Atlas87B018,Atlas91.G87.batch18,38
+01.01,Atlas87B019,Atlas91.G87.step19_0C,10
+01.01,Atlas87B019,Atlas91.G87.step19_0,11
+01.01,Atlas87B019,Atlas91.G87.step19_1C,15
+01.01,Atlas87B019,Atlas91.G87.step19_1,16
+01.01,Atlas87B019,Atlas91.G87.step19_2C,20
+01.01,Atlas87B019,Atlas91.G87.step19_2,21
+01.01,Atlas87B019,Atlas91.G87.step19_3C,25
+01.01,Atlas87B019,Atlas91.G87.step19_3,26
+01.01,Atlas87B019,Atlas91.G87.step19_4C,30
+01.01,Atlas87B019,Atlas91.G87.step19_4,31
+01.01,Atlas87B019,Atlas91.G87.step19_5C,35
+01.01,Atlas87B019,Atlas91.G87.step19_5,36
+01.01,Atlas87B019,Atlas91.G87.batch19,38
+01.01,Atlas87B020,Atlas91.G87.step20_0C,10
+01.01,Atlas87B020,Atlas91.G87.step20_0,11
+01.01,Atlas87B020,Atlas91.G87.step20_1C,15
+01.01,Atlas87B020,Atlas91.G87.step20_1,16
+01.01,Atlas87B020,Atlas91.G87.step20_2C,20
+01.01,Atlas87B020,Atlas91.G87.step20_2,21
+01.01,Atlas87B020,Atlas91.G87.step20_3C,25
+01.01,Atlas87B020,Atlas91.G87.step20_3,26
+01.01,Atlas87B020,Atlas91.G87.step20_4C,30
+01.01,Atlas87B020,Atlas91.G87.step20_4,31
+01.01,Atlas87B020,Atlas91.G87.step20_5C,35
+01.01,Atlas87B020,Atlas91.G87.step20_5,36
+01.01,Atlas87B020,Atlas91.G87.batch20,38
+01.01,Atlas87B021,Atlas91.G87.step21_0C,10
+01.01,Atlas87B021,Atlas91.G87.step21_0,11
+01.01,Atlas87B021,Atlas91.G87.step21_1C,15
+01.01,Atlas87B021,Atlas91.G87.step21_1,16
+01.01,Atlas87B021,Atlas91.G87.step21_2C,20
+01.01,Atlas87B021,Atlas91.G87.step21_2,21
+01.01,Atlas87B021,Atlas91.G87.step21_3C,25
+01.01,Atlas87B021,Atlas91.G87.step21_3,26
+01.01,Atlas87B021,Atlas91.G87.step21_4C,30
+01.01,Atlas87B021,Atlas91.G87.step21_4,31
+01.01,Atlas87B021,Atlas91.G87.step21_5C,35
+01.01,Atlas87B021,Atlas91.G87.step21_5,36
+01.01,Atlas87B021,Atlas91.G87.step21_6C,40
+01.01,Atlas87B021,Atlas91.G87.step21_6,41
+01.01,Atlas87B021,Atlas91.G87.batch21,43
+01.01,Atlas87B022,Atlas91.G87.step22_0C,10
+01.01,Atlas87B022,Atlas91.G87.step22_0,11
+01.01,Atlas87B022,Atlas91.G87.step22_1C,15
+01.01,Atlas87B022,Atlas91.G87.step22_1,16
+01.01,Atlas87B022,Atlas91.G87.step22_2C,20
+01.01,Atlas87B022,Atlas91.G87.step22_2,21
+01.01,Atlas87B022,Atlas91.G87.step22_3C,25
+01.01,Atlas87B022,Atlas91.G87.step22_3,26
+01.01,Atlas87B022,Atlas91.G87.step22_4C,30
+01.01,Atlas87B022,Atlas91.G87.step22_4,31
+01.01,Atlas87B022,Atlas91.G87.batch22,33
+01.01,Atlas87B023,Atlas91.G87.step23_0C,10
+01.01,Atlas87B023,Atlas91.G87.step23_0,11
+01.01,Atlas87B023,Atlas91.G87.step23_1C,15
+01.01,Atlas87B023,Atlas91.G87.step23_1,16
+01.01,Atlas87B023,Atlas91.G87.batch23,18
+01.01,Atlas87B024,Atlas91.G87.step24_0C,10
+01.01,Atlas87B024,Atlas91.G87.step24_0,11
+01.01,Atlas87B024,Atlas91.G87.step24_1C,15
+01.01,Atlas87B024,Atlas91.G87.step24_1,16
+01.01,Atlas87B024,Atlas91.G87.step24_2C,20
+01.01,Atlas87B024,Atlas91.G87.step24_2,21
+01.01,Atlas87B024,Atlas91.G87.step24_3C,25
+01.01,Atlas87B024,Atlas91.G87.step24_3,26
+01.01,Atlas87B024,Atlas91.G87.batch24,28
+01.01,Atlas87B025,Atlas91.G87.step25_0C,10
+01.01,Atlas87B025,Atlas91.G87.step25_0,11
+01.01,Atlas87B025,Atlas91.G87.step25_1C,15
+01.01,Atlas87B025,Atlas91.G87.step25_1,16
+01.01,Atlas87B025,Atlas91.G87.step25_2C,20
+01.01,Atlas87B025,Atlas91.G87.step25_2,21
+01.01,Atlas87B025,Atlas91.G87.step25_3C,25
+01.01,Atlas87B025,Atlas91.G87.step25_3,26
+01.01,Atlas87B025,Atlas91.G87.step25_4C,30
+01.01,Atlas87B025,Atlas91.G87.step25_4,31
+01.01,Atlas87B025,Atlas91.G87.batch25,33
+01.01,Atlas87B026,Atlas91.G87.step26_0C,10
+01.01,Atlas87B026,Atlas91.G87.step26_0,11
+01.01,Atlas87B026,Atlas91.G87.step26_1C,15
+01.01,Atlas87B026,Atlas91.G87.step26_1,16
+01.01,Atlas87B026,Atlas91.G87.step26_2C,20
+01.01,Atlas87B026,Atlas91.G87.step26_2,21
+01.01,Atlas87B026,Atlas91.G87.step26_3C,25
+01.01,Atlas87B026,Atlas91.G87.step26_3,26
+01.01,Atlas87B026,Atlas91.G87.step26_4C,30
+01.01,Atlas87B026,Atlas91.G87.step26_4,31
+01.01,Atlas87B026,Atlas91.G87.batch26,33
+01.01,Atlas87B027,Atlas91.G87.step27_0C,10
+01.01,Atlas87B027,Atlas91.G87.step27_0,11
+01.01,Atlas87B027,Atlas91.G87.step27_1C,15
+01.01,Atlas87B027,Atlas91.G87.step27_1,16
+01.01,Atlas87B027,Atlas91.G87.step27_2C,20
+01.01,Atlas87B027,Atlas91.G87.step27_2,21
+01.01,Atlas87B027,Atlas91.G87.step27_3C,25
+01.01,Atlas87B027,Atlas91.G87.step27_3,26
+01.01,Atlas87B027,Atlas91.G87.step27_4C,30
+01.01,Atlas87B027,Atlas91.G87.step27_4,31
+01.01,Atlas87B027,Atlas91.G87.step27_5C,35
+01.01,Atlas87B027,Atlas91.G87.step27_5,36
+01.01,Atlas87B027,Atlas91.G87.step27_6C,40
+01.01,Atlas87B027,Atlas91.G87.step27_6,41
+01.01,Atlas87B027,Atlas91.G87.batch27,43
+01.01,Atlas87B028,Atlas91.G87.step28_0C,10
+01.01,Atlas87B028,Atlas91.G87.step28_0,11
+01.01,Atlas87B028,Atlas91.G87.step28_1C,15
+01.01,Atlas87B028,Atlas91.G87.step28_1,16
+01.01,Atlas87B028,Atlas91.G87.step28_2C,20
+01.01,Atlas87B028,Atlas91.G87.step28_2,21
+01.01,Atlas87B028,Atlas91.G87.step28_3C,25
+01.01,Atlas87B028,Atlas91.G87.step28_3,26
+01.01,Atlas87B028,Atlas91.G87.step28_4C,30
+01.01,Atlas87B028,Atlas91.G87.step28_4,31
+01.01,Atlas87B028,Atlas91.G87.batch28,33
+01.01,Atlas87,Atlas91.G87.covers,36
+01.01,Atlas88Data,Atlas91.G88.enumerated,119
+01.01,Atlas88Data,Atlas91.G88.size,120
+01.01,Atlas88B000,Atlas91.G88.ok0,8
+01.01,Atlas88B000,Atlas91.G88.batch0,9
+01.01,Atlas88B001,Atlas91.G88.step1_0C,10
+01.01,Atlas88B001,Atlas91.G88.step1_0,11
+01.01,Atlas88B001,Atlas91.G88.step1_1C,15
+01.01,Atlas88B001,Atlas91.G88.step1_1,16
+01.01,Atlas88B001,Atlas91.G88.step1_2C,20
+01.01,Atlas88B001,Atlas91.G88.step1_2,21
+01.01,Atlas88B001,Atlas91.G88.batch1,23
+01.01,Atlas88B002,Atlas91.G88.step2_0C,10
+01.01,Atlas88B002,Atlas91.G88.step2_0,11
+01.01,Atlas88B002,Atlas91.G88.step2_1C,15
+01.01,Atlas88B002,Atlas91.G88.step2_1,16
+01.01,Atlas88B002,Atlas91.G88.step2_2C,20
+01.01,Atlas88B002,Atlas91.G88.step2_2,21
+01.01,Atlas88B002,Atlas91.G88.batch2,23
+01.01,Atlas88B003,Atlas91.G88.step3_0C,10
+01.01,Atlas88B003,Atlas91.G88.step3_0,11
+01.01,Atlas88B003,Atlas91.G88.step3_1C,15
+01.01,Atlas88B003,Atlas91.G88.step3_1,16
+01.01,Atlas88B003,Atlas91.G88.step3_2C,20
+01.01,Atlas88B003,Atlas91.G88.step3_2,21
+01.01,Atlas88B003,Atlas91.G88.batch3,23
+01.01,Atlas88B004,Atlas91.G88.step4_0C,10
+01.01,Atlas88B004,Atlas91.G88.step4_0,11
+01.01,Atlas88B004,Atlas91.G88.step4_1C,15
+01.01,Atlas88B004,Atlas91.G88.step4_1,16
+01.01,Atlas88B004,Atlas91.G88.step4_2C,20
+01.01,Atlas88B004,Atlas91.G88.step4_2,21
+01.01,Atlas88B004,Atlas91.G88.batch4,23
+01.01,Atlas88B005,Atlas91.G88.step5_0C,10
+01.01,Atlas88B005,Atlas91.G88.step5_0,11
+01.01,Atlas88B005,Atlas91.G88.step5_1C,15
+01.01,Atlas88B005,Atlas91.G88.step5_1,16
+01.01,Atlas88B005,Atlas91.G88.step5_2C,20
+01.01,Atlas88B005,Atlas91.G88.step5_2,21
+01.01,Atlas88B005,Atlas91.G88.batch5,23
+01.01,Atlas88B006,Atlas91.G88.step6_0C,10
+01.01,Atlas88B006,Atlas91.G88.step6_0,11
+01.01,Atlas88B006,Atlas91.G88.step6_1C,15
+01.01,Atlas88B006,Atlas91.G88.step6_1,16
+01.01,Atlas88B006,Atlas91.G88.step6_2C,20
+01.01,Atlas88B006,Atlas91.G88.step6_2,21
+01.01,Atlas88B006,Atlas91.G88.batch6,23
+01.01,Atlas88B007,Atlas91.G88.step7_0C,10
+01.01,Atlas88B007,Atlas91.G88.step7_0,11
+01.01,Atlas88B007,Atlas91.G88.step7_1C,15
+01.01,Atlas88B007,Atlas91.G88.step7_1,16
+01.01,Atlas88B007,Atlas91.G88.step7_2C,20
+01.01,Atlas88B007,Atlas91.G88.step7_2,21
+01.01,Atlas88B007,Atlas91.G88.batch7,23
+01.01,Atlas88B008,Atlas91.G88.step8_0C,10
+01.01,Atlas88B008,Atlas91.G88.step8_0,11
+01.01,Atlas88B008,Atlas91.G88.step8_1C,15
+01.01,Atlas88B008,Atlas91.G88.step8_1,16
+01.01,Atlas88B008,Atlas91.G88.step8_2C,20
+01.01,Atlas88B008,Atlas91.G88.step8_2,21
+01.01,Atlas88B008,Atlas91.G88.batch8,23
+01.01,Atlas88B009,Atlas91.G88.step9_0C,10
+01.01,Atlas88B009,Atlas91.G88.step9_0,11
+01.01,Atlas88B009,Atlas91.G88.step9_1C,15
+01.01,Atlas88B009,Atlas91.G88.step9_1,16
+01.01,Atlas88B009,Atlas91.G88.step9_2C,20
+01.01,Atlas88B009,Atlas91.G88.step9_2,21
+01.01,Atlas88B009,Atlas91.G88.batch9,23
+01.01,Atlas88B010,Atlas91.G88.step10_0C,10
+01.01,Atlas88B010,Atlas91.G88.step10_0,11
+01.01,Atlas88B010,Atlas91.G88.step10_1C,15
+01.01,Atlas88B010,Atlas91.G88.step10_1,16
+01.01,Atlas88B010,Atlas91.G88.step10_2C,20
+01.01,Atlas88B010,Atlas91.G88.step10_2,21
+01.01,Atlas88B010,Atlas91.G88.batch10,23
+01.01,Atlas88B011,Atlas91.G88.step11_0C,10
+01.01,Atlas88B011,Atlas91.G88.step11_0,11
+01.01,Atlas88B011,Atlas91.G88.step11_1C,15
+01.01,Atlas88B011,Atlas91.G88.step11_1,16
+01.01,Atlas88B011,Atlas91.G88.step11_2C,20
+01.01,Atlas88B011,Atlas91.G88.step11_2,21
+01.01,Atlas88B011,Atlas91.G88.batch11,23
+01.01,Atlas88B012,Atlas91.G88.step12_0C,10
+01.01,Atlas88B012,Atlas91.G88.step12_0,11
+01.01,Atlas88B012,Atlas91.G88.step12_1C,15
+01.01,Atlas88B012,Atlas91.G88.step12_1,16
+01.01,Atlas88B012,Atlas91.G88.step12_2C,20
+01.01,Atlas88B012,Atlas91.G88.step12_2,21
+01.01,Atlas88B012,Atlas91.G88.batch12,23
+01.01,Atlas88B013,Atlas91.G88.step13_0C,10
+01.01,Atlas88B013,Atlas91.G88.step13_0,11
+01.01,Atlas88B013,Atlas91.G88.step13_1C,15
+01.01,Atlas88B013,Atlas91.G88.step13_1,16
+01.01,Atlas88B013,Atlas91.G88.step13_2C,20
+01.01,Atlas88B013,Atlas91.G88.step13_2,21
+01.01,Atlas88B013,Atlas91.G88.batch13,23
+01.01,Atlas88B014,Atlas91.G88.step14_0C,10
+01.01,Atlas88B014,Atlas91.G88.step14_0,11
+01.01,Atlas88B014,Atlas91.G88.step14_1C,15
+01.01,Atlas88B014,Atlas91.G88.step14_1,16
+01.01,Atlas88B014,Atlas91.G88.step14_2C,20
+01.01,Atlas88B014,Atlas91.G88.step14_2,21
+01.01,Atlas88B014,Atlas91.G88.batch14,23
+01.01,Atlas88B015,Atlas91.G88.step15_0C,10
+01.01,Atlas88B015,Atlas91.G88.step15_0,11
+01.01,Atlas88B015,Atlas91.G88.step15_1C,15
+01.01,Atlas88B015,Atlas91.G88.step15_1,16
+01.01,Atlas88B015,Atlas91.G88.step15_2C,20
+01.01,Atlas88B015,Atlas91.G88.step15_2,21
+01.01,Atlas88B015,Atlas91.G88.batch15,23
+01.01,Atlas88B016,Atlas91.G88.step16_0C,10
+01.01,Atlas88B016,Atlas91.G88.step16_0,11
+01.01,Atlas88B016,Atlas91.G88.step16_1C,15
+01.01,Atlas88B016,Atlas91.G88.step16_1,16
+01.01,Atlas88B016,Atlas91.G88.step16_2C,20
+01.01,Atlas88B016,Atlas91.G88.step16_2,21
+01.01,Atlas88B016,Atlas91.G88.batch16,23
+01.01,Atlas88B017,Atlas91.G88.step17_0C,10
+01.01,Atlas88B017,Atlas91.G88.step17_0,11
+01.01,Atlas88B017,Atlas91.G88.step17_1C,15
+01.01,Atlas88B017,Atlas91.G88.step17_1,16
+01.01,Atlas88B017,Atlas91.G88.step17_2C,20
+01.01,Atlas88B017,Atlas91.G88.step17_2,21
+01.01,Atlas88B017,Atlas91.G88.batch17,23
+01.01,Atlas88B018,Atlas91.G88.step18_0C,10
+01.01,Atlas88B018,Atlas91.G88.step18_0,11
+01.01,Atlas88B018,Atlas91.G88.step18_1C,15
+01.01,Atlas88B018,Atlas91.G88.step18_1,16
+01.01,Atlas88B018,Atlas91.G88.batch18,18
+01.01,Atlas88B019,Atlas91.G88.step19_0C,10
+01.01,Atlas88B019,Atlas91.G88.step19_0,11
+01.01,Atlas88B019,Atlas91.G88.step19_1C,15
+01.01,Atlas88B019,Atlas91.G88.step19_1,16
+01.01,Atlas88B019,Atlas91.G88.step19_2C,20
+01.01,Atlas88B019,Atlas91.G88.step19_2,21
+01.01,Atlas88B019,Atlas91.G88.batch19,23
+01.01,Atlas88B020,Atlas91.G88.step20_0C,10
+01.01,Atlas88B020,Atlas91.G88.step20_0,11
+01.01,Atlas88B020,Atlas91.G88.step20_1C,15
+01.01,Atlas88B020,Atlas91.G88.step20_1,16
+01.01,Atlas88B020,Atlas91.G88.batch20,18
+01.01,Atlas88B021,Atlas91.G88.step21_0C,10
+01.01,Atlas88B021,Atlas91.G88.step21_0,11
+01.01,Atlas88B021,Atlas91.G88.step21_1C,15
+01.01,Atlas88B021,Atlas91.G88.step21_1,16
+01.01,Atlas88B021,Atlas91.G88.step21_2C,20
+01.01,Atlas88B021,Atlas91.G88.step21_2,21
+01.01,Atlas88B021,Atlas91.G88.batch21,23
+01.01,Atlas88B022,Atlas91.G88.step22_0C,10
+01.01,Atlas88B022,Atlas91.G88.step22_0,11
+01.01,Atlas88B022,Atlas91.G88.step22_1C,15
+01.01,Atlas88B022,Atlas91.G88.step22_1,16
+01.01,Atlas88B022,Atlas91.G88.step22_2C,20
+01.01,Atlas88B022,Atlas91.G88.step22_2,21
+01.01,Atlas88B022,Atlas91.G88.batch22,23
+01.01,Atlas88B023,Atlas91.G88.step23_0C,10
+01.01,Atlas88B023,Atlas91.G88.step23_0,11
+01.01,Atlas88B023,Atlas91.G88.step23_1C,15
+01.01,Atlas88B023,Atlas91.G88.step23_1,16
+01.01,Atlas88B023,Atlas91.G88.batch23,18
+01.01,Atlas88B024,Atlas91.G88.step24_0C,10
+01.01,Atlas88B024,Atlas91.G88.step24_0,11
+01.01,Atlas88B024,Atlas91.G88.step24_1C,15
+01.01,Atlas88B024,Atlas91.G88.step24_1,16
+01.01,Atlas88B024,Atlas91.G88.step24_2C,20
+01.01,Atlas88B024,Atlas91.G88.step24_2,21
+01.01,Atlas88B024,Atlas91.G88.batch24,23
+01.01,Atlas88B025,Atlas91.G88.step25_0C,10
+01.01,Atlas88B025,Atlas91.G88.step25_0,11
+01.01,Atlas88B025,Atlas91.G88.step25_1C,15
+01.01,Atlas88B025,Atlas91.G88.step25_1,16
+01.01,Atlas88B025,Atlas91.G88.step25_2C,20
+01.01,Atlas88B025,Atlas91.G88.step25_2,21
+01.01,Atlas88B025,Atlas91.G88.batch25,23
+01.01,Atlas88B026,Atlas91.G88.step26_0C,10
+01.01,Atlas88B026,Atlas91.G88.step26_0,11
+01.01,Atlas88B026,Atlas91.G88.step26_1C,15
+01.01,Atlas88B026,Atlas91.G88.step26_1,16
+01.01,Atlas88B026,Atlas91.G88.batch26,18
+01.01,Atlas88B027,Atlas91.G88.step27_0C,10
+01.01,Atlas88B027,Atlas91.G88.step27_0,11
+01.01,Atlas88B027,Atlas91.G88.step27_1C,15
+01.01,Atlas88B027,Atlas91.G88.step27_1,16
+01.01,Atlas88B027,Atlas91.G88.step27_2C,20
+01.01,Atlas88B027,Atlas91.G88.step27_2,21
+01.01,Atlas88B027,Atlas91.G88.batch27,23
+01.01,Atlas88B028,Atlas91.G88.step28_0C,10
+01.01,Atlas88B028,Atlas91.G88.step28_0,11
+01.01,Atlas88B028,Atlas91.G88.step28_1C,15
+01.01,Atlas88B028,Atlas91.G88.step28_1,16
+01.01,Atlas88B028,Atlas91.G88.step28_2C,20
+01.01,Atlas88B028,Atlas91.G88.step28_2,21
+01.01,Atlas88B028,Atlas91.G88.batch28,23
+01.01,Atlas88B029,Atlas91.G88.step29_0C,10
+01.01,Atlas88B029,Atlas91.G88.step29_0,11
+01.01,Atlas88B029,Atlas91.G88.step29_1C,15
+01.01,Atlas88B029,Atlas91.G88.step29_1,16
+01.01,Atlas88B029,Atlas91.G88.step29_2C,20
+01.01,Atlas88B029,Atlas91.G88.step29_2,21
+01.01,Atlas88B029,Atlas91.G88.batch29,23
+01.01,Atlas88B030,Atlas91.G88.step30_0C,10
+01.01,Atlas88B030,Atlas91.G88.step30_0,11
+01.01,Atlas88B030,Atlas91.G88.step30_1C,15
+01.01,Atlas88B030,Atlas91.G88.step30_1,16
+01.01,Atlas88B030,Atlas91.G88.step30_2C,20
+01.01,Atlas88B030,Atlas91.G88.step30_2,21
+01.01,Atlas88B030,Atlas91.G88.batch30,23
+01.01,Atlas88B031,Atlas91.G88.step31_0C,10
+01.01,Atlas88B031,Atlas91.G88.step31_0,11
+01.01,Atlas88B031,Atlas91.G88.step31_1C,15
+01.01,Atlas88B031,Atlas91.G88.step31_1,16
+01.01,Atlas88B031,Atlas91.G88.batch31,18
+01.01,Atlas88B032,Atlas91.G88.step32_0C,10
+01.01,Atlas88B032,Atlas91.G88.step32_0,11
+01.01,Atlas88B032,Atlas91.G88.step32_1C,15
+01.01,Atlas88B032,Atlas91.G88.step32_1,16
+01.01,Atlas88B032,Atlas91.G88.step32_2C,20
+01.01,Atlas88B032,Atlas91.G88.step32_2,21
+01.01,Atlas88B032,Atlas91.G88.batch32,23
+01.01,Atlas88B033,Atlas91.G88.step33_0C,10
+01.01,Atlas88B033,Atlas91.G88.step33_0,11
+01.01,Atlas88B033,Atlas91.G88.step33_1C,15
+01.01,Atlas88B033,Atlas91.G88.step33_1,16
+01.01,Atlas88B033,Atlas91.G88.step33_2C,20
+01.01,Atlas88B033,Atlas91.G88.step33_2,21
+01.01,Atlas88B033,Atlas91.G88.batch33,23
+01.01,Atlas88B034,Atlas91.G88.step34_0C,10
+01.01,Atlas88B034,Atlas91.G88.step34_0,11
+01.01,Atlas88B034,Atlas91.G88.step34_1C,15
+01.01,Atlas88B034,Atlas91.G88.step34_1,16
+01.01,Atlas88B034,Atlas91.G88.step34_2C,20
+01.01,Atlas88B034,Atlas91.G88.step34_2,21
+01.01,Atlas88B034,Atlas91.G88.batch34,23
+01.01,Atlas88B035,Atlas91.G88.step35_0C,10
+01.01,Atlas88B035,Atlas91.G88.step35_0,11
+01.01,Atlas88B035,Atlas91.G88.step35_1C,15
+01.01,Atlas88B035,Atlas91.G88.step35_1,16
+01.01,Atlas88B035,Atlas91.G88.step35_2C,20
+01.01,Atlas88B035,Atlas91.G88.step35_2,21
+01.01,Atlas88B035,Atlas91.G88.batch35,23
+01.01,Atlas88B036,Atlas91.G88.step36_0C,10
+01.01,Atlas88B036,Atlas91.G88.step36_0,11
+01.01,Atlas88B036,Atlas91.G88.step36_1C,15
+01.01,Atlas88B036,Atlas91.G88.step36_1,16
+01.01,Atlas88B036,Atlas91.G88.step36_2C,20
+01.01,Atlas88B036,Atlas91.G88.step36_2,21
+01.01,Atlas88B036,Atlas91.G88.batch36,23
+01.01,Atlas88B037,Atlas91.G88.step37_0C,10
+01.01,Atlas88B037,Atlas91.G88.step37_0,11
+01.01,Atlas88B037,Atlas91.G88.step37_1C,15
+01.01,Atlas88B037,Atlas91.G88.step37_1,16
+01.01,Atlas88B037,Atlas91.G88.step37_2C,20
+01.01,Atlas88B037,Atlas91.G88.step37_2,21
+01.01,Atlas88B037,Atlas91.G88.batch37,23
+01.01,Atlas88B038,Atlas91.G88.step38_0C,10
+01.01,Atlas88B038,Atlas91.G88.step38_0,11
+01.01,Atlas88B038,Atlas91.G88.step38_1C,15
+01.01,Atlas88B038,Atlas91.G88.step38_1,16
+01.01,Atlas88B038,Atlas91.G88.step38_2C,20
+01.01,Atlas88B038,Atlas91.G88.step38_2,21
+01.01,Atlas88B038,Atlas91.G88.batch38,23
+01.01,Atlas88B039,Atlas91.G88.step39_0C,10
+01.01,Atlas88B039,Atlas91.G88.step39_0,11
+01.01,Atlas88B039,Atlas91.G88.step39_1C,15
+01.01,Atlas88B039,Atlas91.G88.step39_1,16
+01.01,Atlas88B039,Atlas91.G88.step39_2C,20
+01.01,Atlas88B039,Atlas91.G88.step39_2,21
+01.01,Atlas88B039,Atlas91.G88.batch39,23
+01.01,Atlas88B040,Atlas91.G88.step40_0C,10
+01.01,Atlas88B040,Atlas91.G88.step40_0,11
+01.01,Atlas88B040,Atlas91.G88.step40_1C,15
+01.01,Atlas88B040,Atlas91.G88.step40_1,16
+01.01,Atlas88B040,Atlas91.G88.step40_2C,20
+01.01,Atlas88B040,Atlas91.G88.step40_2,21
+01.01,Atlas88B040,Atlas91.G88.batch40,23
+01.01,Atlas88B041,Atlas91.G88.step41_0C,10
+01.01,Atlas88B041,Atlas91.G88.step41_0,11
+01.01,Atlas88B041,Atlas91.G88.step41_1C,15
+01.01,Atlas88B041,Atlas91.G88.step41_1,16
+01.01,Atlas88B041,Atlas91.G88.step41_2C,20
+01.01,Atlas88B041,Atlas91.G88.step41_2,21
+01.01,Atlas88B041,Atlas91.G88.batch41,23
+01.01,Atlas88B042,Atlas91.G88.step42_0C,10
+01.01,Atlas88B042,Atlas91.G88.step42_0,11
+01.01,Atlas88B042,Atlas91.G88.step42_1C,15
+01.01,Atlas88B042,Atlas91.G88.step42_1,16
+01.01,Atlas88B042,Atlas91.G88.step42_2C,20
+01.01,Atlas88B042,Atlas91.G88.step42_2,21
+01.01,Atlas88B042,Atlas91.G88.batch42,23
+01.01,Atlas88B043,Atlas91.G88.step43_0C,10
+01.01,Atlas88B043,Atlas91.G88.step43_0,11
+01.01,Atlas88B043,Atlas91.G88.step43_1C,15
+01.01,Atlas88B043,Atlas91.G88.step43_1,16
+01.01,Atlas88B043,Atlas91.G88.step43_2C,20
+01.01,Atlas88B043,Atlas91.G88.step43_2,21
+01.01,Atlas88B043,Atlas91.G88.batch43,23
+01.01,Atlas88B044,Atlas91.G88.step44_0C,10
+01.01,Atlas88B044,Atlas91.G88.step44_0,11
+01.01,Atlas88B044,Atlas91.G88.step44_1C,15
+01.01,Atlas88B044,Atlas91.G88.step44_1,16
+01.01,Atlas88B044,Atlas91.G88.step44_2C,20
+01.01,Atlas88B044,Atlas91.G88.step44_2,21
+01.01,Atlas88B044,Atlas91.G88.batch44,23
+01.01,Atlas88B045,Atlas91.G88.step45_0C,10
+01.01,Atlas88B045,Atlas91.G88.step45_0,11
+01.01,Atlas88B045,Atlas91.G88.step45_1C,15
+01.01,Atlas88B045,Atlas91.G88.step45_1,16
+01.01,Atlas88B045,Atlas91.G88.batch45,18
+01.01,Atlas88,Atlas91.G88.covers,53
+01.01,AtlasEight,Atlas91.sizeEight,15
+01.01,AtlasEight,Atlas91.coversEight,18
+01.01,AtlasEight,Atlas91.actualEight,52
+01.01,AtlasEight,Atlas91.excludeEight,63
+01.01 / 02.01,AsymmetricSearch,Motion94.realize,23
+01.01 / 02.01,AsymmetricSearch,Motion94.finite,45
+01.01 / 02.01,AsymmetricSearch,Motion94.general,58
+01.01,AsymmetricSearch,Motion94.seven,70
+01.01,AsymmetricSearch,Motion94.eight,73
+01.01 / 02.01,ChooseSide,Mirror95.other,17
+01.01 / 02.01,ChooseSide,Mirror95.turnOver,19
+01.01 / 02.01,ChooseSide,Mirror95.safe,35
+01.01 / 02.01,ChooseSide,Mirror95.choose,46
+01.01 / 02.01,MirrorSearch,Mirror95.fixedList,16
+01.01 / 02.01,MirrorSearch,Mirror95.quotient,29
+01.01 / 02.01,MirrorSearch,Mirror95.sufficient,45
+01.01,BasisSeven,Mirror95.countSeven,28
+01.01,BasisSeven,Mirror95.lessSeven,29
+01.01,BasisSeven,Mirror95.reduceSeven,33
+01.01,BasisEight,Mirror95.countEight,190
+01.01,BasisEight,Mirror95.lessEight,191
+01.01,BasisEight,Mirror95.reduceEight,195
+02.01,BasisNine,Mirror95.reduceNine,15
+01.01,Stabilizer7Part0,Stabilizer7Part0.valid0,13
+01.01,Stabilizer7Part0,Stabilizer7Part0.valid1,21
+01.01,Stabilizer7Part0,Stabilizer7Part0.valid2,29
+01.01,Stabilizer7Part0,Stabilizer7Part0.valid3,37
+01.01,Stabilizer7Part0,Stabilizer7Part0.valid4,45
+01.01,Stabilizer7Part0,Stabilizer7Part0.valid5,53
+01.01,Stabilizer7Part0,Stabilizer7Part0.valid6,61
+01.01,Stabilizer7Part0,Stabilizer7Part0.valid7,69
+01.01,Stabilizer7Part0,Stabilizer7Part0.valid8,77
+01.01,Stabilizer7Part0,Stabilizer7Part0.valid9,85
+01.01,Stabilizer7Part0,Stabilizer7Part0.valid10,93
+01.01,Stabilizer7Part0,Stabilizer7Part0.valid11,101
+01.01,Stabilizer7Part0,Stabilizer7Part0.valid12,109
+01.01,Stabilizer7Part0,Stabilizer7Part0.count,112
+01.01,Stabilizer7Part0,Stabilizer7Part0.sound,113
+01.01,Stabilizer7Part1,Stabilizer7Part1.valid0,13
+01.01,Stabilizer7Part1,Stabilizer7Part1.valid1,21
+01.01,Stabilizer7Part1,Stabilizer7Part1.valid2,29
+01.01,Stabilizer7Part1,Stabilizer7Part1.valid3,37
+01.01,Stabilizer7Part1,Stabilizer7Part1.valid4,45
+01.01,Stabilizer7Part1,Stabilizer7Part1.valid5,53
+01.01,Stabilizer7Part1,Stabilizer7Part1.valid6,61
+01.01,Stabilizer7Part1,Stabilizer7Part1.valid7,69
+01.01,Stabilizer7Part1,Stabilizer7Part1.valid8,77
+01.01,Stabilizer7Part1,Stabilizer7Part1.valid9,85
+01.01,Stabilizer7Part1,Stabilizer7Part1.valid10,93
+01.01,Stabilizer7Part1,Stabilizer7Part1.valid11,101
+01.01,Stabilizer7Part1,Stabilizer7Part1.valid12,109
+01.01,Stabilizer7Part1,Stabilizer7Part1.count,112
+01.01,Stabilizer7Part1,Stabilizer7Part1.sound,113
+01.01,Stabilizer7Part2,Stabilizer7Part2.valid0,13
+01.01,Stabilizer7Part2,Stabilizer7Part2.valid1,21
+01.01,Stabilizer7Part2,Stabilizer7Part2.valid2,28
+01.01,Stabilizer7Part2,Stabilizer7Part2.count,31
+01.01,Stabilizer7Part2,Stabilizer7Part2.sound,32
+01.01,Stabilizer7,Stabilizer7.count,9
+01.01,Stabilizer7,Stabilizer7.sound,11
+01.01,Stabilizer7,Stabilizer7.excluded,14
+01.01,Stabilizer8Part0,Stabilizer8Part0.valid0,13
+01.01,Stabilizer8Part0,Stabilizer8Part0.valid1,21
+01.01,Stabilizer8Part0,Stabilizer8Part0.valid2,29
+01.01,Stabilizer8Part0,Stabilizer8Part0.valid3,37
+01.01,Stabilizer8Part0,Stabilizer8Part0.valid4,45
+01.01,Stabilizer8Part0,Stabilizer8Part0.valid5,53
+01.01,Stabilizer8Part0,Stabilizer8Part0.valid6,61
+01.01,Stabilizer8Part0,Stabilizer8Part0.valid7,69
+01.01,Stabilizer8Part0,Stabilizer8Part0.valid8,77
+01.01,Stabilizer8Part0,Stabilizer8Part0.valid9,85
+01.01,Stabilizer8Part0,Stabilizer8Part0.valid10,93
+01.01,Stabilizer8Part0,Stabilizer8Part0.valid11,101
+01.01,Stabilizer8Part0,Stabilizer8Part0.valid12,109
+01.01,Stabilizer8Part0,Stabilizer8Part0.count,112
+01.01,Stabilizer8Part0,Stabilizer8Part0.sound,113
+01.01,Stabilizer8Part1,Stabilizer8Part1.valid0,13
+01.01,Stabilizer8Part1,Stabilizer8Part1.valid1,21
+01.01,Stabilizer8Part1,Stabilizer8Part1.valid2,29
+01.01,Stabilizer8Part1,Stabilizer8Part1.valid3,37
+01.01,Stabilizer8Part1,Stabilizer8Part1.valid4,45
+01.01,Stabilizer8Part1,Stabilizer8Part1.valid5,53
+01.01,Stabilizer8Part1,Stabilizer8Part1.valid6,61
+01.01,Stabilizer8Part1,Stabilizer8Part1.valid7,69
+01.01,Stabilizer8Part1,Stabilizer8Part1.valid8,77
+01.01,Stabilizer8Part1,Stabilizer8Part1.valid9,85
+01.01,Stabilizer8Part1,Stabilizer8Part1.valid10,93
+01.01,Stabilizer8Part1,Stabilizer8Part1.valid11,101
+01.01,Stabilizer8Part1,Stabilizer8Part1.valid12,109
+01.01,Stabilizer8Part1,Stabilizer8Part1.count,112
+01.01,Stabilizer8Part1,Stabilizer8Part1.sound,113
+01.01,Stabilizer8Part2,Stabilizer8Part2.valid0,13
+01.01,Stabilizer8Part2,Stabilizer8Part2.valid1,21
+01.01,Stabilizer8Part2,Stabilizer8Part2.valid2,29
+01.01,Stabilizer8Part2,Stabilizer8Part2.valid3,37
+01.01,Stabilizer8Part2,Stabilizer8Part2.valid4,45
+01.01,Stabilizer8Part2,Stabilizer8Part2.valid5,53
+01.01,Stabilizer8Part2,Stabilizer8Part2.valid6,61
+01.01,Stabilizer8Part2,Stabilizer8Part2.valid7,69
+01.01,Stabilizer8Part2,Stabilizer8Part2.valid8,77
+01.01,Stabilizer8Part2,Stabilizer8Part2.valid9,85
+01.01,Stabilizer8Part2,Stabilizer8Part2.valid10,93
+01.01,Stabilizer8Part2,Stabilizer8Part2.valid11,101
+01.01,Stabilizer8Part2,Stabilizer8Part2.valid12,109
+01.01,Stabilizer8Part2,Stabilizer8Part2.count,112
+01.01,Stabilizer8Part2,Stabilizer8Part2.sound,113
+01.01,Stabilizer8Part3,Stabilizer8Part3.valid0,13
+01.01,Stabilizer8Part3,Stabilizer8Part3.valid1,21
+01.01,Stabilizer8Part3,Stabilizer8Part3.valid2,29
+01.01,Stabilizer8Part3,Stabilizer8Part3.valid3,37
+01.01,Stabilizer8Part3,Stabilizer8Part3.valid4,45
+01.01,Stabilizer8Part3,Stabilizer8Part3.valid5,53
+01.01,Stabilizer8Part3,Stabilizer8Part3.valid6,61
+01.01,Stabilizer8Part3,Stabilizer8Part3.valid7,69
+01.01,Stabilizer8Part3,Stabilizer8Part3.valid8,77
+01.01,Stabilizer8Part3,Stabilizer8Part3.valid9,85
+01.01,Stabilizer8Part3,Stabilizer8Part3.valid10,93
+01.01,Stabilizer8Part3,Stabilizer8Part3.valid11,101
+01.01,Stabilizer8Part3,Stabilizer8Part3.valid12,109
+01.01,Stabilizer8Part3,Stabilizer8Part3.count,112
+01.01,Stabilizer8Part3,Stabilizer8Part3.sound,113
+01.01,Stabilizer8Part4,Stabilizer8Part4.valid0,13
+01.01,Stabilizer8Part4,Stabilizer8Part4.valid1,21
+01.01,Stabilizer8Part4,Stabilizer8Part4.valid2,29
+01.01,Stabilizer8Part4,Stabilizer8Part4.valid3,37
+01.01,Stabilizer8Part4,Stabilizer8Part4.valid4,45
+01.01,Stabilizer8Part4,Stabilizer8Part4.valid5,53
+01.01,Stabilizer8Part4,Stabilizer8Part4.valid6,61
+01.01,Stabilizer8Part4,Stabilizer8Part4.valid7,69
+01.01,Stabilizer8Part4,Stabilizer8Part4.valid8,77
+01.01,Stabilizer8Part4,Stabilizer8Part4.valid9,85
+01.01,Stabilizer8Part4,Stabilizer8Part4.valid10,93
+01.01,Stabilizer8Part4,Stabilizer8Part4.valid11,101
+01.01,Stabilizer8Part4,Stabilizer8Part4.valid12,109
+01.01,Stabilizer8Part4,Stabilizer8Part4.count,112
+01.01,Stabilizer8Part4,Stabilizer8Part4.sound,113
+01.01,Stabilizer8Part5,Stabilizer8Part5.valid0,13
+01.01,Stabilizer8Part5,Stabilizer8Part5.valid1,21
+01.01,Stabilizer8Part5,Stabilizer8Part5.count,24
+01.01,Stabilizer8Part5,Stabilizer8Part5.sound,25
+01.01,Stabilizer8,Stabilizer8.count,12
+01.01,Stabilizer8,Stabilizer8.sound,14
+01.01,Stabilizer8,Stabilizer8.excluded,17
+02.01,Stabilizer9Part0,Stabilizer9Part0.valid0,13
+02.01,Stabilizer9Part0,Stabilizer9Part0.valid1,21
+02.01,Stabilizer9Part0,Stabilizer9Part0.valid2,29
+02.01,Stabilizer9Part0,Stabilizer9Part0.valid3,37
+02.01,Stabilizer9Part0,Stabilizer9Part0.valid4,45
+02.01,Stabilizer9Part0,Stabilizer9Part0.count,48
+02.01,Stabilizer9Part0,Stabilizer9Part0.sound,49
+02.01,Stabilizer9,Stabilizer9.count,7
+02.01,Stabilizer9,Stabilizer9.sound,8
+02.01,Stabilizer9,Stabilizer9.excluded,9
+02.01,ShortLedger,Short96.counts,12
+02.01,ShortLedger,Short96.distinct,16
+02.01,ShortLedger,Short96.accounts,18
+02.01,ShortLedger,Short96.separation,22
+02.01,ShortLedger,Short96.transfer,27
+02.01,ShortLedger,Short96.separates,30
+01.01,Reduction,Checks96.smaller,22
+01.01,Reduction,Checks96.seven,35
+01.01,Reduction,Checks96.eight,36
+01.01,Reduction,Checks96.minimum,38
+02.01,Reduction,Checks96.retained,58
+02.01,Reduction,Checks96.nine,79
+02.01,Reduction,Checks96.classification,84

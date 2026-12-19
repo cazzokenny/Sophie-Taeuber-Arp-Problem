@@ -1,0 +1,21 @@
+# Study 05 · Point addition, quotient bounds and two-coverings
+
+Private edition of 19 December 2026. Read [the second supplement](Study05-Group.pdf) alongside [the first supplement](Study05-Descent.pdf) and the [previous proof map](DESCENT.md). The previous map describes the 1007-module snapshot. The current index is [statements.csv](../index/statements.csv).
+
+## What now has a complete proof
+
+* 05.03. [StepLawMinimum](../src/Plus/StepLawMinimum.lean) gives equality of the minima and equivalence of emptiness in the rational guillotine problem. The plane statement assumes a prime at least 11. Containment in the hexagon requires a prime at least 19. A feasible parallelogram does not assert a completion of the hexagon.
+* 05.04. [StepLawGroup](../src/Plus/StepLawGroup.lean) constructs the point law for the smooth split cubic and proves associativity, including collisions. [StepLawFree](../src/Plus/StepLawFree.lean) uses free abelian subgroups to define positive rank and supplies the dense-triple conclusion. [StepLawTorsion](../src/Plus/StepLawTorsion.lean) identifies the torsion by specializing the earlier iteration result. Finite generation is unnecessary for these equivalences.
+* 05.05. [StepLawCoset](../src/Plus/StepLawCoset.lean) constructs the quotient by doubles. [StepLawPrimitive](../src/Plus/StepLawPrimitive.lean) normalizes a given point. A minimizer over all possible triples would be insufficient here. [StepLawImage](../src/Plus/StepLawImage.lean) and [StepLawCover](../src/Plus/StepLawCover.lean) cover the quotient by four translates per code. [StepLawBound](../src/Plus/StepLawBound.lean) proves both bounds, exact order four and rank zero in the eleven applicable cells.
+
+## What has a partial proof
+
+* 05.08. [StepLawProject](../src/Plus/StepLawProject.lean) uses homogeneous primitive solutions at every precision. [StepLawCharts](../src/Plus/StepLawCharts.lean) separates the denominator-unit case from the other chart. [StepLawFilter](../src/Plus/StepLawFilter.lean) establishes the two-way test at the three primes in the support and compares the two table computations. [StepLawEverywhere](../src/Plus/StepLawEverywhere.lean) proves that the other primes add no restrictions on the supported candidates. Its proof uses an exact character sum and elementary lifting. [StepLawSupport](../src/Plus/StepLawSupport.lean) proves a strict real sign witness. [StepLawExclude](../src/Plus/StepLawExclude.lean) derives the support bound from an unrestricted triple. [StepLawDescent](../src/Plus/StepLawDescent.lean) proves the exact counts for arbitrary signed squarefree triples. [StepLawClasses](../src/Plus/StepLawClasses.lean) proves uniqueness modulo rational squares and [StepLawProduct](../src/Plus/StepLawProduct.lean) recovers the ordinary product condition. The equality with the cohomological Selmer order still needs the comparison of these coverings with the local-field and Kummer definitions.
+* 05.09. [StepLawCriterion](../src/Plus/StepLawCriterion.lean) distinguishes the external finite rank criterion from the missing comparison theorem. The explicit covering version takes only the criterion. The abstract version takes a family of bijections as well. Neither theorem licenses an unconditional inference of positive rank from an eight. The first supplement's six concrete examples remain unconditional.
+* 05.18. The full Y and the five-region cycle at 17 still need geometric exclusions. The present supplement makes no change to this item.
+
+## Checks
+
+[coverings.py](coverings.py) uses only the Python standard library. For 16 primes and four ordered pairs it compares all 128 global candidates at each of the three support primes. One calculation uses the original cubic with torsion labels. The other tests actual sets of squares in two projective charts. The first chart alone retains 15 of 32 for the top left cell at 73. Its 17 omitted candidates require the other chart at one or more primes. This program also checks mixed character sums and rational addition. The finite checks are supplementary. Universal quantification over primes and precisions is in Lean.
+
+The manuscript, original references and prior credit records remain in the collection. All verification is internal. The proof index and the kernel logs are separate evidence.

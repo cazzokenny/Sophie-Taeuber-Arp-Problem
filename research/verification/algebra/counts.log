@@ -1,0 +1,20 @@
+Bank 16597 mat 15570 uni 1005 pos 22 max-degree 128 max-coefficient-digits 1050
+Order 5 system count 11
+Order 6 system count 129
+Order 7 system count 1334
+Order 8 system count 15123
+Compared all 1005 unary certificates, every coefficient, instruction, permutation and factor.
+Disjointness and trace inventory
+k r tables area twins cut map-ids system-ids leaf-visits forced-signs splits
+7 5 678 678 0 0 348 362 706 3414 28
+7 6 3578 3578 0 0 813 825 3609 21492 31
+7 7 132 132 0 0 106 117 144 959 12
+Tables 7 4503 same ordinal 1 symmetry used 115 all symmetry records 115
+8 5 660 656 4 0 330 335 670 3290 14
+8 6 18782 18760 18 4 7641 7874 19405 113171 645
+8 7 15731 15731 0 0 6111 6180 15869 110231 138
+8 8 846 846 0 0 591 667 949 7016 103
+Tables 8 36266 same ordinal 0 symmetry used 247 all symmetry records 268
+Used bank entries 16360 mat/uni/pos 15352 993 15
+Visits 41352 mat/uni/pos 38951 2370 31
+PASS. All original and Lean ordinals agree by table code. 35 kernel literals linked.

@@ -1,0 +1,326 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[left=23mm,right=23mm,top=24mm,bottom=23mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor,fancyhdr,tikz}
+\usepackage[T1]{fontenc}
+\usepackage[expansion=false]{microtype}
+\usepackage[bookmarks=false,hidelinks]{hyperref}
+\hypersetup{pdftitle={Connected cut networks for seven to nine pieces},pdfauthor={Hexagon Studies, private supplement}}
+\definecolor{fog}{HTML}{D6E5E4}\definecolor{clay}{HTML}{EB9D59}
+\definecolor{sand}{HTML}{F7E6C6}\definecolor{leaf}{HTML}{5AB887}
+\definecolor{water}{HTML}{5DA8E0}
+\definecolor{ink}{HTML}{183346}\definecolor{sea}{HTML}{006A61}
+\definecolor{warn}{HTML}{964A1F}\definecolor{shade}{HTML}{ECF5F1}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{sea} HEXAGON STUDIES \quad / \quad STUDIES 01 + 02}
+\fancyhead[R]{\small\sffamily\color{ink} SUPPLEMENT \quad / \quad 19 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{warn} Private review \quad / \quad 2602-module edition}
+\fancyfoot[R]{\small\sffamily\bfseries\color{sea}\thepage\quad / \quad 12}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}\linespread{1.15}
+\newcommand{\head}[1]{\par{\Large\sffamily\bfseries\color{ink}#1\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\large\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\R}{\mathbb Z_{(p)}}
+\newcommand{\dx}{d_x}\newcommand{\dz}{d_z}
+\newcommand{\entry}[1]{\par\vfill{\color{sea}\hrule}\vspace{4pt}{\footnotesize\sffamily\color{sea} Lean 4.28.0 \quad #1\par}}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\newcommand{\boxx}{\mathcal{R}}
+\newcommand{\cf}[1]{{\color{sea}\bfseries #1}}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\raggedbottom
+\begin{document}
+\color{ink}
+\head{Connected cut networks for seven to nine pieces}
+{\large\sffamily\color{sea}A common reduction for the two minimum problems}
+
+\sub{Theorem 1 \quad Connectivity at every scale}
+Use coordinates along two unit lattice directions at $60^\circ$. Put $z=x+y$ and
+\[
+ H_s=\{(x,y):\max(|x|,|y|,|z|)\le s\},\qquad s\in\mathbb Z_{>0}.
+\]
+A perfect dissection covers $H_s$ by convex polyiamonds of equal area with pairwise disjoint interiors and pairwise distinct congruence classes, allowing reflections. Each tile is an intersection of strips in $x,y,z$ with integer supports. We measure area in elementary triangles, so $|H_s|=6s^2$.
+
+If the number $k$ of tiles belongs to $\{7,8,9\}$, their internal interfaces form one connected network when the exterior boundary is omitted. At least four distinct sites on the boundary receive an interface. The conclusion includes arbitrary positive integer sides for the nine-tile case.
+
+\sub{Theorem 2 \quad Constraints on the contact graph}
+Compress straight runs between junctions and the boundary. Write $v$ for the number of interior junctions, $e$ for the number of segments between them and $r$ for the number of segments reaching the boundary. We call the latter spokes. Then
+\[
+ 4\le r\le k,\qquad e=v+k-r-1,\qquad v\le 2k-r-2\le 4v.
+\]
+Side contact gives a simple connected graph on the tiles. The $r$ boundary tiles form a single cycle under the oriented spoke relation. Every interior tile has degree at least four. Local fans extend the graph to a simple connected graph with $3k-r-3$ edges.
+
+\sub{What this supplies}
+Theorems 1 and 2 take a dissection as input. They remove the disconnected branch and provide necessary conditions for the connected search. Proving complete enumeration and checking the remaining eliminations are further steps in Studies 01 and 02.
+
+\entry{Floor69.joined \quad Rim69.fourTips \quad Dual69.extract \quad / \quad 01.01 and 02.01}
+\newpage
+
+\head{1 \quad The cost of a component}
+Use only interior sites for paths joining cut edges. A walk cannot jump between spokes through a common endpoint on the exterior. The lattice construction in \id{Weave.atlas} splits the cut set into components, with a record for each compressed edge. The separator lemmas exclude a full boundary-to-boundary chord and three complete arms spaced by $120^\circ$ at a common interior site.
+
+\sub{A triangle may have intermediate junctions}
+Suppose that three straight walls bound a triangular region with all corners strictly interior. After rotating or reversing the picture its corners are
+\[
+ (a,b),\quad (a+t,b),\quad(a,b+t),\qquad t>0 .
+\]
+The inequalities $a+t<s$, $b+t<s$ and $a+b>-s$ give $2t<3s$. The wall lemma measures the region by whole tiles even when additional cuts reach its sides. Thus $kt^2=6ms^2$ for some integer $m>0$.
+
+Write $t/s=A/B$ in lowest terms. Then $B^2\mid k$. At $k=7$ only $B=1$ is available. At $k=8$ the possibilities are $1,2$ and at $k=9$ they are $1,3$. Substituting $0<2A<3B$ shows in every case that $kA^2/(6B^2)$ is nonintegral. This proves the required triangle exclusion.
+
+\sub{Counting regions}
+For each component use its own counts $v,e,r$ and write
+\[
+ g=e-v+1,\qquad c=r+g-1,\qquad \sum c=k-1.
+\]
+The last identity is the earlier lattice region count. Each component satisfies $3v\le 2e+r$. The graph classification with the two separators absent gives $c\ge3$. At cost three, excluding the triangle leaves two joined Y junctions. At cost four, the alternatives are a path on three junctions or a four-cycle.
+
+Since $k-1\le8$, there can be at most two components. We next strengthen the individual lower bound to four.
+
+\entry{Floor69.shortMass \quad Floor69.noWedge \quad Floor69.regular \quad Floor69.smallList}
+\newpage
+
+\head{2 \quad How the second component is located}
+Retain the cuts of one component $C$ and merge across every erased edge. The previous coarsening theorem gives a convex division into $c(C)+1$ regions. Each region is a union of original tiles.
+
+\sub{Only one region can be subdivided}
+Every coarse region that is missing from the fine tile list contains an erased internal interface. For two components each such interface belongs to the other component $D$. At an interior site of $D$, the adjacent elementary triangles lie in a single coarse region, since an incident cut of $C$ would place that site in both components. This identification persists along a path in $D$. Consequently two distinct coarse regions cannot both contain erased interfaces. The argument uses no disjointness of exterior endpoints.
+
+\sub{The double Y at cost three}
+Rotate the joining edge so its ends are $(a,b)$ and $(c,b)$, $a<c$. The four coarse regions consist of two ends and two caps. Intersect the following supports with $H_s$.
+\[
+\begin{array}{ll}
+ L:\ x\le a,\ z\le a+b & R:\ x\ge c,\ z\ge c+b\\
+ U:\ y\ge b,\ z\ge a+b,\ x\le c &
+ D:\ y\le b,\ x\ge a,\ z\le c+b .
+\end{array}
+\]
+Reflect $R$ by $(x,y)\mapsto(-x-y,y)$. Its two bounds become $x\le-c-b$ and $z\le-c$, so they move together relative to those of $L$. Reflect the lower cap by $(x,y)\mapsto(x+y,-y)$. Its bounds become $y\ge-b$, $z\ge a$ and $x\le c+b$, nested with those of $U$ according to the sign of $b$.
+
+At most one of the four regions is subdivided. Thus an opposite pair consists of actual tiles. They have equal positive area and one is contained in the reflected other, in one order or the reverse. Equality follows, contradicting perfectness.
+
+\sub{The remaining alternative}
+Each cost is at least four. Two components now force $k=9$ and costs $4+4$. Retaining either component leaves five regions. Four are actual tiles and the fifth has five times their area.
+
+\entry{Floor69.oneSplit \quad Floor69.oppositePair \quad Floor69.count \quad Floor69.weightSplit}
+\newpage
+
+\head{3 \quad Eliminating the four-cycle}
+Measure each region in units of $T=6s^2/9$. The weight list is a permutation of $(5,1,1,1,1)$. A subtlety arises when rotating and relabelling a four-cycle to use the earlier classification. We must keep the weight restriction through the change of coordinates.
+
+\sub{Transporting the large region}
+The proof carries a convex box of area $5T$ that is clear of the retained cuts. Rotation, central inversion and reflection preserve both facts. In any recovered five-region division the entire box lies in a single region. Area monotonicity makes its weight at least five. Positivity and total weight nine now recover precisely the five possible lists, including a test with the large weight in the central position.
+
+\sub{The finite calculation}
+The earlier geometric classification has three parallelogram and five trapezoid templates. The signs in their piecewise area formulas give 81 rows. Every row is checked with all five placements.
+\begin{center}
+\renewcommand{\arraystretch}{1.27}
+\begin{tabular}{lr}
+\hline
+Reason for exclusion & Assignments\\ \hline
+An area is a square & 65\\
+A signed combination contradicts the weights & 319\\
+The projected polynomial has no admissible rational height & 21\\ \hline
+Total & 405\\ \hline
+\end{tabular}
+\end{center}
+The square test uses $9x^2=6m$ with $1\le m\le5$ and rational $x$. No such $x$ exists. In the second test, products of signed linear forms provide the nonnegative terms of an exact quadratic identity. Strict factors give strict inequalities where needed.
+
+For the last 21 assignments the independent audit recomputes the projected polynomial at all integers from $-10$ to $10$. The degree bound is 20. Those 21 values therefore verify the entire identity for each assignment. It also checks the factor certificates. The Lean proof verifies the algebra directly.
+
+\entry{Floor69.heavy \quad Crown69.checkedAll \quad Crown69.noRing \quad Crown69.onlyTree}
+\newpage
+
+\head{4 \quad The tree alternatives}
+In the remaining path, inspect the middle junction. Following the straight continuations either yields a forbidden separator or reduces the area equations to one of two frames. The arithmetic below also treats positive weights beyond the five placements required on page 4. All variables here are rational, with $s$ scaled to one. Write $x_+=\max(x,0)$.
+
+\sub{Two Y junctions}
+In the ordered frame $0<h\le1$, $0<v\le u$ and $u+v<1+h$. The first three areas are $A(u),A(v),B$, where
+\[
+\begin{aligned}
+ A(x)&=2x(x+1-h)-(x-h)_+^2-(x-1)_+^2,\\
+ B&=2h+h^2-u^2-v^2+(u-h)_+^2+(v-h)_+^2 .
+\end{aligned}
+\]
+The signs at $u-h,u-1,v-h$ give four cases. Indeed $v<1$, and $u\ge1$ forces $v<h$. For weights $w_i$ the equations read $3F_i=2w_i$. The remaining region has positive weight. Four cases times $\binom83$ positive compositions of nine give 224 tests.
+
+\sub{A bent path with three junctions}
+The vertices $(a,b),(c,b),(c,d)$ are strictly interior, $a<c$ and $b<d$. Reverse by $(a,b,c,d)\mapsto(-d,-c,-b,-a)$ when needed to ensure $b+c\ge0$. With $i,j,l$ the indicators for positive $a,a+b,d$, the four specified areas are
+\[
+\begin{aligned}
+ P&=2(1+a)(1+a+b)-ia^2-j(a+b)^2,\\
+ Q&=2(1-a)(1+b)-(1-i)a^2-(1-c)^2,\\
+ R&=2(1+d)(1-c)-ld^2-(1+b)^2+(b+c)^2,\\
+ S&=2(1-d)(1-c-d)-(1-l)d^2.
+\end{aligned}
+\]
+At a zero argument either sign gives the same square. Eight signed identities, one for each row, imply $P+Q+R+S<6$. Thus a positive integral residual weight follows from the first four equations. There are $8\binom84=560$ tests.
+
+\entry{Branch69.noDouble \quad Branch69.noTriple \quad Path69.hubNine \quad Floor69.noPath}
+\newpage
+\head{5 \quad A worked elimination}
+The signed inequalities exclude 204 of the 224 double-Y assignments and 518 of the 560 bent-path assignments. The remaining 20 and 42 cases have separate polynomial certificates. Each step has the form $mG=UF+VE$ with a nonzero integer $m$. Common zeros of $F,E$ are zeros of $G$ without any exception from division by a variable.
+
+\sub{Row Y000, weights $(1,1,1,6)$}
+Here $u,v\le h\le1$. Set
+\[
+ F(x)=6x^2+6(1-h)x-2,\qquad E=3h^2+6h-3u^2-3v^2-2 .
+\]
+The required zeros are $F(u)=F(v)=E=0$. The following identity removes $u$.
+\[
+\begin{aligned}
+ 2G={}&(h^2+hu+2h-u-v^2-1)F(u)\\
+      &+(2hu+8h-2u-2v^2-4)E,\\
+ G={}&12h^3+(17-3v^2)h^2-(18v^2+22)h+3v^4+9v^2+5 .
+\end{aligned}
+\]
+Next use $2D=-18v^3G+VF(v)$, with
+\[
+\begin{aligned}
+ V={}&-36h^2v^2+h(9v^4-36v^3-87v^2+12v)\\
+     &+9v^5+27v^4-126v^3+3v^2+41v-4,\\
+ D={}&(12v^2+5v-4)(9v^4-36v^3-15v^2+12v-1).
+\end{aligned}
+\]
+Modulo five, the first factor is $2v^2+1$ and has no root. Modulo two the second is $v^4+v^2+1$ and has no root. Both leading coefficients remain nonzero in the respective fields, covering the projective point at infinity. A reduced rational root would contradict one of these tests.
+
+\sub{A special linear factor}
+In row Z001 with weights $(2,2,2,2,1)$ the final polynomial contains $c^4(3c+5)$. The domain gives $c>-1$. If $c=0$, the last equation gives $3d^2-6d+1=0$, impossible modulo seven after clearing a reduced denominator.
+
+\entry{Branch69.dropY000s1116 \quad Branch69.dropZ001s22221 \quad Five.noRoot}
+\newpage
+
+\head{6 \quad Four distinct boundary sites}
+The previous pages dispose of the only two-component alternative. We obtain a walk inside the cut network between any two active interior sites. The next argument for the number of boundary sites only needs $k\ge7$.
+
+\sub{An arc of length $2s$}
+Start at $A=(a,-s)$, $0\le a<s$, follow the boundary by way of $(s,-s)$ and $(s,0)$, and stop at $B=(s-a,a)$. If $a=0$, the second corner is the endpoint. Test the open arc, excluding both endpoints.
+\begin{center}
+\begin{tikzpicture}[scale=1.83]
+\def\hex{(-1,0)--(-.5,-.866025)--(.5,-.866025)--(1,0)--(.5,.866025)--(-.5,.866025)--cycle}
+\fill[fill=shade] \hex;
+\fill[sand] (-.15,-.866025)--(.5,-.866025)--(1,0)--(.825,.303109)--(.525,.303109)--cycle;
+\draw[ink,thick] \hex;
+\draw[sea,dashed,thick] (-.15,-.866025)--(.525,.303109)--(.825,.303109);
+\draw[warn,very thick] (-.15,-.866025)--(.5,-.866025)--(1,0)--(.825,.303109);
+\fill[ink] (-.15,-.866025) circle(.025) node[below]{$A$};
+\fill[ink] (.825,.303109) circle(.025) node[right]{$B$};
+\node at (.49,-.24){$Q$};
+\node[align=left,anchor=west,text=sea] at (1.65,.12){\sffamily Brown arc\quad no internal cut\\[3pt]\sffamily Sand region\quad forced into one tile};
+\end{tikzpicture}
+\end{center}
+Suppose no internal interface ends there. Successive elementary boundary triangles must stay in one tile, including all turns at the corners. Its supports contain the box
+\[
+ Q=\{j\le x\le s,\ -s\le y\le a,\ a-s\le x+y\le s\},\qquad
+ j=\min(a,s-a).
+\]
+The area formula gives $|Q|=2s^2-3j^2\ge s^2$ because $2j\le s$. But $6s^2/k<s^2$. Thus the open arc contains an interface endpoint.
+
+\sub{Counting sites separately from spokes}
+Take one such site. Starting from it, the perimeter splits into three open arcs of length $2s$ and their endpoints. Rotation applies the lemma to each open arc. The three new sites are distinct from one another and from the starting site. Each requires a separate spoke. Two spokes may still share a boundary site elsewhere in the count.
+
+\entry{Rim69.tooWide \quad Rim69.onArc \quad Rim69.fourTips \quad Rim69.fourSpokes}
+\newpage
+
+\head{7 \quad The single outer cycle}
+Point contacts at a boundary site need care. A tile between two spokes at the same site can have a boundary arc of length zero. The proof keeps such a tile in the order.
+
+\sub{The mark on an oriented spoke}
+Direct a spoke into the hexagon. Mark its tile on one fixed side and make the tile on the other side its successor. Every spoke has a unique mark. To see that a tile cannot be marked twice, rotate one putative mark to a site on $y=-s$. Write $X$ and $Z$ for the tile's upper $x$ and $z$ supports. The anchor lemma places the first site at $(X,-s)$.
+
+A second mark on the bottom has the same coordinate. One on $x=s$ must agree by the two support inequalities at the common corner. There remain two essential positions, after exchanging the marks and rotating if necessary.
+\begin{itemize}
+\item If the second mark is on $z=s$, the upper support satisfies $Z=s$. The predicate $x\ge X$ propagates from the first inward step along cut walks. Crossing its barrier would enter the marked tile. The second step fails that predicate.
+\item If it is on $y=s$, the upper $y$ support is $s$. This time the propagating predicate is $x\ge X$ or $z\ge Z$. The second step again contradicts propagation.
+\end{itemize}
+Connectivity supplies the walks. At a common site two distinct rays cannot mark the same tile, by the local sectors. This proves uniqueness. Reflection gives the reversed assertion for predecessors. The marked tiles are exactly those with a support on the boundary of $H_s$.
+
+\sub{Why several cycles cannot occur}
+Take the set of tiles reachable from a fixed boundary tile by successor steps. This set is forward closed. Summing the indicators on the unique incoming and outgoing steps shows that it is backward closed as well. Membership therefore agrees across every spoke. Walking around the boundary, including each local fan at a repeated site, propagates membership to all marked tiles. Hence the successor relation has one orbit. There are precisely $r$ exterior and $k-r$ interior tiles.
+
+\entry{Dual69.Pair.once \quad Dual69.oneLaunch \quad Dual69.conserve \quad Dual69.cycle}
+\newpage
+
+\head{8 \quad Actual contacts and added diagonals}
+Use one vertex per tile. Two different tiles are neighbors when two elementary triangles, one from each, share an edge. A property constant across neighboring tiles lifts to a property constant on neighboring elementary triangles. Connectivity of the parent then makes it constant on all tiles.
+
+\sub{Each contact occurs once}
+Across a shared edge the two convex tiles have separating supports on that line. The labels extend along the compressed segment until a junction or the exterior. Conversely the support intervals between any two shared edges keep the same pair of tile labels. There is no junction strictly inside this common run. Thus an unordered neighboring pair gives exactly one compressed segment, and conversely.
+\[
+ |E_{\rm contact}|=e+r=v+k-1,\qquad g=e-v+1=k-r .
+\]
+For $7\le k\le9$ a tile with at most three active sides would have square area in the triangle unit, contradicting the equal-area equation. Each side of a strictly interior tile has a neighbor and distinct sides cannot use the same neighbor. Hence its degree is at least four.
+
+\sub{Counting the fan additions}
+At a junction $x$ let $d_x$ be the number of incident tiles. The six elementary sectors give $3\le d_x\le6$ and identify $d_x$ with the cut degree. Each junction contributes $d_x-2$ to the local triangle count. Choose one incident tile and pair it with all incident tiles except itself and its two immediate neighbors. There are $d_x-3$ such pairs. Each pair meets only at $x$, so it cannot already be a side contact or be added at another junction.
+
+The following are counts of relations and local sectors. A separate planar embedding and recursion argument is required to use them for exhaustive generation.
+\[
+\begin{aligned}
+ \sum_x(d_x-2)&=2e+r-2v=2k-r-2,\\
+ |E_{\rm augmented}|&=e+r+\sum_x(d_x-3)=3k-r-3.
+\end{aligned}
+\]
+The first sum lies between $v$ and $4v$. The graph after adding the fans stays connected and simple. This finishes Theorem 2.
+
+\entry{Dual69.oneSegment \quad Dual69.innerDegree \quad Dual69.sectors \quad Dual69.augCount}
+\newpage
+
+\head{9 \quad What the verification covers}
+\sub{Inputs and dependencies}
+\setlength{\emergencystretch}{4em}
+The common hypothesis is \id{Poly.Dissection} at the specified order. For each of the three orders the proof calls \id{Dual69.extract}, which returns the component and a fan choice together with the assertions in \id{Dual69.Data}. The distinct-site result is also available separately as \id{Rim69.fourTips}.
+
+The proof-body trace reaches all 20 double-Y and 42 bent-path elimination proofs, together with the 68 four-cycle rows outside the square test. Five groups of positive and negative controls cover the weight list, both types of strict filters, the projective test and the open arc endpoints.
+
+\sub{Independent calculation}
+The audit in \id{network69.py} uses integer polynomial arithmetic to recover the area formulas and signed tests, enumerate the compositions and match the surviving systems with the supplied elimination proofs. It checks 62 strict identities including the eight residual weight bounds, 166 elimination identities, 62 final factorizations and 79 factor tests involving 7,593 nonzero residue pairs. These checks supplement the Lean proofs. The largest tested modulus is 23.
+
+\sub{The two open implications}
+Study 01 still needs the complete connected-map and direction search for seven and eight pieces, with the exclusions for its metric systems. Study 02 needs the corresponding coverage theorem for nine pieces at side at most 504. The argument here supersedes the need for the separate five-region search in that proof.
+
+The earlier nine-piece program lists 1,405 disks and 8,771,834 systems. It excludes 8,771,792 systems, leaving 42 terminal records. The twelve constructions at side 504, their inequivalence and the conditional deduction from the terminal orders have Lean proofs. Getting every possible minimizer into those orders remains open in Lean. The 42 terminal records belong to a different calculation from the 42 path eliminations on page 6.
+
+\sub{Provenance}
+This private supplement follows the research program of CazzoKenny. GPT-6.3 Astra prepared the formal arguments and checks. GPT-6.2 Sol contributed to discussion and reading. The project has yet to receive external peer review.
+
+\entry{Trace69.lean \quad Controls69.lean \quad network69.py \quad / \quad Private proof supplement}
+\newpage
+\head{10 \quad Realizing the triangular faces}
+The accompanying file \id{FaceCycles.lean} extends the graph calculation on page 9. Its theorem \id{Fan70.extract} starts with the same dissection and produces a family of oriented triangles on the tile set. The construction uses no assumptions about the list of disks in the search program.
+
+\sub{Oriented edges before the fan is inserted}
+At an interior junction the six elementary sectors are cyclically ordered. When the next sector has the same label, stay on that tile. Otherwise take a step of the oriented contact relation. Six successive sectors reach every incident tile. Uniqueness of incoming and outgoing steps gives a single cycle.
+
+For each compressed segment read the neighboring pair at its first end. Propagating the labels along the segment gives the reversed pair at the second end. A second occurrence of the same ordered pair at a different stopping site would put that stop strictly inside a common straight run. This is impossible. The two ends determine different faces, since every spoke has one interior end and every internal edge has two distinct interior ends.
+
+\sub{The triangle list}
+At each junction $v$ select an incident tile $a=f(v)$. For every step $b\to d$ of the local cycle with $b,d\ne a$, take the ordered triangle $(a,b,d)$. At a junction of degree $m$, this omits precisely the two steps incident with $a$. Summing $m-2$ gives $2k-r-2$ actual triangles.
+
+Every directed edge of the enlarged graph occurs exactly once, counting the exterior cycle. Indeed, at an edge of the original face the adjoining triangle is fixed by its opposite side or by the successor or predecessor at the center. At an added diagonal both incident triangles are determined by the two neighbors of its noncentral end in the local cycle.
+
+\sub{After removing the exterior}
+Successive triangles within a fan share a diagonal. Two fans at the ends of an internal segment share its contact edge. Connectivity of the junction graph now gives connectivity of the triangles by whole sides. Any nonempty subfamily has a free side. Otherwise its membership would be constant across internal edges and it would reach an exterior edge, a contradiction. Two opposite copies of the same triple would violate this free-side property.
+
+\entry{Face70.loop \quad Fan70.exactCover \quad Fan70.triangleConnected \quad Fan70.noRepeat}
+\newpage
+\head{11 \quad Why the link of a tile cannot split}
+Fix a tile $p$. Its link has one vertex per neighbor in the enlarged graph. An oriented triangle containing $p$ joins the neighbors immediately before and after $p$ in its three-cycle. We prove that the link is connected.
+
+\sub{Removing one free side per triangle}
+Give each directed edge $(b,d)$ a Boolean value. Assume that at every triangle the two values based at the same vertex agree. Call an edge balanced if its two opposite orientations have equal values.
+
+Delete a triangle along with a free side, repeating until all triangles are gone. All sides of the remaining triangles stay available. If the two retained sides of the deleted triangle are balanced, the triangle's three corner equalities give balance of the deleted side. Reversing the deletions proves that balance on the residual graph implies balance everywhere. The number of residual edges is
+\[
+ (3k-r-3)-(2k-r-2)=k-1.
+\]
+Balance on the full graph and the corner equalities make the values constant on each triangle. The connectivity just proved and the presence of a triangle at every edge make all values equal.
+
+\sub{Splitting a vertex leads to a contradiction}
+Suppose that a two-coloring of the neighbors of $p$ is constant on link edges but uses both colors. Split $p$ into two labels, assigning each edge end there according to its neighbor's color. Leave every other tile unchanged. All $k+1$ labels occur. The two ends based at the same corner of a triangle have the same label.
+
+Take any subset of the labels and assign to each directed edge the membership indicator of its initial label. If no residual edge crosses the subset then the preceding argument makes all indicators equal. Thus the $k-1$ residual edges connect $k+1$ labels. Starting at one label and adding one new label along an edge at a time would require at least $k$ edges. This contradiction proves connectivity.
+
+Each neighbor has a unique successor and predecessor if one includes the exterior corner. At an interior tile these steps form a single cycle. At an exterior tile, deleting that corner leaves one directed path between its two boundary neighbors. These conclusions supply local incidence data. The recursion that generates all disks from them remains to be verified.
+
+\entry{Fan70.spine \quad Fan70.noPinch \quad Fan70.walkAll \quad Fan70.extract}
+\end{document}

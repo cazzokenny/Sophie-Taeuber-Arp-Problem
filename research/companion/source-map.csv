@@ -1,0 +1,87 @@
+id,source_report,studies,collected_pdf_pages_start,historical_package,editorial_note
+01,Hexagon5.pdf,01,10,,Historical five-piece proof. See the stronger exclusion in Study 01.
+02,FivePieces.pdf,01,10,FivePieces-source.zip,Earlier certificate and argument for the five-piece exclusion.
+03,Eight-or-Nine.pdf,01,10,Eight-or-Nine-source.zip,Checkpoint superseded by report 04.
+04,Minimum-Nine.pdf,01,10,Minimum-Nine-proof.zip,Preferred small-count argument.
+05,Side-504.pdf,02,22,Side-504-proof.zip,Consolidated in the listed studies.
+06,Perfect-3N2.pdf,03,31,Perfect-3N2-proof.zip,Consolidated in the listed studies.
+07,Hexagon-Counts.pdf,04,37,Hexagon-Counts-proof.zip,Consolidated in the listed studies.
+08,Prime-Partitions.pdf,05,48,Prime-Partitions-proof.zip,Consolidated in the listed studies.
+09,Prime-Gap.pdf,06/07/23,64/69/230,Prime-Gap-proof.zip,The local obstruction survives. The general prime speculation does not.
+10,Hexagon-Mondrian.pdf,07,69,Hexagon-Mondrian-proof.zip,The transfer was conditional here. Report 86 supplies the external input.
+11,Prime-Third-Direction.pdf,14,121,Prime-Third-Direction-proof.zip,Consolidated in the listed studies.
+12,Prime-Cycle.pdf,11/26,86/240,Prime-Cycle-proof.zip,Restriction on a specific cycle only.
+13,Prime-Scale.pdf,15,134,Prime-Scale-proof.zip,Consolidated in the listed studies.
+14,Prime-Two-Y.pdf,16,146,Prime-Two-Y-proof.zip,Consolidated in the listed studies.
+15,Prime-Three-Cuts.pdf,17,161,Prime-Three-Cuts-proof.zip,Consolidated in the listed studies.
+16,Prime-Flow.pdf,18,179,Prime-Flow-proof.zip,Superseded by report 17. Use the v2 correction.
+17,Prime-Flow-v2.pdf,18,179,Prime-Flow-proof-v2.zip,Revised statement used instead of report 16.
+18,Prime-Three-Flows.pdf,19,190,Prime-Three-Flows-proof.zip,Consolidated in the listed studies.
+19,Prime-Unanchored.pdf,20,204,Prime-Unanchored-proof.zip,Consolidated in the listed studies.
+20,Mondrian-Guide.pdf,12/21,102/224,,Consolidated in the listed studies.
+21,Mondrian-Rigidity.pdf,12/21,102/224,Mondrian-Rigidity-proof.zip,See also the subsequent reproduction log and the overlap statement in Study 21.
+22,Mondrian-Mod8.pdf,22,227,Mondrian-Mod8-proof.zip,Consolidated in the listed studies.
+23,Mondrian-Prime-Link.pdf,22,227,Mondrian-Prime-Link-proof.zip,Consolidated in the listed studies.
+24,Prime-Relay.pdf,26,240,Prime-Relay-proof.zip,Consolidated in the listed studies.
+25,Prime-Lift.pdf,26,240,Prime-Lift-proof.zip,Consolidated in the listed studies.
+26,Prime-Span.pdf,26,240,Prime-Span-proof.zip,Consolidated in the listed studies.
+27,Prime-Rows.pdf,26,240,Prime-Rows-proof.zip,Consolidated in the listed studies.
+28,Prime-Gate.pdf,26,240,Prime-Gate-proof.zip,Consolidated in the listed studies.
+29,Prime-Return.pdf,22/26/07,227/240/69,Prime-Return-proof.zip,Consolidated in the listed studies.
+30,Mondrian-Seam.pdf,21/22,224/227,Mondrian-Seam-proof.zip,Consolidated in the listed studies.
+31,Hexagon-Forms.pdf,24,233,Hexagon-Forms-proof.zip,Consolidated in the listed studies.
+32,Hexagon-Literature.pdf,lit,,,"Literature survey. Background, no separate project theorem."
+33,Hexagon-Structure.pdf,30/08/13,253/74/118,Hexagon-Structure-proof.zip,Consolidated in the listed studies.
+34,Orientations.pdf,13,118,,Conjecture number follows the published version of Kenyon. No claim of priority.
+35,Hexagon-Support.pdf,30,253,Hexagon-Support-proof.zip,Consolidated in the listed studies.
+36,Hexagon-Heights.pdf,30,253,Hexagon-Heights-checks.zip,Consolidated in the listed studies.
+37,Hexagon-Upper.pdf,30,253,Hexagon-Upper-checks.zip,Consolidated in the listed studies.
+38,Hexagon-Three.pdf,23,230,Hexagon-Three-checks.zip,Correction. The 18 histories give 17 distinct final layouts.
+39,Hexagon-Inside.pdf,27,243,Hexagon-Inside-checks.zip,Consolidated in the listed studies.
+40,Hexagon-Defect.pdf,27,243,Hexagon-Defect-checks.zip,Consolidated in the listed studies.
+41,Hexagon-Corner.pdf,28,246,Hexagon-Corner-checks.zip,See also the subsequent reproduction log.
+42,Hexagon-Propagation.pdf,27,243,Hexagon-Propagation-checks.zip,Consolidated in the listed studies.
+43,Hexagon-Anchor.pdf,27,243,Hexagon-Anchor-checks.zip,Consolidated in the listed studies.
+44,Hexagon-Path.pdf,27,243,Hexagon-Path-checks.zip,Consolidated in the listed studies.
+45,Hexagon-Link.pdf,27,243,Hexagon-Link-checks.zip,Consolidated in the listed studies.
+46,Hexagon-Junction.pdf,28,246,Hexagon-Junction-checks.zip,Consolidated in the listed studies.
+47,Hexagon-Chains.pdf,28,246,Hexagon-Chains-checks.zip,Consolidated in the listed studies.
+48,Hexagon-Lock.pdf,28/29/21,246/250/224,Hexagon-Lock-checks.zip,"Includes a fixed-layout obstruction, not a general prime exclusion."
+49,Hexagon-Switch.pdf,28/29,246/250,Hexagon-Switch-checks.zip,Consolidated in the listed studies.
+50,Hexagon-Quota.pdf,28,246,Hexagon-Quota-checks.zip,Consolidated in the listed studies.
+51,Hexagon-Faces.pdf,28,246,Hexagon-Faces-checks.zip,Consolidated in the listed studies.
+52,Hexagon-Ports.pdf,28,246,Hexagon-Ports-checks.zip,Consolidated in the listed studies.
+53,Hexagon-Pocket.pdf,28,246,Hexagon-Pocket-checks.zip,Consolidated in the listed studies.
+54,Hexagon-Join.pdf,28,246,Hexagon-Join-checks.zip,Consolidated in the listed studies.
+55,Hexagon-Step.pdf,28,246,Hexagon-Step-checks.zip,Consolidated in the listed studies.
+56,Hexagon-Peel.pdf,28,246,Hexagon-Peel-checks.zip,Consolidated in the listed studies.
+57,Hexagon-Rail.pdf,28,246,Hexagon-Rail-checks.zip,Consolidated in the listed studies.
+58,Hexagon-Twin.pdf,28/21,246/224,Hexagon-Twin-checks.zip,Full rerun in audit/Twin-full.log. The public minimum result overlaps.
+59,Hexagon-Gate.pdf,29,250,Hexagon-Gate-checks.zip,Consolidated in the listed studies.
+60,Hexagon-Shift.pdf,29,250,Hexagon-Shift-checks.zip,Consolidated in the listed studies.
+61,Hexagon-Descent.pdf,27,243,Hexagon-Descent-checks.zip,The unrestricted first-prime premise was invalidated by the 73-piece construction. Retained as a restricted argument only.
+62,Hexagon-Polar.pdf,25,236,Hexagon-Polar-checks.zip,Consolidated in the listed studies.
+63,Hexagon-Residue.pdf,31,256,Hexagon-Residue-checks.zip,Consolidated in the listed studies.
+64,Hexagon-Stress.pdf,31/25,256/236,Hexagon-Stress-checks.zip,Consolidated in the listed studies.
+65,Hexagon-Period.pdf,31/25,256/236,Hexagon-Period-checks.zip,Consolidated in the listed studies.
+66,Hexagon-Spectrum.pdf,08/25,74/236,,Consolidated in the listed studies.
+67,Hexagon-Places.pdf,32,259,,Read with the boundary correction in report 72.
+68,Hexagon-Width.pdf,32,259,Hexagon-Width-checks.zip,Read with report 72 for the T-junction rule.
+69,Hexagon-Mass.pdf,33,263,,Consolidated in the listed studies.
+70,Hexagon-Hermitian.pdf,33,263,Hexagon-Hermitian-checks.zip,Consolidated in the listed studies.
+71,Hexagon-Zones.pdf,31,256,,Consolidated in the listed studies.
+72,Hexagon-Width-Erratum.pdf,32,259,,Correction integrated in Study 32.
+73,Hexagon-Rank.pdf,34,267,Hexagon-Rank-checks.zip,Consolidated in the listed studies.
+74,Hexagon-Chords.pdf,31,256,,Consolidated in the listed studies.
+75,Hexagon-Patch.pdf,35,270,Hexagon-Patch-checks.zip,See the split between finite and conditional assertions in Study 35.
+76,Hexagon-Rows.pdf,35,270,,Finite row component separated from the later growth claims.
+77,Hexagon-Bands.pdf,35,270,Hexagon-Bands-checks.zip,The band continuation and decay input remains explicit.
+78,Hexagon-Log.pdf,10/35,84/270,,Conditional applications retain the required local hypotheses.
+79,Hexagon-Cuts.pdf,08/36,74/274,Hexagon-Cuts-checks.zip,Consolidated in the listed studies.
+80,Hexagon-Cross.pdf,36/37,274/278,Hexagon-Cross-checks.zip,Consolidated in the listed studies.
+81,Hexagon-Chain.pdf,37,278,,Consolidated in the listed studies.
+82,Hexagon-Core.pdf,38/39,282/288,Hexagon-Core-checks.zip,The receiver reduction requires its stated geometric hypotheses.
+83,Hexagon-Cube.pdf,38,282,,Conditional on the five-tile cube geometry.
+84,Hexagon-Skew.pdf,39,288,Hexagon-Skew-checks.zip,Consolidated in the listed studies.
+85,Hexagon-Scale.pdf,39,288,,Consolidated in the listed studies.
+86,Hexagon-73.pdf,07/09,69/79,Hexagon-73-checks.zip,The 24-rectangle input is external. The prime witness and universal theorem have different certificate scopes.

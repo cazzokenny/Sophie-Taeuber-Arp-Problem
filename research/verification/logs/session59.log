@@ -1,0 +1,54 @@
+Private verification 960   2026-12-18
+Lean 4.28.0, x86_64-unknown-linux-gnu
+The 912 prior non-root module hashes and all 1424 previously cited signatures
+and axiom reports agree with the previous edition.
+48 added source modules, 3036 lines and 212 explicit theorem headers.
+Lake build completed successfully (964 jobs). All 25 warnings are in older sources.
+Poly and Plus are root modules separate from the source count.
+All 960 non-root modules passed leanchecker --verbose during this run.
+The 912 older modules reused compiled objects and received fresh kernel replays.
+In a second directory, the 48 additions and Plus were compiled again,
+reusing the earlier compiled modules and the Poly entry.
+All 48 additions passed a second kernel replay. Both root replays passed.
+The Claims and AuditAll outputs match byte for byte across directories.
+1699 references to 1638 distinct declarations, spanning 94 items.
+71263 environment entries include 52079 theorem entries and 19184 other entries.
+Only propext, Quot.sound and Classical.choice occur as dependencies.
+The recheck log retains the original 33 records for unchanged audit programs.
+The last_cut.py run checked 197229888 conditions per prime range with no survivors.
+The small-case differential test compared 15840 individual residue conditions.
+The perimeter.py run verified 13 exact isometries and all 4083 unordered cuts.
+08.01 and 08.02 are proved for the resolved signed support model.
+08.05, 15.02, 16.01-03, 17.01-02, 36.01 and 37.01 gained partial results.
+The residue scan has no Lean certificate. The cut and receiver entries retain
+explicit geometric hypotheses. See audit/PERIMETERS.md for the exact boundary.
+72 proved, 21 partial, 1 conditional count and 28 open. Total 122.
+Conformity to the manuscripts and independent review remain separate.
+
+SHA-256 for cross-checks
+191c0aed4c4338a12ebae2dd29f6f5ef9d3253a5b4cd1784dd202c467c161438  index/replay.csv
+d50e752c6ea2c013f4ce8a3102a2df4d8306bb900c7dd54044075182e97b4884  index/Claims.txt
+46e42cf9b45ec41ea8c02ebaae5b7fa11295c9e0c636b291cf4c8c32bab630e6  index/declarations.csv
+6d5dbd047cf9eecd999c3fabce23ad591351beeaf4dc693ffff1fddfbc7bb5cb  index/statements.csv
+4d1c6312bcbda0f4e0cf526fcd0809375113385bfa0a6e218c6c32b9c7a450ac  index/outstanding-zh.csv
+f28ff401dcfb39c507d15bf71936d59e04e7d733556af7f074de6f4e0c37057c  index/release-zh.csv
+f1dbf0c1d999686378f017c91254f7f05aa8472f5ee67680563b9804ae506bc0  logs/replay59.log
+2667a4ac92ac6e9350db2f5de846b0ef2c2b07046b0d207192c29e7d7543b9b8  logs/second59.log
+a5d972bcae1a39d60b5ae03c56b8f7f02afe281a337f7ef0aadc440ad6d38dc4  logs/recheck59.log
+7757f6bd78aaf18384a27aa7f3ec33883dfd21a5712a95046048186c4f53d14f  logs/axioms59.log
+d08a5626457df3e146e275b5921cc0965269eb50c688db2370d231c5855583b6  audit/Study08-Perimeters.pdf
+d990dbceae2d145fc1e5133eddff711385be23c8473a3bb58993b4047d25b246  audit/Study08-Perimeters.tex
+72682d165122cd045097fb70cee1c4cbabc583b71e6284d4395d4b9300962f58  audit/PERIMETERS.md
+cf4fd4923d577d5b3b88d8e4e74ffaf943fae1503288f4bb2f0377e5c8648e74  audit/last_cut.py
+ce2e292eb6a165a52fca1602894a5d6c2ea278f2a3858575cd185c5533a3bb91  audit/last_cut.cpp
+644375657596359569eb752a3dc72ad25437d79e5aa0498f2bf113e8f0bc8831  audit/last_cut_small.py
+e01fc437601bd113e8c0ad8423a44f6bacabb7aed7e4189415d6bf899adfcd74  audit/perimeter.py
+7fe07c16b2fc7a357c9bc1639d55ddef7c1286a91916bf42861f90549c8c0001  audit/sector15/eight.txt
+fed89d0cc520b17c67a9e2ce876e9a2835daf779390d28c4253361b5c84a539d  audit/geometry.py
+8bed649e1324b19c5ca5e3d1938343749a3e528d692d312f2a8085b27a4fad7b  index/AuditAll.lean
+d2a90ef44c72bd8b2809475b8915d27f41194ee8a02011c56a4200fbe907dc77  index/Claims.lean
+42049ce294867654343dbbfa37c96d3d6e953a16d2dcb875d3242266da2951c6  index/papers-zh.csv
+f8f01305ed259e078e868d54e44eebd38a623fe76b87c12dbf921fb629c44d05  index/matched.tsv
+d7595a3526fe70fe7f5b94ccb6b585f09d9e11af12b241d32d782b9e518c9250  src/Plus.lean
+15782426e18772dd08e99d161665bfb8e185426f2941fab66d0a48c5d88bce9d  src/Poly.lean
+4b0cda1bcc7faf4dc3c974d652ba6baba3e7161943d67ac8fc8361a01d98fbbf  verify.sh

@@ -1,0 +1,262 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[left=23mm,right=23mm,top=24mm,bottom=23mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor,fancyhdr,tikz}
+\usepackage[T1]{fontenc}
+\usepackage[expansion=false]{microtype}
+\usepackage[bookmarks=false,hidelinks]{hyperref}
+\hypersetup{pdftitle={All arithmetic requests for seven tiles},pdfauthor={Hexagon Studies, private supplement}}
+\definecolor{fog}{HTML}{D6E5E4}\definecolor{clay}{HTML}{EB9D59}
+\definecolor{sand}{HTML}{F7E6C6}\definecolor{leaf}{HTML}{5AB887}
+\definecolor{water}{HTML}{5DA8E0}
+\definecolor{ink}{HTML}{183346}\definecolor{sea}{HTML}{006A61}
+\definecolor{warn}{HTML}{964A1F}\definecolor{shade}{HTML}{ECF5F1}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{sea} HEXAGON STUDIES \quad / \quad STUDY 01}
+\fancyhead[R]{\small\sffamily\color{ink} SUPPLEMENT \quad / \quad 19 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{warn} Private review \quad / \quad 4492-module edition}
+\fancyfoot[R]{\small\sffamily\bfseries\color{sea}\thepage\quad / \quad 8}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}\linespread{1.15}
+\newcommand{\head}[1]{\par{\Large\sffamily\bfseries\color{ink}#1\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\large\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\R}{\mathbb Z_{(p)}}
+\newcommand{\dx}{d_x}\newcommand{\dz}{d_z}
+\newcommand{\entry}[1]{\par\vfill{\color{sea}\hrule}\vspace{4pt}{\footnotesize\sffamily\color{sea} Lean 4.28.0 \quad #1\par}}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\newcommand{\boxx}{\mathcal{R}}
+\newcommand{\cf}[1]{{\color{sea}\bfseries #1}}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\raggedbottom
+\begin{document}
+\color{ink}
+\head{All arithmetic requests for seven tiles}
+{\large\sffamily\color{sea}Study 01 \quad / \quad A fixed table and a smaller eight-tile task}\par
+\smallskip
+We consider a regular hexagon of positive integral side, cut along triangular lattice lines into at least two convex lattice polygons. The pieces have equal area and no two are congruent, even under reflection. Previous kernel proofs exclude orders two through six and exhibit order nine. This note concerns the two intermediate orders.
+
+\sub{Arithmetic coverage theorem}
+For every index in the seven-tile request list, a fixed table returns an entry whose ordered area system has no rational solution satisfying its strict constraint, if present. All $1{,}304$ indices are covered. The $160$ outstanding cases in the previous edition now have kernel proofs. No outside arithmetic table occurs in the seven-tile implication.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.29}
+\begin{tabular}{lrrrr}
+\hline
+Order & Requested & Earlier & Current & Open\\
+\hline
+Seven & 1,304 & 1,144 & \cf{1,304} & \cf{0}\\
+Eight & 15,056 & 7,369 & 8,930 & 6,126\\
+\hline
+Both & 16,360 & 8,513 & \cf{10,234} & 6,126\\
+\hline
+\end{tabular}
+\end{center}
+
+\sub{The distinction that matters}
+An arithmetic proof answers a question attached to a branch of a geometric argument. To exclude order seven outright one must also establish in the kernel that every required direction table has a matching witness. The compiled replay covers all $21{,}866$ seven-tile tables. The corresponding kernel implication still takes the geometric check as a hypothesis.
+
+The request lists are explicit Lean objects. A separate audit reads the geometric traces and compares their distinct leaf indices with those lists. The counts refer to this specific archive and traversal.
+
+\entry{\id{Close105.covers7}, \id{Close105.seven}, \id{Close105.exactGap}}
+\newpage
+
+\head{How one projection shifts a whole polynomial}
+Consider one of the new systems $P$ with projection $X_v$. A dictionary assigns a monomial $m_i$ to each column $i$. For a finite integer list $a$ and a radix $B=2^s$, write
+\[
+  W(a)=\sum_i a_i B^i,\qquad L_x(a)=\sum_i a_i m_i(x).
+\]
+A stored pair $(W,M)$ certifies an evaluation when $M<B$. It then represents a list with $|a_i|\le M$ and $W(a)=W$. If $W=0$, reduction modulo $B$ forces $a_0=0$. Dividing by $B$ and repeating forces every digit to vanish. Signed digits cause no problem for this zero test.
+
+\sub{A second meaning for the same digits}
+Arrange columns into runs by holding the exponents of all variables except $X_v$ fixed. Only use an input column $i$ if the dictionary confirms $m_{i+1}=X_vm_i$. An example is
+\[
+  1,\ X_v,\ X_v^2,\ \ldots\qquad
+  X_u,\ X_u X_v,\ X_u X_v^2,\ \ldots
+\]
+where a run may end at any exponent. Crossing a run boundary requires its own successful equality check. On admitted columns, prepending a zero digit represents multiplication by $X_v$ and preserves the coefficient bound. Thus
+\[
+  (W,M)\longmapsto(BW,M)
+  \quad\hbox{represents}\quad y\longmapsto x_v y.
+\]
+
+\sub{Closure under linear combinations}
+For $a\in\mathbb Z$ use $(aW+W',|a|M+M')$. The shift commutes with this operation. Failure of an index test assigns the bound $B$. A nonzero multiplier carries that bound forward, so the strict test rejects the result. A zero multiplier discards the term. The proof covers arbitrary proposed dictionaries.
+
+\entry{\id{Chain105.dualSlot}, \id{Chain105.dualBlend}, \id{Chain105.combineOk}}
+\newpage
+
+\head{Horner evaluation and exact arithmetic}
+Write $G$ for a product of univariate factors certified to have no rational root. A Horner step changes the partial value $t$ into $c+x_vt$. The current numerator $q$ and nonzero denominator $d$ satisfy $q(x)=dt$ at any common zero $x$ of $P$.
+
+\sub{The step checked by Lean}
+Let $q',d'$ be proposed successors. The cache contains polynomials $R_j$ that vanish at every such $x$. For integers $a,b,\lambda_j$ the checker requires
+\[
+ \begin{split}
+  b&\ne0,\qquad d'\ne0,\qquad bd'=ad,\\
+  0&=-bq'+a(cd+X_vq)+\sum_j \lambda_j R_j .
+ \end{split}
+\]
+The second line is checked by the bounded integer zero test. Evaluation gives $bq'(x)=ad(c+x_vt)$. Cancelling $b$ proves the new invariant. The initial pair is $(0,1)$, and the final numerator must vanish with its bound below the radix. This would give $G(x_v)=0$, a contradiction.
+
+\sub{Two implementations, one acceptance predicate}
+In the faster evaluator the triple $(p,n,M)$ stands for $(p-n,M)$. Multiplication by a negative scalar swaps the positive and negative contributions. A shift by $s$ bits acts on both. Lean proves that translating each operation agrees with the signed calculation. The proof covers row lookup, row installation, accumulation and every Horner stage, including failure cases.
+
+The theorem \id{L105.checkEq} quantifies over every entry and plan. The $160$ seven-tile proofs include 66 checked by the earlier evaluator and 94 by the new one. Each accepted proposition is reduced by the Lean kernel. A separate control changes nine parts of a valid witness one at a time. All nine changes are rejected.
+
+\entry{\id{Chain105.stepOk}, \id{L105.rowsEq}, \id{L105.checkEq}, \id{L105.excludes}}
+\newpage
+
+\head{Two ways to handle a linear factor}
+A projection polynomial may have a rational root even if the simultaneous equations do not. This matters when one tries to exclude an entire family by keeping only five equations. We give two outcomes from the current eight-tile batch.
+
+\sub{A factor that can be removed}
+Twelve records admit a common five-variable reduction. An initial elimination gave a factor $8T+1$. Continuing the row computation through a seventeenth derived row gives an independent consequence $g(T)=0$, with $T$ the fifth coordinate. In increasing degree, the coefficients of $g$ are
+\[
+\begin{aligned}
+ (&1229589,-6628974,4145457,30268256,-56469908,\\
+  &1602432,79268544,-84046080,37996608,\\
+  &-7949312,622592).
+\end{aligned}
+\]
+Here $8^{10}g(-1/8)=2{,}201{,}573{,}514{,}276{,}864$. The new consequence rules out that candidate directly.
+
+\sub{An independent check modulo 23}
+For $t=0,\ldots,22$ the residues of $g(t)$ in order are
+\[
+\begin{gathered}
+ 9,12,9,1,17,8,17,17,7,8,16,12,\\
+ 20,2,17,9,3,9,3,5,15,10,4 .
+\end{gathered}
+\]
+All are nonzero. If $T=u/v$ is in lowest terms and $23\mid v$, then $v^{10}g(u/v)$ reduces to $5u^{10}\ne0$ modulo $23$. For $23\nmid v$ the list applies. This excludes every rational $T$.
+
+The kernel checks the shorter proof and its substitutions against the same ordered equations as the twelve full-system proofs. They contribute twelve distinct keys to the count.
+
+\entry{\id{Pack104.AlternateFive.verified}, \id{Close105.compareTwelve}, \id{Close105.byFive}}
+\newpage
+\head{Two five-row systems with rational points}
+The other two records show why the choice of subsystem is important. Number the seven archived equations $0,\ldots,6$ and append row $7$, the negative of their sum. The following are rational points in the original variable coordinates. Each list gives \emph{exactly} the rows that vanish there.
+
+\sub{Archive index 1763}
+\[
+ x=\frac1{80}(43,31,5,-43,0,-5,0).
+\]
+\begin{center}
+\begin{tikzpicture}[x=1.12cm,y=1cm]
+\foreach \x in {0,...,7} {
+  \fill[fog] (\x,0) rectangle ++(.88,.71);
+  \node[ink] at (\x+.44,.35) {\x}; }
+\foreach \x in {0,1,2,5,6} {
+  \fill[sea] (\x,0) rectangle ++(.88,.71);
+  \node[white] at (\x+.44,.35) {\x}; }
+\end{tikzpicture}
+\end{center}
+
+\sub{Archive index 9707}
+\[
+ x=\frac1{80}(43,31,5,-43,5,0,0).
+\]
+\begin{center}
+\begin{tikzpicture}[x=1.12cm,y=1cm]
+\foreach \x in {0,...,7} {
+  \fill[fog] (\x,0) rectangle ++(.88,.71);
+  \node[ink] at (\x+.44,.35) {\x}; }
+\foreach \x in {0,1,2,6,7} {
+  \fill[sea] (\x,0) rectangle ++(.88,.71);
+  \node[white] at (\x+.44,.35) {\x}; }
+\end{tikzpicture}
+
+{\small\sffamily\color{sea}Dark cells mark zero residuals. Light cells mark nonzero residuals.}
+\end{center}
+
+\sub{What the points prove}
+For each key, the five selected area equations have a rational solution. No argument using only those equations can exclude all rational solutions. In both cases a separate certificate for the complete ordered system proves that no simultaneous solution exists. These points therefore do not produce dissections.
+
+The kernel computes the zero rows from the original records. Together with the twelve alternative proofs on the preceding page, the two indices account for exactly fourteen exceptional entries in the first eight-tile batch.
+
+\entry{\id{Close105.firstCut}, \id{Close105.secondCut}, \id{Close105.splitFourteen}}
+\newpage
+
+\head{Transferring a proof to several records}
+Let $P_0,\ldots,P_6$ be the ordered area polynomials of an eight-tile system. Append $P_7=-\sum_{i<7}P_i$. A common zero of the original equations annihilates all eight. Hence any selected subset without a rational zero excludes the original system.
+
+\sub{Affine substitution}
+Choose a smaller system $Q_1,\ldots,Q_d$ with a proved exclusion and an affine map $y=Ax+b$. For a proposed selection $S_1,\ldots,S_d$, verify the ordered polynomial identities
+\[
+                 Q_i(Ax+b)=S_i(x)\qquad(1\le i\le d).
+\]
+At a rational common zero $x$ of the original equations these identities produce a rational common zero $y$ of $Q$. This gives a contradiction. The implication uses only the forward map and holds for rectangular and singular matrices.
+
+\sub{Where the new keys come from}
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{lrr}
+\hline
+Route & New keys & Leaf visits\\
+\hline
+Seven, full equations & 160 & 400\\
+Eight, five-variable systems & 971 & 2,197\\
+Eight, full equations in the first batch & 14 & 38\\
+Eight, frequent requests & 77 & 1,078\\
+Eight, six-variable systems & 499 & 1,151\\
+\hline
+Total & \cf{1,721} & \cf{4,864}\\
+\hline
+\end{tabular}
+\end{center}
+
+The two transferred families use $550$ and $160$ smaller systems, respectively. The audit expands 1,084 affine substitutions and reconstructs the original ordering, including 1,117 uses of the dependent area row. The twelve alternative proofs are excluded from these totals. The selection of the new six-variable systems was guided by certificate size. The remaining list is an exact set difference.
+
+\entry{\id{Pack104.family}, \id{Pack104.registerOk}, \id{Close105.BatchRows.verified}}
+\newpage
+
+\head{From certified entries to a fixed table}
+Each archive index $i$ is represented by bit $i$ of a natural number. A verified census checks the length of a key list, absence of repetition and equivalence between membership and the corresponding bit. Combining two censuses requires a proof that their bitwise intersection vanishes.
+
+\sub{Availability as well as safety}
+A table can answer only with valid exclusions and still be empty. To rule this out for order seven, the proof produces an actual entry for each requested index. With $D_7$ the fixed lookup and $K_7$ the verified list, the assertion is
+\[
+ \forall i\in K_7\ \exists e\quad
+ D_7(i)=\operatorname{some}(e)
+ \quad\land\quad
+ \forall x\ \neg\operatorname{Solution}(e,x).
+\]
+The seven-tile table retains $5{,}422$ records to reuse earlier verified collections. Only $1{,}304$ distinct keys are requested at this order. The fixed lookup can be checked independently of the larger eight-tile collection.
+
+\sub{Removing witnesses after verification}
+The geometric matcher reads the ordered variables, equations, projection and strict constraint. For a proved matrix record the reduction instructions and univariate factors may be removed. The equality of lookups after this operation and the preservation of the exclusion are proved separately. The packed archive reader checks the resulting geometry fields against the original file.
+
+The combined table contains 10,254 certified entries. Exactly twenty are outside both request lists. For each index, membership in the remaining list is equivalent to being requested and absent from the combined table. In particular, all 6,126 remaining entries belong to order eight. Nothing is inferred about their mathematical difficulty from the fact that they are absent.
+
+\entry{\id{Close105.compactLookup}, \id{Close105.covers7}, \id{Close105.exactGap}}
+\newpage
+
+\head{The remaining minimum theorem}
+A table may use several arithmetic branches and a key may be visited many times. We counted every visit by reading the two original trace streams. A table in the final column below has a certified entry for every arithmetic branch it visits.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{lrrr}
+\hline
+Order & Visits covered & Tables using keys & All keys present\\
+\hline
+Seven & 4,459 / 4,459 & 4,388 & 4,388\\
+Eight & 21,237 / 36,893 & 35,993 & 20,622\\
+\hline
+Both & 25,696 / 41,352 & 40,381 & 25,010\\
+\hline
+\end{tabular}
+\end{center}
+
+\sub{Three hypotheses remain}
+The theorem \id{Close105.minimum} takes an arithmetic obligation on the explicit remaining eight-tile list and two geometric checks. The seven-tile check uses the fixed table. The eight-tile check uses a table that consults the outside data only for those 6,126 indices. Geometric matching must establish that the equations apply to the actual branches.
+
+Under these hypotheses, every attainable order is at least nine and order nine is attainable. The side-$504$ construction and the exclusions through order six are already unconditional. Establishing the least side for nine tiles is a separate question.
+
+\sub{Reproduction and scope}
+The compiled Lean driver replayed $18+180$ representative disks, covering $21{,}866+503{,}953$ direction tables. The kernel has $65$ individual table exclusions and the general implications. The full geometric checks are still open. The private package contains the sources, exact inputs, the declaration audit and both replay logs.
+
+{\small CazzoKenny directed the project and contributed the side-$504$ lead. GPT-6.3 Astra assisted with computation, Lean formalization and drafting. GPT-6.2 Sol contributed discussion and reading support.}
+
+\entry{\id{Close105.exactBank}, \id{Close105.minimum}, \id{Close105.pointwise}}
+\end{document}

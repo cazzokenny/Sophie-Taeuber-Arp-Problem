@@ -1,0 +1,17 @@
+18C 3 6 distinct sliced coordinate layouts checked
+18C 4 21 distinct sliced coordinate layouts checked
+18C 5 86 distinct sliced coordinate layouts checked
+18C 6 362 distinct sliced coordinate layouts checked
+18D 16240 corner side/prime tests including negative exponents
+18B minimum 139. Project exponents 134 -134 1
+18A construction only. 268 levels and 66 pairs after removing the four specified strips
+18E 8217924 component sizes checked for both orientations. Independent strip recursion through 250.
+18A 254744 y area, convexity, P projection, 5 positions, 132 residual widths pass
+18A 289779 x area, convexity, P projection, 5 positions, 132 residual widths pass
+18A 716677 y area, convexity, P projection, 5 positions, 132 residual widths pass
+18A 833152 x area, convexity, P projection, 5 positions, 132 residual widths pass
+18A 1198076 x area, convexity, P projection, 5 positions, 132 residual widths pass
+18A 1575863 y area, convexity, P projection, 5 positions, 132 residual widths pass
+18A 1657303 x area, convexity, P projection, 5 positions, 132 residual widths pass
+18A 1692338 x area, convexity, P projection, 5 positions, 132 residual widths pass
+18 section 6. Eight rescales and 24 signed boundary sums including the smallest formal test.

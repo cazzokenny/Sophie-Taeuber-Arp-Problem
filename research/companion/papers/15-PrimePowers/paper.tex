@@ -1,0 +1,327 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=182mm,paperheight=248mm,left=16mm,right=16mm,top=18mm,bottom=18mm]{geometry}
+\usepackage[no-math]{fontspec}\usepackage{amsmath,amssymb,graphicx,xcolor}
+\usepackage{fancyhdr}
+\setsansfont{Latin Modern Sans}
+\setmainfont{Latin Modern Roman}
+\definecolor{navy}{HTML}{173653}
+\definecolor{teal}{HTML}{056B62}
+\definecolor{ink}{HTML}{192D3F}
+\definecolor{muted}{HTML}{4F6473}
+\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}
+\setlength{\headheight}{20pt}\addtolength{\topmargin}{-6pt}\setlength{\headsep}{9pt}
+\setlength{\footskip}{24pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\bfseries\color{teal}\fontsize{8}{9}\selectfont HEXAGON PARTITIONS  /  THE NARROW SECTOR}
+\fancyhead[R]{\sffamily\color{muted}\fontsize{8}{9}\selectfont STUDY 15\quad /\quad 14 DEC 2026}
+\fancyfoot[L]{\sffamily\color{muted}\fontsize{8.5}{10}\selectfont CazzoKenny\quad /\quad Sophie Taeuber-Arp problem}
+\fancyfoot[R]{\sffamily\bfseries\color{navy}\small\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{teal}\leaders\hrule height 0.6pt\hfill}}
+\newcommand{\head}[1]{\par{\sffamily\bfseries\color{navy}\fontsize{17}{20}\selectfont #1\par}\vspace{2pt}}
+\newcommand{\key}[1]{{\sffamily\bfseries\color{teal}#1}\enspace}
+\newcommand{\captext}[1]{{\sffamily\color{muted}\fontsize{9.3}{11.3}\selectfont #1\par}}
+\newcommand{\fin}{\hfill\ensuremath{\square}}
+\newcommand{\val}{\nu_2}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\RR}{\mathcal R}
+\emergencystretch=1.5em
+\raggedbottom
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\art}[2]{\par\centerline{\includegraphics[width=#1\linewidth]{#2.pdf}}}
+\newcommand{\base}{\mathcal{B}}
+\newcommand{\sect}[1]{\par\vspace{2pt}{\sffamily\color{navy}\bfseries\large #1\par}}
+\begin{document}\color{ink}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{3pt}
+\special{pdf:docinfo << /Title (Prime-power dilations and local perfect partitions in eight hexagon cycles) /Subject (A necessary scale for avoiding congruent tiles) >>}
+\newcommand{\pp}{119\,989\,756\,886\,297}
+\newcommand{\XX}{6\,000\,000\,000\,000}
+\newcommand{\NN}{2\,879\,754\,264\,695\,600\,474\,040\,784\,576}
+\newcommand{\F}{\mathbb F}
+\newcommand{\pr}{\mathop{\rm ord}}
+\newcommand{\sk}{\vspace{3pt}}
+{\sffamily\bfseries\color{navy}\fontsize{21}{24}\selectfont Prime-power dilations and local perfect\\partitions in eight hexagon cycles\par}
+\vspace{4pt}
+Can a change of scale prevent repeated shapes in an equal-area subdivision? For the eight cycles from [1], multiplying the minimum admissible side by any power of a single prime still forces a repetition within the thinnest sector. Yet each of the eight can accommodate a perfectly tiled subregion of weight 139 at a suitable scale.
+
+\art{.97}{inset}
+\captext{Left, the eighth cycle with its thinnest sector marked in orange. Right, a reachable box in that sector, enlarged and reoriented. This separate three-tile example is drawn to scale. Its trapezoid, parallelogram and pentagon have exactly equal areas. See §9.}
+
+\sect{Results}
+The target prime is $P=\pp$. In each cycle the marked sector is to be divided into $k$ tiles of area $1/P$ of the whole hexagon. The allowed lattice side lengths for this refinement with repetitions are $N=4PkS$, $S$ a positive integer.
+
+\key{1 \enspace Scale.} For a perfect recursive refinement of this sector one needs
+\[
+ \boxed{\quad N\ \ge\ \NN.\quad}
+\]
+Even above that bound, $S$ must have at least two distinct prime divisors smaller than $k$. A sharper condition uses $\gcd(S,(k-1)!)$ in §6.
+
+\key{2 \enspace Cut structure.} A perfect sector requires at least two steps when counting full Ys and chords parallel to the bases of a trapezoid together. With at most one such step, the maximum number of distinct shapes over all scales is exactly $k-1$. For $k=1\,692\,338$ this gives $1\,692\,337$ shapes.
+
+\key{3 \enspace Constructions.} In each cycle we construct a recursive equal-area subdivision of the entire marked sector. A box of 139 tiles has pairwise distinct shapes, each of which occurs only once in the sector. Some tiles outside this box repeat.
+
+\vfill
+\captext{Computer-assisted research draft. The scale and cut obstructions require recursion only in the marked sector. Neither the existence nor the impossibility of a perfect refinement at all scales is proved here.}
+\newpage
+\linespread{1.11}\selectfont\setlength{\parskip}{5pt}
+\head{1\quad The eight inputs and the local question}
+Use coordinates in a unit basis at $60^\circ$, measuring area by the determinant in that basis. Permitted lines have $x$, $y$ or $x+y$ constant. The regular grid hexagon of side $N$ has coordinate area $3N^2$. Each unit tile must have area $3N^2/P$.
+
+A \emph{cycle} has an interior grid hexagon with a spoke from each corner to the outer boundary, forming three $120^\circ$ angles at the corner. In [1] the seven regions were required to have positive integral weights in units of one tile. Subject also to recursive divisibility of the minimum-depth sector, the surviving prime is $P$ and there are eight layouts up to similarity and reflection. We use that classification only to identify the eight inputs. Our local results can be checked for these trapezoids independently.
+
+\key{Normalized form.} With outer side one, write $A=3/P$. The sector of weight $k$ is
+\[
+ T(u,r)=\{0\le x\le u,\ 0\le y\le r-x\},\qquad
+ u=12k/P,\qquad r=1/4+u/2.
+\]
+Its parallel bases have lengths $r,r-u$ and both legs have length $u$, which we call the height in lattice units. Its area is $u(r-u/2)=kA$. Set $K=1\,692\,338$. The eight weights are
+\begin{center}
+\begingroup\renewcommand{\arraystretch}{1.15}\begin{tabular}{rrrr}
+$254\,744$&$289\,779$&$716\,677$&$833\,152$\\
+$1\,198\,076$&$1\,575\,863$&$1\,657\,303$&$1\,692\,338$
+\end{tabular}\endgroup
+\end{center}
+Every one satisfies $24k^2<P$. The integer depth vectors in \texttt{eight.txt} at side $4P$ are rechecked directly against the seven polygons. In particular their least common normalized denominator is $4P$.
+
+\key{Recursive rule.} Each step acts on a single current region. Draw a grid chord or a full Y, consisting of three grid rays $120^\circ$ apart from an interior point to the boundary. Every vertex must lie on the lattice after dilation to $N$. Every child must have positive integral weight. A perfect subdivision has no two congruent tiles, even under reflection.
+
+\art{.96}{moves}
+\captext{A side cut, a third-direction chord in a box, a full Y, and a base-parallel chord in a trapezoid. We count the last two types together in Result 2. A box means a grid parallelogram.}
+\newpage
+\begingroup\linespread{1.045}\selectfont\setlength{\parskip}{3pt}
+\head{2\quad Where distinct shapes first become possible}
+For the moment take $N=4PkS$ with $S$ integral. Any rational construction can be dilated to such a side. Put $R=kS$. In lattice coordinates the unit area and the height of the sector are
+\[
+ L=48P R^2,\qquad W=48kR,\qquad W^2<2L.
+\]
+No child can be triangular. Its squared side would be $2jL$ with $0<j<P$, of odd $P$-valuation. Call a full Y or a base-parallel chord of a trapezoid a \emph{counted step}.
+
+\key{Before a counted step.} A leg-parallel cut of a trapezoid peels a box and leaves a trapezoid of the same height. The other possibility would cut off a triangle. A box admits side cuts. A chord in its third direction, if admissible, produces two trapezoids of the same height, equal to its shorter side.
+
+A box of weight at least two cannot be refined perfectly with zero counted steps. With side cuts alone a deepest split gives two congruent units. Otherwise take the first third-direction chord in some branch. In both trapezoids follow the trapezoid child until weight one. Equal height and equal area fix both bases, giving a pair. In a perfectly refined trapezoid with zero counted steps, any peeled box must therefore be a unit. Two such units would be congruent, so its weight is at most two.
+
+\key{Box dimensions.} From the original sector the peeled boxes have sides $W$ and $mSP$, where $m<k$ is the box weight. Following side cuts to a descendant of weight $m$ (using $m$ now for the current weight), its dimensions are
+\[
+ x=48R z\le W,\qquad y=RPm/z\le RP,\qquad
+ z=k\prod_{\ell}\frac{m'_\ell}{m_\ell}. \tag{1}
+\]
+The product is over cuts which shorten $x$, with parent and retained weights $m_\ell,m'_\ell$. Thus $z$ is a unit at $P$. If $m\ge2$, then $x^2<2L\le xy$ so $x<y$.
+
+\key{Which step to test.} For a perfect sector of weight $k>2$ at least one counted step occurs. Follow a branch down to such a step before any earlier counted step on it. It is either in a box as in (1), or in a trapezoid of height $x$ arising from a third-direction chord or from the original sector. If a leg cut returns us to a box, its width is still $x$ and its other side changes by the ratio of weights relative to the original box. This still gives (1). For a step on the original trapezoid chain, simply put $x=W,\ z=k$ and $m$ equal to its current weight.
+\par
+\key{Exactly one repeated pair.} At $S=(k-1)!$ peel one box of weight $k-1$, leaving one unit trapezoid. Alternate the two directions of unit strips in the box down to weight two, then bisect it. All denominators clear since each parent weight occurs once. The two side directions have different $P$-valuations throughout by (1), so a congruence must match lengths in corresponding directions. For a strip cut at weight $m\ge3$, the next cut shortens its full side direction. Every later unit therefore has strictly smaller length in that direction. Only the last two units coincide in shape. This attains $k-1$ shapes. Section 8 proves optimality even if one counted step is allowed.\par\endgroup
+\newpage
+\head{3\quad How much of the scale can a cut use?}
+For a rational $f$, write $\nu_q(f)$ for its exponent at a prime $q$. If $z=\alpha/\beta$ in lowest terms, (1) shows
+\[
+ \alpha\beta\mid k(k-1)! .
+\]
+Indeed for each $q$ the absolute exponent is at most $\nu_q(k)+\nu_q((k-1)!)$. Each positive weight less than $k$ occurs at most once as a parent of a width change and at most once as a retained child. All weights decrease strictly. A common denominator of $z,1/z$ is $\alpha\beta$.
+
+\key{A full Y.} In a box of sides $w,v$ choose the rays $(1,0),(-1,1),(0,-1)$ by a half-turn. For apex $(s,t)$ with $s+t>v$, apply $(x',y')\mapsto(v-y',w-x')$ and swap sides. Now $s+t\le v$. The two relevant areas are
+\[
+ (w-s)t=iL,\qquad s(2t+s)=2jL,\qquad i,j>0,\quad i+j\le k. \tag{2}
+\]
+If $w=y$ then $v=x$ and $s(2t+s)\le v^2<2L$. Thus $w=x$. In a trapezoid of height $x$, reflection in its axis permits the same choice of rays. For long base $r$, $t\le r-x$ gives (2) with $w=x$. Otherwise a sector has area $((r-t)^2-s^2)/2<x^2/2<L$.
+
+Let $b=y/P=Rm/z$ and $c=(x-s)/P$. Both are integers. Here $y=mL/x$ is the mean base in a trapezoid. It is integral since $x$ times the sum of the bases is even and $x$ is their difference. Now $P\mid y$ follows from (1). To see it for $c$, divide lengths by $R$, marking them by bars. Then $\bar x$ is a $P$-unit and the right sides of (2) have valuation one. A pole of $\bar s$ would force $\bar t$ to have positive valuation and contradict the second equation. If $\bar s$ has positive valuation then $\bar t$ has valuation one, again impossible. Thus $\bar s$ and $\bar t$ are units and $\nu_P(\bar x-\bar s)=1$.
+
+For $q\ne P$ the denominator of $\bar s$ has exponent at most that in $\beta$. Otherwise $\nu_q(\bar x-\bar s)=\nu_q(\bar s)<0$ and $\bar t$ is integral at $q$, contradicting (2). Thus both $b/R$ and $c/R$ have denominators dividing $\alpha\beta$. Set
+\[
+ G=\gcd(R,b,c),\quad U=R/G,\quad B=b/G,\quad C=c/G .
+\]
+The number $U$ is the least common denominator of $b/R,c/R$. Consequently
+\[
+ U\mid k\,\gcd(S,(k-1)!),\qquad P\nmid U. \tag{3}
+\]
+\newpage
+\head{4\quad Two large coprime factors for a Y}
+With the notation of §3 put $X=x/G,\ V=s/G,\ T=t/G$. Equations (1)--(2) give
+\[
+ XB=48mU^2,\quad V=X-PC,\quad T=48iU^2/C,\quad
+ V(2T+V)=96jP U^2.
+\]
+Also $B\le U$, $0<C<48kU/P$ and $\gcd(U,B,C)=1$. The scaled quantities $X,V,T$ can be rational.
+
+\key{Splitting the prime powers.} Take $q^e\Vert U$. If $q\nmid C$, then $\nu_q(T)\ge 2e$. The last product forces $\nu_q(V)>0$, and $X=V+PC$ is a unit at $q$. Consequently $q^{2e}\mid B$.
+
+If $q\mid C$, then $q\nmid B$, so $\nu_q(X)\ge2e$. If $f=\nu_q(C)<e$, we would have $\nu_q(V)=f$ and $\nu_q(T)\ge2e-f>f$. The last product would have valuation $2f<2e$, impossible. Thus $q^e\mid C$.
+
+Collecting the two groups gives
+\[
+ U=EF,\qquad \gcd(E,F)=1,\quad E^2\mid B,\quad F\mid C,\quad
+ F\ge E
+\]
+since $E^2\le B\le U$. Write $C=Fd$ and set $Z=dV/F$. Then
+\[
+ Z(Z+96iE^2)=96jP d^2 E^2.
+\]
+The monic equation makes $Z$ an integer. In fact $24E\mid Z$. At any prime $q$, if $2\nu_q(Z)<\nu_q(96)+2\nu_q(E)$, the left side has valuation $2\nu_q(Z)$, too small. Rounding up at 2 and 3 gives the claim.
+
+\key{A very large threshold.} With $Z=24E r$ the equation becomes
+\[
+ 6r(r+4iE)=jP d^2,\qquad
+ 0<r<2kd,\qquad 0<d<48kE/P.
+\]
+The bounds follow from $V<X\le48kU$ and the bound on $C$. Since $P$ divides one of the two positive factors, $P\le r+4iE$. Hence
+\[
+ E>\frac{P^2}{4kP+96k^2},\qquad
+ F\ge E\ge17\,725\,437,\qquad U\ge314\,191\,116\,840\,969.
+\]
+Thus a Y as the first counted step would require $S\ge185\,655\,063$ even for the most permissive of the eight weights. This condition alone already excludes $S$ a prime power since $U\mid kS$ and both coprime factors exceed $k$.
+\newpage
+\head{5\quad A chord parallel to the bases}
+Consider a trapezoid of height $x$ and weight $g\le k$ at the first counted step. Its base lengths in lattice coordinates are $gL/x\pm x/2$. Their sum, denoted $a_0P$, is $2gRP/z$. After a third-direction chord each base is at most $RP$ by (1), and subsequent leg cuts only shorten the bases. In the original sector the long base starts at $RP+W/2$ and the sum starts at $2RP$.
+
+Divide lengths by $R$. The two normalized bases have opposite residues modulo $P$, each nonzero, since their difference is $48z$. The new parallel cross section has squared length differing from the square of either base by an integer multiple of $96P$ in these units. Thus its residue agrees with precisely one end. The distance to that end, denoted $c_0P$ in lattice coordinates, has normalized length divisible by $P$ in the valuation sense. The remaining child has height $x-c_0P$ and its two bases sum to $b_0P$. All $a_0,b_0,c_0$ are positive integers, with
+\[
+ c_0=|a_0-b_0|,\qquad 0<c_0<x/P.
+\]
+For the original sector we can initially allow $b_0\le 2R+W/P$.
+
+\key{Denominators.} Both normalized end lengths are $24z+gP/z$ or $-24z+gP/z$. Away from $P$, multiplying the cross section by $\alpha\beta$ makes its square integral by the area difference, hence makes it integral. The two sums and the distance divided by $RP$ therefore have denominators dividing $\alpha\beta$. Take
+\[
+ G=\gcd(R,a_0,b_0),\quad U=R/G,\quad a=a_0/G,\quad b=b_0/G,\quad c=c_0/G.
+\]
+Then $\gcd(U,a,b)=1$ and (3) holds again. If $h$ is the weight of the remaining child, $x=96gR^2/a_0$ and $x-c_0P=96hR^2/b_0$. Subtraction yields
+\[
+ 96U^2(gb-ha)=Pabc,\qquad 1\le h<g,\qquad 2gU\le ka. \tag{4}
+\]
+
+\key{The original trapezoid.} For $z=k$ the denominator bound gives $U\mid k$. By (4), $P\mid gb-ha$ and $0<gb-ha\le k(2+48k/P)U<P$. This excludes a base cut at every stage of the original trapezoid chain. Section 4 excludes its Ys. Therefore that chain always reaches a unit of the original height. From here on $g<k$ and $a,b\le2U$.
+\newpage
+\head{6\quad From three factors to a scale bound}
+The unit trapezoid on the original chain has long base $1/(4k)+6k/P$ at outer side one. The cycle itself needs side $4Ps$ with $s$ an integer. The terminal base has lattice length $Ps/k+24ks$, so $k\mid s$. This proves the form $N=4PkS$ used above. The argument applies after any preliminary dilation since the terminal lengths scale back with the given cut tree. Conversely, straight strips of unit area can be peeled at every such size.
+
+\key{Arithmetic of a base cut.} The prime $P$ is coprime to $U$. By (4), $U^2\mid abc$. For a prime dividing $U$ at most one of $a,b,c$ can vanish modulo that prime, since $c=|a-b|$ and $\gcd(U,a,b)=1$. Thus for pairwise coprime $u,v,w$,
+\[
+ U=uvw,\qquad a=A_1u^2,\qquad b=B_1v^2,\qquad c=C_1w^2.
+\]
+All three coefficients are positive integers. We require
+\begin{align*}
+ a,b&\le2U,\quad 0<c=|a-b|<48KU/P,\quad \gcd(U,a,b)=1,\\
+ gb-ha&=P A_1B_1C_1/96,\quad 1\le h<g<K,\quad 2gU\le Ka. \tag{5}
+\end{align*}
+
+\key{Finite lemma.} There are no such data for $U\le X_0=\XX$. Section 7 gives the exhaustive algorithm and §10 the check counts. The lemma uses the largest weight $K$ throughout, so one calculation covers all eight inputs.
+
+\key{Conclusions.} A perfect refinement needs a counted step by §2. For its first such step, (3), §4 and the finite lemma imply
+\[
+ \boxed{\quad k\,\gcd(S,(k-1)!)>\XX.\quad} \tag{6}
+\]
+In the base case $u,v,w\le\sqrt{2U}$. For every prime $q$, deleting the whole $q$-part of $U$ leaves at least $\sqrt{U/2}>\sqrt{3\cdot10^{12}}$. In the Y case the remaining factor is at least $17\,725\,437$. Thus $T=\gcd(S,(k-1)!)$ satisfies
+\[
+ k\, T/q^{\nu_q(T)}>\sqrt{3\cdot10^{12}}>K \qquad\text{for every prime }q.
+\]
+At least two distinct primes below $k$ must divide $S$. This proves the infinite family of exclusions. Taking the minimum of $4Pk(\lfloor X_0/k\rfloor+1)$ over the eight rows of §10 gives Result 1.\fin
+\newpage
+\begingroup\linespread{1.055}\selectfont\setlength{\parskip}{3pt}
+\head{7\quad Proof of the finite lemma}
+Write $D=\lfloor P/(48K)\rfloor=1\,477\,120$ and $X=X_0$. In the search only, interchange $(a,u)$ and $(b,v)$ if necessary so $u\ge v$. Test the weight conditions in both orders at the end. Abbreviate $A_1,B_1,C_1$ by $A,B,C$ in this section.
+
+Since $c<U/D$, $w\le\lfloor\sqrt{X/D}\rfloor=2015$ and $C\le M_0=\lfloor X/(Dw^2)\rfloor$. From $a,b\le 2U$,
+\[
+ A\le2w,\qquad AB\le4w^2,\qquad u\le2vw.
+\]
+Also $(A-B)v^2\le c<uvw/D$, so $B\ge\max(1,A-\lfloor2w^2/D\rfloor)$. Both $A,B$ are coprime to $w$. For $e=\gcd(A,B)$, $e\mid C$ and $e\mid gb-ha$. Thus
+\[
+ e\cdot96/\gcd(96,AB)\mid C,\qquad PABC<192KX.
+\]
+Indeed $C/e$ is integral and $96\mid AB(C/e)$ since $e\mid gb-ha$ and $\gcd(P,96)=1$. Use the least possible $C$ first. In particular if $w$ is even we need $M_0\ge32$ and if $3\mid w$ we need $M_0\ge3$.
+
+\key{A short interval.} Since $w^2\mid Au^2-Bv^2$ and $\gcd(v,w)=1$, enumerate every residue $\lambda$ modulo $w^2$ with $A\lambda^2=B\bmod w^2$. Write $u=\lambda v+w^2 n$. The fraction $n/v$ is reduced and $v\le\lfloor\sqrt{X/w}\rfloor$. Now
+\[
+ \left|u/v-\sqrt{B/A}\right|
+ =\frac{|Au^2-Bv^2|}{Av(u+v\sqrt{B/A})}<\frac{w}{AD}.
+\]
+For $F=2^{27}$ let $r=\lfloor F\sqrt{B/A}\rfloor$ and $\delta=\lceil Fw/(AD)\rceil$. It suffices to enumerate all reduced fractions of the stated denominator bound in the open interval
+\[
+ \frac{r-\delta-F\lambda}{Fw^2}<\frac n v<
+ \frac{r+1+\delta-F\lambda}{Fw^2}.
+\]
+
+\key{Exact iteration.} The Farey search starts with consecutive integers bracketing the left endpoint. It inserts mediants, batching successive moves to the same side by integer division, until the sum of denominators exceeds the bound. The brackets remain neighbours of determinant one. Any intermediate reduced fraction has denominator at least their sum. With neighbours $a'/b',c'/d'$ and order $M$, the next fraction is $(tc'-a')/(td'-b')$ for $t=\lfloor(M+b')/d'\rfloor$. This again has determinant one and satisfies the denominator conditions. The scan ends at the right endpoint.
+
+For each fraction reconstruct $u$ and check the bounds in (5), with $C=|a-b|/w^2$. Only integral $J=PABC/96$ can work, so $P\mid J$ and $2KU>J\ge P$. For either order proceed as follows. Solve $gb=J\bmod a$ by division by $\gcd(a,b)$ and inversion. Check all representatives $J/b<g\le\min(K-1,Ka/(2U))$ and require $1\le (gb-J)/a<g$. None works.\fin\par\endgroup
+
+\newpage
+\head{8\quad One counted step cannot suffice}
+This part is independent of the size search. Suppose a perfect subdivision uses only one counted step. By §5, the original trapezoid peels boxes of total weight $k-1$ and ends in one unit trapezoid. At most one of the boxes can have weight one, since they all have the same height. Every nonunit box needs a counted step by §2. Thus there is exactly one nonunit box, of weight $m_0=k-1$ or $k-2$.
+
+\key{Forced strip sequence.} Until a Y or a third-direction chord occurs, one side cut after another must peel a unit. Splitting into two nonunit boxes would require two counted steps. Repeating the same direction in succession would give congruent strips. Hence the cuts alternate. If a third-direction chord occurs, it makes two trapezoids of common height $x$. Any leg cut in them before the counted step can peel only a unit, since a nonunit box using the sole counted step would still leave two unit trapezoids of the same height unless a counted step also changed a trapezoid. Thus the sole counted step acts at the current width $x$.
+
+\art{.84}{peel}
+\captext{A schematic alternating sequence. The retained box is amber. At weight $m$ a cut shortening its first side multiplies that side by $(m-1)/m$. The other direction leaves that side unchanged.}
+
+\key{Only six possibilities.} Put $d=x^2/(2L)$, initially $24k^2/P$. For a Y the box child in (2) must have $i=1$. The trapezoid child has $j\in\{1,2\}$ by §2. Substituting $t=L/(x-s)$ and $\xi=s/x$ gives
+\[
+ d\,\xi^2(1-\xi)=j-(j+1)\xi,\qquad j=1,2. \tag{7}
+\]
+For a base cut both trapezoid children have weights $i,j\in\{1,2\}$. The square of the new section length, multiplied by $(x/L)^2$, requires
+\[
+ (d+i+j)^2-4id\quad\text{to be a rational square}. \tag{8}
+\]
+
+\key{Finite test without a scale bound.} Use primes $q>K$ different from $P$. The value of $d$ is a unit modulo $q$. The leading coefficient in (7) is a unit, so a rational root is integral there. It cannot reduce to 0 or 1. A rational square in (8) must reduce to a square, possibly zero. For each prime tabulate the allowable residues of $d$ for each of the six conditions. Intersect these tests over the primes for each position. Section 10 records the two runs. Both leave zero possibilities.\fin
+\newpage
+\head{9\quad Constructing a perfect box inside each sector}
+Return to outer side one and $A=3/P$. A rational construction becomes a lattice construction after clearing denominators. We first solve the local equations backwards.
+
+\key{The final Y.} Choose positive rational $z_0$ and put
+\[
+ s=12z_0/P,\qquad t=A/s-s/2,\qquad x=s+A/t,\qquad y=3A/x.
+\]
+Whenever $t>0$ and $s+t<y$, the Y at $(s,t)$ gives three units in this box by (2). They have three different shapes. The width normalized by $12/P$ is
+\[
+ \frac{P x}{12}=z_0\frac{2P-24z_0^2}{P-24z_0^2}. \tag{9}
+\]
+For the separate inset on page 1 we use $k=1\,692\,338$, $z_0=774\,396$. The successive box weights before the final 3 are
+\[
+ 653017,\ 645673,\ 385283,\ 383247,\ 33157,\ 33113,\ 10711,\ 10660.
+\]
+
+\key{The 139-tile boxes.} We chose 139 as a test size in view of the earlier examples in [2]. To reach the Y, peel 136 units alternately in a box of weight 139. Choose a parity $f$ and shorten the first side when the current weight has parity $f$. If the subbox begins at width $x_0$, its final width is
+\[
+ x=x_0\prod_{\substack{4\le j\le139\\ j\equiv f\bmod 2}}\frac{j-1}{j}.
+\]
+Equation (9) fixes the required $x_0$. The task is to reach that width from $12k/P$ by admissible cuts. Factor the required ratio as
+\[
+ \frac{P x_0}{12k}=\frac{m_1}{m_0}\frac{m_3}{m_2}\cdots\frac{m_{2r-1}}{m_{2r-2}},
+ \qquad k-1>m_0>m_1>\cdots>m_{2r-1}>139 .
+\]
+Peel a box of weight $m_0$ from the original trapezoid. Retain the indicated weights, shortening first the width, then the other side, alternately. The last cut to 139 preserves width. Every discarded box has positive integer weight.
+
+The factorization is the constructive step. We searched divisors of the reduced numerator and denominator in descending, interlacing order. The eight explicit sequences in \texttt{paths.txt} suffice to check the construction without repeating the search. For each, \texttt{blocks.py} constructs all 139 polygons, tests containment, strict convexity, directions, area, separation and distinct sorted side lengths.
+\newpage
+\head{10\quad Results and reproducibility}
+\begingroup\small\setlength{\tabcolsep}{6pt}\renewcommand{\arraystretch}{1.15}
+\begin{center}
+\begin{tabular}{rrrrrr}
+$k$ & Lower bound on $S$ & $z_0$ & $f$ & Pairs & Distinct shapes\\ \hline
+254\,744 &23\,553\,058& $1229/2$ &0&25&254\,719\\
+289\,779 &20\,705\,435& $8181$ &1&25&289\,754\\
+716\,677 &8\,371\,973& $2532$ &0&23&716\,654\\
+833\,152 &7\,201\,568& $31632$ &1&23&833\,129\\
+1\,198\,076 &5\,008\,030& $12864$ &1&23&1\,198\,053\\
+1\,575\,863 &3\,807\,438& $25266$ &0&21&1\,575\,842\\
+1\,657\,303 &3\,620\,340& $1657303/81$ &1&21&1\,657\,282\\
+1\,692\,338 &3\,545\,392& $31452$ &1&21&1\,692\,317
+\end{tabular}
+\end{center}\endgroup
+\captext{The second column is necessary for perfection by (6). The last two columns concern specific subdivisions with a perfect 139-tile box at a sufficiently large scale. They are not optimality bounds.}
+
+\key{Completing the sector.} Peel the remaining part of the initial trapezoid into one last box and a unit trapezoid. In this and each discarded box alternate unit strips until the last two units, necessarily congruent. The starting directions are recorded in \texttt{strips.txt}. This is a rational construction with finitely many cuts, so a common lattice scale exists. It may be much larger than the one for equal strips in \texttt{blocks.txt}.
+
+Each unit box is determined up to congruence by the sum of its side lengths, since their product is fixed. Reduce these sums modulo $2^{61}-1$, checking all required inverses. Distinct residues certify distinct shapes. Omitting one member of each last pair, all residues within a sector are different, including the 137 boxes in the featured patch. The two trapezoids have different heights and the pentagon is unique. This proves Result 3.
+
+\key{Computation.} For §7, \texttt{base.cpp} used $353\,918\,158$ coefficient pairs and $980\,289\,589$ residue classes, then visited $3\,094\,962\,371$ fractions. With $F=2^{22}$ the enlarged intervals gave $3\,131\,102\,659$ visits. Both runs reached $1\,449\,324$ ordered congruence tests with zero matches. These are counts with multiplicities. All square-root estimates are corrected by integer comparisons.
+
+For §8, \texttt{one.cpp} uses $32\,871\,648$ records, including both initial weights, both parities and every box weight down to two. The first 43 primes above $K$ suffice. The first 42 above $2\,000\,000$ also suffice. The companion archive includes code, inputs and expected outputs. The alternative runs cross-check the same algorithms.
+
+\vfill
+\begingroup\setlength{\parskip}{2pt}
+\captext{[1] \emph{A six-junction cycle in the regular hexagon and the single prime it admits}, project draft, 14 December 2026, §§9--15.}
+\captext{[2] \emph{Three cutting directions and two forced repetitions in recursive hexagon partitions}, project draft, 14 December 2026, §§4--6.}
+
+\endgroup
+\clearpage\input{review}\end{document}

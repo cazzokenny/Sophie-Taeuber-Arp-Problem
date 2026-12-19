@@ -1,0 +1,265 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[left=23mm,right=23mm,top=24mm,bottom=23mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor,fancyhdr,tikz}
+\usepackage[T1]{fontenc}
+\usepackage[expansion=false]{microtype}
+\usepackage[bookmarks=false,hidelinks]{hyperref}
+\hypersetup{pdftitle={From a hexagon dissection to eight four-cycles},pdfauthor={Hexagon Studies, private supplement}}
+\definecolor{fog}{HTML}{D6E5E4}\definecolor{clay}{HTML}{EB9D59}
+\definecolor{sand}{HTML}{F7E6C6}\definecolor{leaf}{HTML}{5AB887}
+\definecolor{water}{HTML}{5DA8E0}
+\definecolor{ink}{HTML}{183346}\definecolor{sea}{HTML}{006A61}
+\definecolor{warn}{HTML}{964A1F}\definecolor{shade}{HTML}{ECF5F1}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{sea} HEXAGON STUDIES \quad / \quad STUDIES 04 + 05}
+\fancyhead[R]{\small\sffamily\color{ink} SUPPLEMENT \quad / \quad 19 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{warn} Private review \quad / \quad 1500-module edition}
+\fancyfoot[R]{\small\sffamily\bfseries\color{sea}\thepage\quad / \quad 9}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\linespread{1.10}
+\newcommand{\head}[1]{\par{\Large\sffamily\bfseries\color{ink}#1\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\large\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\R}{\mathbb Z_{(p)}}
+\newcommand{\dx}{d_x}\newcommand{\dz}{d_z}
+\newcommand{\entry}[1]{\par\vfill{\color{sea}\hrule}\vspace{4pt}{\footnotesize\sffamily\color{sea} Lean 4.28.0 \quad #1\par}}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\newcommand{\boxx}{\mathcal{R}}
+\newcommand{\cf}[1]{{\color{sea}\bfseries #1}}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\raggedbottom
+\begin{document}
+\color{ink}
+\head{From a hexagon dissection to eight four-cycles}
+{\sffamily\color{sea}\large Weighted coarsenings in Studies 04 and 05}\par
+{\small Private verification supplement. The attribution records in the accompanying research collection are retained.}
+
+\sub{Question and scope}
+Use the integer triangular lattice, with the six directions of the hexagon. A perfect dissection has equal-area, pairwise noncongruent convex tiles. A coarsening combines whole tiles into convex regions. For $k=10,11,13,17$, can there be between two and five such regions?
+
+\textbf{Result of the combined verification.} There is no such coarsening in this model. The interface count after removing the outer boundary is consequently one at ten, at most two at eleven and thirteen, and at most three at seventeen. All conclusions are conditional on a perfect input dissection. Existence is a separate question.
+
+\sub{Where the proof stands}
+The 1417-module supplement excluded two through four regions. This supplement constructs the interface drawing, proves an exhaustive list of eight layouts, derives five area equations per layout and supplies a separate exact arithmetic check. All four values of $k$ use this same reduction.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.22}
+\begin{tabular}{rrrrr}
+\hline
+$k$ & Weights & All systems & Removed in Lean & Left in Lean\\\hline
+10&126&10,206&2,142&8,064\\
+11&210&17,010&3,570&13,440\\
+13&495&40,095&7,920&32,175\\
+17&1,820&147,420&30,940&116,480\\\hline
+Total&2,651&214,731&44,572&170,159\\\hline
+\end{tabular}
+\end{center}
+\textbf{Formal boundary.} The exact arithmetic program checks all 214,731 systems. Lean verifies the geometry and the rejection of all 21 returned records. It still needs a proof of candidate completeness for each entry of the remaining table. The three indexed statements keep their partial status.
+\entry{Ring65.finiteReduction \quad / \quad Ring65.tableTotal}
+\newpage
+
+\head{1 \quad Recovering the drawing}
+Write $H_s=\{(x,y)\mid |x|,|y|,|x+y|\le s\}$ with $s>0$. The basis vectors meet at $60^\circ$. In the grid model a cut separates adjacent unit triangles belonging to different tiles. The usual requirement of coverage with multiplicity one fixes the cut predicate from the tiles.
+
+\sub{From unit cuts to maximal segments}
+Mark a site if it is on the boundary or at least three cut rays leave it. At an unmarked interior site reached by a cut, the angular condition for convex tiles forces the opposite ray and excludes any other direction. Extend each unit cut in both directions to the first marked sites. The finite coordinate bounds guarantee termination. Reversal gives the same segment. Orient each segment using one designated direction per axis.
+
+Two maximal segments containing the same ray agree. A segment passing through an unmarked point cannot meet a different segment there. A segment with both ends on the boundary gives a chord. In the absence of a chord, every segment has at least one interior junction.
+
+\sub{Components after deleting the boundary}
+Each junction belongs to the equivalence class obtained by following segments between interior junctions. Attach the spokes to that class. The finite grid lets us list the classes without repetition. This constructs the embedded graph and its exact unit cuts. A shared boundary endpoint never connects two components.
+
+The proof also counts classes directly by walks on interior sites incident to cuts. A segment between junctions can be traversed by unit steps. Every active site can reach an incident junction. Conversely, a walk cannot change the owning component. The two lists of classes therefore have the same cardinality.
+
+\sub{Consequences for the small indices}
+For the four indices under consideration, the earlier chord and small-graph exclusions give $1+4n\le k$ for the number $n>0$ of components. Thus eleven already has at most two. Whenever $1+5n>k$, keeping one component gives a five-region coarsening with a four-cycle.
+\entry{Weave.atlas \quad / \quad Weave.countOfAtlas \quad / \quad Weave.excess}
+\newpage
+
+\head{2 \quad The eight layouts}
+Traverse the central face counterclockwise from its lower left vertex. The four letters give the outward directions at successive vertices. In the order $\mathrm{E,N,L,W,S,R}$ the direction vectors are
+\[
+ (1,0),\quad (0,1),\quad(-1,1),\quad(-1,0),\quad(0,-1),\quad(1,-1).
+\]
+The drawings illustrate incidence only. No area equations are imposed on the sample coordinates.
+\begin{center}
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{ccc@{\hspace{8mm}}ccc}
+\begin{tikzpicture}[x=1.4cm,y=1.4cm,baseline=(current bounding box.center)]\path (-1,-.98) rectangle (1,.98);\path[draw=ink,fill=shade,line width=.7pt] (1.00000,0.00000)--(0.50000,0.86603)--(-0.50000,0.86603)--(-1.00000,0.00000)--(-0.50000,-0.86603)--(0.50000,-0.86603)--cycle;\path[draw=sea,fill=sand,line width=1.05pt] (-0.48000,-0.24249)--(0.20000,-0.24249)--(0.48000,0.24249)--(-0.20000,0.24249)--cycle;\draw[sea,line width=1.05pt] (-0.48000,-0.24249)--(-0.86000,-0.24249);\fill[warn] (-0.48000,-0.24249) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (0.20000,-0.24249)--(-0.16000,-0.86603);\fill[warn] (0.20000,-0.24249) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (0.48000,0.24249)--(0.86000,0.24249);\fill[warn] (0.48000,0.24249) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (-0.20000,0.24249)--(0.16000,0.86603);\fill[warn] (-0.20000,0.24249) circle[radius=1.25pt];\end{tikzpicture} & {\bfseries P1} & \texttt{WSEN} &
+\begin{tikzpicture}[x=1.4cm,y=1.4cm,baseline=(current bounding box.center)]\path (-1,-.98) rectangle (1,.98);\path[draw=ink,fill=shade,line width=.7pt] (1.00000,0.00000)--(0.50000,0.86603)--(-0.50000,0.86603)--(-1.00000,0.00000)--(-0.50000,-0.86603)--(0.50000,-0.86603)--cycle;\path[draw=sea,fill=sand,line width=1.05pt] (-0.48000,-0.24249)--(0.20000,-0.24249)--(0.48000,0.24249)--(-0.20000,0.24249)--cycle;\draw[sea,line width=1.05pt] (-0.48000,-0.24249)--(-0.86000,-0.24249);\fill[warn] (-0.48000,-0.24249) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (0.20000,-0.24249)--(-0.16000,-0.86603);\fill[warn] (0.20000,-0.24249) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (0.48000,0.24249)--(0.86000,0.24249);\fill[warn] (0.48000,0.24249) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (-0.20000,0.24249)--(-0.53000,0.81406);\fill[warn] (-0.20000,0.24249) circle[radius=1.25pt];\end{tikzpicture} & {\bfseries P2} & \texttt{WSEL}\\[8pt]
+\begin{tikzpicture}[x=1.4cm,y=1.4cm,baseline=(current bounding box.center)]\path (-1,-.98) rectangle (1,.98);\path[draw=ink,fill=shade,line width=.7pt] (1.00000,0.00000)--(0.50000,0.86603)--(-0.50000,0.86603)--(-1.00000,0.00000)--(-0.50000,-0.86603)--(0.50000,-0.86603)--cycle;\path[draw=sea,fill=sand,line width=1.05pt] (-0.48000,-0.24249)--(0.20000,-0.24249)--(0.48000,0.24249)--(-0.20000,0.24249)--cycle;\draw[sea,line width=1.05pt] (-0.48000,-0.24249)--(-0.86000,-0.24249);\fill[warn] (-0.48000,-0.24249) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (0.20000,-0.24249)--(0.53000,-0.81406);\fill[warn] (0.20000,-0.24249) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (0.48000,0.24249)--(0.86000,0.24249);\fill[warn] (0.48000,0.24249) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (-0.20000,0.24249)--(-0.53000,0.81406);\fill[warn] (-0.20000,0.24249) circle[radius=1.25pt];\end{tikzpicture} & {\bfseries P3} & \texttt{WREL} &
+\begin{tikzpicture}[x=1.4cm,y=1.4cm,baseline=(current bounding box.center)]\path (-1,-.98) rectangle (1,.98);\path[draw=ink,fill=shade,line width=.7pt] (1.00000,0.00000)--(0.50000,0.86603)--(-0.50000,0.86603)--(-1.00000,0.00000)--(-0.50000,-0.86603)--(0.50000,-0.86603)--cycle;\path[draw=sea,fill=sand,line width=1.05pt] (-0.61250,-0.22950)--(0.51750,-0.22950)--(0.25250,0.22950)--(-0.34750,0.22950)--cycle;\draw[sea,line width=1.05pt] (-0.61250,-0.22950)--(-0.86750,-0.22950);\fill[warn] (-0.61250,-0.22950) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (0.51750,-0.22950)--(0.69250,-0.53261);\fill[warn] (0.51750,-0.22950) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (0.25250,0.22950)--(0.86750,0.22950);\fill[warn] (0.25250,0.22950) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (-0.34750,0.22950)--(0.02000,0.86603);\fill[warn] (-0.34750,0.22950) circle[radius=1.25pt];\end{tikzpicture} & {\bfseries T1} & \texttt{WREN}\\[8pt]
+\begin{tikzpicture}[x=1.4cm,y=1.4cm,baseline=(current bounding box.center)]\path (-1,-.98) rectangle (1,.98);\path[draw=ink,fill=shade,line width=.7pt] (1.00000,0.00000)--(0.50000,0.86603)--(-0.50000,0.86603)--(-1.00000,0.00000)--(-0.50000,-0.86603)--(0.50000,-0.86603)--cycle;\path[draw=sea,fill=sand,line width=1.05pt] (-0.61250,-0.22950)--(0.51750,-0.22950)--(0.25250,0.22950)--(-0.34750,0.22950)--cycle;\draw[sea,line width=1.05pt] (-0.61250,-0.22950)--(-0.86750,-0.22950);\fill[warn] (-0.61250,-0.22950) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (0.51750,-0.22950)--(0.69250,-0.53261);\fill[warn] (0.51750,-0.22950) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (0.25250,0.22950)--(0.86750,0.22950);\fill[warn] (0.25250,0.22950) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (-0.34750,0.22950)--(-0.60750,0.67983);\fill[warn] (-0.34750,0.22950) circle[radius=1.25pt];\end{tikzpicture} & {\bfseries T2} & \texttt{WREL} &
+\begin{tikzpicture}[x=1.4cm,y=1.4cm,baseline=(current bounding box.center)]\path (-1,-.98) rectangle (1,.98);\path[draw=ink,fill=shade,line width=.7pt] (1.00000,0.00000)--(0.50000,0.86603)--(-0.50000,0.86603)--(-1.00000,0.00000)--(-0.50000,-0.86603)--(0.50000,-0.86603)--cycle;\path[draw=sea,fill=sand,line width=1.05pt] (-0.61250,-0.22950)--(0.51750,-0.22950)--(0.25250,0.22950)--(-0.34750,0.22950)--cycle;\draw[sea,line width=1.05pt] (-0.61250,-0.22950)--(-0.86750,-0.22950);\fill[warn] (-0.61250,-0.22950) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (0.51750,-0.22950)--(0.69250,-0.53261);\fill[warn] (0.51750,-0.22950) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (0.25250,0.22950)--(0.56000,0.76210);\fill[warn] (0.25250,0.22950) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (-0.34750,0.22950)--(0.02000,0.86603);\fill[warn] (-0.34750,0.22950) circle[radius=1.25pt];\end{tikzpicture} & {\bfseries T3} & \texttt{WRNN}\\[8pt]
+\begin{tikzpicture}[x=1.4cm,y=1.4cm,baseline=(current bounding box.center)]\path (-1,-.98) rectangle (1,.98);\path[draw=ink,fill=shade,line width=.7pt] (1.00000,0.00000)--(0.50000,0.86603)--(-0.50000,0.86603)--(-1.00000,0.00000)--(-0.50000,-0.86603)--(0.50000,-0.86603)--cycle;\path[draw=sea,fill=sand,line width=1.05pt] (-0.61250,-0.22950)--(0.51750,-0.22950)--(0.25250,0.22950)--(-0.34750,0.22950)--cycle;\draw[sea,line width=1.05pt] (-0.61250,-0.22950)--(-0.86750,-0.22950);\fill[warn] (-0.61250,-0.22950) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (0.51750,-0.22950)--(0.69250,-0.53261);\fill[warn] (0.51750,-0.22950) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (0.25250,0.22950)--(0.56000,0.76210);\fill[warn] (0.25250,0.22950) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (-0.34750,0.22950)--(-0.60750,0.67983);\fill[warn] (-0.34750,0.22950) circle[radius=1.25pt];\end{tikzpicture} & {\bfseries T4} & \texttt{WRNL} &
+\begin{tikzpicture}[x=1.4cm,y=1.4cm,baseline=(current bounding box.center)]\path (-1,-.98) rectangle (1,.98);\path[draw=ink,fill=shade,line width=.7pt] (1.00000,0.00000)--(0.50000,0.86603)--(-0.50000,0.86603)--(-1.00000,0.00000)--(-0.50000,-0.86603)--(0.50000,-0.86603)--cycle;\path[draw=sea,fill=sand,line width=1.05pt] (-0.61250,-0.22950)--(0.51750,-0.22950)--(0.25250,0.22950)--(-0.34750,0.22950)--cycle;\draw[sea,line width=1.05pt] (-0.61250,-0.22950)--(-0.74000,-0.45033);\fill[warn] (-0.61250,-0.22950) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (0.51750,-0.22950)--(0.69250,-0.53261);\fill[warn] (0.51750,-0.22950) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (0.25250,0.22950)--(0.56000,0.76210);\fill[warn] (0.25250,0.22950) circle[radius=1.25pt];\draw[sea,line width=1.05pt] (-0.34750,0.22950)--(-0.60750,0.67983);\fill[warn] (-0.34750,0.22950) circle[radius=1.25pt];\end{tikzpicture} & {\bfseries T5} & \texttt{SRNL}\\[8pt]
+\end{tabular}
+\end{center}
+Two consecutive sides cannot reverse or run straight through a junction, by uniqueness of a link and the triangle exclusion. Among four sides on three axes, one opposite pair is parallel. An equally directed pair forces a crossing. After reversing and rotating, the side words are therefore ENWS or ELWS.
+
+A degree-three junction has one remaining ray, which must reach the outer boundary. At each end of a $60^\circ$ angle the angular rule gives two choices, and at a $120^\circ$ angle it gives three. Each core has $36$ assignments. A chord or a full three-ray junction rules out all but eight assignments on the parallelogram and nine on the trapezoid. Symmetries give the representatives shown above.
+\entry{Ring65.noBow \quad / \quad Ring65.layouts \quad / \quad Ring65.Eight}
+\newpage
+
+\head{3 \quad Areas of the five regions}
+In order, the vertices are $(a,b),(u,b),(c,d),(a,d)$, with $\delta=0$ for a parallelogram and $\delta=1$ for a trapezoid. Put $u=c+\delta(d-b)$. Their strict geometry is
+\[
+ a<c,\quad b<d,\quad -s<a,\quad u<s,\quad -s<b,\quad d<s,
+ \qquad -s<a+b,\quad c+d<s .
+\]
+Area is measured in unit triangles. The full area is $6s^2$. The center contributes $(2(c-a)+\delta(d-b))(d-b)$.
+
+\sub{One formula for a horizontal edge}
+Rotate the chosen directed edge to $(x,y)\to(z,y)$, leaving the outer region below it. For $J(t)=\min(t,0)^2$ set
+\[
+ U(x,y)=s^2+2s(x+y)+2xy+J(x)+J(y),\qquad
+ B(y)=3s^2+4sy-y^2+2J(y).
+\]
+Here $U$ is the area cut out by the two upper bounds on $x,y$ at an interior vertex, and $B$ is the area below height $y$. The spokes are read in the rotated frame.
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{cl}
+\hline
+Spokes & Outer area\\\hline
+WS & $U(z,y)$\\
+WR & $B(y)-U(-z-y,y)$\\
+SS & $U(z,y)-U(x,y)$\\
+SR & $B(y)-U(-z-y,y)-U(x,y)$\\
+SE & $B(y)-U(x,y)$\\\hline
+\end{tabular}
+\end{center}
+\sub{Why the weights are legitimate}
+Intersect the half-planes specified by the segment and its spokes with $H_s$. For raw bounds $[A,B],[C,D],[E,F]$ on $x,y,x+y$, replace the lower $x$ bound by $\max(A,E-D)$ and the upper by $\min(B,F-C)$, and tighten the other bounds cyclically. Membership of every unit triangle is unchanged.
+
+No open adjacency crosses a resulting boundary. Every region is a union of whole input tiles and receives a positive integer weight. A cell-by-cell identity proves coverage with multiplicity one in all eight layouts. Hence the five weights sum to $k$ and each area $A_i$ satisfies $kA_i=6w_i s^2$.
+\entry{Ring65.wingPaid \quad / \quad Ring65.systems \quad / \quad Ring65.evaluate}
+\newpage
+
+\head{4 \quad Counting and removing sign cases}
+Use $J(-t)=t^2-J(t)$. After cancellation there are four sign tests per layout. Bit one means strictly negative. A zero belongs to bit zero. The table gives the four arguments in bit order. A sign case may require many weight assignments.
+\begin{center}
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{clrr}
+\hline
+Layout & Arguments & Cases & Removed for $k\ne13$\\\hline
+P1 & $a,b,c,d$ & 9 & 4\\
+P2 & $b,c,d,a+d$ & 11 & 3\\
+P3 & $b,d,a+d,b+c$ & 12 & 0\\
+T1 & $a,b,d,c+d$ & 10 & 4\\
+T2 & $b,d,a+d,c+d$ & 9 & 3\\
+T3 & $a,b,c,c+d$ & 10 & 0\\
+T4 & $b,c,a+d,c+d$ & 11 & 1\\
+T5 & $a,c,a+d,c+d$ & 9 & 2\\\hline
+Total &&81 &17\\\hline
+\end{tabular}
+\end{center}
+The original 252 branches distinguish choices made while tightening the support bounds. The present enumeration uses the signs that survive in the area expressions. Each list is sufficient by direct case analysis and integer linear inequalities. Only exhaustiveness is needed.
+
+\sub{Two exact exclusions}
+Thirteen cases have a square area, for instance $(s-a-d)^2$ in P1 with signs 0000. For prime $k$ the valuation of $6w/k$ at $k$ is odd. At ten, divisibility forces $w=5$, which would require a rational square equal to three.
+
+For a second test put $p=5$ at ten and $p=k$ otherwise. If $p\nmid s$, all five weights are divisible by $p$, which contradicts their sum. Thus $p\mid s$, and then $p$ divides every area. The seven descent certificates express a constant times a power of one coordinate as a combination of the areas and coordinates already divisible by $p$. Successive cancellation forces all four coordinates to be divisible. Rescaling gives an infinite descent. The T4 coefficient $117$ prevents this step at thirteen. Three cases overlap the square test.
+\entry{Ring65.total \quad / \quad Ring65.squareCases \quad / \quad Ring65.survivors}
+\newpage
+\head{5 \quad Eliminating the position coordinates}
+Normalize the side to one and put $H=d-b$. Then $0<H<2$. Let $i$ be the center weight. The central equation gives
+\[
+  c-a=\frac{3i}{kH}-\frac{\delta H}{2}.
+\]
+Scaling by $2kH$ gives the following homogeneous coordinates.
+\[
+ S=2kH,\quad A=X,\quad B=Y,\quad
+ C=X+6i-\delta kH^2,\quad D=Y+2kH^2.
+\]
+If $H=m/n$, a further factor $n^2$ clears the displayed denominators in the scale and offsets. The Lean proof uses the positive integer factor $2k(d-b)$ on the original grid. Equality of the central charges forces the prescribed center weight.
+
+\sub{Three conics}
+The sum of the five signed area polynomials is $6S^2$. Subtract $24kw_jH^2$ from each of three outer area polynomials. The remaining equations have the form
+\[
+ Q_j(X,Y,1)=a_jX^2+b_jXY+c_jY^2+d_jX+e_jY+f_j=0.
+\]
+The first three coefficients are constant in $H$, the next two have degree at most two and the last has degree at most four. Row reduction of the leading three columns gives three cases.
+
+\textbf{Rank one.} Two rows are lines. Evaluate the remaining conic at their projective cross product. If the lines are dependent, that vector is zero and the necessary equation remains valid.
+
+\textbf{Rank three.} Write $D_0(X^2,XY,Y^2)=(P_0,P_1,P_2)$ with $P_j$ affine linear. In $XP_1-YP_0$ and $XP_2-YP_1$, multiply by $D_0$ and replace the quadratic terms again. Two lines result. Their cross product gives a necessary equation as above. Choosing any nonzero resulting polynomial suffices for the projection.
+\entry{Ring65.substitute \quad / \quad Ring65.twoLines \quad / \quad Ring65.rankThree}
+\newpage
+
+\head{6 \quad The rank-two case and exceptional heights}
+Two independent conics $P,Q$ and a line $L$ remain. For a homogeneous conic $F(t)=t^\top M_Ft/2$ define
+\[
+   B(F,L)=L^\top\operatorname{adj}(M_F)L .
+\]
+For column vectors $v,w$, expansion gives the bordered identity below.
+\[
+ B(F,v\times w)=4F(v)F(w)-(v^\top M_Fw)^2 .
+\]
+With $v=(X,Y,1)$ and $w=(L_2,-L_1,0)$, the equation $L^\top v=0$ gives $v\times w=L$. If $P(v)=Q(v)=0$, the following expression vanishes.
+\[
+ \big[B(P+Q,L)-B(P,L)-B(Q,L)\big]^2-4B(P,L)B(Q,L).
+\]
+This derivation is still valid if the line becomes zero at an exceptional height.
+
+\sub{When degree drops}
+In T3, signs 0100, 0101, 1011 and 1111, the leading binary quadratics vanish at the direction of the line. The ordinary projection just obtained is identically zero. Write $L=(u,v,w)$ and substitute $vY=-uX-w$ in $v^2F$. The leading coefficient is $av^2-buv+cu^2$. Its height degree is at most four, and the program checks its vanishing at five distinct integers.
+
+Now each restricted conic is linear in $X$. Taking the determinant of the two coefficient rows gives the required height polynomial. Both the substitution identity and its consequence use multiplication alone. A vanishing pivot cannot discard an actual solution.
+
+\sub{Degree check}
+In rank three the linear coefficients obtained after reduction have degree at most four and the constants at most six. The three cross-product coordinates have degrees at most $10,10,8$. Evaluation gives degree at most twenty. Rank one and both rank-two formulas meet the same bound. Re-evaluation at each integer from $-10$ to $10$ checks the extracted coefficients exactly.
+\entry{Ring65.pencil \quad / \quad Ring65.afterDrop \quad / \quad Ring65.twentyOne}
+\newpage
+
+\head{7 \quad Rational heights and exact back substitution}
+Strip the power of $H$ from the projection and remove its content. No input yielded an identically zero final projection. Denote the primitive leading coefficient in absolute value by $A$. A rational root in $(0,2)$ in lowest terms has denominator dividing $A$. Its scaled numerator $N=AH$ is an integer between zero and $2A$, strictly.
+
+\sub{Recovering all candidate heights}
+Choose a prime with invertible leading coefficient and enumerate its root residues. A modulus with no roots ends the test. If a root is multiple, try another prime. When the search reaches 19, the program first removes repeated factors by a primitive polynomial gcd over the rationals. This preserves the set of rational roots.
+
+For a simple root $x$ modulo $M$, the program computes $y$ modulo $M^2$ satisfying
+\[
+  P(x)+(y-x)P'(x)\equiv0\pmod{M^2}.
+\]
+The integral Taylor identity shows that a true rational root in the class of $x$ must lie in the class of $y$. Once $M\ge2A$, its integer numerator is exactly $(Ay)\bmod M$. Substitution into the homogeneous polynomial checks this candidate over the integers.
+
+\sub{Exceptional cases are checked again}
+For each projected height, recompute the equations over the rationals. The constant terms can have height degree four, so multiply the specialized rows by the \emph{fourth} power of the reduced denominator. Assert integrality before converting each coefficient to an integer.
+
+Recover the position from two independent lines or substitute one line into a nonzero conic. A rational quadratic root must have an integral square discriminant after clearing denominators. Test every surviving point against the five original equations. The check halts if there is an unresolved line or a complete loss of the linear constraints. Neither situation occurs in this run.
+\entry{Ring65.firstOrder \quad / \quad Ring65.recover \quad / \quad Ring65.rationalSieve}
+\newpage
+
+\head{8 \quad Final records and reproduction}
+\begin{center}
+\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{rrrrr}
+\hline
+$k$&Systems&Height hits&Coordinate hits&Inside\\\hline
+10&10,206&162&13&4\\
+11&17,010&90&0&0\\
+13&40,095&192&3&0\\
+17&147,420&616&5&0\\\hline
+All&214,731&1,060&21&4\\\hline
+\end{tabular}
+\end{center}
+Each hit is counted with its layout, signs and ordered weights. The four records inside the geometric range occur at ten. Their normalized coordinates are displayed with a common denominator for each row.
+\begin{center}
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{cccl}
+\hline
+Layout&Assumed&Actual&$(a,b,c,d)/s$\\\hline
+P1&1000&1101&$(-4,-5,6,-2)/10$\\
+P1&1101&1000&$(-6,2,4,5)/10$\\
+T1&1100&1110&$(-3,-14,4,-4)/20$\\
+T1&1101&1110&$(-3,-14,4,-4)/20$\\\hline
+\end{tabular}
+\end{center}
+The final two rows share a point and differ in the assumed sign of $c+d$. Each row fails its own sign test. The remaining seventeen records violate the strict geometry. Lean checks the full list at all positive scales.
+
+\sub{Reproduction and remaining work}
+From \id{verification}, run \id{python3 -B audit/ring\_check.py --grid}. The checker reads the eight quadratic tables, verifies all candidate literals against the Lean source and recovers a known feasible control for each sign case using other weights. The check uses Python integer and rational arithmetic. Its dependencies are in the standard library.
+
+The Lean theorem \id{Ring65.finiteReduction} takes an explicit hypothesis \id{Covered} for every surviving input. Its algebraic tools include the rank reductions, the interpolation test and the rational root criterion. Applying them to every individual polynomial and checking the resulting lists of roots in Lean is outstanding. A passing arithmetic transcript is recorded as separate evidence.
+\entry{Ring65.rejected \quad / \quad Ring65.tableUnique \quad / \quad Ring65.finiteReduction}
+\end{document}

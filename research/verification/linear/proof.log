@@ -1,0 +1,479 @@
+'Linear78.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LinearForms
+replaying TableBounds
+'Linear78.locateAll' depends on axioms: [propext, Quot.sound]
+'Linear78.segmentValid' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ReadCoordinates
+'Linear78.tangentValid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Linear78.spanValid' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying MixedCuts
+'Linear78.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Linear78.smaller' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Linear78.ninth' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Certificates
+'Window80.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying GridProjection
+'Window80.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window80.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying IntervalSound
+'Rename79.edgesSame' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CycleRename
+'Batch79.assemble' depends on axioms: [propext, Quot.sound]
+replaying Branches
+'Rename79.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rename79.another' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Relabel
+'Batch79.collect' depends on axioms: [propext, Quot.sound]
+'Batch79.pieces' depends on axioms: [propext, Quot.sound]
+replaying DivideSearch
+'Rename79.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rename79.raiseFloor' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RimReduction
+'FourRim79.cover' depends on axioms: [propext]
+replaying SevenCover
+'Cases79.K7D036.clear' depends on axioms: [propext]
+replaying K7D036
+replaying K7D037Root
+'Cases79.K7D037P0C0.batch' depends on axioms: [propext]
+replaying K7D037P0C0
+'Cases79.K7D037P0C2.batch' depends on axioms: [propext]
+replaying K7D037P0C2
+'Cases79.K7D037P0C3.batch' depends on axioms: [propext]
+replaying K7D037P0C3
+'Cases79.K7D037P0C4.batch' depends on axioms: [propext]
+replaying K7D037P0C4
+'Cases79.K7D037P0.passed' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying K7D037P0
+'Cases79.K7D037P1C0.batch' depends on axioms: [propext]
+replaying K7D037P1C0
+'Cases79.K7D037P1C1.batch' depends on axioms: [propext]
+replaying K7D037P1C1
+'Cases79.K7D037P1C2.batch' depends on axioms: [propext]
+replaying K7D037P1C2
+'Cases79.K7D037P1C3.batch' depends on axioms: [propext]
+replaying K7D037P1C3
+'Cases79.K7D037P1C4.batch' depends on axioms: [propext]
+replaying K7D037P1C4
+'Cases79.K7D037P1C7.batch' depends on axioms: [propext]
+replaying K7D037P1C7
+'Cases79.K7D037P1C8.batch' depends on axioms: [propext]
+replaying K7D037P1C8
+'Cases79.K7D037P1.passed' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying K7D037P1
+'Cases79.K7D037P2.batch' depends on axioms: [propext]
+replaying K7D037P2
+'Cases79.K7D037P3C0.batch' depends on axioms: [propext]
+replaying K7D037P3C0
+'Cases79.K7D037P3C2.batch' depends on axioms: [propext]
+replaying K7D037P3C2
+'Cases79.K7D037P3C3.batch' depends on axioms: [propext]
+replaying K7D037P3C3
+'Cases79.K7D037P3.passed' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying K7D037P3
+'Cases79.K7D037P4.batch' depends on axioms: [propext]
+replaying K7D037P4
+'Cases79.K7D037P5.batch' depends on axioms: [propext]
+replaying K7D037P5
+'Cases79.K7D037P6.batch' depends on axioms: [propext]
+replaying K7D037P6
+'Cases79.K7D037.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying K7D037
+replaying K7D038Root
+'Cases79.K7D038P0.batch' depends on axioms: [propext]
+replaying K7D038P0
+'Cases79.K7D038P1.batch' depends on axioms: [propext]
+replaying K7D038P1
+'Cases79.K7D038P2.batch' depends on axioms: [propext]
+replaying K7D038P2
+'Cases79.K7D038P3C0.batch' depends on axioms: [propext]
+replaying K7D038P3C0
+'Cases79.K7D038P3C5.batch' depends on axioms: [propext]
+replaying K7D038P3C5
+'Cases79.K7D038P3C9.batch' depends on axioms: [propext]
+replaying K7D038P3C9
+'Cases79.K7D038P3C10.batch' depends on axioms: [propext]
+replaying K7D038P3C10
+'Cases79.K7D038P3C11.batch' depends on axioms: [propext]
+replaying K7D038P3C11
+'Cases79.K7D038P3C12.batch' depends on axioms: [propext]
+replaying K7D038P3C12
+'Cases79.K7D038P3C13.batch' depends on axioms: [propext]
+replaying K7D038P3C13
+'Cases79.K7D038P3C14.batch' depends on axioms: [propext]
+replaying K7D038P3C14
+'Cases79.K7D038P3C15.batch' depends on axioms: [propext]
+replaying K7D038P3C15
+'Cases79.K7D038P3C16.batch' depends on axioms: [propext]
+replaying K7D038P3C16
+'Cases79.K7D038P3C19.batch' depends on axioms: [propext]
+replaying K7D038P3C19
+'Cases79.K7D038P3.passed' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying K7D038P3
+'Cases79.K7D038P4C0.batch' depends on axioms: [propext]
+replaying K7D038P4C0
+'Cases79.K7D038P4C1.batch' depends on axioms: [propext]
+replaying K7D038P4C1
+'Cases79.K7D038P4C2.batch' depends on axioms: [propext]
+replaying K7D038P4C2
+'Cases79.K7D038P4C3.batch' depends on axioms: [propext]
+replaying K7D038P4C3
+'Cases79.K7D038P4C4.batch' depends on axioms: [propext]
+replaying K7D038P4C4
+'Cases79.K7D038P4.passed' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying K7D038P4
+'Cases79.K7D038P5.batch' depends on axioms: [propext]
+replaying K7D038P5
+'Cases79.K7D038P6C0.batch' depends on axioms: [propext]
+replaying K7D038P6C0
+'Cases79.K7D038P6C1.batch' depends on axioms: [propext]
+replaying K7D038P6C1
+'Cases79.K7D038P6C2.batch' depends on axioms: [propext]
+replaying K7D038P6C2
+'Cases79.K7D038P6C3.batch' depends on axioms: [propext]
+replaying K7D038P6C3
+'Cases79.K7D038P6C5.batch' depends on axioms: [propext]
+replaying K7D038P6C5
+'Cases79.K7D038P6C8.batch' depends on axioms: [propext]
+replaying K7D038P6C8
+'Cases79.K7D038P6.passed' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying K7D038P6
+'Cases79.K7D038.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying K7D038
+'Cases79.K7D039.clear' depends on axioms: [propext]
+replaying K7D039
+'Cases79.K7D040.clear' depends on axioms: [propext]
+replaying K7D040
+'FourRim79.fiveOuter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourRim79.twoInner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourRim79.sevenJunctions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourRim79.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourRim79.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FourRim
+'Flux82.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SpokeBalance
+'Flux82.atLeastFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flux82.nineCase' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying JunctionBounds
+replaying QuadWords
+'Cases79.K9D517.clear' depends on axioms: [propext]
+replaying K9D517
+'Quads83.normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying QuadParity
+'Quads83.fiveNodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quads83.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying NineJunctions
+'Blocks84.fromData' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SpanSearch
+'Blocks84.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Blocks84.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SpanProof
+'Flux82.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flux82.totalSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Excess
+'Blocks84.discard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CoreFour
+replaying K7D700Root
+replaying K7D701Root
+replaying K7D702Root
+'Via7.proof' depends on axioms: [propext]
+replaying Via7
+replaying K8D700Root
+replaying K8D701Root
+replaying K8D702Root
+replaying K8D703Root
+'Via8.proof' depends on axioms: [propext]
+replaying Via8
+'Cases79.K7D700P0.batch' depends on axioms: [propext]
+replaying K7D700P0
+'Cases79.K7D700P1.batch' depends on axioms: [propext]
+replaying K7D700P1
+'Cases79.K7D700P2.batch' depends on axioms: [propext]
+replaying K7D700P2
+'Cases79.K7D700.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying K7D700
+'Cases79.K7D701P0.batch' depends on axioms: [propext]
+replaying K7D701P0
+'Cases79.K7D701P1.batch' depends on axioms: [propext]
+replaying K7D701P1
+'Cases79.K7D701P2.batch' depends on axioms: [propext]
+replaying K7D701P2
+'Cases79.K7D701P3.batch' depends on axioms: [propext]
+replaying K7D701P3
+'Cases79.K7D701P4.batch' depends on axioms: [propext]
+replaying K7D701P4
+'Cases79.K7D701P5.batch' depends on axioms: [propext]
+replaying K7D701P5
+'Cases79.K7D701P6.batch' depends on axioms: [propext]
+replaying K7D701P6
+'Cases79.K7D701P7.batch' depends on axioms: [propext]
+replaying K7D701P7
+'Cases79.K7D701P8.batch' depends on axioms: [propext]
+replaying K7D701P8
+'Cases79.K7D701.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying K7D701
+'Cases79.K7D702P0.batch' depends on axioms: [propext]
+replaying K7D702P0
+'Cases79.K7D702P1.batch' depends on axioms: [propext]
+replaying K7D702P1
+'Cases79.K7D702P2.batch' depends on axioms: [propext]
+replaying K7D702P2
+'Cases79.K7D702P3.batch' depends on axioms: [propext]
+replaying K7D702P3
+'Cases79.K7D702P4.batch' depends on axioms: [propext]
+replaying K7D702P4
+'Cases79.K7D702P5.batch' depends on axioms: [propext]
+replaying K7D702P5
+'Cases79.K7D702P6.batch' depends on axioms: [propext]
+replaying K7D702P6
+'Cases79.K7D702P7.batch' depends on axioms: [propext]
+replaying K7D702P7
+'Cases79.K7D702P8.batch' depends on axioms: [propext]
+replaying K7D702P8
+'Cases79.K7D702.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying K7D702
+'Cases79.K8D700P0.batch' depends on axioms: [propext]
+replaying K8D700P0
+'Cases79.K8D700P1.batch' depends on axioms: [propext]
+replaying K8D700P1
+'Cases79.K8D700P2.batch' depends on axioms: [propext]
+replaying K8D700P2
+'Cases79.K8D700.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying K8D700
+'Cases79.K8D701P0.batch' depends on axioms: [propext]
+replaying K8D701P0
+'Cases79.K8D701P1.batch' depends on axioms: [propext]
+replaying K8D701P1
+'Cases79.K8D701P2.batch' depends on axioms: [propext]
+replaying K8D701P2
+'Cases79.K8D701.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying K8D701
+'Cases79.K8D702P0.batch' depends on axioms: [propext]
+replaying K8D702P0
+'Cases79.K8D702P1.batch' depends on axioms: [propext]
+replaying K8D702P1
+'Cases79.K8D702P2.batch' depends on axioms: [propext]
+replaying K8D702P2
+'Cases79.K8D702.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying K8D702
+'Cases79.K8D703P0.batch' depends on axioms: [propext]
+replaying K8D703P0
+'Cases79.K8D703P1.batch' depends on axioms: [propext]
+replaying K8D703P1
+'Cases79.K8D703P2.batch' depends on axioms: [propext]
+replaying K8D703P2
+'Cases79.K8D703P3.batch' depends on axioms: [propext]
+replaying K8D703P3
+'Cases79.K8D703P4.batch' depends on axioms: [propext]
+replaying K8D703P4
+'Cases79.K8D703P5.batch' depends on axioms: [propext]
+replaying K8D703P5
+'Cases79.K8D703P6.batch' depends on axioms: [propext]
+replaying K8D703P6
+'Cases79.K8D703P7.batch' depends on axioms: [propext]
+replaying K8D703P7
+'Cases79.K8D703P8.batch' depends on axioms: [propext]
+replaying K8D703P8
+'Cases79.K8D703.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying K8D703
+'Blocks84.allOuter' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SmallJunctions
+'Screening85.complete' depends on axioms: [propext, Quot.sound]
+replaying Filters
+'Ledger81.every' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ledger81.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ContactCheck
+'Ledger81.valid0' depends on axioms: [propext]
+replaying Terminals00
+'Ledger81.valid3' depends on axioms: [propext]
+replaying Terminals01
+'Ledger81.valid6' depends on axioms: [propext]
+replaying Terminals02
+'Ledger81.valid9' depends on axioms: [propext]
+replaying Terminals03
+'Ledger81.valid12' depends on axioms: [propext]
+replaying Terminals04
+'Ledger81.valid15' depends on axioms: [propext]
+replaying Terminals05
+'Ledger81.valid18' depends on axioms: [propext]
+replaying Terminals06
+'Ledger81.valid21' depends on axioms: [propext]
+replaying Terminals07
+'Ledger81.matchesAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ledger81.used' depends on axioms: [propext, Quot.sound]
+'Ledger81.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RecordLedger
+'Screening85.survivesFilter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Screening85.realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Screening85.search' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Screening85.smaller' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Screening85.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FilteredSearch
+'Intervals86.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Intervals86.incomplete' depends on axioms: [propext]
+'Intervals86.otherHalf' depends on axioms: [propext]
+replaying IntervalExamples
+'Orbit87.matchesAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbit87.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbit87.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ExtraLedger
+'Intervals87.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ExtraIntervals
+'Cases79.K8D037.clear' depends on axioms: [propext]
+replaying K8D037
+'Cases79.K8D041.clear' depends on axioms: [propext]
+replaying K8D041
+'Cases79.K8D043.clear' depends on axioms: [propext]
+replaying K8D043
+'Cases79.K8D045.clear' depends on axioms: [propext]
+replaying K8D045
+'Cases79.K8D046.clear' depends on axioms: [propext]
+replaying K8D046
+'Cases79.K8D047.clear' depends on axioms: [propext]
+replaying K8D047
+'Cases79.K8D048.clear' depends on axioms: [propext]
+replaying K8D048
+'Cases79.K8D049.clear' depends on axioms: [propext]
+replaying K8D049
+'Cases79.K8D051.clear' depends on axioms: [propext]
+replaying K8D051
+'Cases79.K8D053.clear' depends on axioms: [propext]
+replaying K8D053
+'Cases79.K8D054.clear' depends on axioms: [propext]
+replaying K8D054
+'Cases79.K8D055.clear' depends on axioms: [propext]
+replaying K8D055
+'Cases79.K8D057.clear' depends on axioms: [propext]
+replaying K8D057
+'Cases79.K8D058.clear' depends on axioms: [propext]
+replaying K8D058
+'Cases79.K8D059.clear' depends on axioms: [propext]
+replaying K8D059
+'Cases79.K8D329.clear' depends on axioms: [propext]
+replaying K8D329
+'Cases79.K8D333.clear' depends on axioms: [propext]
+replaying K8D333
+'Cases79.K8D335.clear' depends on axioms: [propext]
+replaying K8D335
+'Cases79.K8D337.clear' depends on axioms: [propext]
+replaying K8D337
+'Cases79.K8D338.clear' depends on axioms: [propext]
+replaying K8D338
+'Cases79.K8D339.clear' depends on axioms: [propext]
+replaying K8D339
+'Cases79.K8D340.clear' depends on axioms: [propext]
+replaying K8D340
+'Cases79.K8D341.clear' depends on axioms: [propext]
+replaying K8D341
+'Cases79.K8D342.clear' depends on axioms: [propext]
+replaying K8D342
+'Cases79.K8D343.clear' depends on axioms: [propext]
+replaying K8D343
+replaying TreeBase
+'Tree88.batch0' depends on axioms: [propext]
+replaying TreeCover00
+'Tree88.batch1' depends on axioms: [propext]
+replaying TreeCover01
+'Tree88.batch2' depends on axioms: [propext]
+replaying TreeCover02
+'Tree88.batch3' depends on axioms: [propext]
+replaying TreeCover03
+'Tree88.batch4' depends on axioms: [propext]
+replaying TreeCover04
+'Tree88.batch5' depends on axioms: [propext]
+replaying TreeCover05
+'Tree88.batch6' depends on axioms: [propext]
+replaying TreeCover06
+'Tree88.batch7' depends on axioms: [propext]
+replaying TreeCover07
+'Tree88.batch8' depends on axioms: [propext]
+replaying TreeCover08
+'Tree88.batch9' depends on axioms: [propext]
+replaying TreeCover09
+'Tree88.batch10' depends on axioms: [propext]
+replaying TreeCover10
+'Tree88.batch11' depends on axioms: [propext]
+replaying TreeCover11
+'Tree88.batch12' depends on axioms: [propext]
+replaying TreeCover12
+'Tree88.batch13' depends on axioms: [propext]
+replaying TreeCover13
+'Tree88.batch14' depends on axioms: [propext]
+replaying TreeCover14
+'Tree88.batch15' depends on axioms: [propext]
+replaying TreeCover15
+'Tree88.batch16' depends on axioms: [propext]
+replaying TreeCover16
+'Tree88.batch17' depends on axioms: [propext]
+replaying TreeCover17
+'Tree88.batch18' depends on axioms: [propext]
+replaying TreeCover18
+'Tree88.batch19' depends on axioms: [propext]
+replaying TreeCover19
+'Tree88.batch20' depends on axioms: [propext]
+replaying TreeCover20
+'Tree88.batch21' depends on axioms: [propext]
+replaying TreeCover21
+'Tree88.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TreeCover
+'Tree88.clear' depends on axioms: [propext]
+replaying TreeClear
+'Tree88.fiveNodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tree88.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tree88.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TreeProof
+'Cases79.K7D004.clear' depends on axioms: [propext]
+replaying K7D004
+'Cases79.K7D005.clear' depends on axioms: [propext]
+replaying K7D005
+'Cases79.K7D006.clear' depends on axioms: [propext]
+replaying K7D006
+'Cases79.K7D007.clear' depends on axioms: [propext]
+replaying K7D007
+'Cases79.K7D008.clear' depends on axioms: [propext]
+replaying K7D008
+'Cases79.K7D009.clear' depends on axioms: [propext]
+replaying K7D009
+'Twin89.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SevenEdge
+'Twin89.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SevenPair
+'Cases79.K7D010.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying K7D010
+'Cases79.K7D048.clear' depends on axioms: [propext]
+replaying K7D048
+'Cases79.K7D049.clear' depends on axioms: [propext]
+replaying K7D049
+'Cases79.K7D050.clear' depends on axioms: [propext]
+replaying K7D050
+'Cases79.K7D051.clear' depends on axioms: [propext]
+replaying K7D051
+'Cases79.K7D052.clear' depends on axioms: [propext]
+replaying K7D052
+replaying LeafBase
+'Leaf89.batch0' depends on axioms: [propext]
+replaying LeafCover00
+'Leaf89.batch1' depends on axioms: [propext]
+replaying LeafCover01
+'Leaf89.batch2' depends on axioms: [propext]
+replaying LeafCover02
+'Leaf89.batch3' depends on axioms: [propext]
+replaying LeafCover03
+'Leaf89.batch4' depends on axioms: [propext]
+replaying LeafCover04
+'Leaf89.batch5' depends on axioms: [propext]
+replaying LeafCover05
+'Leaf89.batch6' depends on axioms: [propext]
+replaying LeafCover06
+'Leaf89.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LeafCover
+'Leaf89.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LeafClear
+'Leaf89.fiveNodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Leaf89.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Leaf89.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LeafProof
+'NodeFloor90.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NodeFloor90.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NodeFloor90.sevenRim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NodeFloor90.ranges' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying NodeFloor

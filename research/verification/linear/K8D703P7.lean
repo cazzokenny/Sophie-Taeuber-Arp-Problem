@@ -1,0 +1,26 @@
+import K8D703Root
+
+open Linear78 Batch79
+namespace Cases79.K8D703P7
+set_option maxRecDepth 32768
+set_option maxHeartbeats 250000000
+
+open Cases79.K8D703Root
+def tests : List Proof := [
+ [(1,.cut 6 ⟨1,1,1,0,0,0⟩ 866025 1000000),
+  (1000000,.rim 3),
+  (62500,.width 2 1),
+  (1000000,.equation 3 10 false)],
+ [(4885114846273,.cut 5 ⟨1,1,1,0,0,0⟩ 866025 1000000),
+  (7182825,.cut 2 ⟨8884625,10000000,10000000,1875000,-8125000,-1115375⟩ 4998800637402 1000000),
+  (22715497454998,.cut 4 ⟨1,1,0,0,0,1⟩ 866025 1000000),
+  (10822072,.cut 6 ⟨3794875,-759625,-4554500,5445500,10000000,10000000⟩ 7296409418765 1000000),
+  (11255399,.cut 7 ⟨7009625,8125000,1115375,1875000,759625,4554500⟩ 7172967159488 1000000),
+  (36183293935250000000,.equation 0 6 true),
+  (63816705405125000000,.equation 2 11 false),
+  (4216625000000,.equation 3 10 false),
+  (77284506102002000000,.equation 7 14 true)]]
+
+theorem batch : checked layout 7 2 tests=true := by decide +kernel
+#print axioms batch
+end Cases79.K8D703P7

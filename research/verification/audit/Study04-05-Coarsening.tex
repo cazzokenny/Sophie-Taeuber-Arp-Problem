@@ -1,0 +1,250 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[left=23mm,right=23mm,top=24mm,bottom=23mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor,fancyhdr,tikz}
+\usepackage[T1]{fontenc}
+\usepackage[expansion=false]{microtype}
+\usepackage[bookmarks=false,hidelinks]{hyperref}
+\hypersetup{pdftitle={Convex coarsenings with at most four regions},pdfauthor={Hexagon Studies, private supplement}}
+\definecolor{fog}{HTML}{D6E5E4}\definecolor{clay}{HTML}{EB9D59}
+\definecolor{sand}{HTML}{F7E6C6}\definecolor{leaf}{HTML}{5AB887}
+\definecolor{water}{HTML}{5DA8E0}
+\definecolor{ink}{HTML}{183346}\definecolor{sea}{HTML}{006A61}
+\definecolor{warn}{HTML}{964A1F}\definecolor{shade}{HTML}{ECF5F1}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{sea} HEXAGON STUDIES \quad / \quad STUDIES 04 + 05}
+\fancyhead[R]{\small\sffamily\color{ink} SUPPLEMENT \quad / \quad 19 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{warn} Private review \quad / \quad 1417-module edition}
+\fancyfoot[R]{\small\sffamily\bfseries\color{sea}\thepage\quad / \quad 8}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\linespread{1.20}
+\newcommand{\head}[1]{\par{\Large\sffamily\bfseries\color{ink}#1\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\large\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\R}{\mathbb Z_{(p)}}
+\newcommand{\dx}{d_x}\newcommand{\dz}{d_z}
+\newcommand{\entry}[1]{\par\vfill{\color{sea}\hrule}\vspace{4pt}{\footnotesize\sffamily\color{sea} Lean 4.28.0 \quad #1\par}}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\newcommand{\boxx}{\mathcal{R}}
+\newcommand{\cf}[1]{{\color{sea}\bfseries #1}}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\raggedbottom
+\begin{document}
+\color{ink}
+\head{Convex coarsenings with at most four regions}
+{\sffamily\color{warn}A proof supplement for items 04.02, 04.08 and 05.18}
+
+\sub{Theorem on the triangular grid}
+Suppose a regular hexagon of positive integral side $s$ has a perfect dissection into $k$ convex grid polygons, where
+\[
+ k\in\{10,11,13,17\}.
+\]
+Here the tiles have equal area and no two are congruent. Group whole tiles into convex regions, keeping at least two groups. \cf{There must be at least five regions.} This conclusion uses only the dissection, the proposed coarse division and the fact that each fine tile lies in a coarse region.
+
+\begin{center}
+\begin{tikzpicture}[scale=1.06,thick,draw=ink,font=\small\sffamily]
+\foreach \t/\name in {0/Chord,4/Full Y,8/Two linked junctions}{
+\begin{scope}[shift={(\t,0)}]
+\filldraw[fill=shade] (0:1.41) \foreach \i in {1,...,5} { -- (\i*60:1.41) } --cycle;
+\node[below] at (0,-1.4) {\name};
+\end{scope}}
+\draw[sea,very thick](-1.41,0)--(1.41,0);
+\begin{scope}[shift={(4,0)}]
+\foreach \i in {0,120,240}{\draw[sea,very thick] (0,0)--(\i:1.41);}
+\fill[warn] (0,0) circle (2.3pt);
+\end{scope}
+\begin{scope}[shift={(8,0)},scale=1.41]
+\draw[sea,very thick](-.635,.6322)--(-.27,0)--(-.635,-.6322) (.635,.6322)--(.27,0)--(.635,-.6322) (-.27,0)--(.27,0);
+\foreach \i in {-.27,.27}{\fill[warn] (\i,0) circle (1.7pt);}
+\end{scope}
+\end{tikzpicture}
+
+{\footnotesize\sffamily Three local obstructions. The sketches show seam directions only.}
+\end{center}
+
+\sub{Scope}
+We prove the first two exclusions in the fine dissection. Both pass to coarsenings. With at most four coarse regions, tracing the remaining seams forces the third pattern. Its area equations give a contradiction. Equal areas and pairwise noncongruence are required of the fine tiles only.
+
+The manuscript also asks to exclude \emph{five} regions. We obtain a classification at five if the specified drawing is available. Page 8 states that extra hypothesis and the resulting bounds on the number of components.
+
+\entry{Narrow04.clean \quad Narrow04.noFour \quad Narrow04.atLeastFive}
+\newpage
+\head{1 \quad A half-turn inside a small arm}
+Take unit axes at $60^\circ$ and set $z=x+y$. A tight box has ranges $[a,b],[c,d],[e,f]$ for $x,y,z$. It is centrally symmetric when $a+b+c+d=e+f$. Measure area in unit triangles, so the target per tile is $6s^2/k$. Denote a parallelogram of spans $u,v$ by $\boxx(u,v)$.
+
+\sub{Four sectors, four actual tiles}
+Take a centrally symmetric parent with at most four equal, pairwise noncongruent tiles. Assume a link between two trivalent points, each with two outgoing seams reaching the boundary in the indicated Y directions. Rotate the link to run east from $v$ to $w$, so $v_y=w_y$ and $v_x<w_x$. For unit triangle indices $(x,y,z)$, the link and its arms give the four sectors below.
+\[
+\begin{array}{c|l}
+0 & x<v_x,\quad z<v_z\\
+1 & x\ge w_x,\quad z\ge w_z\\
+2 & y\ge v_y,\quad x<w_x,\quad z\ge v_z\\
+3 & y<v_y,\quad x\ge v_x,\quad z<w_z .
+\end{array}
+\]
+Here the indices are lower strip numbers, with $x+y\le z\le x+y+1$. The triangle tests at the ends show that all four sectors are occupied. A tile stays in one sector because it crosses none of the seams. By the count, exactly one tile fills each sector.
+
+\sub{The containment test}
+Put $A=a+b$, $C=c+d$ and $E=e+f=A+C$. The half-turn on cells is
+\[
+ (x,y,z)\longmapsto(A-1-x,C-1-y,E-1-z).
+\]
+Compare $v_x+w_x$ with $A$ and $v_z+w_z$ with $E$. When both sums are at most their thresholds, sector 0 maps into sector 1. When both are at least their thresholds, the reverse holds. In the mixed cases, $v_y=w_y$ and $A+C=E$ give containment between sectors 2 and 3 in one order. For example, $v_x+w_x\le A$ and $v_z+w_z>E$ imply $2v_y>C$, and sector 2 maps into sector 3. Inclusion and equal area force equality, contradicting noncongruence.
+
+\entry{Quad05.hStripes \quad Quad05.belt \quad Quad05.matchShapes \quad Quad05.noLink}
+\newpage
+\head{2 \quad How the small parents arise}
+Normalize lengths by $s$ for the rest of this section. Within a parallelogram of two to four tiles, assume the common area in grid units is not a square. Start at an interior seam and follow it through consecutive atomic edges. The local junction count for at most four tiles bounds the number of junctions by two. The count uses the exclusion of a triangular tile. If there is no complete straight cut and no complete Y, tracing the seams forces the link excluded on page 2. Thus the parent has a side-parallel cut, a sloping cut or a full Y.
+
+\sub{The prime cases}
+The previous arm reduction rules out a full Y at 11. At 13 and 17, the four-tile candidates left by that reduction already exclude all three outcomes. Their spans are $(12/13,1)$ at 13 and $(12/17,1)$ or $(15/17,4/5)$ at 17. This settles 13. At 17 only a five-tile parent $\boxx(15/17,1)$ remains. Pages 4 and 5 exclude it.
+
+\sub{The composite case}
+At ten, $10t^2=6i$ has no rational solution for $0<i<10$. Indeed the reduced fraction $3i/5$ has a denominator of 5 unless $i=5$, when its value is 3. This excludes every proper triangular union. The squarefree full-Y reduction produces two congruent arms $\boxx(3i/10,1)$ with $1\le i\le3$. One tile per arm repeats a shape. Two equal tiles in a centrally symmetric arm are congruent. At three tiles the side and sloping cuts are excluded by the small-strip and cap calculations.
+
+For the internal Y, the normalized width $W$ is $1$ or $9/10$ after orienting the arm. Two of the region equations are
+\[
+10(W-x)y=3i,\qquad 10x(x+2y)=6j,\qquad 0<x<W.
+\]
+At $W=1$ we get $10x^2(1-x)=6(j-(i+j)x)$. In lowest terms the square of the denominator of $x$ must divide 10. This excludes $0<x<1$. At $W=9/10$, put $X=10x$. Elimination gives
+\[
+  X^2(9-X)=60\bigl(9j-(i+j)X\bigr).
+\]
+A rational root must be integral. None of $1,\ldots,8$ makes the left side divisible by 60. This rules out the last arm at ten.
+
+\entry{Quad05.smallBox \quad Quad05.noThirteenY \quad Ten04.noTenY \quad Quint05.noSeventeenY}
+\newpage
+\head{3 \quad Two different five-tile questions}
+A chord of a ten-tile hexagon must be central by the chord area test. After translation and a possible half-turn, each half is
+\[
+ U=\{0\le x\le2,\quad 0\le y\le1,\quad x+y\le2\}.
+\]
+Each contains five tiles. We show that every such half contains a tile congruent to $\boxx(3/10,1)$. Applying this twice contradicts perfection.
+
+\begin{center}
+\begin{tikzpicture}[scale=2.0,thick,draw=ink,font=\small\sffamily]
+\filldraw[fill=shade] (0,0)--(2,0)--(1.5,.866)--(.5,.866)--cycle;
+\draw[sea,very thick] (0,0)--(2,0);
+\fill[warn] (0,0) circle (.042) (2,0) circle (.042);
+\node[below] at (0,0) {$a$}; \node[below] at (2,0) {$e$};
+\node at (1,.39) {$U$};
+\begin{scope}[shift={(3.2,0)}]
+\filldraw[fill=sand] (0,0)--(.88235,0)--(1.38235,.866)--(.5,.866)--cycle;
+\fill[warn] (0,0) circle (.042) (1.38235,.866) circle (.042);
+\node[below] at (0,0) {$a$}; \node[above] at (1.38235,.866) {$e$};
+\node at (.69,.43) {$\boxx(\tfrac{15}{17},1)$};
+\end{scope}
+\end{tikzpicture}
+
+{\footnotesize\sffamily The dots specify corner tiles. The long edge of $U$ is the central chord.}
+\end{center}
+
+For a straight cut in $U$, a horizontal cut or a cut isolating a triangular tip fails a square test. Every other cut, after reflection if needed, isolates a parallelogram of height 1 and width $3i/10\le1$. Two and three tiles in this region are impossible by page 3. One gives the required tile. We may therefore assume it is missing and no cut exists. A single tile spanning both marked corners would yield a horizontal cut. In the other parent, a tile spanning the opposite marked corners already fills the parent.
+
+\sub{A finite cover by separating directions}
+Call the marked tiles $a,e$ and order the others $b,c,d$. For each earlier--later pair choose a separating coordinate. Codes $0,1,2$ denote increasing $x,z,y$ order, respectively, and $3,4,5$ denote their reversals. At 17 all seven pairs touching $a$ or $e$ have three choices, $0,1,2$. In $U$, pairs from $a$ to $b,c,d$ have those choices, pairs from $b,c,d$ to $e$ have $0,1,5$, and $ae$ has $0,1$. This gives
+\[
+ 3^7 6^3=472\,392,\qquad 2\cdot 3^6 6^3=314\,928.
+\]
+A dissection may admit several encodings. Exhausting them suffices. The formal proof reuses cases by relabelling and by a half-turn at 17 or the reflection $(x,y)\mapsto(2-x-y,y)$ in $U$.
+
+\entry{Pan04.Case.chord \quad Pan04.halfResult \quad Pan04.noTenChord \quad Quint05.noBox}
+\newpage
+\head{4 \quad Why the finite certificates work}
+For a tile with bounds as on page 2 put $h=(b,f,d,-a,-e,-c)$ and $(Ch)_i=h_{i-1}+h_{i+1}-h_i$, cyclically. Its length vector is $Ch$ and its area is $A(h)=h\cdot Ch$. A separator gives $h_{i,d}+h_{j,d+3}\le0$ for the corresponding pair of tiles and direction $d$.
+
+\sub{Integer inequalities}
+A nonnegative model length vector $L=(a',b',c',d',e',f')$ obeys $a'+b'=d'+e'$ and $b'+c'=e'+f'$. Its model area is
+\[
+ D=2(b'+c')(a'+b')-(b')^2-(e')^2.
+\]
+The mixed-area bound implies $10^6 L\cdot h\ge sT$ for the largest integer $T\ge0$ with $kT^2\le 6\cdot10^{12}D$. Sum over the five tiles. Remove nonnegative multiples of separator inequalities from the coefficients, keeping every residual coefficient nonnegative. The total is bounded above by evaluating the residual terms on the parent support, which is $s/k$ times $(15,32,17,0,0,0)$ or $(20,20,10,0,0,0)$.
+
+There are 821 strict contradictions. In 31 equality cases the shape tests force two congruent tiles at 17, or the missing parallelogram at ten. The correspondence uses the cyclic lengths up to translation and, when necessary, a half-turn.
+
+\sub{Polynomial certificates}
+For each of 420 other exclusions we have $B>0$, a polynomial $P$ of opposite signs at 0 and 1, and five trial supports $H_i$ with positive sums on $[0,1]$. Exact coefficient identities give
+\[
+ k A(H_i)-6B^2=P Q_i.
+\]
+At a root $t$ in $(0,1)$ the mixed bound gives $k(CH_i)\cdot h_i\ge 6sB$. The pair weights have nonnegative residual coefficients and the parent bound totals $30sB$. Equality in the mixed estimate forces $s\sum_d H_{i,d}=B\sum_d h_{i,d}$. Adding one or two of these identities makes $\alpha+\beta t$ rational for explicit integers $\alpha,\beta$ with $\beta>0$. But the homogeneous form of $P$ is nonzero on every nonzero pair modulo the supplied modulus. A reduced rational root is impossible. Lean implements this argument with rational brackets and bounds on the gaps.
+
+\entry{Quint05.mixedGap \quad Pan04.mixedGap \quad Pan04.Lock.add \quad Five.Small}
+\newpage
+\head{5 \quad The three-junction path at ten}
+For a drawn five-region coarsening, the prime cases already exclude a path of three trivalent junctions. At ten we can also eliminate this graph. A straight angle at the middle or an end would give a chord, a full Y or a double Y after extending along the straight portions. The only case left is three genuine Y junctions. The following argument works with rational coordinates and only the four outer weights.
+
+\sub{Normalize and reverse the path}
+Write the junctions as $(a,b),(c,b),(c,d)$ with $a<c$, $b<d$, all in the open unit hexagon. Reverse if necessary so that $b+c\ge0$. Put $C=1-c$, $D=1-d$. Then $C,D>0$ and $1<C+D<2$. The right tip area $R$ and the sum $T$ of the last two outer areas are
+\[
+ R=\begin{cases}
+ 2D(C+D-1)&D\le1,\\
+ D(D+2C)-1&D>1,
+ \end{cases}\qquad
+ T=C^2+2(1-b)C+D^2-1.
+\]
+These are the clipped areas in the triple-Y formulas of Study 05. Each outer area is $3i/5$ with $0<i<10$. In fact $R<3$. For $D>1$ use $D(D+2C)<D(4-D)\le4$. Hence the right tip has weight at most four and $R$ has a pole at five.
+
+\sub{Precision at small primes}
+Write $\mathcal O_q$ for rationals with denominators prime to $q$. The area and sum are integral away from five and have at most a simple pole there. Halving a price may introduce a factor of two. If $D\le1$ and $D\notin\mathcal O_q$, then $D(C+D-1)=R/2$ has at most a simple pole, so $C+D-1\in\mathcal O_q$. To keep full precision at two we use
+\[
+ D^2-(1-C)^2=R-(C+D-1)^2 .
+\]
+At any $q$, $C\in\mathcal O_q$ forces $D\in\mathcal O_q$ by the formula for $R$ and the double pole that would otherwise result. Thus $C\notin\mathcal O_5$. The next page explains why the coefficient five from the last case requires care.
+
+\entry{Path04.underThree \quad Path04.poleFive \quad Path04.Edge.main \quad Path04.Edge.second}
+\newpage
+\head{6 \quad The exceptional coefficient at five}
+For $C\notin\mathcal O_q$ the two right-hand equations imply $2b-jC\in\mathcal O_q$. The three possibilities are as follows.
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{lcl}
+\hline
+Condition & $j$ & Additional information\\\hline
+$D\in\mathcal O_q$ & 1 & \\
+$D\notin\mathcal O_q$, $D\le1$ & 2 & $C+D\in\mathcal O_q$\\
+$D\notin\mathcal O_q$, $D>1$ & 5 & $D+2C\in\mathcal O_q$\\\hline
+\end{tabular}
+\end{center}
+For instance in the last row $D+2C$ is integral at $q$ by $R$. Subtract $T$ from $D^2-4C^2=2(R+1)-(D+2C)^2$, and remove the constant. This bounds the pole of $C(2b-5C-2)$ by one.
+
+\sub{The case $a\ge0$ and $a+b\ge0$}
+Write $U=1+a$. The left areas are
+\[
+ L=4U-b^2+2b-2,\qquad M=-2U(b+1)-C^2+4b+4.
+\]
+If $q\nmid j$, then $b+1$ has a pole and $C/(b+1)$ is integral at $q$. Dividing $M$ by $(b+1)^2$ gives integrality of $2U/(b+1)$. Dividing $L$ by $b+1$ now forces integrality of $b+1$, a contradiction.
+
+At five only the last row survives. In particular $D>1$. For every prime $q$ either $C,D$ are both integral at $q$ or the last row applies. Thus $D+2C$ is an integer. Since $1<D+2C<3$, it equals two. Now $R=2D-1$ makes $5D$ and $5C$ integral at five, hence also $b$. But then $L$ and $M$ force $C^2$ to have at most a simple pole at five, a contradiction.
+
+\sub{Other signs}
+The three other sign arguments from Study 05 use the corrected precision on page 6. With $a<0\le a+b$, the offset test at seven contradicts the strict order. With $a\ge0>a+b$, the exceptional offsets imply $L+3(T-R)=1$, impossible for multiples of $3/5$. If both signs are negative the local tests make $C+D$ an integer strictly between one and two. The proof map gives the individual Lean statements.
+
+\entry{Path04.firstSign \quad Path04.secondSign \quad Path04.thirdSign \quad Path04.fourthSign}
+\newpage
+\head{7 \quad From seams to the component bounds}
+The independent calculation reads the certificate data and recomputes the integer tests. For each direction it takes transitive closure on five labels using bit sets. It removes cycles and complete cuts, then the remaining classes under the two allowed symmetries and permutations. The rows are disjoint in this order.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{lrr}
+\hline
+\textbf{Direction assignments} & \textbf{Arm at 17} & \textbf{Half at 10}\\\hline
+Initial & 472\,392 & 314\,928\\
+Directed cycles & 13\,122 & 8\,748\\
+Complete cuts & 267\,822 & 163\,188\\
+Strict inequalities & 184\,410 & 135\,360\\
+Equality cases & 1\,200 & 48\\
+Polynomial exclusions & 5\,838 & 7\,584\\\hline
+\cf{Uncovered} & \cf{0} & \cf{0}\\\hline
+\end{tabular}
+\end{center}
+
+\sub{No drawing is needed up to four regions}
+Closed coarse regions inherit integer tile counts. None has square area by the prime or ten-tile test. A seam can be found at the centre, or on the interior boundary of its containing region. Extend both ways. Chords and full Y patterns would persist in the fine grid. The local argument for at most four regions therefore yields a linked pair. The prime obstruction applies at 11, 13 and 17. For ten, the double-Y criterion for $d=2$ and $p=5$ would require $2\cdot 5=14$. This proves the theorem on page 1.
+
+\sub{What still needs a drawing}
+With the specified drawing of a five-region coarsening, the only graph is a single four-cycle at all four counts. For a drawing of the fine grid, retaining one component at a time gives at least five regions per retained component. The region count thus yields $1+4c\le k$ for $c>0$ components. At 11 this gives $c\le2$. At 13 or 17 equality forces every component to be a four-cycle. Whenever $k<1+5c$, one can extract a five-region coarsening whose retained interface is a four-cycle. Excluding this cycle and constructing a drawing in general remain open in Lean.
+
+{\footnotesize\sffamily\color{warn}CazzoKenny directed the project. GPT-6.3 Astra developed the proofs, formalization, computations and draft. GPT-6.2 Sol contributed ideas and reading support in chat. Private review copy.\par}
+\entry{Path04.cycleOnly \quad Narrow04.components \quad Narrow04.elevenBound \quad Path04.excess}
+\end{document}

@@ -1,0 +1,6 @@
+formal/.lake/
+__pycache__/
+papers/*.aux
+papers/*.log
+papers/*.out
+papers/*.toc

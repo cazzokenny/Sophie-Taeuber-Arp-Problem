@@ -1,0 +1,361 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[left=23mm,right=23mm,top=24mm,bottom=23mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor,fancyhdr,tikz}
+\usepackage[T1]{fontenc}
+\usepackage[expansion=false]{microtype}
+\usepackage[bookmarks=false,hidelinks]{hyperref}
+\hypersetup{pdftitle={One counted cut in a narrow sector},pdfauthor={Hexagon Studies, private supplement}}
+\definecolor{fog}{HTML}{D6E5E4}\definecolor{clay}{HTML}{EB9D59}
+\definecolor{sand}{HTML}{F7E6C6}\definecolor{leaf}{HTML}{5AB887}
+\definecolor{water}{HTML}{5DA8E0}
+\definecolor{ink}{HTML}{183346}\definecolor{sea}{HTML}{006A61}
+\definecolor{warn}{HTML}{964A1F}\definecolor{shade}{HTML}{ECF5F1}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{sea} HEXAGON STUDIES \quad / \quad STUDIES 15 + 16}
+\fancyhead[R]{\small\sffamily\color{ink} SUPPLEMENT \quad / \quad 19 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{warn} Private review \quad / \quad 2214-module edition}
+\fancyfoot[R]{\small\sffamily\bfseries\color{sea}\thepage\quad / \quad 12}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\linespread{1.10}
+\newcommand{\head}[1]{\par{\Large\sffamily\bfseries\color{ink}#1\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\large\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\R}{\mathbb Z_{(p)}}
+\newcommand{\dx}{d_x}\newcommand{\dz}{d_z}
+\newcommand{\entry}[1]{\par\vfill{\color{sea}\hrule}\vspace{4pt}{\footnotesize\sffamily\color{sea} Lean 4.28.0 \quad #1\par}}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\newcommand{\boxx}{\mathcal{R}}
+\newcommand{\cf}[1]{{\color{sea}\bfseries #1}}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\raggedbottom
+\begin{document}
+\color{ink}
+\head{One counted cut in a narrow sector}
+{\large\sffamily\color{sea}A sharp class count and an obstruction to an early full Y}
+
+\sub{Theorem 1 \quad / \quad Study 15.02}
+Fix one of the eight indexed shallow sectors for the prime
+\[
+ P=119\,989\,756\,886\,297.
+\]
+The input is the corresponding row of Study 15, with a positive legal integer scale. Give a full Y and a chord parallel to the bases of a trapezoid one count each. In the triangle-free cutting records of that study, the largest possible number of distinct shape keys for $k$ unit tiles using at most one count is
+\[
+                          \boxed{k-1}.
+\]
+The bound holds at every legal scale. The maximum over scales is attained by a recursive lattice construction with no counted cut.
+\begin{center}
+\renewcommand{\arraystretch}{1.24}
+\begin{tabular}{rr@{\qquad\qquad}rr}
+\cf{Weight} & \cf{Classes} & \cf{Weight} & \cf{Classes}\\ \hline
+254\,744&254\,743&1\,198\,076&1\,198\,075\\
+289\,779&289\,778&1\,575\,863&1\,575\,862\\
+716\,677&716\,676&1\,657\,303&1\,657\,302\\
+833\,152&833\,151&1\,692\,338&1\,692\,337
+\end{tabular}
+\end{center}
+\sub{Theorem 2 \quad / \quad A lower bound in Studies 16 and 17}
+Peel alternating unit strips from a box of initial weight $k-1$ or $k-2$ at the original width. A full Y directly in the retained box with positive integral child weights and a rational relative apex requires at least \cf{15 strips}. If the first strip preserves width, at least \cf{16 strips} are necessary. Later subtrees are unrestricted.
+
+This strengthens the lower endpoint 14. It leaves the upper endpoint 1023 and the exclusion of every later position open in Lean. The counts of two and three cuts present separate problems.
+\entry{More67.maximum, More67.lastWeight, More67.rationalDelay, More67.delay15}
+\newpage
+
+\head{The alternating width sequence}
+\sub{Which records does the theorem cover?}
+At common area, the half-perimeter determines a box up to congruence. For a strict trapezoid the key is its height. The two families have different tags. A repeated key precludes a perfect subdivision. We use the records \id{Strip.Free} and \id{Count15.Once} after the narrow-sector triangle exclusions. The upper bound only needs the child information retained by those records.
+
+For a hypothetical repetition-free trace, the previous one-count reduction forces an active box of weight $m=k-1$ or $k-2$. Parallel successive peels would repeat a strip. One of the two alternating directions changes width by the factor $(m-1)/m$ at the current weight $m$. The other preserves width. Write $h$ for the weight just before the first shortening.
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small\sffamily]
+\foreach \y/\lab/\a/\b/\c/\d in {1.3/shorten first/$m$/$m-1$/$m-2$/$m-3$,0/preserve first/$m$/$m-1$/$m-2$/$m-3$}{
+\node[anchor=east] at (0,\y) {\lab};
+\foreach \x/\s in {1.1/\a,3.85/\b,6.6/\c,9.35/\d}
+{\node[fill=shade,draw=sea!55,minimum width=1.62cm,minimum height=.62cm] at (\x,\y){\s};}
+}
+\foreach \x/\y in {1.1/1.3,6.6/1.3,3.85/0}{\draw[->,line width=1.3pt,warn] (\x+.86,\y)--(\x+1.87,\y);}
+\foreach \x/\y in {3.85/1.3,1.1/0,6.6/0}{\draw[->,thick,sea,dashed] (\x+.86,\y)--(\x+1.87,\y);}
+\node[text=warn] at (2.5,-.75){solid \quad width decreases};
+\node[text=sea] at (7.7,-.75){dashed \quad width fixed};
+\end{tikzpicture}
+\end{center}
+After $n$ peels there are $t=\lceil n/2\rceil$ or $\lfloor n/2\rfloor$ shortenings, respectively. Put
+\[
+ H(h,t)=\prod_{r=0}^{t-1}(h-2r),\qquad
+ z=\frac{A}{B}=\frac{kH(h-1,t)}{H(h,t)}.
+\]
+We may include every $2t\le h$ with $k-3\le h<k$. These three values of $h$ per row cover both starting directions and both box weights. The resulting 12,326,892 indexed positions include extra endpoints. No bound on the outer side appears.
+
+The lower construction uses side $4Pk(k-1)!$. The proof checks lattice coverage, the cutting tree, and a list of distinct keys with exactly one additional copy. The repeated key accounts for one lost class.
+\entry{Count15.oneBound, More67.trace, More67.initialTrace, More67.witness}
+\newpage
+
+\head{Six tests and the short prefixes}
+Put $d=24A^2/(PB^2)$. The existing reduction forces at least one of the following equations, with a rational unknown in the open unit interval.
+\[
+ \begin{array}{ll}
+ d\,\xi^2(1-\xi)=j-(1+j)\xi, & j=1,2,\\[3pt]
+ d\,\eta(1-\eta)=i-(i+j)\eta, & i,j=1,2.
+ \end{array}
+\]
+A full Y gives two cubics. A base-parallel chord gives four quadratics. We directly exclude \id{Count15.Possible}. The older \id{Count15.Cleared} test is unnecessary.
+
+\sub{How one short certificate works}
+Reduce $A/B$ to $a/b$. Write $D=24a^2$ and $C=Pb^2$. The leading coefficient in each cleared polynomial is $-D$. A certificate supplies $q>1$ and an inverse for $-D$ modulo $q$. If $x/y$ in lowest terms is a root, homogenization gives $y\mid D$. Thus $y$ is invertible modulo $q$, and a root must occur among the $q$ affine residues. The checker evaluates the polynomial at every residue.
+
+For example, at $k=254\,744$ and $t=0$, the two Y tests use the pairs $(q,\mathrm{inverse})=(13,11)$ and $(5,1)$. Neither scan finds zero. The table gives the distinct residues of the cleared left side minus the cleared right side.
+\begin{center}
+\renewcommand{\arraystretch}{1.28}
+\begin{tabular}{crrrl}
+\cf{$j$}&\cf{$q$}&\cf{$D\bmod q$}&\cf{$C\bmod q$}&\cf{Values}\\\hline
+1&13&7&12&$1,3,4,6,8,9,10,11,12$\\
+2&5&4&2&$1,2,3$
+\end{tabular}
+\end{center}
+Changing the first inverse to 10 fails the unit check.
+
+\sub{Coverage}
+The Y scans cover $0\le t<192$ for every start. The quadratic scans cover $t=0$ at odd $h$. For even $h$ they continue until the witness on the next page enters the product. The largest first uncovered index for these scans is 183. The 75 prefix blocks contain \cf{12,900} separate polynomial exclusions over \cf{305,704} residues.
+
+Each block checks its right endpoint against the actual number of rows. A list of successful tests without this length condition could omit a position. The Lean composition theorem joins consecutive half-open blocks.
+\entry{Gate66.noMod, More67.reduced\_ok, More67.block\_ok, More67.Clear.join}
+\newpage
+
+\head{The quadratic branches}
+Use $\eta=u/(u+v)$ with $u,v$ positive and coprime. Put $S=u+v$ and $T=iv-ju$. Positivity gives $T>0$, and
+\[
+ 24A^2uv=PB^2ST,\qquad B^2(6PuvST)=(12Auv)^2 .
+\]
+Thus $6PuvST$ is a square. A prime above 3 cannot divide two entries of $u,v,S,T$. For example a divisor common to $S$ and $T$ divides $(i+j)v$ and is coprime to $v$. Since $P$ divides no factor of $A$, it divides $uv$ and is coprime to $ST$.
+
+Write $u=cx^2,\ v=dy^2,\ S=er^2,\ T=fs^2$. With $L=\{1,2,3,6\}$, the square-free parts satisfy
+\[
+ c,d\in L\cup PL,\quad e,f\in L,\qquad 6Pcdef\ \text{is a square}.
+\]
+Checking squares modulo 5, 7 and 11 leaves 512 ordered class and weight tuples. It also forces $cd\in P\{1,2,3,4,6,9,12,18,36\}$.
+
+\sub{Odd starting weight}
+After one shortening, $A$ is even and $B$ is odd. Hence $32\mid ST$. Retain only residues modulo 32 satisfying the two linear relations, the four square classes, this divisibility and primitivity at 2. Only 16 tuples remain. None admits primitive residues modulo 3.
+
+\sub{Even starting weight}
+For each start choose a prime $q=h-1-2(r-1)$ with $h<2q$. It divides $A$ from $t=r$ onwards. Every denominator factor is even, positive and below $2q$, so $q\nmid B$. Consequently $q\mid S$ or $q\mid T$. In the first case $-uv\equiv u^2$ modulo $q$. In the second, $ijuv\equiv(ju)^2$. The square on the right is a unit in either case. The certified primes make each of $-cd,cd,2cd,4cd$ a nonsquare by modular exponentiation. This excludes both cases.
+
+The first even start in each row gives the following data. If $k$ is odd, the second even start increases $h$ by 2 and $r$ by 1, preserving $q$.
+\begin{center}\small
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{rrr@{\qquad}rrr}
+\cf{$h$}&\cf{$r$}&\cf{$q$}&\cf{$h$}&\cf{$r$}&\cf{$q$}\\\hline
+254742&183&254377&1198074&21&1198033\\
+289776&60&289657&1575860&22&1575817\\
+716674&113&716449&1657300&86&1657129\\
+833150&91&832969&1692336&48&1692241
+\end{tabular}
+\end{center}
+
+\entry{More67.Quad.parts, More67.table\_ok, More67.evenBase, More67.oddBase}
+\newpage
+
+\head{Reduced coordinates for the Y equation}
+For a full Y write $z\xi=u/v$ in lowest terms. The numerator satisfies $0<u<kv$. Allow a general first weight $i$ here. The short-prefix result on page 3 concerns $i=1$. Define
+\[
+ D=jPv^2-24u^2,\qquad E=D+iPv^2.
+\]
+The Y equation gives $A(vD)=B(uE)$. In all eight rows $24k^2<P$, so $D\ge v^2$ and $E\ge v^2$.
+
+\sub{For one counted cut}
+Here $i=1$ and $j\le2$. The following deliberately loose bounds suffice.
+\[
+ \gcd(u,D)\mid jP,\quad \gcd(E,v)\mid24,\quad
+ \gcd(E,D)\mid24P .
+\]
+For the last bound, a common divisor divides both $Pv^2$ and $24u^2$. Multiply the first by 24 and the second by $P$, then use coprimality. Splitting divisors of a product gives
+\[
+ \gcd(uE,vD)\mid C,\qquad C=2\cdot24^2 P^2 .
+\]
+For any positive representation $z=a/b$, it follows that $u^3\le k^2Ca$ and $v^3\le Cb$.
+
+\sub{Compress the even product}
+Set $N=\lfloor h/2\rfloor$. The even product is
+$H(2N,t)=2^t t!\binom Nt$. For its odd neighbour, $o=2N-1$ or $2N+1$, one has $t!\mid 2^t H(o,t)$. Indeed the diagonal identity is
+\[
+ 2^N H(2N-1,N)=N!\binom{2N}{N}.
+\]
+For $t<N$ use the difference between two products starting two units apart. In the step of length $t+1$ this difference is $2(t+1)H(2N-1,t)$, with starts $2N+1$ and $2N-1$. Induction proves the divisibility.
+
+Multiplying both products by $2^t/t!$ therefore makes the even side $4^t\binom Nt$ and leaves an integer on the odd side.
+\entry{More67.toApex, More67.Apex.upper, More67.oddDvd, More67.compress}
+\newpage
+
+\head{Large divisors forced by a long sequence}
+For odd $h$ put $(x,F,c)=(u,E,j+1)$. For even $h$ put $(x,F,c)=(kv,D,j)$. In both cases $F=cPv^2-24u^2$, and the previous page yields
+\[
+ H(2N,t)\mid xF H(o,t),\qquad
+                 x^3\le 2^{172}4^t\binom Nt .
+\]
+Here $k^3C\le2^{172}$ for $k\le1\,700\,000$. Put
+$e=t+\sum_{r=1}^{7}\lfloor t/2^r\rfloor$. The first eight contributions to the power of two in the even product give $2^e\mid H(2N,t)$. Checking primitive residues modulo 32 for $1\le c\le3$ gives $32\nmid F$. Since $H(o,t)$ is odd, $2^e\mid16x$.
+
+\sub{A common prime list for a closed interval}
+Let $M=\lfloor(k-3)/2\rfloor$. Either $N=M$ or $N=M+1$. In a band $l\le t\le r$ keep odd primes $q$ satisfying
+\[
+ q>2r,\qquad (M\bmod q)+1<l,\qquad
+                 (24cP)^{(q-1)/2}\equiv-1\pmod q .
+\]
+The middle test supplies an even factor divisible by $q$ for either value of $N$. All the odd factors differ from it by a nonzero amount of magnitude less than $q$. Also $q\nmid F$, since otherwise $(24u)^2\equiv24cPv^2$ would give a square or contradict primitivity. Thus $q\mid x$.
+
+The lists are strictly decreasing. Their product is odd, divides $x$ and is at least $2^w$ where $w$ is the sum of their certified binary exponents. The inequality $2^{e+w}\le16x$ follows. Counting a prime twice in an overlapping block would invalidate this estimate. The boundary checks prevent that error.
+
+For primality the checker uses coprimality with $40!$ or $1301!$ and a square-root bound on proper factors. Each nonsquare test uses repeated squaring and the earlier proof of Fermat's theorem.
+\entry{More67.Risk.two, More67.Risk.force, More67.Risk.total}
+\newpage
+
+\head{How the interval tests terminate}
+The inequality $128e\ge255t-896$ follows by bounding the seven rounding errors. For any $\binom Nt^{32}\le2^z$, the cube bound and $2^{e+w}\le16x$ imply
+\[
+                   509t+384w\le26\,240+4z .                 \tag{1}
+\]
+Only integer operations occur in this comparison.
+
+\sub{Middle range}
+Choose a nonnegative integer $b$ such that
+$(4(M+1))^{32}\le l^{32}2^b$. The elementary bound
+$t^t\binom Nt\le(4N)^t$ gives $z=bt$ throughout the band. For completeness, Bernoulli's inequality gives $(t+1)^a\le2t^a$ whenever $2a\le t+1$. Taking $a=\lfloor t/2\rfloor$ and $\lceil t/2\rceil$ and multiplying gives $(t+1)^t\le4t^t$. Induction yields $t^t\le4^t t!$.
+
+The opposite strict inequality to (1) is affine in $t$ for fixed $b,w$. Checking both endpoints proves it everywhere in the band. The 24 lists cover 837 bands starting at $t=192$, with 61,604 prime occurrences. The smallest integer excess at an endpoint is 6.
+
+For instance, $k=1\,657\,303$, $c=2$ gives $M=828\,650$. In the first band $[192,230]$ the proof uses $b=451$ and $w=844$. At its right endpoint the difference is
+\[
+   509\cdot230+384\cdot844-26\,240-4\cdot451\cdot230=6.
+\]
+There is no rounding of logarithms in this near equality.
+
+\sub{Tail}
+Since $\binom Nt\le 2^N$, we can take $z=32N$ and discard the extra primes. Whenever
+$509t>26\,240+128(M+1)$, inequality (1) fails even for $w=0$. The finite list ends only when the next position lies in this tail.
+
+\sub{An audit of the implication}
+The checker follows the constants used by \id{maximum} and \id{lastWeight}. Both roots reach all 75 short blocks, 153 prime blocks and 24 band proofs. The same trace confirms that the previous conditional sieve lemma is absent. Each imported theorem is checked separately by the Lean kernel.
+\entry{More67.localChoose, More67.Risk.scoreBound, More67.Risk.close, More67.impossible}
+\newpage
+
+\head{Arbitrary child weights in an early Y}
+Now let $i,j>0$ and $i+j\le k$. Take $z=a/b$ in lowest terms. From the original products $P\nmid A$. If $P\mid u$, then $P\nmid v$, $P\mid E$ and the original cross equality gives $P^2\mid D$. This would force $P\mid j$, impossible. Removing the factor $P$ in the common-divisor argument gives
+\[
+ \gcd(u,D)\mid j,\qquad \gcd(E,v)\mid24,\qquad
+ \gcd(E,D)\mid24i .
+\]
+For the third bound a common divisor divides $iPv^2$ and $24iu^2$. Coprimality of $u$ and $Pv$ gives the result. Thus $vD\mid576ijb$. As $D\ge j(P-24k^2)v^2$, every candidate denominator satisfies
+\[
+ v^3\le\frac{576kb}{P-24k^2},\qquad v\mid24b .
+\]
+The last divisibility follows from $v\mid buE$, reducing $E$ modulo $v$ and cancelling powers of $u$.
+
+\sub{One congruence per divisor}
+Expand $avD=buE$. Coprimality of $u$ with $Pv$ permits cancellation of $u^2$ modulo $Pv^2$. Multiplying by 24 and cancelling $v$ gives
+\[
+       24(24b/v)u\equiv576a\pmod{Pv}.
+\]
+For each $v$ a supplied multiplier changes the coefficient and right-hand side to residues $s,r$ modulo $Pv$. If $s=0$ then $r\ne0$. Otherwise $skv\le Pv$ and either $r=0$ or $r\ge skv$. In either case $0<u<kv$ is impossible.
+
+For $k=254\,744$, $h=254\,741$, $t=2$ and $v=1$, multiplying by $70\,089\,045\,318\,350$ gives $s=1$ and $r=25\,448\,991\,388\,996$. This already exceeds $kv=254\,744$.
+
+The cases $t=0,1$ follow from the earlier numerator bound $P^2<24A^2$, which cannot hold there. For $2\le t\le7$, the 144 indexed widths have 7,703,960 divisors before the cube bound. The checker tests the remaining \cf{467,059} in 566 blocks. Consequently $t\ge8$. Converting shortenings back to peels gives the two bounds on page 1.
+\entry{More67.Full.denBound, More67.Full.congruence, More67.visited, More67.afterSeven}
+\newpage
+
+\head{The scale obstruction in Study 15.01}
+Write $R=kS$ and $N=4PR$. Consider a branch starting in a box peeled from the initial trapezoid. Its weight $m$ decreases. A step keeping the width leaves the parameter unchanged, and a shortening from $m$ to $n$ multiplies it by $n/m$. In lowest terms the parameter is $\alpha/\beta$, initially $k$. The width $x$ satisfies
+\[
+ \beta x=48\alpha R,\qquad x\le48kR,\qquad \alpha\beta\mid k(k-1)!.
+\]
+Indeed, at weight $m$ the unreduced numerator times $(m-1)!$ divides $k!$ and the denominator times $m!$ divides $(k-1)!$. The reduced factors are coprime.
+
+\sub{An integral Y from its two areas}
+Take the other dimension $y$ (the mean base in a trapezoid) with $xy=48mPR^2$ and $y\le PR$. A Y at distances $s,D$ from opposite sides, $s+D=x$, satisfies
+\[
+ Dt=48iPR^2,\qquad s(2t+s)=96jPR^2,\qquad 0<i,j,\quad i+j\le k .
+\]
+Put $M=\beta s$ and $L=\beta D$. The equation after eliminating $t$ is
+\[
+ M^2L+96iPR^2\beta^2M=96jPR^2\beta^2L.
+\]
+The gcd of $M$ and $R$ divides $L$ by the sum. Cancel the cube of that gcd. The reduced $R$ divides the reduced $L$ by coprimality and hence divides the reduced $M$ by the sum. It equals one. Now divide the displayed identity by $R^3$. If $P\nmid M/R$ then $P\mid L/R$ immediately. Otherwise cancel one $P$ and use $P\nmid96j\beta^2$ to get the same conclusion.
+
+Thus $y=PB_0$ and $D=PC_0$ with $R\mid\alpha B_0$ and $R\mid\beta C_0$. Divide $(R,B_0,C_0)$ by its gcd $G$, giving $(U,B,C)$. We obtain $U\mid k\gcd(S,(k-1)!)$. Set $F=\gcd(U,C)$, $U=EF$, $C=Fz$. Clearing the quadratic in $s$ gives
+\[
+ 6r(r+4iE)=jPz^2,\qquad 0<r<2kz,\qquad Pz<48kE.
+\]
+Here $r=sC/(24GUF)$ is integral by monic cancellation followed by a square test modulo 96, with the factor $F$ accounted for as on the next page.
+\entry{More67.Scale.Route.width, scaledRoot, Junction.distance, Junction.reduce}
+\newpage
+
+\head{What the two kinds of cut force}
+\sub{Two coprime factors in the Y case}
+In the cleared equation use $W=Bs/G$, an integer by the area relation. Put $Z=WC$ and $T=UFB$. Then
+\[
+ Z(Z+96iET)=96jPT^2z^2 .
+\]
+Thus $T\mid Z$ and $96\mid (Z/T)^2$, so $Z=24rT$. Substitution in the width equation gives
+\[
+ B(Pz^2+24Er)=48mE^2 C .
+\]
+The parenthesis is coprime to $E$. Hence $E^2\mid B\le U$, $E\le F$ and $\gcd(E,F)=1$ by primitivity. As $P\le r+4iE$, the previous bounds imply
+\[
+ E>\frac{P^2}{4kP+96k^2},\quad E\ge17\,725\,437,
+ \quad U\ge314\,191\,116\,840\,969.
+\]
+It follows that $S\ge185\,655\,063$. For each prime, at least one of $E,F$ is coprime to it and exceeds $k$. Dividing out the part supplied by $k$ still leaves a nontrivial divisor of $\gcd(S,(k-1)!)$. Applying this twice gives two distinct prime divisors of $S$ below $k$.
+
+\sub{A chord in a descendant trapezoid}
+Let $r_0,s_0$ be the old bases, $r_0\le PR$, and $z_0$ the new section. Multiplication by $\alpha\beta/R$ makes all three lengths integral. For the new length use its squared difference from the short base. The product of the scaled factors in $(z_0-s_0)(z_0+s_0)$ contains $P$, as does the scaled sum of the old bases. This selects an end whose scaled distance to the section contains $P$.
+
+Remove $P$ from the old and retained base sums and from the selected distance. Divide by their common gcd with $R$ to obtain $a,b,c$ and $U$ again. For old and retained weights $g,h$ the proof gives
+\[
+ 96U^2(gb-ha)=Pabc,\quad c=|a-b|,\quad \gcd(U,a,b)=1 .
+\]
+Thus $U=uvw$ for pairwise coprime factors with $a=Au^2$, $b=Bv^2$, $c=Cw^2$. They are the three gcds of $U$ with $a,b,c$. If $U>6\cdot10^{12}$, deleting any one factor leaves a product whose square exceeds $3\cdot10^{12}$. The same two-prime argument applies.
+\entry{More67.Scale.fromJunction, Section.pick, Retained.chord, Chord.parts, Chord.spread}
+\newpage
+
+\head{The remaining finite case}
+With $K=1\,692\,338$, the residual search has $35\,450\,885\le U\le 6\cdot10^{12}$, $a,b\le 2U$, $1477120c<U$, $AB\le4w^2$ and $w\le2015$. Its lower endpoint follows from $P\le gb-ha<2KU$. Exclusion of all these records would give
+\[
+ k\gcd(S,(k-1)!)>6\cdot10^{12},\qquad
+ N\ge 2\,879\,754\,264\,695\,600\,474\,040\,784\,576
+\]
+together with the two-prime condition. This general exclusion remains open in Lean.
+
+\sub{A smaller test for a single prime power}
+If $S=q^n$, the Y and large-$U$ cases are excluded. We have $U\mid kq^n$. If $q\mid w$, then $uv\mid k$, so $1477120w<uv\le K$. This would give $w=1$ and $U\le K$. Thus $q\nmid w$ and $d=uw$ or $vw$ divides $k$. Write $d=yw$ and let $x$ be the other factor. From $x^2\le 2U$ and $U=dx$ we get $x\le2d$ and $d\ge4211$.
+
+Write the two base sums in either order as $Ay^2$ and $Bx^2$. The coefficient scan uses $BC<2y^2/1477120$ and
+\[
+ \left|x-\sqrt{Ay^2/B}\right| < \frac{d}{1477120 B}<2 .
+\]
+The first bound follows from $Bx\le2d$ and $1477120Cw^2<dx$. The second follows by dividing the same gap bound by $B(x+\sqrt{Ay^2/B})$.
+
+\sub{A single record before the weight test}
+Python covers 25,990,866 coefficient pairs. A separate C++ traversal visits 73,778,833 values of $x$ and enumerates both coefficients directly. Both return only $k=d=1\,575\,863$, $w=47$, $y=33\,529$, $x=228\,883$. The two numbers
+\[
+ 466y^2=523\,874\,329\,906,\qquad 10x^2=523\,874\,276\,890
+\]
+are even. Their integer multiples cannot differ by $P\cdot466\cdot10\cdot24/96=139\,788\,066\,772\,536\,005$, an odd integer. Lean verifies both orders. Proving that these scans exhaust the subcase and extracting a first-cut event from a full perfect dissection remain separate obligations.
+\entry{More67.Scale.powerReduction, Controls67.powerParity, power\_check.py, power\_scan.cpp}
+\newpage
+
+\head{What the certificates establish}
+\sub{Results and hypotheses}
+The upper bound in Theorem 1 uses the integer trace model of the earlier formalization. Its inputs are the eight indexed rows, their scale divisibility and the width and area equations. The result uses the existing narrow-sector reduction. An independent classification of all planar diagrams into those rows is outside this argument. The lattice witness includes the polygonal cover.
+
+Theorem 2 tests a rational relative apex by a pair of positive integers with numerator smaller than denominator. It permits arbitrary later cuts. It assumes that every preceding peel removes a unit strip in alternating directions, starting at the original width. A preliminary base cut or a division into two nonunit boxes changes the problem.
+
+\sub{Independent checks}
+The file \id{audit/strip\_check.py} reads the finite certificates, regenerates the products by integer arithmetic and checks each modular witness. It verifies prime lists against a sieve. In the unrestricted early test it enumerates divisors separately and solves every linear congruence by modular inversion. Exactly 307,131 of the 467,059 congruences have solutions modulo the indicated modulus. None has a solution in the required open interval.
+
+Six Lean regression groups include true polynomial roots, altered inverses, truncated lists, duplicate primes, shifted band endpoints, zero multipliers, missing factors and repeated labels. They also include the two parity tests on page 11. They are kept outside the theorem imports.
+
+\sub{Provenance and remaining work}
+Study 15, Section 8 supplies the one-count reduction. The denominator, local square and prime-factor ideas come from Study 16, Sections 5 through 8 and 12. The present proof uses an enlarged range of alternating products, the dyadic estimate and the integer band checks above. The 1023 upper endpoint, the two- and three-count upper bounds and the unrestricted late Y exclusion remain separate obligations.
+
+The research questions and priorities were set by the project author. GPT-6.3 astra prepared this formalization and the verification scripts. GPT-6.2 sol contributed to earlier discussion and reading. This private supplement leaves the original manuscripts unchanged.
+\entry{index/Trace67.lean, index/Controls67.lean, logs/strips67.log}
+\end{document}

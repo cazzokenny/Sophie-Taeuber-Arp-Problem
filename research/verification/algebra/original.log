@@ -1,0 +1,53 @@
+8 8 count 34213 Counter({'dir': 2300916, 'pass': 149112, 'ord': 260, 'planar': 260, 'maps': 48})
+8 5 count 44805 Counter({'dir': 536972, 'ord': 225504, 'pass': 174166, 'maps': 408, 'planar': 112})
+PASS pieces 8 spokes 5 maps, cut, half, equal, algebra, branches 44805 44471 0 2 332 343
+7 7 count 1903 Counter({'dir': 122940, 'pass': 7796, 'ord': 64, 'planar': 64, 'maps': 20})
+PASS pieces 7 spokes 7 maps, cut, half, equal, algebra, branches 1903 1790 0 0 113 131
+PASS pieces 8 spokes 8 maps, cut, half, equal, algebra, branches 34213 33599 13 0 601 677
+7 4 count 445 Counter({'ord': 20080, 'dir': 7832, 'pass': 2388, 'maps': 70, 'planar': 18})
+7 6 count 6243 Counter({'dir': 200664, 'pass': 41358, 'ord': 880, 'planar': 54, 'maps': 25})
+PASS pieces 7 spokes 4 maps, cut, half, equal, algebra, branches 445 445 0 0 0 0
+7 5 count 3082 Counter({'dir': 44044, 'pass': 12534, 'ord': 4664, 'maps': 42, 'planar': 16})
+PASS pieces 7 spokes 5 maps, cut, half, equal, algebra, branches 3082 2731 0 0 351 368
+6 6 count 115 Counter({'dir': 7615, 'pass': 538, 'ord': 16, 'planar': 16, 'maps': 8})
+PASS pieces 6 spokes 6 maps, cut, half, equal, algebra, branches 115 90 2 0 23 26
+6 4 count 160 Counter({'dir': 3008, 'ord': 2124, 'pass': 870, 'planar': 58, 'maps': 36})
+PASS pieces 6 spokes 4 maps, cut, half, equal, algebra, branches 160 155 2 0 3 6
+PASS pieces 7 spokes 6 maps, cut, half, equal, algebra, branches 6243 5405 18 0 820 835
+5 4 count 8 Counter({'dir': 432, 'pass': 104, 'ord': 16, 'planar': 2, 'maps': 1})
+PASS pieces 5 spokes 4 maps, cut, half, equal, algebra, branches 8 1 2 0 5 5
+5 5 count 6 Counter({'dir': 380, 'pass': 22, 'ord': 4, 'planar': 4, 'maps': 3})
+PASS pieces 5 spokes 5 maps, cut, half, equal, algebra, branches 6 2 0 0 4 6
+6 5 count 401 Counter({'dir': 16224, 'pass': 3290, 'ord': 326, 'planar': 40, 'maps': 18})
+PASS pieces 6 spokes 5 maps, cut, half, equal, algebra, branches 401 309 0 0 92 97
+8 6 count 126531 Counter({'dir': 1787750, 'pass': 497702, 'ord': 36516, 'maps': 193, 'planar': 102})
+8 7 count 142083 Counter({'dir': 3627542, 'pass': 679578, 'ord': 4756, 'planar': 238, 'maps': 91})
+8 4 count 6210 Counter({'ord': 1601952, 'dir': 85096, 'pass': 27684, 'maps': 983, 'planar': 112})
+PASS pieces 8 spokes 4 maps, cut, half, equal, algebra, branches 6210 6210 0 0 0 0
+PASS pieces 8 spokes 6 maps, cut, half, equal, algebra, branches 126531 118771 83 12 7665 7913
+PASS pieces 8 spokes 7 maps, cut, half, equal, algebra, branches 142083 135967 0 0 6116 6190
+PASS totals 366205 349946 120 14 16125 16597
+PASS algebra certificates 16597 {'mat': 15570, 'pos': 22, 'uni': 1005}
+PASS lex 6_4_112_0000 rational tuples ruled out 2
+PASS lex 6_4_112_0010 rational tuples ruled out 2
+PASS lex 6_4_112_0100 rational tuples ruled out 2
+PASS lex 6_4_112_0110 rational tuples ruled out 2
+PASS lex 6_6_114_100110 rational tuples ruled out 0
+PASS lex 8_5_32993_00110 rational tuples ruled out 1
+PASS lex 8_5_32993_01110 rational tuples ruled out 1
+PASS lex 8_6_4649_000011 rational tuples ruled out 1
+PASS lex 8_6_4754_100011 rational tuples ruled out 1
+PASS lex 8_6_4818_000111 rational tuples ruled out 1
+PASS lex 8_6_5030_000011 rational tuples ruled out 1
+PASS lex 8_6_36359_000111 rational tuples ruled out 1
+PASS lex 8_6_41348_001111 rational tuples ruled out 1
+PASS lex 8_6_45460_000000 rational tuples ruled out 1
+PASS lex 8_6_45509_001000 rational tuples ruled out 1
+PASS lex 8_6_91729_000011 rational tuples ruled out 1
+PASS lex 8_6_92282_001011 rational tuples ruled out 1
+PASS lex 8_6_93902_000011 rational tuples ruled out 1
+PASS lex 8_6_97041_011010 rational tuples ruled out 1
+PASS lex 8_6_97051_011010 rational tuples ruled out 1
+PASS lex 8_6_97052_011011 rational tuples ruled out 1
+PASS lex 8_6_99897_011001 rational tuples ruled out 1
+PASS all 16597 systems. Lex systems 22 rational tuples 25

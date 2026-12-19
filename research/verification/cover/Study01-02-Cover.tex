@@ -1,0 +1,254 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[left=23mm,right=23mm,top=24mm,bottom=23mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor,fancyhdr,tikz}
+\usepackage[T1]{fontenc}
+\usepackage[expansion=false]{microtype}
+\usepackage[bookmarks=false,hidelinks]{hyperref}
+\hypersetup{pdftitle={Disk representatives and contact rigidity},pdfauthor={Hexagon Studies, private supplement}}
+\definecolor{fog}{HTML}{D6E5E4}\definecolor{clay}{HTML}{EB9D59}
+\definecolor{sand}{HTML}{F7E6C6}\definecolor{leaf}{HTML}{5AB887}
+\definecolor{water}{HTML}{5DA8E0}
+\definecolor{ink}{HTML}{183346}\definecolor{sea}{HTML}{006A61}
+\definecolor{warn}{HTML}{964A1F}\definecolor{shade}{HTML}{ECF5F1}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{sea} HEXAGON STUDIES \quad / \quad STUDIES 01 + 02}
+\fancyhead[R]{\small\sffamily\color{ink} SUPPLEMENT \quad / \quad 19 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{warn} Private review \quad / \quad 3031-module edition}
+\fancyfoot[R]{\small\sffamily\bfseries\color{sea}\thepage\quad / \quad 8}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}\linespread{1.15}
+\newcommand{\head}[1]{\par{\Large\sffamily\bfseries\color{ink}#1\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\large\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\R}{\mathbb Z_{(p)}}
+\newcommand{\dx}{d_x}\newcommand{\dz}{d_z}
+\newcommand{\entry}[1]{\par\vfill{\color{sea}\hrule}\vspace{4pt}{\footnotesize\sffamily\color{sea} Lean 4.28.0 \quad #1\par}}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\newcommand{\boxx}{\mathcal{R}}
+\newcommand{\cf}[1]{{\color{sea}\bfseries #1}}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\raggedbottom
+\begin{document}
+\color{ink}
+\head{Disk representatives and contact rigidity}
+{\large\sffamily\color{sea}A geometric reduction for seven, eight and nine tiles}\par
+\smallskip
+We consider a regular hexagon of positive integral side on the triangular lattice. Each tile is convex, has lattice vertices and uses the three grid directions. A perfect dissection has equal areas and excludes congruent pairs, including pairs related by reflection.
+
+\sub{Main reduction}
+Every perfect dissection into seven tiles has a direction table on one of \cf{18 disks}. At eight tiles the corresponding bound is \cf{180 disks}. For nine tiles we give an executable list and prove the same implication without a hypothesis on the list of proposed representatives. Running the construction on the retained ordering data yields 1,333 disks.
+
+A disk records cyclic label lists at the interior junctions, the length of the outer cycle and a pin for choosing an angular origin. A direction table augments the lists with angles and directed contact normals. It has no metric coordinates. Each actual dissection yields a table with integer positions, matching contacts and the further property that no symmetry of these contacts can move a tile label.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.22}
+\begin{tabular}{crrrr}
+\hline
+Tiles & Numbered lists & Directed disks & After reflection & Tables\\
+\hline
+7 & 313 & 25 & 18 & 21,866\\
+8 & 8,023 & 286 & 180 & 503,953\\
+9 & 137,021 & 2,384 & 1,333 & 11,543,952\\
+\hline
+\end{tabular}
+\end{center}
+
+The numbered counts refer to the inputs after the five-junction bound. The two disk counts at seven and eight are lengths of explicit lists checked by the Lean kernel. The numbered counts, direction totals and nine-tile disk counts come from compiled runs. All three geometric implications are kernel theorems.
+
+\sub{Scope}
+The remaining arithmetic work is substantial. The results below supply the geometric premises and a test for impossible tables. Studies 01.01 and 02.01 remain partial. Page 8 states the precise missing checks.
+
+\entry{Mirror95.reduceSeven, reduceEight, reduceNine \quad / \quad Motion94.Admits}
+\newpage
+
+\head{1. Numbered disks and oriented classes}
+Let $k$ be the number of tiles and $r$ the number meeting the frame. A single boundary point counts for this purpose. Consecutive contacts between tiles require a segment of positive length. Label the rim in cyclic order by $0,\ldots,r-1$ and the other tiles by $r,\ldots,k-1$.
+
+At each interior junction read the incident tiles in order to form a word. Changing the first letter by cyclic rotation leaves the cyclic word unchanged. For a list $A$ of words write $F(A)$ for the sorted list of their least rotations. Repeat a word as often as it occurs.
+
+\sub{The admissible changes of labels}
+A relabeling $\pi$ acts by a cyclic shift on the rim and an arbitrary permutation on the remaining $k-r$ letters. Define
+\[
+ \kappa(A)=\min_{\pi} F(\pi A).
+\]
+All minima use lexicographic order. In Lean the permutation stores the old labels in their new order, so the image of a letter is its position in that list. There are $r(k-r)!$ available actions for $r\ge4$.
+
+\textbf{Lemma.} For bounded labels and $r\le k$, the keys of two lists agree if and only if an admissible relabeling of the first gives the same sorted cyclic words as the second.
+
+\textit{Proof.} The action preserves the rim set and successor. Composition and inversion have the same properties. If a relabeling identifies the two lists, it identifies the sets of candidates under the minimum. In the converse direction, take two permutations realizing the common minimum. Apply the inverse of the second to the common list and normalize again. Rotation and sorting commute with relabeling after normalization. The resulting composition identifies the two lists. \hfill$\square$
+
+\sub{Equal words at different junctions}
+Equality of sorted lists gives a permutation of the occurrences. Reorder the list of distinct junctions by this permutation and then assign the target words by position. This keeps two distinct sites distinct even when their normalized words coincide. Directed adjacency, incidence and the rim successor then transport to the new labels.
+
+\entry{Canon92.keyIff, align, changeOrder \quad / \quad CyclicKey, RimGroup, MatchRecords}
+\newpage
+
+\head{2. A cover independent of a supplied list}
+Write $v$ for the number of interior junctions. Previous results give $4\le r\le k$, $v\ge5$ and $r\ge5$ at order seven. The connected enumeration produces triangulations of the labeled disk. Removing the auxiliary diagonals gives the numbered lists subject to the following tests.
+\[
+ \sum_{w\in A}|w|=2(v+k-1)-r,\qquad
+ r+\sum_{w\in A}\max(0,|w|-4)\le 2v .
+\]
+The first equality counts ends. The inequality charges the excess over four rays at high-valence junctions. The earlier proofs show that these tests preserve every actual dissection.
+
+\sub{Two ways to certify the cover}
+For seven and eight we verify the generated triangulation list, split it into consecutive batches and check the relabeling witnesses for every surviving numbered list. The lemma for concatenation assembles the batch conclusions without any assumption about their sizes. These certificates give 25 and 286 directed representatives.
+
+The second method applies to all three orders. First coalesce equal $F(A)$ in sorted order. Then apply the orbit key and coalesce again. Taking the key commutes with the first normalization. The resulting list has no repetitions and contains exactly the keys of the surviving inputs.
+
+\sub{Selection with arbitrary proposals}
+For each required key the program searches the proposed disks with correct parameters and bounded labels. It uses the first matching entry. If none matches, it reads a disk directly from the key. A surviving list has at least five words, so the fallback always has a first word. The pin may be chosen freely in the direction proof.
+
+For each fixed $r,k$, this construction produces exactly one disk per oriented class and every chosen disk comes from a generated class. In particular, an incomplete external ordering cannot silently lose a class. The nine-tile implication uses this theorem with the two text inputs in \id{BasisNine.lean}. Its validity is independent of the measured list length.
+
+\entry{Atlas91.coversSeven, coversEight \quad / \quad Canon92.complete, generated, exhaustive}
+\newpage
+
+\head{3. Reflecting the whole dissection}
+The orientation-preserving quotient does not reverse a single word. To remove mirror duplicates, reflect the underlying dissection first. In axial coordinates the reflection is
+\[
+ R(x,y)=(-y,-x),\qquad R^2=1 .
+\]
+On box bounds $(a,b,c,d,e,f)$ for $x,y,x+y$ it acts as
+$(-d,-c,-b,-a,-f,-e)$. It preserves the frame, areas and noncongruence.
+
+\sub{Junctions are intrinsic}
+In any one-component atlas, an interior vertex is a listed node exactly when at least three distinct incident grid rays carry cuts. The forward implication is reducedness. Conversely, follow one of the cuts to its representing edge. An open point of that edge cannot have three cut rays. The vertex must be an endpoint, and an interior endpoint is a node. Reflection carries cuts to cuts and permutes the six ray directions. Thus a fresh atlas of the reflected dissection has precisely the reflected node set.
+
+\sub{The two reversals}
+Reflecting interchanges the two cells on the flanks of each directed unit segment. The relation of following a tile at a junction reverses, as does the relation across a spoke at the boundary. To restore the numbering convention, apply
+\[
+ b_r(i)=
+ \begin{cases}
+ -i \pmod r & i<r,\\
+ i & i\ge r .
+ \end{cases}
+\]
+The new word at $Rv$ is the reversal of the old word at $v$, with $b_r$ applied to each letter. This transforms every incidence at once. The geometric marking, number of rim tiles and junction order are checked explicitly.
+
+A disk may now be discarded whenever its reflected record is retained. At seven and eight the two finite covering checks use the explicit shorter lists. At nine the filter removes a disk only when its opposite occurs in the generated list and is itself preferred. If neither a disk nor its mirror is preferred, the filter keeps the disk.
+
+\entry{Mirror95.nodeIff, mark, turnOver, safe \quad / \quad BasisSeven, BasisEight, BasisNine}
+\newpage
+
+\head{4. Rigidity from the edges of a division}
+For an oriented side $d$ write $H_p(d)$ for its outward support and $\ell_p(d)$ for its lattice length. Let $\bar d$ be the opposite direction. The frame has support $s$ at all six normals. The following formulation permits a comparison family without assuming that it covers a hexagon.
+
+\textbf{Proposition.} Let $p$ run through a division of the frame into valid boxes of positive area. Let $q_p$ be valid boxes and $u,t>0$ integers. Suppose that
+\[
+ u^2 A(q_p)=t^2 A(p),\qquad u H_{q_p}(d)\le st .
+\]
+Whenever $p,p'$ share a unit segment with opposite outward normals $d,\bar d$, suppose also that
+\[
+ H_{q_p}(d)+H_{q_{p'}}(\bar d)\le0.
+\]
+Then $u q_p$ is a translate of $t p$ for every $p$.
+
+\textit{Proof.} Put $h_p(d)=uH_{q_p}(d)-tH_p(d)$. List the unit segments of a side by integer distance from its first vertex. This parameter is unique, including at the beginning of a side. A collapsed side contributes no segments. A unit segment on a line strictly inside the frame has exactly one tile across it, because the two elementary triangles on its flanks are covered exactly once.
+
+\begin{center}
+\begin{tikzpicture}[x=.91cm,y=.65cm]
+\fill[shade] (0,0) rectangle (10,1.24);
+\fill[sand] (0,-1.18) rectangle (3,0);
+\fill[fog] (3,-1.18) rectangle (7,0);
+\fill[sand] (7,-1.18) rectangle (10,0);
+\draw[thick,sea] (0,0)--(10,0);
+\foreach \a in {0,...,10} \draw[sea] (\a,-.11)--(\a,.11);
+\foreach \a in {3,7} \draw[ink] (\a,0)--(\a,-1.18);
+\node at (5,.67) {$p$};
+\foreach \a/\b in {1.5/1,5/2,8.5/3} \node at (\a,-.64) {$p'_{\b}$};
+\end{tikzpicture}\\[-1pt]
+{\small\color{sea}One side can face several tiles. Each unit has one opposite copy.}
+\end{center}
+Reversing a shared unit gives an involution of the paired occurrences. Their two values of $h$ sum to a nonpositive number. Every remaining boundary contribution is nonpositive by the frame bound. Consequently $\sum_p\sum_d\ell_p(d)h_p(d)\le0$.
+
+The mixed-area inequality applied to $tp$ and $uq_p$ makes each inner sum nonnegative. Equality follows separately for every tile. The equality criterion says that the support differences come from a translation, as claimed. \hfill$\square$
+
+\entry{Balance93.unitIff, shared, internal, balance, rigid \quad / \quad ContactOrder.localBound}
+\newpage
+\head{5. A symmetry that rules out a table}
+Write a directed contact as $(a,b,d)$. The supports of tiles $a$ and $b$ at the indicated opposite normals sum to zero. Interchanging the two names adds three to the direction index modulo six. A table obtained from an actual dissection contains every shared side in at least one of these orders. Indeed the two endpoints give two distinct incident faces of the dual graph. At most one is exterior. The other supplies a junction record, and uniqueness of the contact line supplies its direction.
+
+\sub{One action for every contact}
+Let $\pi$ permute the $k$ labels and let $J$ be one of the twelve frame symmetries. For each contact $(a,b,d)$ require a contact with labels $\pi(a),\pi(b)$ and pulled-back normal $J^*d$, allowing reversal as above. Applying $J$ to the reordered tiles therefore gives a second family satisfying the original contacts. Pull both frames back to the source coordinates and use the proposition with $u=t=1$. Each tile must be congruent to its image under $\pi$. Perfection then forces $\pi$ to fix every label.
+
+\sub{Example from the seven-tile list}
+The first stored witness has permutation $(1\ 6)(2\ 5)(3\ 4)$ with label $0$ fixed. The common reflection sends $d$ to $3-d$ modulo six in the contact test.
+
+\begin{center}
+\begin{tikzpicture}[x=1.05cm,y=.85cm]
+\coordinate (a0) at (0,2.4);
+\foreach \a/\x/\y in {1/-3/1.8,2/-2.45/.58,3/-1/0,4/1/0,5/2.45/.58,6/3/1.8}{
+\coordinate (a\a) at (\x,\y);
+\draw[ink!57] (a0)--(a\a);}
+\draw[thick,sea] (a1)--(a2)--(a3)--(a4)--(a5)--(a6);
+\draw[dashed,warn] (0,-.25)--(0,2.5);
+\foreach \a in {0,2,3,4,5} \node[circle,fill=sea,text=white,inner sep=3pt] at (a\a) {\small\a};
+\foreach \a in {1,6} \node[circle,fill=warn,text=white,inner sep=3pt] at (a\a) {\small\a};
+\end{tikzpicture}
+\end{center}
+For example $(0,1,0)$ needs $(0,6,3)$, supplied by $(6,0,0)$. Likewise $(1,2,1)$ needs $(6,5,2)$, supplied by $(5,6,5)$. The diagram shows adjacency only. Lean checks the directions of all fifteen entries. The forced congruence between 1 and 6 excludes the table at every scale.
+
+\entry{Motion94.captured, compare, preserves, noMotion, checked \quad / \quad Stabilizer7Part0}
+\newpage
+
+\head{6. Matching the two traversals}
+The historical direction generator and the compiled Lean generator visit the same tables in different orders. A numeric index in one traversal is insufficient to recover a table in the other. The preceding example is on disk 0 at position 237 in the historical run and 47 in the Lean run. Its gap and direction digits, in visit order, are
+\[
+ \mathtt{312013\ \ 222024\ \ 222135\ \ 222240\ \ 321350}.
+\]
+The first half of each group gives sector gaps. The second half gives directions. The search stores completed rows in reverse visit order.
+
+\sub{Witness verification}
+For all 403 supplied witnesses we re-read the original table and located its exact digits in the Lean traversal. For 382 of them the ordinals differ. A separate check decodes the digits into the literal table supplied to the theorem. The Lean proof consumes the table, the permutation, the frame action and an explicit moved index. It makes no assumption about the historical ordinal.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.24}
+\begin{tabular}{crrrr}
+\hline
+Tiles & Symmetries & On removed disks & On retained disks & Residual\\
+\hline
+7 & 115 & 0 & 115 & 4,388\\
+8 & 268 & 21 & 247 & 36,019\\
+9 & 20 & 0 & 20 & 72\\
+\hline
+\end{tabular}
+\end{center}
+
+The symmetry columns count tables with a witness, once per ordinal. The final column is the program remainder after the arithmetic pass and the additional exclusions. At nine each of the 72 tables already has a checked match to a terminal record.
+
+\sub{The order-nine ledger}
+The previous collection has 92 base entries and 18 entries from the additional mirror pass. The mirror theorem permits the base order on these inputs. The kernel verifies that the 92 base tables are distinct and that the 20 symmetry tables form a distinct sublist up to reordering. Filtering them out leaves 72 distinct tables. The earlier matching proof restricts to these 72. No claim that they are realizable is required.
+
+\entry{Short96.counts, distinct, accounts, separates, transfer \quad / \quad positions.log}
+\newpage
+
+\head{7. The remaining arithmetic implications}
+The executable census and the proofs of geometric coverage have separate roles. For seven and eight the list of disks is fixed in the theorem. For nine the list is specified by an executable expression with a total fallback. The proof of coverage does not evaluate every arithmetic test on every direction table.
+
+\sub{Seven and eight}
+For every remaining disk and every table in its search, it suffices to give an all-side linear certificate, a symmetry moving a label or a proof that no positive integral side admits the table. Membership in the stored symmetry lists has already been handled. These hypotheses appear as \id{Checks96.Seven} and \id{Checks96.Eight}. Combined with the earlier lower bound and the two families at multiples of 4,788 and 504, they imply the claimed minimum of nine tiles.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.22}
+\begin{tabular}{lrrr}
+\hline
+Recorded stage & Seven & Eight & Nine\\
+\hline
+Tables on retained disks & 21,866 & 503,953 & 11,543,952\\
+Direct exclusion & 17,363 & 467,687 & 11,244,973\\
+One interval & 0 & 0 & 298,864\\
+Joint intervals & 0 & 0 & 23\\
+Symmetry & 115 & 247 & 20\\
+Residual & 4,388 & 36,019 & 72\\
+\hline
+\end{tabular}
+\end{center}
+
+\sub{Nine}
+Divisibility by three leaves 168 possible sides through 504. The obligation \id{Checks96.Nine} admits a bounded arithmetic certificate, a label-moving symmetry or a match to a terminal record. It automatically uses the short ledger and the previously checked base interval examples. The conditional theorem then gives the lower bound and classifies equality by the twelve verified layouts in three sets of four.
+
+The table above summarizes program runs. The direct and interval columns still require exhaustive, kernel-checked coverage. The 188 proof modules added here were compiled and replayed. The audit checks 1,391 named results and 328 dependency paths. These include generated batch certificates. They contribute to two open indexed statements and strengthen the proof of Study 01.04.
+
+\entry{Checks96.minimum, retained, classification \quad / \quad Reduction.lean}
+\end{document}

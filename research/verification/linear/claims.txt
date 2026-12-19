@@ -1,0 +1,2093 @@
+SpokeBalance 35 30
+JunctionBounds 19 19
+Excess 12 10
+CycleRename 29 20
+LinearForms 141 72
+TableBounds 164 78
+Branches 66 29
+Relabel 10 9
+ReadCoordinates 38 34
+MixedCuts 30 29
+Certificates 60 45
+RimReduction 30 17
+Filters 7 3
+SevenCover 5 3
+K7D036 5 3
+DivideSearch 31 19
+K7D037Root 3 2
+K7D037P0C0 3 2
+K7D037P0C2 3 2
+K7D037P0C3 3 2
+K7D037P0C4 3 2
+K7D037P0 7 7
+K7D037P1C0 3 2
+K7D037P1C1 3 2
+K7D037P1C2 3 2
+K7D037P1C3 3 2
+K7D037P1C4 3 2
+K7D037P1C7 3 2
+K7D037P1C8 3 2
+K7D037P1 10 10
+K7D037P2 3 2
+K7D037P3C0 3 2
+K7D037P3C2 3 2
+K7D037P3C3 3 2
+K7D037P3 6 6
+K7D037P4 3 2
+K7D037P5 3 2
+K7D037P6 3 2
+K7D037 2 2
+K7D038Root 3 2
+K7D038P0 3 2
+K7D038P1 3 2
+K7D038P2 3 2
+K7D038P3C0 3 2
+K7D038P3C5 3 2
+K7D038P3C9 3 2
+K7D038P3C10 3 2
+K7D038P3C11 3 2
+K7D038P3C12 3 2
+K7D038P3C13 3 2
+K7D038P3C14 3 2
+K7D038P3C15 3 2
+K7D038P3C16 3 2
+K7D038P3C19 3 2
+K7D038P3 14 14
+K7D038P4C0 3 2
+K7D038P4C1 3 2
+K7D038P4C2 3 2
+K7D038P4C3 3 2
+K7D038P4C4 3 2
+K7D038P4 8 8
+K7D038P5 3 2
+K7D038P6C0 3 2
+K7D038P6C1 3 2
+K7D038P6C2 3 2
+K7D038P6C3 3 2
+K7D038P6C5 3 2
+K7D038P6C8 3 2
+K7D038P6 9 9
+K7D038 2 2
+K7D039 5 3
+K7D040 5 3
+FourRim 12 12
+QuadWords 58 44
+K9D517 5 3
+QuadParity 24 22
+NineJunctions 11 11
+SpanSearch 33 19
+SpanProof 32 27
+CoreFour 17 17
+K7D700Root 3 2
+K7D701Root 3 2
+K7D702Root 3 2
+Via7 5 3
+K8D700Root 3 2
+K8D701Root 3 2
+K8D702Root 3 2
+K8D703Root 3 2
+Via8 5 3
+K7D700P0 3 2
+K7D700P1 3 2
+K7D700P2 3 2
+K7D700 2 2
+K7D701P0 3 2
+K7D701P1 3 2
+K7D701P2 3 2
+K7D701P3 3 2
+K7D701P4 3 2
+K7D701P5 3 2
+K7D701P6 3 2
+K7D701P7 3 2
+K7D701P8 3 2
+K7D701 2 2
+K7D702P0 3 2
+K7D702P1 3 2
+K7D702P2 3 2
+K7D702P3 3 2
+K7D702P4 3 2
+K7D702P5 3 2
+K7D702P6 3 2
+K7D702P7 3 2
+K7D702P8 3 2
+K7D702 2 2
+K8D700P0 3 2
+K8D700P1 3 2
+K8D700P2 3 2
+K8D700 2 2
+K8D701P0 3 2
+K8D701P1 3 2
+K8D701P2 3 2
+K8D701 2 2
+K8D702P0 3 2
+K8D702P1 3 2
+K8D702P2 3 2
+K8D702 2 2
+K8D703P0 3 2
+K8D703P1 3 2
+K8D703P2 3 2
+K8D703P3 3 2
+K8D703P4 3 2
+K8D703P5 3 2
+K8D703P6 3 2
+K8D703P7 3 2
+K8D703P8 3 2
+K8D703 2 2
+SmallJunctions 14 14
+GridProjection 81 32
+IntervalSound 15 12
+ContactCheck 31 9
+Terminals00 9 6
+Terminals01 9 6
+Terminals02 9 6
+Terminals03 9 6
+Terminals04 9 6
+Terminals05 9 6
+Terminals06 9 6
+Terminals07 6 4
+RecordLedger 11 10
+FilteredSearch 20 17
+IntervalExamples 101 58
+ExtraLedger 23 17
+ExtraIntervals 67 34
+K8D037 5 3
+K8D041 5 3
+K8D043 5 3
+K8D045 5 3
+K8D046 5 3
+K8D047 5 3
+K8D048 5 3
+K8D049 5 3
+K8D051 5 3
+K8D053 5 3
+K8D054 5 3
+K8D055 5 3
+K8D057 5 3
+K8D058 5 3
+K8D059 5 3
+K8D329 5 3
+K8D333 5 3
+K8D335 5 3
+K8D337 5 3
+K8D338 5 3
+K8D339 5 3
+K8D340 5 3
+K8D341 5 3
+K8D342 5 3
+K8D343 5 3
+TreeBase 11 6
+TreeCover00 3 2
+TreeCover01 3 2
+TreeCover02 3 2
+TreeCover03 3 2
+TreeCover04 3 2
+TreeCover05 3 2
+TreeCover06 3 2
+TreeCover07 3 2
+TreeCover08 3 2
+TreeCover09 3 2
+TreeCover10 3 2
+TreeCover11 3 2
+TreeCover12 3 2
+TreeCover13 3 2
+TreeCover14 3 2
+TreeCover15 3 2
+TreeCover16 3 2
+TreeCover17 3 2
+TreeCover18 3 2
+TreeCover19 3 2
+TreeCover20 3 2
+TreeCover21 3 2
+TreeCover 2 2
+TreeClear 4 4
+TreeProof 8 6
+K7D004 5 3
+K7D005 5 3
+K7D006 5 3
+K7D007 5 3
+K7D008 5 3
+K7D009 5 3
+SevenEdge 30 29
+SevenPair 8 3
+K7D010 5 3
+K7D048 5 3
+K7D049 5 3
+K7D050 5 3
+K7D051 5 3
+K7D052 5 3
+LeafBase 11 6
+LeafCover00 3 2
+LeafCover01 3 2
+LeafCover02 3 2
+LeafCover03 3 2
+LeafCover04 3 2
+LeafCover05 3 2
+LeafCover06 3 2
+LeafCover 2 2
+LeafClear 6 5
+LeafProof 8 6
+NodeFloor 13 13
+Supplementary modules 229
+Declarations 2049, theorem entries 1343, other entries 706
+Theorem dependencies #[Classical.choice, propext, Quot.sound]
+Other dependencies #[Classical.choice, propext, Quot.sound]
+Linear78.reject reaches Linear78.safeSum
+Linear78.reject reaches Linear78.safe
+Linear78.reject reaches Linear78.impossible
+Linear78.reject reaches Linear78.interior
+Linear78.reject reaches Linear78.tangentValid
+Linear78.reject reaches Linear78.spanValid
+Linear78.reject reaches Linear78.segmentValid
+Linear78.reject reaches Linear78.arcValid
+Window80.valid reaches Linear78.reject
+Window80.valid reaches Window80.gap
+Window80.valid reaches Window80.index
+Window80.valid reaches Window80.reduced
+Window80.valid reaches Window80.impossible
+Window80.valid reaches Window80.possibleFence
+FourRim79.fiveOuter reaches FourRim79.allClear
+FourRim79.fiveOuter reaches FourRim79.cover
+FourRim79.fiveOuter reaches FourRim79.mapped
+FourRim79.fiveOuter reaches Rename79.raiseFloor
+FourRim79.fiveOuter reaches Rename79.eliminate
+FourRim79.fiveOuter reaches Rename79.screen
+FourRim79.fiveOuter reaches Rename79.another
+FourRim79.fiveOuter reaches Rename79.transport
+FourRim79.fiveOuter reaches Rename79.checkSound
+FourRim79.fiveOuter reaches Linear78.reject
+FourRim79.fiveOuter reaches Batch79.collect
+FourRim79.fiveOuter reaches Batch79.pieces
+FourRim79.fiveOuter reaches Cases79.K7D036.batch
+FourRim79.fiveOuter reaches Cases79.K7D036.clear
+FourRim79.fiveOuter reaches Cases79.K7D037P0C0.batch
+FourRim79.fiveOuter reaches Cases79.K7D037P0C2.batch
+FourRim79.fiveOuter reaches Cases79.K7D037P0C3.batch
+FourRim79.fiveOuter reaches Cases79.K7D037P0C4.batch
+FourRim79.fiveOuter reaches Cases79.K7D037P1C0.batch
+FourRim79.fiveOuter reaches Cases79.K7D037P1C1.batch
+FourRim79.fiveOuter reaches Cases79.K7D037P1C2.batch
+FourRim79.fiveOuter reaches Cases79.K7D037P1C3.batch
+FourRim79.fiveOuter reaches Cases79.K7D037P1C4.batch
+FourRim79.fiveOuter reaches Cases79.K7D037P1C7.batch
+FourRim79.fiveOuter reaches Cases79.K7D037P1C8.batch
+FourRim79.fiveOuter reaches Cases79.K7D037P2.batch
+FourRim79.fiveOuter reaches Cases79.K7D037P3C0.batch
+FourRim79.fiveOuter reaches Cases79.K7D037P3C2.batch
+FourRim79.fiveOuter reaches Cases79.K7D037P3C3.batch
+FourRim79.fiveOuter reaches Cases79.K7D037P4.batch
+FourRim79.fiveOuter reaches Cases79.K7D037P5.batch
+FourRim79.fiveOuter reaches Cases79.K7D037P6.batch
+FourRim79.fiveOuter reaches Cases79.K7D037.clear
+FourRim79.fiveOuter reaches Cases79.K7D038P0.batch
+FourRim79.fiveOuter reaches Cases79.K7D038P1.batch
+FourRim79.fiveOuter reaches Cases79.K7D038P2.batch
+FourRim79.fiveOuter reaches Cases79.K7D038P3C0.batch
+FourRim79.fiveOuter reaches Cases79.K7D038P3C5.batch
+FourRim79.fiveOuter reaches Cases79.K7D038P3C9.batch
+FourRim79.fiveOuter reaches Cases79.K7D038P3C10.batch
+FourRim79.fiveOuter reaches Cases79.K7D038P3C11.batch
+FourRim79.fiveOuter reaches Cases79.K7D038P3C12.batch
+FourRim79.fiveOuter reaches Cases79.K7D038P3C13.batch
+FourRim79.fiveOuter reaches Cases79.K7D038P3C14.batch
+FourRim79.fiveOuter reaches Cases79.K7D038P3C15.batch
+FourRim79.fiveOuter reaches Cases79.K7D038P3C16.batch
+FourRim79.fiveOuter reaches Cases79.K7D038P3C19.batch
+FourRim79.fiveOuter reaches Cases79.K7D038P4C0.batch
+FourRim79.fiveOuter reaches Cases79.K7D038P4C1.batch
+FourRim79.fiveOuter reaches Cases79.K7D038P4C2.batch
+FourRim79.fiveOuter reaches Cases79.K7D038P4C3.batch
+FourRim79.fiveOuter reaches Cases79.K7D038P4C4.batch
+FourRim79.fiveOuter reaches Cases79.K7D038P5.batch
+FourRim79.fiveOuter reaches Cases79.K7D038P6C0.batch
+FourRim79.fiveOuter reaches Cases79.K7D038P6C1.batch
+FourRim79.fiveOuter reaches Cases79.K7D038P6C2.batch
+FourRim79.fiveOuter reaches Cases79.K7D038P6C3.batch
+FourRim79.fiveOuter reaches Cases79.K7D038P6C5.batch
+FourRim79.fiveOuter reaches Cases79.K7D038P6C8.batch
+FourRim79.fiveOuter reaches Cases79.K7D038.clear
+FourRim79.fiveOuter reaches Cases79.K7D039.batch
+FourRim79.fiveOuter reaches Cases79.K7D039.clear
+FourRim79.fiveOuter reaches Cases79.K7D040.batch
+FourRim79.fiveOuter reaches Cases79.K7D040.clear
+FourRim79.twoInner reaches FourRim79.fiveOuter
+FourRim79.twoInner reaches Dual69.extract
+FourRim79.residual reaches FourRim79.fiveOuter
+FourRim79.residual reaches Rebuild77.recoverList
+FourRim79.residual reaches Rebuild77.pieceSound
+Ledger81.matchesAll reaches Ledger81.confirmed
+Ledger81.matchesAll reaches Ledger81.matched
+Ledger81.matchesAll reaches Ledger81.every
+Ledger81.matchesAll reaches Ledger81.valid0
+Ledger81.matchesAll reaches Ledger81.valid1
+Ledger81.matchesAll reaches Ledger81.valid2
+Ledger81.matchesAll reaches Ledger81.valid3
+Ledger81.matchesAll reaches Ledger81.valid4
+Ledger81.matchesAll reaches Ledger81.valid5
+Ledger81.matchesAll reaches Ledger81.valid6
+Ledger81.matchesAll reaches Ledger81.valid7
+Ledger81.matchesAll reaches Ledger81.valid8
+Ledger81.matchesAll reaches Ledger81.valid9
+Ledger81.matchesAll reaches Ledger81.valid10
+Ledger81.matchesAll reaches Ledger81.valid11
+Ledger81.matchesAll reaches Ledger81.valid12
+Ledger81.matchesAll reaches Ledger81.valid13
+Ledger81.matchesAll reaches Ledger81.valid14
+Ledger81.matchesAll reaches Ledger81.valid15
+Ledger81.matchesAll reaches Ledger81.valid16
+Ledger81.matchesAll reaches Ledger81.valid17
+Ledger81.matchesAll reaches Ledger81.valid18
+Ledger81.matchesAll reaches Ledger81.valid19
+Ledger81.matchesAll reaches Ledger81.valid20
+Ledger81.matchesAll reaches Ledger81.valid21
+Ledger81.matchesAll reaches Ledger81.valid22
+Ledger81.used reaches Ledger81.allSeen
+Flux82.atLeastFour reaches Flux82.limits
+Flux82.atLeastFour reaches Flux82.cap
+Flux82.atLeastFour reaches Flux82.localCap
+Flux82.atLeastFour reaches Flux82.balance
+Flux82.atLeastFour reaches Flux82.contribution
+Flux82.atLeastFour reaches Flux82.across
+Flux82.atLeastFour reaches Flux82.ports
+Quads83.fiveNodes reaches Flux82.atLeastFour
+Quads83.fiveNodes reaches Flux82.nineCase
+Quads83.fiveNodes reaches Flux82.coreEverywhere
+Quads83.fiveNodes reaches Quads83.impossible
+Quads83.fiveNodes reaches Quads83.normal
+Quads83.fiveNodes reaches Quads83.parity
+Quads83.fiveNodes reaches Quads83.allRim
+Quads83.fiveNodes reaches Quads83.even
+Quads83.fiveNodes reaches Quads83.odd
+Quads83.fiveNodes reaches Cases79.K9D517.clear
+Quads83.fiveNodes reaches Cases79.K9D517.batch
+Quads83.fiveNodes reaches Linear78.reject
+Quads83.fiveNodes reaches Rename79.transport
+Blocks84.allOuter reaches Blocks84.seven
+Blocks84.allOuter reaches Blocks84.eight
+Blocks84.allOuter reaches Blocks84.discard
+Blocks84.allOuter reaches Blocks84.reduction
+Blocks84.allOuter reaches Blocks84.covered
+Blocks84.allOuter reaches Blocks84.shape
+Blocks84.allOuter reaches Blocks84.fromData
+Blocks84.allOuter reaches Blocks84.transfer
+Blocks84.allOuter reaches Via7.encoded
+Blocks84.allOuter reaches Via8.encoded
+Blocks84.allOuter reaches Cases79.K7D700P0.batch
+Blocks84.allOuter reaches Cases79.K7D700P1.batch
+Blocks84.allOuter reaches Cases79.K7D700P2.batch
+Blocks84.allOuter reaches Cases79.K7D700.clear
+Blocks84.allOuter reaches Cases79.K7D701P0.batch
+Blocks84.allOuter reaches Cases79.K7D701P1.batch
+Blocks84.allOuter reaches Cases79.K7D701P2.batch
+Blocks84.allOuter reaches Cases79.K7D701P3.batch
+Blocks84.allOuter reaches Cases79.K7D701P4.batch
+Blocks84.allOuter reaches Cases79.K7D701P5.batch
+Blocks84.allOuter reaches Cases79.K7D701P6.batch
+Blocks84.allOuter reaches Cases79.K7D701P7.batch
+Blocks84.allOuter reaches Cases79.K7D701P8.batch
+Blocks84.allOuter reaches Cases79.K7D701.clear
+Blocks84.allOuter reaches Cases79.K7D702P0.batch
+Blocks84.allOuter reaches Cases79.K7D702P1.batch
+Blocks84.allOuter reaches Cases79.K7D702P2.batch
+Blocks84.allOuter reaches Cases79.K7D702P3.batch
+Blocks84.allOuter reaches Cases79.K7D702P4.batch
+Blocks84.allOuter reaches Cases79.K7D702P5.batch
+Blocks84.allOuter reaches Cases79.K7D702P6.batch
+Blocks84.allOuter reaches Cases79.K7D702P7.batch
+Blocks84.allOuter reaches Cases79.K7D702P8.batch
+Blocks84.allOuter reaches Cases79.K7D702.clear
+Blocks84.allOuter reaches Cases79.K8D700P0.batch
+Blocks84.allOuter reaches Cases79.K8D700P1.batch
+Blocks84.allOuter reaches Cases79.K8D700P2.batch
+Blocks84.allOuter reaches Cases79.K8D700.clear
+Blocks84.allOuter reaches Cases79.K8D701P0.batch
+Blocks84.allOuter reaches Cases79.K8D701P1.batch
+Blocks84.allOuter reaches Cases79.K8D701P2.batch
+Blocks84.allOuter reaches Cases79.K8D701.clear
+Blocks84.allOuter reaches Cases79.K8D702P0.batch
+Blocks84.allOuter reaches Cases79.K8D702P1.batch
+Blocks84.allOuter reaches Cases79.K8D702P2.batch
+Blocks84.allOuter reaches Cases79.K8D702.clear
+Blocks84.allOuter reaches Cases79.K8D703P0.batch
+Blocks84.allOuter reaches Cases79.K8D703P1.batch
+Blocks84.allOuter reaches Cases79.K8D703P2.batch
+Blocks84.allOuter reaches Cases79.K8D703P3.batch
+Blocks84.allOuter reaches Cases79.K8D703P4.batch
+Blocks84.allOuter reaches Cases79.K8D703P5.batch
+Blocks84.allOuter reaches Cases79.K8D703P6.batch
+Blocks84.allOuter reaches Cases79.K8D703P7.batch
+Blocks84.allOuter reaches Cases79.K8D703P8.batch
+Blocks84.allOuter reaches Cases79.K8D703.clear
+Screening85.survivesFilter reaches FourRim79.fiveOuter
+Screening85.survivesFilter reaches Blocks84.allOuter
+Screening85.survivesFilter reaches Quads83.fiveNodes
+Screening85.survivesFilter reaches Flux82.refined
+Screening85.survivesFilter reaches Flux82.totalSize
+Screening85.search reaches Screening85.survivesFilter
+Screening85.search reaches Screening85.realized
+Screening85.search reaches Rename79.transport
+Screening85.search reaches Polygon72.disks
+Screening85.search reaches Rebuild77.recoverList
+Screening85.search reaches Transfer76.placed
+Screening85.smaller reaches Screening85.search
+Screening85.smaller reaches Linear78.reject
+Screening85.nine reaches Screening85.coverage
+Screening85.nine reaches Screening85.search
+Screening85.nine reaches Window80.valid
+Screening85.nine reaches Transfer76.save
+Screening85.nine reaches Ledger81.matchesAll
+Screening85.nine reaches ContactOrder.fromCoverage
+Tree88.reduce reaches Tree88.fiveNodes
+Tree88.reduce reaches Tree88.impossible
+Tree88.reduce reaches Tree88.full
+Tree88.reduce reaches Tree88.allGroups
+Tree88.reduce reaches Tree88.clear
+Tree88.reduce reaches Blocks84.eight
+Tree88.reduce reaches Screening85.survivesFilter
+Tree88.reduce reaches Screening85.realized
+Tree88.reduce reaches Linear78.reject
+Tree88.reduce reaches Cases79.K8D037.batch
+Tree88.reduce reaches Cases79.K8D037.clear
+Tree88.reduce reaches Cases79.K8D041.batch
+Tree88.reduce reaches Cases79.K8D041.clear
+Tree88.reduce reaches Cases79.K8D043.batch
+Tree88.reduce reaches Cases79.K8D043.clear
+Tree88.reduce reaches Cases79.K8D045.batch
+Tree88.reduce reaches Cases79.K8D045.clear
+Tree88.reduce reaches Cases79.K8D046.batch
+Tree88.reduce reaches Cases79.K8D046.clear
+Tree88.reduce reaches Cases79.K8D047.batch
+Tree88.reduce reaches Cases79.K8D047.clear
+Tree88.reduce reaches Cases79.K8D048.batch
+Tree88.reduce reaches Cases79.K8D048.clear
+Tree88.reduce reaches Cases79.K8D049.batch
+Tree88.reduce reaches Cases79.K8D049.clear
+Tree88.reduce reaches Cases79.K8D051.batch
+Tree88.reduce reaches Cases79.K8D051.clear
+Tree88.reduce reaches Cases79.K8D053.batch
+Tree88.reduce reaches Cases79.K8D053.clear
+Tree88.reduce reaches Cases79.K8D054.batch
+Tree88.reduce reaches Cases79.K8D054.clear
+Tree88.reduce reaches Cases79.K8D055.batch
+Tree88.reduce reaches Cases79.K8D055.clear
+Tree88.reduce reaches Cases79.K8D057.batch
+Tree88.reduce reaches Cases79.K8D057.clear
+Tree88.reduce reaches Cases79.K8D058.batch
+Tree88.reduce reaches Cases79.K8D058.clear
+Tree88.reduce reaches Cases79.K8D059.batch
+Tree88.reduce reaches Cases79.K8D059.clear
+Tree88.reduce reaches Cases79.K8D329.batch
+Tree88.reduce reaches Cases79.K8D329.clear
+Tree88.reduce reaches Cases79.K8D333.batch
+Tree88.reduce reaches Cases79.K8D333.clear
+Tree88.reduce reaches Cases79.K8D335.batch
+Tree88.reduce reaches Cases79.K8D335.clear
+Tree88.reduce reaches Cases79.K8D337.batch
+Tree88.reduce reaches Cases79.K8D337.clear
+Tree88.reduce reaches Cases79.K8D338.batch
+Tree88.reduce reaches Cases79.K8D338.clear
+Tree88.reduce reaches Cases79.K8D339.batch
+Tree88.reduce reaches Cases79.K8D339.clear
+Tree88.reduce reaches Cases79.K8D340.batch
+Tree88.reduce reaches Cases79.K8D340.clear
+Tree88.reduce reaches Cases79.K8D341.batch
+Tree88.reduce reaches Cases79.K8D341.clear
+Tree88.reduce reaches Cases79.K8D342.batch
+Tree88.reduce reaches Cases79.K8D342.clear
+Tree88.reduce reaches Cases79.K8D343.batch
+Tree88.reduce reaches Cases79.K8D343.clear
+Tree88.reduce reaches Tree88.batch0
+Tree88.reduce reaches Tree88.batch1
+Tree88.reduce reaches Tree88.batch2
+Tree88.reduce reaches Tree88.batch3
+Tree88.reduce reaches Tree88.batch4
+Tree88.reduce reaches Tree88.batch5
+Tree88.reduce reaches Tree88.batch6
+Tree88.reduce reaches Tree88.batch7
+Tree88.reduce reaches Tree88.batch8
+Tree88.reduce reaches Tree88.batch9
+Tree88.reduce reaches Tree88.batch10
+Tree88.reduce reaches Tree88.batch11
+Tree88.reduce reaches Tree88.batch12
+Tree88.reduce reaches Tree88.batch13
+Tree88.reduce reaches Tree88.batch14
+Tree88.reduce reaches Tree88.batch15
+Tree88.reduce reaches Tree88.batch16
+Tree88.reduce reaches Tree88.batch17
+Tree88.reduce reaches Tree88.batch18
+Tree88.reduce reaches Tree88.batch19
+Tree88.reduce reaches Tree88.batch20
+Tree88.reduce reaches Tree88.batch21
+Leaf89.reduce reaches Leaf89.fiveNodes
+Leaf89.reduce reaches Leaf89.impossible
+Leaf89.reduce reaches Leaf89.full
+Leaf89.reduce reaches Leaf89.allGroups
+Leaf89.reduce reaches Leaf89.clear
+Leaf89.reduce reaches Twin89.excluded
+Leaf89.reduce reaches Twin89.impossible
+Leaf89.reduce reaches Twin89.level
+Leaf89.reduce reaches Twin89.leftArea
+Leaf89.reduce reaches Twin89.rightArea
+Leaf89.reduce reaches Floor69.shortMass
+Leaf89.reduce reaches Blocks84.seven
+Leaf89.reduce reaches Screening85.realized
+Leaf89.reduce reaches Linear78.remainder
+Leaf89.reduce reaches Cases79.K7D004.batch
+Leaf89.reduce reaches Cases79.K7D004.clear
+Leaf89.reduce reaches Cases79.K7D005.batch
+Leaf89.reduce reaches Cases79.K7D005.clear
+Leaf89.reduce reaches Cases79.K7D006.batch
+Leaf89.reduce reaches Cases79.K7D006.clear
+Leaf89.reduce reaches Cases79.K7D007.batch
+Leaf89.reduce reaches Cases79.K7D007.clear
+Leaf89.reduce reaches Cases79.K7D008.batch
+Leaf89.reduce reaches Cases79.K7D008.clear
+Leaf89.reduce reaches Cases79.K7D009.batch
+Leaf89.reduce reaches Cases79.K7D009.clear
+Leaf89.reduce reaches Cases79.K7D010.batch
+Leaf89.reduce reaches Cases79.K7D010.clear
+Leaf89.reduce reaches Cases79.K7D048.batch
+Leaf89.reduce reaches Cases79.K7D048.clear
+Leaf89.reduce reaches Cases79.K7D049.batch
+Leaf89.reduce reaches Cases79.K7D049.clear
+Leaf89.reduce reaches Cases79.K7D050.batch
+Leaf89.reduce reaches Cases79.K7D050.clear
+Leaf89.reduce reaches Cases79.K7D051.batch
+Leaf89.reduce reaches Cases79.K7D051.clear
+Leaf89.reduce reaches Cases79.K7D052.batch
+Leaf89.reduce reaches Cases79.K7D052.clear
+Leaf89.reduce reaches Leaf89.batch0
+Leaf89.reduce reaches Leaf89.batch1
+Leaf89.reduce reaches Leaf89.batch2
+Leaf89.reduce reaches Leaf89.batch3
+Leaf89.reduce reaches Leaf89.batch4
+Leaf89.reduce reaches Leaf89.batch5
+Leaf89.reduce reaches Leaf89.batch6
+Intervals86.excluded reaches Window80.impossible
+Intervals86.excluded reaches Intervals86.passed0
+Intervals86.excluded reaches Intervals86.passed1
+Intervals86.excluded reaches Intervals86.passed2
+Intervals86.excluded reaches Intervals86.passed3
+Intervals86.excluded reaches Intervals86.passed4
+Intervals86.excluded reaches Intervals86.passed5
+Intervals86.excluded reaches Intervals86.passed6
+Intervals86.excluded reaches Intervals86.passed7
+Intervals86.excluded reaches Intervals86.passed8
+Intervals86.excluded reaches Intervals86.passed9
+Intervals86.excluded reaches Intervals86.passed10
+Intervals86.excluded reaches Intervals86.passed11
+Intervals86.excluded reaches Intervals86.passed12
+Intervals86.excluded reaches Intervals86.passed13
+Intervals86.excluded reaches Intervals86.passed14
+Intervals86.excluded reaches Intervals86.passed15
+Intervals86.excluded reaches Intervals86.passed16
+Intervals86.excluded reaches Intervals86.passed17
+Intervals86.excluded reaches Intervals86.passed18
+Intervals86.excluded reaches Intervals86.passed19
+Intervals86.excluded reaches Intervals86.passed20
+Intervals86.excluded reaches Intervals86.passed21
+Intervals86.excluded reaches Intervals86.passed22
+Intervals86.excluded reaches Intervals86.passed23
+Orbit87.nine reaches Screening85.nine
+Orbit87.nine reaches Orbit87.passed
+Orbit87.nine reaches Orbit87.valid0
+Orbit87.nine reaches Orbit87.valid1
+Orbit87.nine reaches Orbit87.valid2
+Orbit87.nine reaches Orbit87.valid3
+Orbit87.nine reaches Orbit87.valid4
+Intervals87.excluded reaches Window80.impossible
+Intervals87.excluded reaches Intervals87.passed0
+Intervals87.excluded reaches Intervals87.passed1
+Intervals87.excluded reaches Intervals87.passed2
+Intervals87.excluded reaches Intervals87.passed3
+Intervals87.excluded reaches Intervals87.passed4
+Intervals87.excluded reaches Intervals87.passed5
+Intervals87.excluded reaches Intervals87.passed6
+Intervals87.excluded reaches Intervals87.passed7
+Intervals87.excluded reaches Intervals87.passed8
+Intervals87.excluded reaches Intervals87.passed9
+Intervals87.excluded reaches Intervals87.passed10
+Intervals87.excluded reaches Intervals87.passed11
+Intervals87.excluded reaches Intervals87.passed12
+Intervals87.excluded reaches Intervals87.passed13
+NodeFloor90.minimum reaches Tree88.fiveNodes
+NodeFloor90.minimum reaches Leaf89.fiveNodes
+NodeFloor90.minimum reaches Quads83.fiveNodes
+NodeFloor90.contacts reaches NodeFloor90.minimum
+NodeFloor90.contacts reaches Dual69.extract
+NodeFloor90.sevenRim reaches Leaf89.fiveNodes
+NodeFloor90.sevenRim reaches NodeFloor90.trivalent
+NodeFloor90.ranges reaches NodeFloor90.minimum
+NodeFloor90.ranges reaches Flux82.refined
+NodeFloor90.ranges reaches FourRim79.fiveOuter
+Linear78.valBasis (u : Nat → Int) (n : Nat) (k : Int) : Linear78.value u (Linear78.basis n k) = k * u n
+'Linear78.valBasis' depends on axioms: [propext]
+Linear78.valAdd (u : Nat → Int) (m : Int) (x y : Linear78.Vec) :
+  Linear78.value u (Linear78.axpy m x y) = m * Linear78.value u x + Linear78.value u y
+'Linear78.valAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Linear78.termBound {s v : Int} (lo : -s < v) (hi : v < s) (x : Int) : x * v ≤ ↑x.natAbs * (s - 1)
+'Linear78.termBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Linear78.valBound {u : Nat → Int} {s : Int} (h : Linear78.Inside s u) (x : Linear78.Vec) :
+  Linear78.value u x ≤ Linear78.mass x * (s - 1)
+'Linear78.valBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Linear78.valFixed (s : Int) (u : Nat → Int) (m : Int) : Linear78.eval s u (Linear78.fixed m) = m * s
+'Linear78.valFixed' depends on axioms: [propext]
+Linear78.valCoord (s : Int) (u : Nat → Int) (m : Int) (j : Nat) : Linear78.eval s u (Linear78.coord j m) = m * u j
+'Linear78.valCoord' depends on axioms: [propext]
+Linear78.valPlus (s : Int) (u : Nat → Int) (x y : Linear78.Form) :
+  Linear78.eval s u (Linear78.plus x y) = Linear78.eval s u x + Linear78.eval s u y
+'Linear78.valPlus' depends on axioms: [propext, Classical.choice, Quot.sound]
+Linear78.valSub (s : Int) (u : Nat → Int) (x y : Linear78.Form) :
+  Linear78.eval s u (Linear78.sub x y) = Linear78.eval s u x - Linear78.eval s u y
+'Linear78.valSub' depends on axioms: [propext, Classical.choice, Quot.sound]
+Linear78.valTimes (s : Int) (u : Nat → Int) (x : Linear78.Form) (m : Int) :
+  Linear78.eval s u (Linear78.times m x) = m * Linear78.eval s u x
+'Linear78.valTimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Linear78.holdsZero (s : Int) (u : Nat → Int) : Linear78.Holds s u Linear78.zero
+'Linear78.holdsZero' depends on axioms: [propext]
+Linear78.positiveSum {s : Int} {u : Nat → Int} {p q : Linear78.Line} {a : Int} (j : 0 ≤ a) (h : Linear78.Holds s u p)
+  (l : Linear78.Holds s u q) : Linear78.Holds s u (Linear78.merge a p q)
+'Linear78.positiveSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Linear78.impossible {s : Int} {u : Nat → Int} {n : Nat} {p : Linear78.Line} (j : Linear78.Range n s)
+  (h : Linear78.Inside s u) (v : Linear78.Holds s u p) (l : Linear78.bad n p = true) : False
+'Linear78.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Linear78.locEq {j : Nat} {P : System75.Positions} (h : j < List.length P) : Linear78.loc P j = P[j].snd
+'Linear78.locEq' depends on axioms: [propext]
+Linear78.interior {s : Int} {r : Nat} {P : System75.Positions} (z : 0 < s) (t : System75.test s r P = true) :
+  Linear78.Inside s (Linear78.coords P)
+'Linear78.interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+Linear78.xCoord (P : System75.Positions) (j : Nat) : Linear78.coords P (2 * j) = (Linear78.loc P j).x
+'Linear78.xCoord' depends on axioms: [propext, Quot.sound]
+Linear78.yCoord (P : System75.Positions) (j : Nat) : Linear78.coords P (2 * j + 1) = (Linear78.loc P j).y
+'Linear78.yCoord' depends on axioms: [propext, Quot.sound]
+Linear78.valNormal (s : Int) (P : System75.Positions) (j : Nat) (d : Int) :
+  Linear78.eval s (Linear78.coords P) (Linear78.normal j d) = System75.Ndir (Linear78.loc P j) d
+'Linear78.valNormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Linear78.flattenCongr {α β : Type} {f g : α → List β} (l : List α) (h : ∀ (x : α), x ∈ l → f x = g x) :
+  List.flatMap f l = List.flatMap g l
+'Linear78.flattenCongr' depends on axioms: [propext]
+Linear78.locateAll (P : System75.Positions) :
+  List.map (Linear78.locate P) (Linear78.sites (List.map Prod.fst P)) = System75.samples P
+'Linear78.locateAll' depends on axioms: [propext, Quot.sound]
+Linear78.siteAt {P : System75.Positions} {i : Nat} {x : Linear78.Site}
+  (a : (Linear78.sites (List.map Prod.fst P))[i]? = some x) : Linear78.locate P x ∈ System75.samples P
+'Linear78.siteAt' depends on axioms: [propext, Quot.sound]
+Linear78.valUpper (s : Int) (P : System75.Positions) (i : Nat) (d : Int) :
+  Linear78.eval s (Linear78.coords P) (Linear78.upper (Linear78.sites (List.map Prod.fst P)) i d) =
+    System75.bound s P i d
+'Linear78.valUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Linear78.valOffset (s : Int) (P : System75.Positions) (r i : Nat) :
+  Linear78.eval s (Linear78.coords P) (Linear78.offset r (Linear78.sites (List.map Prod.fst P)) i) = System75.disp r P i
+'Linear78.valOffset' depends on axioms: [propext, Classical.choice, Quot.sound]
+Linear78.valArc (s : Int) (P : System75.Positions) (r i : Nat) :
+  Linear78.eval s (Linear78.coords P) (Linear78.arc r (List.map Prod.fst P) (Linear78.sites (List.map Prod.fst P)) i) =
+    System75.lambda s r P i
+'Linear78.valArc' depends on axioms: [propext, Classical.choice, Quot.sound]
+Linear78.arcValid {s : Int} {r : Nat} {P : System75.Positions} (t : System75.test s r P = true) {i : Nat} (u : i < r) :
+  0 ≤
+    Linear78.eval s (Linear78.coords P) (Linear78.arc r (List.map Prod.fst P) (Linear78.sites (List.map Prod.fst P)) i)
+'Linear78.arcValid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Linear78.capValid {s : Int} {r j : Nat} {P : System75.Positions} {d : Int} (t : System75.test s r P = true)
+  (u : j < (List.map Prod.fst P).length) (a : d ∈ Search74.axes) :
+  1 ≤ Linear78.eval s (Linear78.coords P) (Linear78.sub (Linear78.fixed 1) (Linear78.normal j d))
+'Linear78.capValid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Linear78.segmentValid {s : Int} {r : Nat} {P : System75.Positions} (t : System75.test s r P = true) {a b : Nat}
+  {x y : Linear78.Site} (e : (Linear78.sites (List.map Prod.fst P))[a]? = some x)
+  (g : (Linear78.sites (List.map Prod.fst P))[b]? = some y) (v : Search74.reversePair x.fst y.fst = true) :
+  1 ≤ Linear78.eval s (Linear78.coords P) (Linear78.seg x y) ∧
+    ∀ (f : Bool), Linear78.eval s (Linear78.coords P) (Linear78.diff x y f) = 0
+'Linear78.segmentValid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Linear78.liftEdge (a : Linear78.Hex) : Linear78.lift6 (Linear78.edge a) = Mixed.C (Linear78.lift6 a)
+'Linear78.liftEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Linear78.liftDot (a b : Linear78.Hex) : ↑(Linear78.prod6 a b) = Mixed.dot (Linear78.lift6 a) (Linear78.lift6 b)
+'Linear78.liftDot' depends on axioms: [propext, Classical.choice, Quot.sound]
+Linear78.liftArea (a : Linear78.Hex) : ↑(Linear78.prod6 (Linear78.edge a) a) = Mixed.area (Linear78.lift6 a)
+'Linear78.liftArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+Linear78.evalTangent (s : Int) (P : System75.Positions) (i : Nat) (p : Linear78.Hex) (t u : Int) (z : 0 < s) :
+  1 / ↑s * ↑(Linear78.eval s (Linear78.coords P) (Linear78.tangent (Linear78.sites (List.map Prod.fst P)) i p t u)) =
+    ↑u * Mixed.dot (Mixed.C (Linear78.lift6 p)) (System75.Bvec s P i) - ↑t
+'Linear78.evalTangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Linear78.tangentBound {k : Nat} {x b : Mixed.Six Rat} {p : Linear78.Hex} {t u : Int} (b0 : Turn73.ModelRows k x b)
+  (h : Linear78.tangentOK k p t u = true) : 0 ≤ ↑u * Mixed.dot (Mixed.C (Linear78.lift6 p)) b - ↑t
+'Linear78.tangentBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Linear78.atScale {s a : Int} (z : 0 < s) (l : 0 ≤ 1 / ↑s * ↑a) : 0 ≤ a
+'Linear78.atScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+Linear78.tangentValid {k i : Nat} {s : Int} {P : System75.Positions} {x : Mixed.Six Rat} {p : Linear78.Hex} {t u : Int}
+  (z : 0 < s) (g : Turn73.ModelRows k x (System75.Bvec s P i)) (h : Linear78.tangentOK k p t u = true) :
+  0 ≤ Linear78.eval s (Linear78.coords P) (Linear78.tangent (Linear78.sites (List.map Prod.fst P)) i p t u)
+'Linear78.tangentValid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Linear78.widthBound {k : Nat} {x b : Mixed.Six Rat} (g : Turn73.ModelRows k x b) (j : Drift.Dir) :
+  3 ≤ 2 * ↑k * Drift.width j b
+'Linear78.widthBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Linear78.spanValid {k i : Nat} {s d : Int} {P : System75.Positions} {x : Mixed.Six Rat} (z : 0 < s)
+  (g : Turn73.ModelRows k x (System75.Bvec s P i)) (h : d = 0 ∨ d = 1 ∨ d = 2) :
+  0 ≤ Linear78.eval s (Linear78.coords P) (Linear78.span k (Linear78.sites (List.map Prod.fst P)) i d)
+'Linear78.spanValid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Linear78.pairResult {a b : Nat} {l : Linear78.Line} {S : List Linear78.Site}
+  {f : Linear78.Site → Linear78.Site → Linear78.Line} (h : Linear78.pair S a b f = some l) :
+  ∃ x y, S[a]? = some x ∧ S[b]? = some y ∧ Search74.reversePair x.fst y.fst = true ∧ f x y = l
+'Linear78.pairResult' depends on axioms: [propext]
+Linear78.givenSome {α : Type} {a b : α} {p : Prop} [Decidable p] : (if p then some a else none) = some b ↔ p ∧ a = b
+'Linear78.givenSome' depends on axioms: [propext]
+Linear78.safe {s : Int} {r k : Nat} {P : System75.Positions} {j : Linear78.Step} {l : Linear78.Line} (z : 0 < s)
+  (g : Linear78.Ready s r k P)
+  (h : Linear78.read r k (List.map Prod.fst P) (Linear78.sites (List.map Prod.fst P)) j = some l) :
+  Linear78.Holds s (Linear78.coords P) l
+'Linear78.safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+Linear78.safeSum {s : Int} {r k : Nat} {P : System75.Positions} {p : Linear78.Proof} {l : Linear78.Line} (z : 0 < s)
+  (g : Linear78.Ready s r k P)
+  (h : Linear78.combine r k (List.map Prod.fst P) (Linear78.sites (List.map Prod.fst P)) p = some l) :
+  Linear78.Holds s (Linear78.coords P) l
+'Linear78.safeSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Linear78.reject {s : Int} {n r k : Nat} {X : Search74.Table} {p : Linear78.Proof} (u : Linear78.Range n s)
+  (e : Linear78.verify n r k X p = true) : ¬System75.Feasible s r k X
+'Linear78.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Linear78.retain {s : Int} {n r k : Nat} {X : Search74.Table} (u : Linear78.Range n s) (e : Rebuild77.Possible s r k X)
+  (p : Linear78.Proof) : Linear78.verify n r k X p = false
+'Linear78.retain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Linear78.remainder {s : Int} {n r k : Nat} {X : Search74.Table} {T : List Search74.Table} (u : Linear78.Range n s)
+  (e : Rebuild77.Possible s r k X) (m : X ∈ T) (ps : List Linear78.Proof) : X ∈ Linear78.remaining n r k T ps
+'Linear78.remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+Linear78.discharge {s : Int} {n k : Nat} {keep : Search74.Table → Prop} {f : Linear78.Assignment}
+  (u : Linear78.Range n s) (h : Linear78.After s n k keep f) : Rebuild77.Remaining s k keep
+'Linear78.discharge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Linear78.smaller {k : Nat} {f : Linear78.Assignment} (j : k = 7 ∨ k = 8)
+  (h : ∀ (s : Int), 0 < s → Linear78.After s 0 k (fun x => False) f) : ¬Poly.Attainable k
+'Linear78.smaller' depends on axioms: [propext, Classical.choice, Quot.sound]
+Linear78.ninth {f : Linear78.Assignment}
+  (h : ∀ (s : Nat), 0 < s → 3 ∣ s → s ≤ 504 → Linear78.After (↑s) 504 9 (Transfer76.Matches 9) f) : Rebuild77.FinalCheck
+'Linear78.ninth' depends on axioms: [propext, Classical.choice, Quot.sound]
+Window80.project {u : Nat → Int} {s : Int} (h : Linear78.Inside s u) (x : Linear78.Vec) (j : Nat) :
+  Linear78.value u x ≤ (Window80.select x j).fst * u j + (Window80.select x j).snd * (s - 1)
+'Window80.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+Window80.reduced {u : Nat → Int} {s : Int} {p : Linear78.Line} (h : Linear78.Inside s u) (m : Linear78.Holds s u p)
+  (j : Nat) : Window80.satisfies s (u j) (Window80.reduce p j)
+'Window80.reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+Window80.gap {s x : Int} {a b : Window80.Bound} (l : Window80.satisfies s x a) (h : Window80.satisfies s x b)
+  (z : Window80.excludes s (a, b) = true) : False
+'Window80.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Window80.index {s : Nat} (t : Window80.Target s) : ∃ j, j ∈ List.range 168 ∧ s = 3 * (j + 1)
+'Window80.index' depends on axioms: [propext, Quot.sound]
+Window80.possibleFence {P : System75.Positions} {s r k : Nat} {f : Window80.Fence} {p : Window80.Slab} (z : 0 < s)
+  (t : Linear78.Ready (↑s) r k P)
+  (c : Window80.prepareOne r k (List.map Prod.fst P) (Linear78.sites (List.map Prod.fst P)) p = some f) :
+  Window80.excludes (↑s) f = false
+'Window80.possibleFence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Window80.impossible {X : Search74.Table} {s r k : Nat} {L : List Window80.Slab} (j : Window80.Target s)
+  (h : Window80.contradicts r k X L = true) : ¬System75.Feasible (↑s) r k X
+'Window80.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Window80.valid {X : Search74.Table} {s r : Nat} {p : Window80.Witness} (j : Window80.Target s)
+  (h : Window80.accepted r X p = true) : ¬System75.Feasible (↑s) r 9 X
+'Window80.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Window80.necessary {X : Search74.Table} {s r : Nat} {p : Window80.Witness} (j : Window80.Target s)
+  (m : Rebuild77.Possible (↑s) r 9 X) : Window80.accepted r X p = false
+'Window80.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Window80.sufficient {f : Window80.Selection} (h : Window80.CoverLeft f) : Rebuild77.FinalCheck
+'Window80.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rename79.place {α : Type} [BEq α] [LawfulBEq α] {l : List α} {x : α} (m : x ∈ l) : l[List.idxOf x l]? = some x
+'Rename79.place' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rename79.labelAt {k r i : Nat} {π : List Nat} (h : Rename79.good r k π = true) (i0 : i < k) :
+  π[Rename79.name π i]? = some i
+'Rename79.labelAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rename79.labelLt {k r i : Nat} {π : List Nat} (h : Rename79.good r k π = true) (i0 : i < k) : Rename79.name π i < k
+'Rename79.labelLt' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rename79.unique {k r j i : Nat} {π : List Nat} (h : Rename79.good r k π = true) (i0 : i < k) (j0 : j < k)
+  (e : Rename79.name π i = Rename79.name π j) : i = j
+'Rename79.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rename79.shiftLabel {k r i : Nat} {π : List Nat} (h : Rename79.good r k π = true) (i0 : i < k) :
+  (i < r ↔ Rename79.name π i < r) ∧ (i < r → Rename79.name π ((i + 1) % r) = (Rename79.name π i + 1) % r)
+'Rename79.shiftLabel' depends on axioms: [propext, Quot.sound]
+Rename79.cyclic {k r j i : Nat} {π : List Nat} (h : Rename79.good r k π = true) (m : r ≤ k) (a : i < k) (b : j < k) :
+  Rename79.name π i < r ∧ Rename79.name π j = (Rename79.name π i + 1) % r ↔ i < r ∧ j = (i + 1) % r
+'Rename79.cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rename79.allNames {k r j : Nat} {π : List Nat} (h : Rename79.good r k π = true) (b : j < k) :
+  ∃ i, i < k ∧ Rename79.name π i = j
+'Rename79.allNames' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rename79.allBoxes {k : Nat} {ys : List Poly.Box} (k0 : ys.length = k) : List.map (Search74.atId ys) (List.range k) = ys
+'Rename79.allBoxes' depends on axioms: [propext, Quot.sound]
+Rename79.permute {k r : Nat} {π : List Nat} {ys : List Poly.Box} (h : Rename79.good r k π = true) (k0 : ys.length = k) :
+  ys.Perm (Rename79.order π ys)
+'Rename79.permute' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rename79.sizePos {k : Nat} {ys : List Poly.Box} {p : Poly.Box} (k0 : ys.length = k) (b : p ∈ ys) :
+  Polygon72.pos ys p < k
+'Rename79.sizePos' depends on axioms: [propext, Classical.choice]
+Rename79.reindex {k r : Nat} {π : List Nat} {ys : List Poly.Box} {p : Poly.Box} (h : Rename79.good r k π = true)
+  (k0 : ys.length = k) (nd : ys.Nodup) (b : p ∈ ys) :
+  Polygon72.pos (Rename79.order π ys) p = Rename79.name π (Polygon72.pos ys p)
+'Rename79.reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rename79.labels {π : List Nat} {u v : Polygon72.Word} (l : Rename79.fits π u v = true) :
+  (List.map (Rename79.name π) u).Perm v
+'Rename79.labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rename79.happens {k r i : Nat} {π : List Nat} {u v : Polygon72.Word} (h : Rename79.good r k π = true)
+  (l : Rename79.fits π u v = true) (b : Rename79.Limits k u) (i0 : i < k) : Rename79.name π i ∈ v ↔ i ∈ u
+'Rename79.happens' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rename79.edgesSame {k r j i : Nat} {π : List Nat} {u v : Polygon72.Word} (h : Rename79.good r k π = true)
+  (l : Rename79.fits π u v = true) (b : Rename79.Limits k u) (i0 : i < k) (j0 : j < k) :
+  Polygon72.around v (Rename79.name π i) (Rename79.name π j) ↔ Polygon72.around u i j
+'Rename79.edgesSame' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rename79.regular {k r : Nat} {π : List Nat} {u v : Polygon72.Word} (h : Rename79.good r k π = true)
+  (l : Rename79.fits π u v = true) (g : List.Nodup u ∧ 3 ≤ List.length u ∧ List.length u ≤ 6 ∧ Rename79.Limits k u) :
+  List.Nodup v ∧ 3 ≤ List.length v ∧ List.length v ≤ 6 ∧ Rename79.Limits k v
+'Rename79.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+Batch79.branches (z : Batch79.Disk) : Batch79.entire z = List.flatMap (Batch79.below z) (Batch79.roots z)
+'Batch79.branches' does not depend on any axioms
+Batch79.locate {z : Batch79.Disk} {X : Search74.Table} (h : X ∈ Batch79.entire z) :
+  ∃ i, i < (Batch79.roots z).length ∧ X ∈ Batch79.part z i
+'Batch79.locate' depends on axioms: [propext, Quot.sound]
+Batch79.findProof {n r k : Nat} {ts : List Search74.Table} {ps : List Linear78.Proof} {X : Search74.Table}
+  (a : Batch79.accepts n r k ts ps = true) (m : X ∈ ts) : ∃ p, Linear78.verify n r k X p = true
+'Batch79.findProof' depends on axioms: [propext]
+Batch79.assemble {z : Batch79.Disk} {n : Nat} (e : (Batch79.roots z).length = n)
+  (h : ∀ (j : Nat), j < n → ∃ ct ps, Batch79.checked z j ct ps = true) : Batch79.Direct z
+'Batch79.assemble' depends on axioms: [propext, Quot.sound]
+Batch79.direct {z : Batch79.Disk} {ct : Nat} {ps : List Linear78.Proof}
+  (t : (decide ((Batch79.entire z).length = ct) && Batch79.accepts 0 z.r z.k (Batch79.entire z) ps) = true) :
+  Batch79.Direct z
+'Batch79.direct' depends on axioms: [propext]
+Rename79.transport {k r : Nat} {s : Int} {π : List Nat} {ps ys : List Poly.Box} {c : Net45.Graph}
+  {f : HalfNet.V → Poly.Box} {vs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word} {B : Polygon72.MapWords}
+  (g : Poly.Dissection s k ps) (m : Turn73.Marking s k ps c f r ys vs M)
+  (e : Rename79.equivalent r k (List.map M vs) B π = true) :
+  ∃ zs us N, Turn73.Marking s k ps c f r zs us N ∧ List.map N us = B
+'Rename79.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rename79.run {k r : Nat} {s : Int} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {vs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word} (t : Floor69.Range k) (g : Poly.Dissection s k ps)
+  (a : Fan70.Complex s k ps c f) (m : Turn73.Marking s k ps c f r ys vs M) (pin : Search74.Arc) :
+  ∃ X, X ∈ Search74.fast r k pin (List.map M vs) ∧ System75.Feasible s r k X
+'Rename79.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rename79.another {k r : Nat} {s : Int} {π : List Nat} {ps ys : List Poly.Box} {c : Net45.Graph}
+  {f : HalfNet.V → Poly.Box} {vs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word} (t : Floor69.Range k)
+  (g : Poly.Dissection s k ps) (a : Fan70.Complex s k ps c f) (m : Turn73.Marking s k ps c f r ys vs M)
+  {z : Batch79.Disk} (b : Rename79.Represents r k (List.map M vs) z π = true) :
+  ∃ X, X ∈ Batch79.entire z ∧ System75.Feasible s z.r z.k X
+'Rename79.another' depends on axioms: [propext, Classical.choice, Quot.sound]
+Batch79.prefixCover (z : Batch79.Disk) {T X : Search74.Table} {W : Polygon72.MapWords}
+  (m : X ∈ Search74.sweep z.r z.k z.pin W T) (d : Nat) :
+  ∃ q, q ∈ Batch79.prefixStates z d W T ∧ X ∈ Search74.sweep z.r z.k z.pin (List.drop d W) q
+'Batch79.prefixCover' depends on axioms: [propext, Quot.sound]
+Batch79.sections (z : Batch79.Disk) {j : Nat} {X : Search74.Table} (m : X ∈ Batch79.part z j) (d : Nat) :
+  ∃ q, q ∈ Batch79.casesAt z j d ∧ X ∈ Batch79.portion z d q
+'Batch79.sections' depends on axioms: [propext, Quot.sound]
+Batch79.eitherWay (z : Batch79.Disk) {j n : Nat} {ps : List Linear78.Proof} (h : Batch79.checked z j n ps = true) :
+  Batch79.Closed z j
+'Batch79.eitherWay' depends on axioms: [propext]
+Batch79.usesPart {z : Batch79.Disk} {j d lo len i : Nat} {X q : Search74.Table} (g : Batch79.GoodPart z j d lo len)
+  (a : (Batch79.casesAt z j d)[i]? = some q) (b : lo ≤ i) (e : i < lo + len) (m : X ∈ Batch79.portion z d q) :
+  ∃ p, Linear78.verify 0 z.r z.k X p = true
+'Batch79.usesPart' depends on axioms: [propext, Quot.sound]
+Batch79.pieces {z : Batch79.Disk} {j d n : Nat} (e : (Batch79.casesAt z j d).length = n)
+  (h : ∀ (i : Nat), i < n → ∃ lo len, lo ≤ i ∧ i < lo + len ∧ Batch79.GoodPart z j d lo len) : Batch79.Closed z j
+'Batch79.pieces' depends on axioms: [propext, Quot.sound]
+Batch79.collect {z : Batch79.Disk} {n : Nat} (e : (Batch79.roots z).length = n)
+  (h : ∀ (j : Nat), j < n → Batch79.Closed z j) : Batch79.Direct z
+'Batch79.collect' depends on axioms: [propext, Quot.sound]
+Rename79.checkSound {r k : Nat} {D : List Batch79.Disk} {L : List Polygon72.MapWords} {qs : List Rename79.Link}
+  (a : Rename79.checkList r k D L qs = true) : Rename79.CoveredList r k D L
+'Rename79.checkSound' depends on axioms: [propext]
+Rename79.checkedCover {r k : Nat} {D : List Batch79.Disk} {qs : List Rename79.Link}
+  (t : Rename79.checkList r k D (Polygon72.candidates r k) qs = true) : Rename79.Covered r k D
+'Rename79.checkedCover' depends on axioms: [propext]
+Rename79.screen {r k : Nat} {D : List Batch79.Disk} {s : Int} {ps : List Poly.Box} (j : Floor69.Range k)
+  (g : Poly.Dissection s k ps) (b : Dual69.outerCount s ps = ↑r) (p : Rename79.Covered r k D) :
+  ∃ z, z ∈ D ∧ ∃ X, X ∈ Batch79.entire z ∧ System75.Feasible s z.r z.k X
+'Rename79.screen' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rename79.eliminate {r k : Nat} {D : List Batch79.Disk} {s : Int} {ps : List Poly.Box} (j : Floor69.Range k)
+  (h : Rename79.Covered r k D) (u : ∀ (z : Batch79.Disk), z ∈ D → Batch79.Direct z) (g : Poly.Dissection s k ps) :
+  Dual69.outerCount s ps ≠ ↑r
+'Rename79.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rename79.raiseFloor {k : Nat} {D : List Batch79.Disk} {s : Int} {ps : List Poly.Box} (j : Floor69.Range k)
+  (h : Rename79.Covered 4 k D) (u : ∀ (z : Batch79.Disk), z ∈ D → Batch79.Direct z) (g : Poly.Dissection s k ps) :
+  5 ≤ Dual69.outerCount s ps
+'Rename79.raiseFloor' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourRim79.mapped : Rename79.checkList 4 7 FourRim79.seven (Polygon72.candidates 4 7) FourRim79.changes = true
+'FourRim79.mapped' depends on axioms: [propext]
+FourRim79.cover : Rename79.Covered 4 7 FourRim79.seven
+'FourRim79.cover' depends on axioms: [propext]
+Cases79.K7D036.batch :
+  (decide ((Batch79.entire Cases79.K7D036.layout).length = 20) &&
+      Batch79.accepts 0 Cases79.K7D036.layout.r Cases79.K7D036.layout.k (Batch79.entire Cases79.K7D036.layout)
+        Cases79.K7D036.tests) =
+    true
+'Cases79.K7D036.batch' depends on axioms: [propext]
+Cases79.K7D036.clear : Batch79.Direct Cases79.K7D036.layout
+'Cases79.K7D036.clear' depends on axioms: [propext]
+Cases79.K7D037Root.count : (Batch79.roots Cases79.K7D037Root.layout).length = 7
+'Cases79.K7D037Root.count' does not depend on any axioms
+Cases79.K7D037P0C0.batch : Batch79.chunk Cases79.K7D037Root.layout 0 2 0 2 27 Cases79.K7D037P0C0.tests = true
+'Cases79.K7D037P0C0.batch' depends on axioms: [propext]
+Cases79.K7D037P0C2.batch : Batch79.chunk Cases79.K7D037Root.layout 0 2 2 1 52 Cases79.K7D037P0C2.tests = true
+'Cases79.K7D037P0C2.batch' depends on axioms: [propext]
+Cases79.K7D037P0C3.batch : Batch79.chunk Cases79.K7D037Root.layout 0 2 3 1 34 Cases79.K7D037P0C3.tests = true
+'Cases79.K7D037P0C3.batch' depends on axioms: [propext]
+Cases79.K7D037P0C4.batch : Batch79.chunk Cases79.K7D037Root.layout 0 2 4 1 18 Cases79.K7D037P0C4.tests = true
+'Cases79.K7D037P0C4.batch' depends on axioms: [propext]
+Cases79.K7D037P0.passed : Batch79.Closed Cases79.K7D037Root.layout 0
+'Cases79.K7D037P0.passed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cases79.K7D037P1C0.batch : Batch79.chunk Cases79.K7D037Root.layout 1 2 0 1 52 Cases79.K7D037P1C0.tests = true
+'Cases79.K7D037P1C0.batch' depends on axioms: [propext]
+Cases79.K7D037P1C1.batch : Batch79.chunk Cases79.K7D037Root.layout 1 2 1 1 34 Cases79.K7D037P1C1.tests = true
+'Cases79.K7D037P1C1.batch' depends on axioms: [propext]
+Cases79.K7D037P1C2.batch : Batch79.chunk Cases79.K7D037Root.layout 1 2 2 1 18 Cases79.K7D037P1C2.tests = true
+'Cases79.K7D037P1C2.batch' depends on axioms: [propext]
+Cases79.K7D037P1C3.batch : Batch79.chunk Cases79.K7D037Root.layout 1 2 3 1 23 Cases79.K7D037P1C3.tests = true
+'Cases79.K7D037P1C3.batch' depends on axioms: [propext]
+Cases79.K7D037P1C4.batch : Batch79.chunk Cases79.K7D037Root.layout 1 2 4 3 27 Cases79.K7D037P1C4.tests = true
+'Cases79.K7D037P1C4.batch' depends on axioms: [propext]
+Cases79.K7D037P1C7.batch : Batch79.chunk Cases79.K7D037Root.layout 1 2 7 1 27 Cases79.K7D037P1C7.tests = true
+'Cases79.K7D037P1C7.batch' depends on axioms: [propext]
+Cases79.K7D037P1C8.batch : Batch79.chunk Cases79.K7D037Root.layout 1 2 8 1 27 Cases79.K7D037P1C8.tests = true
+'Cases79.K7D037P1C8.batch' depends on axioms: [propext]
+Cases79.K7D037P1.passed : Batch79.Closed Cases79.K7D037Root.layout 1
+'Cases79.K7D037P1.passed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cases79.K7D037P2.batch : Batch79.checked Cases79.K7D037Root.layout 2 0 Cases79.K7D037P2.tests = true
+'Cases79.K7D037P2.batch' depends on axioms: [propext]
+Cases79.K7D037P3C0.batch : Batch79.chunk Cases79.K7D037Root.layout 3 2 0 2 27 Cases79.K7D037P3C0.tests = true
+'Cases79.K7D037P3C0.batch' depends on axioms: [propext]
+Cases79.K7D037P3C2.batch : Batch79.chunk Cases79.K7D037Root.layout 3 2 2 1 27 Cases79.K7D037P3C2.tests = true
+'Cases79.K7D037P3C2.batch' depends on axioms: [propext]
+Cases79.K7D037P3C3.batch : Batch79.chunk Cases79.K7D037Root.layout 3 2 3 2 23 Cases79.K7D037P3C3.tests = true
+'Cases79.K7D037P3C3.batch' depends on axioms: [propext]
+Cases79.K7D037P3.passed : Batch79.Closed Cases79.K7D037Root.layout 3
+'Cases79.K7D037P3.passed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cases79.K7D037P4.batch : Batch79.checked Cases79.K7D037Root.layout 4 0 Cases79.K7D037P4.tests = true
+'Cases79.K7D037P4.batch' depends on axioms: [propext]
+Cases79.K7D037P5.batch : Batch79.checked Cases79.K7D037Root.layout 5 0 Cases79.K7D037P5.tests = true
+'Cases79.K7D037P5.batch' depends on axioms: [propext]
+Cases79.K7D037P6.batch : Batch79.checked Cases79.K7D037Root.layout 6 0 Cases79.K7D037P6.tests = true
+'Cases79.K7D037P6.batch' depends on axioms: [propext]
+Cases79.K7D037.clear : Batch79.Direct Cases79.K7D037Root.layout
+'Cases79.K7D037.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cases79.K7D038Root.count : (Batch79.roots Cases79.K7D038Root.layout).length = 7
+'Cases79.K7D038Root.count' does not depend on any axioms
+Cases79.K7D038P0.batch : Batch79.checked Cases79.K7D038Root.layout 0 0 Cases79.K7D038P0.tests = true
+'Cases79.K7D038P0.batch' depends on axioms: [propext]
+Cases79.K7D038P1.batch : Batch79.checked Cases79.K7D038Root.layout 1 0 Cases79.K7D038P1.tests = true
+'Cases79.K7D038P1.batch' depends on axioms: [propext]
+Cases79.K7D038P2.batch : Batch79.checked Cases79.K7D038Root.layout 2 0 Cases79.K7D038P2.tests = true
+'Cases79.K7D038P2.batch' depends on axioms: [propext]
+Cases79.K7D038P3C0.batch : Batch79.chunk Cases79.K7D038Root.layout 3 3 0 5 22 Cases79.K7D038P3C0.tests = true
+'Cases79.K7D038P3C0.batch' depends on axioms: [propext]
+Cases79.K7D038P3C5.batch : Batch79.chunk Cases79.K7D038Root.layout 3 3 5 4 25 Cases79.K7D038P3C5.tests = true
+'Cases79.K7D038P3C5.batch' depends on axioms: [propext]
+Cases79.K7D038P3C9.batch : Batch79.chunk Cases79.K7D038Root.layout 3 3 9 1 20 Cases79.K7D038P3C9.tests = true
+'Cases79.K7D038P3C9.batch' depends on axioms: [propext]
+Cases79.K7D038P3C10.batch : Batch79.chunk Cases79.K7D038Root.layout 3 3 10 1 18 Cases79.K7D038P3C10.tests = true
+'Cases79.K7D038P3C10.batch' depends on axioms: [propext]
+Cases79.K7D038P3C11.batch : Batch79.chunk Cases79.K7D038Root.layout 3 3 11 1 17 Cases79.K7D038P3C11.tests = true
+'Cases79.K7D038P3C11.batch' depends on axioms: [propext]
+Cases79.K7D038P3C12.batch : Batch79.chunk Cases79.K7D038Root.layout 3 3 12 1 27 Cases79.K7D038P3C12.tests = true
+'Cases79.K7D038P3C12.batch' depends on axioms: [propext]
+Cases79.K7D038P3C13.batch : Batch79.chunk Cases79.K7D038Root.layout 3 3 13 1 9 Cases79.K7D038P3C13.tests = true
+'Cases79.K7D038P3C13.batch' depends on axioms: [propext]
+Cases79.K7D038P3C14.batch : Batch79.chunk Cases79.K7D038Root.layout 3 3 14 1 30 Cases79.K7D038P3C14.tests = true
+'Cases79.K7D038P3C14.batch' depends on axioms: [propext]
+Cases79.K7D038P3C15.batch : Batch79.chunk Cases79.K7D038Root.layout 3 3 15 1 36 Cases79.K7D038P3C15.tests = true
+'Cases79.K7D038P3C15.batch' depends on axioms: [propext]
+Cases79.K7D038P3C16.batch : Batch79.chunk Cases79.K7D038Root.layout 3 3 16 3 14 Cases79.K7D038P3C16.tests = true
+'Cases79.K7D038P3C16.batch' depends on axioms: [propext]
+Cases79.K7D038P3C19.batch : Batch79.chunk Cases79.K7D038Root.layout 3 3 19 1 20 Cases79.K7D038P3C19.tests = true
+'Cases79.K7D038P3C19.batch' depends on axioms: [propext]
+Cases79.K7D038P3.passed : Batch79.Closed Cases79.K7D038Root.layout 3
+'Cases79.K7D038P3.passed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cases79.K7D038P4C0.batch : Batch79.chunk Cases79.K7D038Root.layout 4 2 0 1 35 Cases79.K7D038P4C0.tests = true
+'Cases79.K7D038P4C0.batch' depends on axioms: [propext]
+Cases79.K7D038P4C1.batch : Batch79.chunk Cases79.K7D038Root.layout 4 2 1 1 36 Cases79.K7D038P4C1.tests = true
+'Cases79.K7D038P4C1.batch' depends on axioms: [propext]
+Cases79.K7D038P4C2.batch : Batch79.chunk Cases79.K7D038Root.layout 4 2 2 1 44 Cases79.K7D038P4C2.tests = true
+'Cases79.K7D038P4C2.batch' depends on axioms: [propext]
+Cases79.K7D038P4C3.batch : Batch79.chunk Cases79.K7D038Root.layout 4 2 3 1 26 Cases79.K7D038P4C3.tests = true
+'Cases79.K7D038P4C3.batch' depends on axioms: [propext]
+Cases79.K7D038P4C4.batch : Batch79.chunk Cases79.K7D038Root.layout 4 2 4 1 35 Cases79.K7D038P4C4.tests = true
+'Cases79.K7D038P4C4.batch' depends on axioms: [propext]
+Cases79.K7D038P4.passed : Batch79.Closed Cases79.K7D038Root.layout 4
+'Cases79.K7D038P4.passed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cases79.K7D038P5.batch : Batch79.checked Cases79.K7D038Root.layout 5 0 Cases79.K7D038P5.tests = true
+'Cases79.K7D038P5.batch' depends on axioms: [propext]
+Cases79.K7D038P6C0.batch : Batch79.chunk Cases79.K7D038Root.layout 6 2 0 1 35 Cases79.K7D038P6C0.tests = true
+'Cases79.K7D038P6C0.batch' depends on axioms: [propext]
+Cases79.K7D038P6C1.batch : Batch79.chunk Cases79.K7D038Root.layout 6 2 1 1 36 Cases79.K7D038P6C1.tests = true
+'Cases79.K7D038P6C1.batch' depends on axioms: [propext]
+Cases79.K7D038P6C2.batch : Batch79.chunk Cases79.K7D038Root.layout 6 2 2 1 44 Cases79.K7D038P6C2.tests = true
+'Cases79.K7D038P6C2.batch' depends on axioms: [propext]
+Cases79.K7D038P6C3.batch : Batch79.chunk Cases79.K7D038Root.layout 6 2 3 2 17 Cases79.K7D038P6C3.tests = true
+'Cases79.K7D038P6C3.batch' depends on axioms: [propext]
+Cases79.K7D038P6C5.batch : Batch79.chunk Cases79.K7D038Root.layout 6 2 5 3 27 Cases79.K7D038P6C5.tests = true
+'Cases79.K7D038P6C5.batch' depends on axioms: [propext]
+Cases79.K7D038P6C8.batch : Batch79.chunk Cases79.K7D038Root.layout 6 2 8 1 17 Cases79.K7D038P6C8.tests = true
+'Cases79.K7D038P6C8.batch' depends on axioms: [propext]
+Cases79.K7D038P6.passed : Batch79.Closed Cases79.K7D038Root.layout 6
+'Cases79.K7D038P6.passed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cases79.K7D038.clear : Batch79.Direct Cases79.K7D038Root.layout
+'Cases79.K7D038.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cases79.K7D039.batch :
+  (decide ((Batch79.entire Cases79.K7D039.layout).length = 4) &&
+      Batch79.accepts 0 Cases79.K7D039.layout.r Cases79.K7D039.layout.k (Batch79.entire Cases79.K7D039.layout)
+        Cases79.K7D039.tests) =
+    true
+'Cases79.K7D039.batch' depends on axioms: [propext]
+Cases79.K7D039.clear : Batch79.Direct Cases79.K7D039.layout
+'Cases79.K7D039.clear' depends on axioms: [propext]
+Cases79.K7D040.batch :
+  (decide ((Batch79.entire Cases79.K7D040.layout).length = 52) &&
+      Batch79.accepts 0 Cases79.K7D040.layout.r Cases79.K7D040.layout.k (Batch79.entire Cases79.K7D040.layout)
+        Cases79.K7D040.tests) =
+    true
+'Cases79.K7D040.batch' depends on axioms: [propext]
+Cases79.K7D040.clear : Batch79.Direct Cases79.K7D040.layout
+'Cases79.K7D040.clear' depends on axioms: [propext]
+FourRim79.allClear (z : Batch79.Disk) : z ∈ FourRim79.seven → Batch79.Direct z
+'FourRim79.allClear' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourRim79.fiveOuter {s : Int} {ps : List Poly.Box} (g : Poly.Dissection s 7 ps) : 5 ≤ Dual69.outerCount s ps
+'FourRim79.fiveOuter' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourRim79.twoInner {s : Int} {ps : List Poly.Box} (g : Poly.Dissection s 7 ps) : Dual69.innerCount s ps ≤ 2
+'FourRim79.twoInner' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourRim79.sevenJunctions {s : Int} {ps : List Poly.Box} (g : Poly.Dissection s 7 ps) {c : Net45.Graph}
+  {f : HalfNet.V → Poly.Box} (d : Dual69.Data s 7 ps c f) : c.nodes.length ≤ 7
+'FourRim79.sevenJunctions' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourRim79.residual {s : Int} {ps : List Poly.Box} (g : Poly.Dissection s 7 ps) :
+  ∃ r,
+    5 ≤ r ∧
+      r ≤ 7 ∧
+        ∃ ws,
+          ws ∈ Polygon72.candidates r 7 ∧
+            ∀ (w : List Polygon72.Word),
+              w.Perm ws →
+                ∀ (pin : Search74.Arc),
+                  ∃ X,
+                    X ∈ Search74.fast r 7 pin w ∧
+                      Rebuild77.Possible s r 7 X ∧
+                        ∃ P,
+                          List.map Prod.fst P = X ∧
+                            Poly.SameLayout ps (Rebuild77.rebuild s 7 P) ∧
+                              Transfer76.Contacts X (Rebuild77.rebuild s 7 P) ∧ Rebuild77.trial s r 7 P = true
+'FourRim79.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourRim79.enough
+  (h :
+    ∀ (s : Int),
+      0 < s →
+        ∀ (r : Nat),
+          5 ≤ r →
+            r ≤ 7 →
+              ∀ (ws : Polygon72.MapWords),
+                ws ∈ Polygon72.candidates r 7 →
+                  ∃ w,
+                    w.Perm ws ∧
+                      ∃ pin, ∀ (X : Search74.Table), X ∈ Search74.fast r 7 pin w → ¬Rebuild77.Possible s r 7 X) :
+  ¬Poly.Attainable 7
+'FourRim79.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+Flux82.singleAxis (c : Net45.Graph) (v : HalfNet.V) (i : HalfNet.D) :
+  Flux82.pair c v i ≤ 1 ∧
+    Flux82.pair c v i + Net45.tag (c.wall v i) + Net45.tag (c.wall v (HalfNet.rev i)) ≤ 2 ∧
+      (c.wall v i → ¬Net45.Full c i v → Flux82.pair c v i ≤ 0)
+'Flux82.singleAxis' depends on axioms: [propext, Classical.choice, Quot.sound]
+Flux82.localCap {c : Net45.Graph} {p : Poly.Box} {v : HalfNet.V} (g : Net45.Placed p c) (t : Net45.Clean c)
+  (z : v ∈ c.nodes) (k : HalfNet.star (c.wall v)) : Flux82.load c v ≤ 2 ∧ Flux82.load c v + c.deg v ≤ 6
+'Flux82.localCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Flux82.times {α : Type} (l : List α) (f : α → Int) (a : Int) : (Net45.tot l fun i => f i * a) = Net45.tot l f * a
+'Flux82.times' depends on axioms: [propext]
+Flux82.entry {c : Net45.Graph} {p : Poly.Box} {v : HalfNet.V} {e : Net45.Edge} (g : Net45.Placed p c) (m : v ∈ c.nodes)
+  (n : e ∈ c.edges) (F : HalfNet.V → HalfNet.D → Int) :
+  (Net45.tot Net45.dirs fun d => Net45.tag (e.onRay v d) * F v d) = Flux82.ends F e v
+'Flux82.entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+Flux82.ports {c : Net45.Graph} {p : Poly.Box} {v : HalfNet.V} (g : Net45.Placed p c) (m : v ∈ c.nodes) :
+  Flux82.load c v = Net45.tot c.edges fun e => Flux82.ends (Flux82.signed c) e v
+'Flux82.ports' depends on axioms: [propext, Classical.choice, Quot.sound]
+Flux82.across {c : Net45.Graph} {v w : HalfNet.V} {i : HalfNet.D} (l : c.link v i w) :
+  0 ≤ Flux82.signed c v i + Flux82.signed c w (HalfNet.rev i)
+'Flux82.across' depends on axioms: [propext, Classical.choice, Quot.sound]
+Flux82.spoke {c : Net45.Graph} {v w : HalfNet.V} {i : HalfNet.D} (h : Net45.Chordless c) (m : v ∈ c.nodes)
+  (l : c.link v i w) (b : ¬w ∈ c.nodes) : Flux82.signed c v i = 1
+'Flux82.spoke' depends on axioms: [propext, Classical.choice, Quot.sound]
+Flux82.contribution {c : Net45.Graph} {p : Poly.Box} {e : Net45.Edge} (g : Net45.Placed p c) (h : Net45.Chordless c)
+  (n : e ∈ c.edges) : (Net45.tag ¬c.inner e) ≤ Net45.tot c.nodes (Flux82.ends (Flux82.signed c) e)
+'Flux82.contribution' depends on axioms: [propext, Classical.choice, Quot.sound]
+Flux82.balance {c : Net45.Graph} {p : Poly.Box} (g : Net45.Placed p c) (h : Net45.Chordless c) :
+  c.r ≤ Net45.tot c.nodes (Flux82.load c)
+'Flux82.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Flux82.cap {c : Net45.Graph} {p : Poly.Box} (g : Net45.Placed p c) (t : Net45.Clean c)
+  (a : ∀ (v : HalfNet.V), v ∈ c.nodes → HalfNet.star (c.wall v)) :
+  c.r ≤ 2 * ↑c.nodes.length ∧ c.e + c.r ≤ 3 * ↑c.nodes.length
+'Flux82.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Flux82.saturated {α : Type} {l : List α} {F : α → Int} {n : Int} (b : ∀ (x : α), x ∈ l → F x ≤ n)
+  (q : ↑l.length * n ≤ Net45.tot l F) (x : α) : x ∈ l → F x = n
+'Flux82.saturated' depends on axioms: [propext, Quot.sound]
+Flux82.limits {c : Net45.Graph} {s : Int} {ps : List Poly.Box} {k : Nat} {f : HalfNet.V → Poly.Box}
+  (d : Dual69.Data s k ps c f) : c.r ≤ 2 * ↑c.nodes.length ∧ c.e + c.r ≤ 3 * ↑c.nodes.length
+'Flux82.limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Flux82.atLeastFour {c : Net45.Graph} {s : Int} {ps : List Poly.Box} {k : Nat} {f : HalfNet.V → Poly.Box} (u : 7 ≤ k)
+  (d : Dual69.Data s k ps c f) : 4 ≤ c.nodes.length
+'Flux82.atLeastFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+Flux82.nineCase {c : Net45.Graph} {s : Int} {ps : List Poly.Box} {f : HalfNet.V → Poly.Box} (d : Dual69.Data s 9 ps c f)
+  (h : c.nodes.length = 4) : c.r = 8 ∧ c.e = 4 ∧ c.g = 1 ∧ ∀ (v : HalfNet.V), v ∈ c.nodes → c.deg v = 4
+'Flux82.nineCase' depends on axioms: [propext, Classical.choice, Quot.sound]
+Flux82.coreEverywhere {c : Net45.Graph} {p : Poly.Box} {s : Int} {ps : List Poly.Box} {f : HalfNet.V → Poly.Box}
+  (a : Fan70.Complex s 9 ps c f) (h : c.nodes.length = 4) (m : p ∈ ps) (b : Dual69.Core s p) (v : HalfNet.V) :
+  v ∈ c.nodes → HalfNet.touch p v
+'Flux82.coreEverywhere' depends on axioms: [propext, Classical.choice, Quot.sound]
+Flux82.countLabels {c : Net45.Graph} {v : HalfNet.V} {s : Int} {ps : List Poly.Box} {k : Nat} {f : HalfNet.V → Poly.Box}
+  {ys : List Poly.Box} {M : HalfNet.V → Polygon72.Word} {r : Nat} {vs : List HalfNet.V} (a : Fan70.Complex s k ps c f)
+  (m : Polygon72.Chart s k ps c f r ys vs M) (i : v ∈ c.nodes) : ↑(List.length (M v)) = c.deg v
+'Flux82.countLabels' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quads83.eqLen {α : Type} {A B : List α} (nd : A.Nodup) (s : A ⊆ B) (e : A.length = B.length) : A.Perm B
+'Quads83.eqLen' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quads83.rotate {a b c d : Nat} : (Search74.edges [b, c, d, a]).Perm (Search74.edges [a, b, c, d])
+'Quads83.rotate' depends on axioms: [propext]
+Quads83.centered {w : Polygon72.Word} (m : Quads83.shaped w) :
+  (Search74.edges w).Perm (Search74.edges (Quads83.quad (Quads83.center w)))
+'Quads83.centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quads83.inLinks {w : Polygon72.Word} (h : Quads83.shaped w) {i : Nat} (b : i < 8)
+  (u : Polygon72.around w i (Quads83.next i)) : Quads83.arc i ∈ Quads83.links (Quads83.center w)
+'Quads83.inLinks' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quads83.cycleAll {A : Polygon72.MapWords} (n : List.length A = 4) (q : ∀ (w : Polygon72.Word), w ∈ A → Quads83.shaped w)
+  (cover : ∀ (i : Nat), i < 8 → ∃ w, w ∈ A ∧ Polygon72.around w i (Quads83.next i)) :
+  Quads83.circuit.Perm (List.flatMap Quads83.links (List.map Quads83.center A))
+'Quads83.cycleAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quads83.consecutiveEverywhere {U : List Quads83.Three} (m : Quads83.circuit.Perm (List.flatMap Quads83.links U)) :
+  U = List.map Quads83.consecutive (List.map Prod.fst U)
+'Quads83.consecutiveEverywhere' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cases79.K9D517.batch :
+  (decide ((Batch79.entire Cases79.K9D517.layout).length = 12) &&
+      Batch79.accepts 0 Cases79.K9D517.layout.r Cases79.K9D517.layout.k (Batch79.entire Cases79.K9D517.layout)
+        Cases79.K9D517.tests) =
+    true
+'Cases79.K9D517.batch' depends on axioms: [propext]
+Cases79.K9D517.clear : Batch79.Direct Cases79.K9D517.layout
+'Cases79.K9D517.clear' depends on axioms: [propext]
+Quads83.chainCons (x : Nat) (L : List Nat) :
+  Quads83.chain (x :: L) = Quads83.arc x :: Quads83.arc (Quads83.next x) :: Quads83.chain L
+'Quads83.chainCons' does not depend on any axioms
+Quads83.startIn {x : Nat} {L : List Nat} (m : x ∈ L) :
+  Quads83.arc x ∈ Quads83.chain L ∧ Quads83.arc (Quads83.next x) ∈ Quads83.chain L
+'Quads83.startIn' depends on axioms: [propext]
+Quads83.noConsecutive {L : List Nat} (h : (Quads83.chain L).Nodup) (i : Nat) (m : i ∈ L) : ¬Quads83.next i ∈ L
+'Quads83.noConsecutive' depends on axioms: [propext]
+Quads83.present {L : List Nat} (h : Quads83.circuit.Perm (Quads83.chain L)) {i : Nat} (u : i < 8) :
+  i ∈ L ∨ Quads83.next i ∈ L
+'Quads83.present' depends on axioms: [propext, Quot.sound]
+Quads83.parity {L : List Nat} (h : Quads83.circuit.Perm (Quads83.chain L)) (l : L.length = 4) :
+  [0, 2, 4, 6].Perm L ∨ [1, 3, 5, 7].Perm L
+'Quads83.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quads83.sameCycle {w : Polygon72.Word} (h : Quads83.shaped w) (π : List Nat) (B : Polygon72.MapWords) :
+  have t := Quads83.quad (Quads83.center w);
+  Rename79.image π B w = Rename79.image π B t ∧ Rename79.fits π w = Rename79.fits π t
+'Quads83.sameCycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quads83.transfer {A B C : Polygon72.MapWords} {π : List Nat} (s : ∀ (w : Polygon72.Word), w ∈ A → Quads83.shaped w)
+  (e : List.Perm C (List.map (fun w => Quads83.quad (Quads83.center w)) A)) (p : Rename79.equivalent 8 9 C B π = true) :
+  Rename79.equivalent 8 9 A B π = true
+'Quads83.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quads83.even :
+  Rename79.equivalent 8 9 (List.map Quads83.block [0, 2, 4, 6]) (Batch79.words Cases79.K9D517.layout) (List.range 9) =
+    true
+'Quads83.even' does not depend on any axioms
+Quads83.odd :
+  Rename79.equivalent 8 9 (List.map Quads83.block [1, 3, 5, 7]) (Batch79.words Cases79.K9D517.layout)
+      [1, 2, 3, 4, 5, 6, 7, 0, 8] =
+    true
+'Quads83.odd' does not depend on any axioms
+Quads83.normal {A : Polygon72.MapWords} (n : List.length A = 4) (q : ∀ (w : Polygon72.Word), w ∈ A → Quads83.shaped w)
+  (cover : ∀ (i : Nat), i < 8 → ∃ w, w ∈ A ∧ Polygon72.around w i (Quads83.next i)) :
+  ∃ π, Rename79.Represents 8 9 A Cases79.K9D517.layout π = true
+'Quads83.normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quads83.hasLabel {s : Int} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {vs : List HalfNet.V}
+  {M : HalfNet.V → Polygon72.Word} (g : Poly.Dissection s 9 ps) (a : Fan70.Complex s 9 ps c f)
+  (m : Polygon72.Chart s 9 ps c f 8 ys vs M) {i : Nat} (j : i < 9) : ∃ p, p ∈ ps ∧ Polygon72.pos ys p = i
+'Quads83.hasLabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quads83.allRim {s : Int} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {vs : List HalfNet.V}
+  {M : HalfNet.V → Polygon72.Word} (g : Poly.Dissection s 9 ps) (a : Fan70.Complex s 9 ps c f)
+  (m : Polygon72.Chart s 9 ps c f 8 ys vs M) (i : Nat) (j : i < 8) :
+  ∃ w, w ∈ List.map M vs ∧ Polygon72.around w i (Quads83.next i)
+'Quads83.allRim' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quads83.allQuads {s : Int} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {vs : List HalfNet.V}
+  {M : HalfNet.V → Polygon72.Word} (a : Fan70.Complex s 9 ps c f) (m : Polygon72.Chart s 9 ps c f 8 ys vs M)
+  (h : c.nodes.length = 4) (w : Polygon72.Word) : w ∈ List.map M vs → Quads83.shaped w
+'Quads83.allQuads' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quads83.impossible {s : Int} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {vs : List HalfNet.V}
+  {M : HalfNet.V → Polygon72.Word} (g : Poly.Dissection s 9 ps) (a : Fan70.Complex s 9 ps c f)
+  (m : Polygon72.Chart s 9 ps c f 8 ys vs M) (h : c.nodes.length = 4) : False
+'Quads83.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quads83.fiveNodes {s : Int} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  (g : Poly.Dissection s 9 ps) (d : Dual69.Data s 9 ps c f) : 5 ≤ c.nodes.length
+'Quads83.fiveNodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quads83.nine {s : Int} {ps : List Poly.Box} (g : Poly.Dissection s 9 ps) :
+  ∃ c f, Dual69.Data s 9 ps c f ∧ 5 ≤ c.nodes.length
+'Quads83.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+Blocks84.nextPair {r i j : Nat} (h : (i, j) ∈ Blocks84.circuit r) : i < r ∧ j = (i + 1) % r
+'Blocks84.nextPair' depends on axioms: [propext, Quot.sound]
+Blocks84.menuOf {r : Nat} {w : Polygon72.Word} (l : 2 ≤ List.length w ∧ List.length w ≤ 4)
+  (s : Polygon72.pairs w ⊆ Blocks84.circuit r) : w ∈ Blocks84.menu r
+'Blocks84.menuOf' depends on axioms: [propext, Quot.sound]
+Blocks84.matchesRest {R Q T : List Search74.Arc} (p : R.Perm (Q ++ T)) (d : R.Nodup) : (Blocks84.remove R Q).Perm T
+'Blocks84.matchesRest' depends on axioms: [propext, Classical.choice, Quot.sound]
+Blocks84.fromData {r n : Nat} {A : Polygon72.MapWords} {R : List Search74.Arc}
+  (p : R.Perm (List.flatMap Polygon72.pairs A)) (d : R.Nodup) (q : A ⊆ Blocks84.menu r) (z : List.length A = n) :
+  ∃ B, B ∈ Blocks84.generate r n R ∧ List.Perm A B
+'Blocks84.fromData' depends on axioms: [propext, Classical.choice, Quot.sound]
+Blocks84.spin3 {a b c : Nat} : (Search74.edges [b, c, a]).Perm (Search74.edges [a, b, c])
+'Blocks84.spin3' depends on axioms: [propext]
+Blocks84.spin5 {a b c d e : Nat} : (Search74.edges [b, c, d, e, a]).Perm (Search74.edges [a, b, c, d, e])
+'Blocks84.spin5' depends on axioms: [propext]
+Blocks84.origin (w : Polygon72.Word) (r : Nat) :
+  ∃ t, Blocks84.valid r w → (Search74.edges w).Perm (Search74.edges (Blocks84.opening r t))
+'Blocks84.origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+Blocks84.edgePerm {r : Nat} {w : Polygon72.Word} (q : Blocks84.valid r w) :
+  (Search74.edges w).Perm (Search74.edges (Blocks84.opening r (Blocks84.segment r w)))
+'Blocks84.edgePerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+Blocks84.size {r : Nat} {w : Polygon72.Word} (q : Blocks84.valid r w) :
+  List.length (Blocks84.segment r w) + 1 = List.length w ∧
+    2 ≤ List.length (Blocks84.segment r w) ∧ List.length (Blocks84.segment r w) ≤ 4
+'Blocks84.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+Blocks84.lengthSum {r : Nat} {A : Polygon72.MapWords} (u : ∀ (w : Polygon72.Word), w ∈ A → Blocks84.valid r w) :
+  ↑(List.flatMap Polygon72.pairs (List.map (Blocks84.segment r) A)).length + 2 * ↑(List.length A) =
+    Net45.tot A fun w => ↑(List.length w)
+'Blocks84.lengthSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Blocks84.inside {r i : Nat} {w : Polygon72.Word} (q : Blocks84.valid r w) (h : i < r)
+  (m : (i, (i + 1) % r) ∈ Search74.edges w) : Blocks84.step r i ∈ Polygon72.pairs (Blocks84.segment r w)
+'Blocks84.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+Blocks84.exactArcs {r : Nat} {A : Polygon72.MapWords} (nd : (Blocks84.circuit r).Nodup) (n : List.length A = 4)
+  (u : ∀ (w : Polygon72.Word), w ∈ A → Blocks84.valid r w) (v : (Net45.tot A fun w => ↑(List.length w)) = ↑r + 8)
+  (l : ∀ (i : Nat), i < r → ∃ w, w ∈ A ∧ Polygon72.around w i ((i + 1) % r)) :
+  (Blocks84.circuit r).Perm (List.flatMap Polygon72.pairs (List.map (Blocks84.segment r) A))
+'Blocks84.exactArcs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Blocks84.covered {r : Nat} {A : Polygon72.MapWords} (nd : (Blocks84.circuit r).Nodup) (n : List.length A = 4)
+  (u : ∀ (w : Polygon72.Word), w ∈ A → Blocks84.valid r w) (v : (Net45.tot A fun w => ↑(List.length w)) = ↑r + 8)
+  (l : ∀ (i : Nat), i < r → ∃ w, w ∈ A ∧ Polygon72.around w i ((i + 1) % r)) :
+  ∃ B, B ∈ Blocks84.panels r ∧ (List.map (fun w => Blocks84.opening r (Blocks84.segment r w)) A).Perm B
+'Blocks84.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+Blocks84.transfer {r k : Nat} {A B : Polygon72.MapWords} {π : List Nat} {C : Polygon72.MapWords}
+  (s : ∀ (w : Polygon72.Word), w ∈ A → Blocks84.valid r w)
+  (e : (List.map (fun w => Blocks84.opening r (Blocks84.segment r w)) A).Perm C)
+  (p : Rename79.equivalent r k C B π = true) : Rename79.equivalent r k A B π = true
+'Blocks84.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Flux82.refined {s : Int} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {k : Nat}
+  (d : Dual69.Data s k ps c f) : (c.r + Net45.tot c.nodes fun v => max 0 (c.deg v - 4)) ≤ 2 * ↑c.nodes.length
+'Flux82.refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+Flux82.wordsTotal {s : Int} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {vs : List HalfNet.V}
+  {M : HalfNet.V → Polygon72.Word} {k r : Nat} (a : Fan70.Complex s k ps c f) (m : Polygon72.Chart s k ps c f r ys vs M)
+  (F : Int → Int) : (Net45.tot (List.map M vs) fun w => F ↑(List.length w)) = Net45.tot c.nodes fun v => F (c.deg v)
+'Flux82.wordsTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Flux82.bound {s : Int} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {vs : List HalfNet.V}
+  {M : HalfNet.V → Polygon72.Word} {k r : Nat} (a : Fan70.Complex s k ps c f)
+  (m : Polygon72.Chart s k ps c f r ys vs M) : ↑r + Flux82.excess (List.map M vs) ≤ 2 * ↑vs.length
+'Flux82.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Flux82.totalSize {s : Int} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {vs : List HalfNet.V}
+  {M : HalfNet.V → Polygon72.Word} {k r : Nat} (a : Fan70.Complex s k ps c f)
+  (m : Polygon72.Chart s k ps c f r ys vs M) :
+  (Net45.tot (List.map M vs) fun w => ↑(List.length w)) = 2 * (↑vs.length + ↑k - 1) - ↑r
+'Flux82.totalSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Flux82.smallValence {s : Int} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {k : Nat}
+  (d : Dual69.Data s k ps c f) (h : c.nodes.length = 4) (u : 7 ≤ c.r) (v : HalfNet.V) : v ∈ c.nodes → c.deg v ≤ 5
+'Flux82.smallValence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Blocks84.hasLabel {s : Int} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {vs : List HalfNet.V}
+  {M : HalfNet.V → Polygon72.Word} {r k : Nat} (g : Poly.Dissection s k ps) (a : Fan70.Complex s k ps c f)
+  (m : Polygon72.Chart s k ps c f r ys vs M) {i : Nat} (j : i < k) : ∃ p, p ∈ ps ∧ Polygon72.pos ys p = i
+'Blocks84.hasLabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Blocks84.allRim {s : Int} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {vs : List HalfNet.V}
+  {M : HalfNet.V → Polygon72.Word} {r k : Nat} (g : Poly.Dissection s k ps) (a : Fan70.Complex s k ps c f)
+  (m : Polygon72.Chart s k ps c f r ys vs M) (i : Nat) (j : i < r) :
+  ∃ w, w ∈ List.map M vs ∧ Polygon72.around w i ((i + 1) % r)
+'Blocks84.allRim' depends on axioms: [propext, Classical.choice, Quot.sound]
+Blocks84.shape {s : Int} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {vs : List HalfNet.V}
+  {M : HalfNet.V → Polygon72.Word} {r k : Nat} (a : Fan70.Complex s k ps c f) (m : Polygon72.Chart s k ps c f r ys vs M)
+  (h : c.nodes.length = 4) (q : r + 1 = k) (w : Polygon72.Word) : w ∈ List.map M vs → Blocks84.valid r w
+'Blocks84.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+Blocks84.reduction {s : Int} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {vs : List HalfNet.V}
+  {M : HalfNet.V → Polygon72.Word} {r k : Nat} {D : List Batch79.Disk} (j : Floor69.Range k)
+  (g : Poly.Dissection s k ps) (a : Fan70.Complex s k ps c f) (m : Polygon72.Chart s k ps c f r ys vs M)
+  (h : c.nodes.length = 4) (q : r + 1 = k) (nd : (Blocks84.circuit r).Nodup)
+  (p : Rename79.CoveredList r k D (Blocks84.panels r)) :
+  ∃ z, z ∈ D ∧ ∃ X, X ∈ Batch79.entire z ∧ System75.Feasible s z.r z.k X
+'Blocks84.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Blocks84.discard {s : Int} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {r k : Nat}
+  {D : List Batch79.Disk} (j : Floor69.Range k) (g : Poly.Dissection s k ps) (d : Dual69.Data s k ps c f)
+  (q : r + 1 = k) (nd : (Blocks84.circuit r).Nodup) (p : Rename79.CoveredList r k D (Blocks84.panels r))
+  (u : ∀ (z : Batch79.Disk), z ∈ D → Batch79.Direct z) (h : c.nodes.length = 4) (rr : c.r = ↑r) : False
+'Blocks84.discard' depends on axioms: [propext, Classical.choice, Quot.sound]
+Blocks84.alternative {s : Int} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {k : Nat}
+  (d : Dual69.Data s k ps c f) (h : c.nodes.length = 4) : ↑k - 1 ≤ c.r
+'Blocks84.alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cases79.K7D700Root.count : (Batch79.roots Cases79.K7D700Root.layout).length = 3
+'Cases79.K7D700Root.count' does not depend on any axioms
+Cases79.K7D701Root.count : (Batch79.roots Cases79.K7D701Root.layout).length = 9
+'Cases79.K7D701Root.count' does not depend on any axioms
+Cases79.K7D702Root.count : (Batch79.roots Cases79.K7D702Root.layout).length = 9
+'Cases79.K7D702Root.count' does not depend on any axioms
+Via7.encoded : Rename79.checkList 6 7 Via7.samples (Blocks84.panels 6) Via7.shifts = true
+'Via7.encoded' depends on axioms: [propext]
+Via7.proof : Rename79.CoveredList 6 7 Via7.samples (Blocks84.panels 6)
+'Via7.proof' depends on axioms: [propext]
+Cases79.K8D700Root.count : (Batch79.roots Cases79.K8D700Root.layout).length = 3
+'Cases79.K8D700Root.count' does not depend on any axioms
+Cases79.K8D701Root.count : (Batch79.roots Cases79.K8D701Root.layout).length = 3
+'Cases79.K8D701Root.count' does not depend on any axioms
+Cases79.K8D702Root.count : (Batch79.roots Cases79.K8D702Root.layout).length = 3
+'Cases79.K8D702Root.count' does not depend on any axioms
+Cases79.K8D703Root.count : (Batch79.roots Cases79.K8D703Root.layout).length = 9
+'Cases79.K8D703Root.count' does not depend on any axioms
+Via8.encoded : Rename79.checkList 7 8 Via8.samples (Blocks84.panels 7) Via8.shifts = true
+'Via8.encoded' depends on axioms: [propext]
+Via8.proof : Rename79.CoveredList 7 8 Via8.samples (Blocks84.panels 7)
+'Via8.proof' depends on axioms: [propext]
+Cases79.K7D700P0.batch : Batch79.checked Cases79.K7D700Root.layout 0 0 Cases79.K7D700P0.tests = true
+'Cases79.K7D700P0.batch' depends on axioms: [propext]
+Cases79.K7D700P1.batch : Batch79.checked Cases79.K7D700Root.layout 1 2 Cases79.K7D700P1.tests = true
+'Cases79.K7D700P1.batch' depends on axioms: [propext]
+Cases79.K7D700P2.batch : Batch79.checked Cases79.K7D700Root.layout 2 2 Cases79.K7D700P2.tests = true
+'Cases79.K7D700P2.batch' depends on axioms: [propext]
+Cases79.K7D700.clear : Batch79.Direct Cases79.K7D700Root.layout
+'Cases79.K7D700.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cases79.K7D701P0.batch : Batch79.checked Cases79.K7D701Root.layout 0 0 Cases79.K7D701P0.tests = true
+'Cases79.K7D701P0.batch' depends on axioms: [propext]
+Cases79.K7D701P1.batch : Batch79.checked Cases79.K7D701Root.layout 1 5 Cases79.K7D701P1.tests = true
+'Cases79.K7D701P1.batch' depends on axioms: [propext]
+Cases79.K7D701P2.batch : Batch79.checked Cases79.K7D701Root.layout 2 0 Cases79.K7D701P2.tests = true
+'Cases79.K7D701P2.batch' depends on axioms: [propext]
+Cases79.K7D701P3.batch : Batch79.checked Cases79.K7D701Root.layout 3 6 Cases79.K7D701P3.tests = true
+'Cases79.K7D701P3.batch' depends on axioms: [propext]
+Cases79.K7D701P4.batch : Batch79.checked Cases79.K7D701Root.layout 4 8 Cases79.K7D701P4.tests = true
+'Cases79.K7D701P4.batch' depends on axioms: [propext]
+Cases79.K7D701P5.batch : Batch79.checked Cases79.K7D701Root.layout 5 2 Cases79.K7D701P5.tests = true
+'Cases79.K7D701P5.batch' depends on axioms: [propext]
+Cases79.K7D701P6.batch : Batch79.checked Cases79.K7D701Root.layout 6 1 Cases79.K7D701P6.tests = true
+'Cases79.K7D701P6.batch' depends on axioms: [propext]
+Cases79.K7D701P7.batch : Batch79.checked Cases79.K7D701Root.layout 7 3 Cases79.K7D701P7.tests = true
+'Cases79.K7D701P7.batch' depends on axioms: [propext]
+Cases79.K7D701P8.batch : Batch79.checked Cases79.K7D701Root.layout 8 13 Cases79.K7D701P8.tests = true
+'Cases79.K7D701P8.batch' depends on axioms: [propext]
+Cases79.K7D701.clear : Batch79.Direct Cases79.K7D701Root.layout
+'Cases79.K7D701.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cases79.K7D702P0.batch : Batch79.checked Cases79.K7D702Root.layout 0 0 Cases79.K7D702P0.tests = true
+'Cases79.K7D702P0.batch' depends on axioms: [propext]
+Cases79.K7D702P1.batch : Batch79.checked Cases79.K7D702Root.layout 1 6 Cases79.K7D702P1.tests = true
+'Cases79.K7D702P1.batch' depends on axioms: [propext]
+Cases79.K7D702P2.batch : Batch79.checked Cases79.K7D702Root.layout 2 0 Cases79.K7D702P2.tests = true
+'Cases79.K7D702P2.batch' depends on axioms: [propext]
+Cases79.K7D702P3.batch : Batch79.checked Cases79.K7D702Root.layout 3 6 Cases79.K7D702P3.tests = true
+'Cases79.K7D702P3.batch' depends on axioms: [propext]
+Cases79.K7D702P4.batch : Batch79.checked Cases79.K7D702Root.layout 4 10 Cases79.K7D702P4.tests = true
+'Cases79.K7D702P4.batch' depends on axioms: [propext]
+Cases79.K7D702P5.batch : Batch79.checked Cases79.K7D702Root.layout 5 4 Cases79.K7D702P5.tests = true
+'Cases79.K7D702P5.batch' depends on axioms: [propext]
+Cases79.K7D702P6.batch : Batch79.checked Cases79.K7D702Root.layout 6 0 Cases79.K7D702P6.tests = true
+'Cases79.K7D702P6.batch' depends on axioms: [propext]
+Cases79.K7D702P7.batch : Batch79.checked Cases79.K7D702Root.layout 7 4 Cases79.K7D702P7.tests = true
+'Cases79.K7D702P7.batch' depends on axioms: [propext]
+Cases79.K7D702P8.batch : Batch79.checked Cases79.K7D702Root.layout 8 10 Cases79.K7D702P8.tests = true
+'Cases79.K7D702P8.batch' depends on axioms: [propext]
+Cases79.K7D702.clear : Batch79.Direct Cases79.K7D702Root.layout
+'Cases79.K7D702.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cases79.K8D700P0.batch : Batch79.checked Cases79.K8D700Root.layout 0 0 Cases79.K8D700P0.tests = true
+'Cases79.K8D700P0.batch' depends on axioms: [propext]
+Cases79.K8D700P1.batch : Batch79.checked Cases79.K8D700Root.layout 1 1 Cases79.K8D700P1.tests = true
+'Cases79.K8D700P1.batch' depends on axioms: [propext]
+Cases79.K8D700P2.batch : Batch79.checked Cases79.K8D700Root.layout 2 1 Cases79.K8D700P2.tests = true
+'Cases79.K8D700P2.batch' depends on axioms: [propext]
+Cases79.K8D700.clear : Batch79.Direct Cases79.K8D700Root.layout
+'Cases79.K8D700.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cases79.K8D701P0.batch : Batch79.checked Cases79.K8D701Root.layout 0 0 Cases79.K8D701P0.tests = true
+'Cases79.K8D701P0.batch' depends on axioms: [propext]
+Cases79.K8D701P1.batch : Batch79.checked Cases79.K8D701Root.layout 1 1 Cases79.K8D701P1.tests = true
+'Cases79.K8D701P1.batch' depends on axioms: [propext]
+Cases79.K8D701P2.batch : Batch79.checked Cases79.K8D701Root.layout 2 1 Cases79.K8D701P2.tests = true
+'Cases79.K8D701P2.batch' depends on axioms: [propext]
+Cases79.K8D701.clear : Batch79.Direct Cases79.K8D701Root.layout
+'Cases79.K8D701.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cases79.K8D702P0.batch : Batch79.checked Cases79.K8D702Root.layout 0 0 Cases79.K8D702P0.tests = true
+'Cases79.K8D702P0.batch' depends on axioms: [propext]
+Cases79.K8D702P1.batch : Batch79.checked Cases79.K8D702Root.layout 1 0 Cases79.K8D702P1.tests = true
+'Cases79.K8D702P1.batch' depends on axioms: [propext]
+Cases79.K8D702P2.batch : Batch79.checked Cases79.K8D702Root.layout 2 0 Cases79.K8D702P2.tests = true
+'Cases79.K8D702P2.batch' depends on axioms: [propext]
+Cases79.K8D702.clear : Batch79.Direct Cases79.K8D702Root.layout
+'Cases79.K8D702.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cases79.K8D703P0.batch : Batch79.checked Cases79.K8D703Root.layout 0 0 Cases79.K8D703P0.tests = true
+'Cases79.K8D703P0.batch' depends on axioms: [propext]
+Cases79.K8D703P1.batch : Batch79.checked Cases79.K8D703Root.layout 1 4 Cases79.K8D703P1.tests = true
+'Cases79.K8D703P1.batch' depends on axioms: [propext]
+Cases79.K8D703P2.batch : Batch79.checked Cases79.K8D703Root.layout 2 0 Cases79.K8D703P2.tests = true
+'Cases79.K8D703P2.batch' depends on axioms: [propext]
+Cases79.K8D703P3.batch : Batch79.checked Cases79.K8D703Root.layout 3 5 Cases79.K8D703P3.tests = true
+'Cases79.K8D703P3.batch' depends on axioms: [propext]
+Cases79.K8D703P4.batch : Batch79.checked Cases79.K8D703Root.layout 4 5 Cases79.K8D703P4.tests = true
+'Cases79.K8D703P4.batch' depends on axioms: [propext]
+Cases79.K8D703P5.batch : Batch79.checked Cases79.K8D703Root.layout 5 0 Cases79.K8D703P5.tests = true
+'Cases79.K8D703P5.batch' depends on axioms: [propext]
+Cases79.K8D703P6.batch : Batch79.checked Cases79.K8D703Root.layout 6 0 Cases79.K8D703P6.tests = true
+'Cases79.K8D703P6.batch' depends on axioms: [propext]
+Cases79.K8D703P7.batch : Batch79.checked Cases79.K8D703Root.layout 7 2 Cases79.K8D703P7.tests = true
+'Cases79.K8D703P7.batch' depends on axioms: [propext]
+Cases79.K8D703P8.batch : Batch79.checked Cases79.K8D703Root.layout 8 6 Cases79.K8D703P8.tests = true
+'Cases79.K8D703P8.batch' depends on axioms: [propext]
+Cases79.K8D703.clear : Batch79.Direct Cases79.K8D703Root.layout
+'Cases79.K8D703.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Blocks84.sevenClear (z : Batch79.Disk) : z ∈ Via7.samples → Batch79.Direct z
+'Blocks84.sevenClear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Blocks84.eightClear (z : Batch79.Disk) : z ∈ Via8.samples → Batch79.Direct z
+'Blocks84.eightClear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Blocks84.seven {s : Int} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} (g : Poly.Dissection s 7 ps)
+  (d : Dual69.Data s 7 ps c f) (h : c.nodes.length = 4) : c.r = 7
+'Blocks84.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+Blocks84.eight {s : Int} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} (g : Poly.Dissection s 8 ps)
+  (d : Dual69.Data s 8 ps c f) (h : c.nodes.length = 4) : c.r = 8
+'Blocks84.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Blocks84.allOuter {s : Int} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {k : Nat}
+  (j : k = 7 ∨ k = 8) (g : Poly.Dissection s k ps) (d : Dual69.Data s k ps c f) (h : c.nodes.length = 4) :
+  Dual69.outerCount s ps = ↑k ∧ Dual69.innerCount s ps = 0
+'Blocks84.allOuter' depends on axioms: [propext, Classical.choice, Quot.sound]
+Screening85.complete {k : Nat} {D : List Batch79.Disk} {f : Nat → List Rename79.Link}
+  (p : Screening85.plan k D f = true) : Screening85.Covers k D
+'Screening85.complete' depends on axioms: [propext, Quot.sound]
+Ledger81.matched {t : Ledger81.Entry} (ok : Ledger81.check t = true) : Transfer76.Matches 9 t.X
+'Ledger81.matched' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ledger81.every {L : List Ledger81.Entry} (ok : L.all Ledger81.check = true) (X : Search74.Table) :
+  X ∈ List.map Ledger81.Entry.X L → Transfer76.Matches 9 X
+'Ledger81.every' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ledger81.finish {L : List Ledger81.Entry} {f : Window80.Selection}
+  (p : ∀ (X : Search74.Table), X ∈ List.map Ledger81.Entry.X L → Transfer76.Matches 9 X) (a : Ledger81.CoveredBy L f) :
+  Rebuild77.FinalCheck
+'Ledger81.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ledger81.valid0 : Ledger81.list0.all Ledger81.check = true
+'Ledger81.valid0' depends on axioms: [propext]
+Ledger81.valid1 : Ledger81.list1.all Ledger81.check = true
+'Ledger81.valid1' depends on axioms: [propext]
+Ledger81.valid2 : Ledger81.list2.all Ledger81.check = true
+'Ledger81.valid2' depends on axioms: [propext]
+Ledger81.valid3 : Ledger81.list3.all Ledger81.check = true
+'Ledger81.valid3' depends on axioms: [propext]
+Ledger81.valid4 : Ledger81.list4.all Ledger81.check = true
+'Ledger81.valid4' depends on axioms: [propext]
+Ledger81.valid5 : Ledger81.list5.all Ledger81.check = true
+'Ledger81.valid5' depends on axioms: [propext]
+Ledger81.valid6 : Ledger81.list6.all Ledger81.check = true
+'Ledger81.valid6' depends on axioms: [propext]
+Ledger81.valid7 : Ledger81.list7.all Ledger81.check = true
+'Ledger81.valid7' depends on axioms: [propext]
+Ledger81.valid8 : Ledger81.list8.all Ledger81.check = true
+'Ledger81.valid8' depends on axioms: [propext]
+Ledger81.valid9 : Ledger81.list9.all Ledger81.check = true
+'Ledger81.valid9' depends on axioms: [propext]
+Ledger81.valid10 : Ledger81.list10.all Ledger81.check = true
+'Ledger81.valid10' depends on axioms: [propext]
+Ledger81.valid11 : Ledger81.list11.all Ledger81.check = true
+'Ledger81.valid11' depends on axioms: [propext]
+Ledger81.valid12 : Ledger81.list12.all Ledger81.check = true
+'Ledger81.valid12' depends on axioms: [propext]
+Ledger81.valid13 : Ledger81.list13.all Ledger81.check = true
+'Ledger81.valid13' depends on axioms: [propext]
+Ledger81.valid14 : Ledger81.list14.all Ledger81.check = true
+'Ledger81.valid14' depends on axioms: [propext]
+Ledger81.valid15 : Ledger81.list15.all Ledger81.check = true
+'Ledger81.valid15' depends on axioms: [propext]
+Ledger81.valid16 : Ledger81.list16.all Ledger81.check = true
+'Ledger81.valid16' depends on axioms: [propext]
+Ledger81.valid17 : Ledger81.list17.all Ledger81.check = true
+'Ledger81.valid17' depends on axioms: [propext]
+Ledger81.valid18 : Ledger81.list18.all Ledger81.check = true
+'Ledger81.valid18' depends on axioms: [propext]
+Ledger81.valid19 : Ledger81.list19.all Ledger81.check = true
+'Ledger81.valid19' depends on axioms: [propext]
+Ledger81.valid20 : Ledger81.list20.all Ledger81.check = true
+'Ledger81.valid20' depends on axioms: [propext]
+Ledger81.valid21 : Ledger81.list21.all Ledger81.check = true
+'Ledger81.valid21' depends on axioms: [propext]
+Ledger81.valid22 : Ledger81.list22.all Ledger81.check = true
+'Ledger81.valid22' depends on axioms: [propext]
+Ledger81.counted : Ledger81.saved.length = 92
+'Ledger81.counted' does not depend on any axioms
+Ledger81.allSeen : ((List.range 42).all fun i => (List.map Ledger81.Entry.record Ledger81.saved).contains i) = true
+'Ledger81.allSeen' does not depend on any axioms
+Ledger81.used (i : Nat) : i < 42 → ∃ t, t ∈ Ledger81.saved ∧ t.record = i
+'Ledger81.used' depends on axioms: [propext, Quot.sound]
+Ledger81.confirmed : Ledger81.saved.all Ledger81.check = true
+'Ledger81.confirmed' depends on axioms: [propext]
+Ledger81.matchesAll (X : Search74.Table) : X ∈ List.map Ledger81.Entry.X Ledger81.saved → Transfer76.Matches 9 X
+'Ledger81.matchesAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ledger81.certificate {f : Window80.Selection} (q : Ledger81.CoveredBy Ledger81.saved f) : ContactOrder.Coverage
+'Ledger81.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ledger81.minimum {f : Window80.Selection} (q : Ledger81.CoveredBy Ledger81.saved f) {s : Nat} {ps : List Poly.Box}
+  (g : Poly.Dissection (↑s) 9 ps) : 504 ≤ s ∧ (s = 504 → ∃ t, t ∈ Poly.layouts ∧ Poly.SameLayout ps t)
+'Ledger81.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Screening85.fourCase {k : Nat} {s : Int} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  (a : Floor69.Range k) (g : Poly.Dissection s k ps) (d : Dual69.Data s k ps c f) (y : c.nodes.length = 4) :
+  k < 9 ∧ c.r = ↑k
+'Screening85.fourCase' depends on axioms: [propext, Classical.choice, Quot.sound]
+Screening85.survivesFilter {k r : Nat} {s : Int} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {vs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word} (j : Floor69.Range k) (g : Poly.Dissection s k ps)
+  (a : Fan70.Complex s k ps c f) (m : Polygon72.Chart s k ps c f r ys vs M) : List.map M vs ∈ Screening85.reduced r k
+'Screening85.survivesFilter' depends on axioms: [propext, Classical.choice, Quot.sound]
+Screening85.realized {k r : Nat} {s : Int} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  {vs : List HalfNet.V} {M : HalfNet.V → Polygon72.Word} {z : Batch79.Disk} {π : List Nat} (j : Floor69.Range k)
+  (g : Poly.Dissection s k ps) (a : Fan70.Complex s k ps c f) (m : Turn73.Marking s k ps c f r ys vs M)
+  (y : Rename79.Represents r k (List.map M vs) z π = true) : Screening85.Realizes s k ps z
+'Screening85.realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+Screening85.search {k : Nat} {s : Int} {ps : List Poly.Box} {D : List Batch79.Disk} (j : Floor69.Range k)
+  (g : Poly.Dissection s k ps) (p : Screening85.Covers k D) : ∃ z, z ∈ D ∧ Screening85.Realizes s k ps z
+'Screening85.search' depends on axioms: [propext, Classical.choice, Quot.sound]
+Screening85.smaller {k : Nat} {D : List Batch79.Disk} (h : k = 7 ∨ k = 8) (p : Screening85.Covers k D)
+  (q : Screening85.Small k D) : ¬Poly.Attainable k
+'Screening85.smaller' depends on axioms: [propext, Classical.choice, Quot.sound]
+Screening85.coverage {D : List Batch79.Disk} {extra : List Ledger81.Entry} (p : Screening85.Covers 9 D)
+  (q : Screening85.Checked D extra) (e : extra.all Ledger81.check = true) : ContactOrder.Coverage
+'Screening85.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+Screening85.nine {ps : List Poly.Box} {D : List Batch79.Disk} {extra : List Ledger81.Entry} (p : Screening85.Covers 9 D)
+  (q : Screening85.Checked D extra) (e : extra.all Ledger81.check = true) {s : Nat} (g : Poly.Dissection (↑s) 9 ps) :
+  504 ≤ s ∧ (s = 504 → ∃ t, t ∈ Poly.layouts ∧ Poly.SameLayout ps t)
+'Screening85.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+Intervals86.passed0 : Intervals86.good Intervals86.test0 = true
+'Intervals86.passed0' depends on axioms: [propext]
+Intervals86.passed1 : Intervals86.good Intervals86.test1 = true
+'Intervals86.passed1' depends on axioms: [propext]
+Intervals86.passed2 : Intervals86.good Intervals86.test2 = true
+'Intervals86.passed2' depends on axioms: [propext]
+Intervals86.passed3 : Intervals86.good Intervals86.test3 = true
+'Intervals86.passed3' depends on axioms: [propext]
+Intervals86.passed4 : Intervals86.good Intervals86.test4 = true
+'Intervals86.passed4' depends on axioms: [propext]
+Intervals86.passed5 : Intervals86.good Intervals86.test5 = true
+'Intervals86.passed5' depends on axioms: [propext]
+Intervals86.passed6 : Intervals86.good Intervals86.test6 = true
+'Intervals86.passed6' depends on axioms: [propext]
+Intervals86.passed7 : Intervals86.good Intervals86.test7 = true
+'Intervals86.passed7' depends on axioms: [propext]
+Intervals86.passed8 : Intervals86.good Intervals86.test8 = true
+'Intervals86.passed8' depends on axioms: [propext]
+Intervals86.passed9 : Intervals86.good Intervals86.test9 = true
+'Intervals86.passed9' depends on axioms: [propext]
+Intervals86.passed10 : Intervals86.good Intervals86.test10 = true
+'Intervals86.passed10' depends on axioms: [propext]
+Intervals86.passed11 : Intervals86.good Intervals86.test11 = true
+'Intervals86.passed11' depends on axioms: [propext]
+Intervals86.passed12 : Intervals86.good Intervals86.test12 = true
+'Intervals86.passed12' depends on axioms: [propext]
+Intervals86.passed13 : Intervals86.good Intervals86.test13 = true
+'Intervals86.passed13' depends on axioms: [propext]
+Intervals86.passed14 : Intervals86.good Intervals86.test14 = true
+'Intervals86.passed14' depends on axioms: [propext]
+Intervals86.passed15 : Intervals86.good Intervals86.test15 = true
+'Intervals86.passed15' depends on axioms: [propext]
+Intervals86.passed16 : Intervals86.good Intervals86.test16 = true
+'Intervals86.passed16' depends on axioms: [propext]
+Intervals86.passed17 : Intervals86.good Intervals86.test17 = true
+'Intervals86.passed17' depends on axioms: [propext]
+Intervals86.passed18 : Intervals86.good Intervals86.test18 = true
+'Intervals86.passed18' depends on axioms: [propext]
+Intervals86.passed19 : Intervals86.good Intervals86.test19 = true
+'Intervals86.passed19' depends on axioms: [propext]
+Intervals86.passed20 : Intervals86.good Intervals86.test20 = true
+'Intervals86.passed20' depends on axioms: [propext]
+Intervals86.passed21 : Intervals86.good Intervals86.test21 = true
+'Intervals86.passed21' depends on axioms: [propext]
+Intervals86.passed22 : Intervals86.good Intervals86.test22 = true
+'Intervals86.passed22' depends on axioms: [propext]
+Intervals86.passed23 : Intervals86.good Intervals86.test23 = true
+'Intervals86.passed23' depends on axioms: [propext]
+Intervals86.allPassed : Intervals86.examples.all Intervals86.good = true
+'Intervals86.allPassed' depends on axioms: [propext]
+Intervals86.excluded (q : Intervals86.Trial) (h : q ∈ Intervals86.examples) {s : Nat} (d : Window80.Target s) :
+  ¬System75.Feasible (↑s) q.r 9 q.X
+'Intervals86.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+Intervals86.incomplete :
+  Window80.contradicts Intervals86.test1.r 9 Intervals86.test1.X (List.take 1 Intervals86.test1.pairs) = false
+'Intervals86.incomplete' depends on axioms: [propext]
+Intervals86.otherHalf :
+  Window80.contradicts Intervals86.test1.r 9 Intervals86.test1.X (List.drop 1 Intervals86.test1.pairs) = false
+'Intervals86.otherHalf' depends on axioms: [propext]
+Orbit87.valid0 : Orbit87.set0.all Ledger81.check = true
+'Orbit87.valid0' depends on axioms: [propext]
+Orbit87.valid1 : Orbit87.set1.all Ledger81.check = true
+'Orbit87.valid1' depends on axioms: [propext]
+Orbit87.valid2 : Orbit87.set2.all Ledger81.check = true
+'Orbit87.valid2' depends on axioms: [propext]
+Orbit87.valid3 : Orbit87.set3.all Ledger81.check = true
+'Orbit87.valid3' depends on axioms: [propext]
+Orbit87.valid4 : Orbit87.set4.all Ledger81.check = true
+'Orbit87.valid4' depends on axioms: [propext]
+Orbit87.counted : Orbit87.extra.length = 18
+'Orbit87.counted' does not depend on any axioms
+Orbit87.passed : Orbit87.extra.all Ledger81.check = true
+'Orbit87.passed' depends on axioms: [propext]
+Orbit87.matchesAll (X : Search74.Table) : X ∈ List.map Ledger81.Entry.X Orbit87.extra → Transfer76.Matches 9 X
+'Orbit87.matchesAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+Orbit87.both (X : Search74.Table) :
+  X ∈ List.map Ledger81.Entry.X (Ledger81.saved ++ Orbit87.extra) → Transfer76.Matches 9 X
+'Orbit87.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+Orbit87.nine {D : List Batch79.Disk} (p : Screening85.Covers 9 D) (q : Screening85.Checked D Orbit87.extra) {s : Nat}
+  {ps : List Poly.Box} (g : Poly.Dissection (↑s) 9 ps) :
+  504 ≤ s ∧ (s = 504 → ∃ t, t ∈ Poly.layouts ∧ Poly.SameLayout ps t)
+'Orbit87.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+Intervals87.passed0 : Intervals87.good Intervals87.test0 = true
+'Intervals87.passed0' depends on axioms: [propext]
+Intervals87.passed1 : Intervals87.good Intervals87.test1 = true
+'Intervals87.passed1' depends on axioms: [propext]
+Intervals87.passed2 : Intervals87.good Intervals87.test2 = true
+'Intervals87.passed2' depends on axioms: [propext]
+Intervals87.passed3 : Intervals87.good Intervals87.test3 = true
+'Intervals87.passed3' depends on axioms: [propext]
+Intervals87.passed4 : Intervals87.good Intervals87.test4 = true
+'Intervals87.passed4' depends on axioms: [propext]
+Intervals87.passed5 : Intervals87.good Intervals87.test5 = true
+'Intervals87.passed5' depends on axioms: [propext]
+Intervals87.passed6 : Intervals87.good Intervals87.test6 = true
+'Intervals87.passed6' depends on axioms: [propext]
+Intervals87.passed7 : Intervals87.good Intervals87.test7 = true
+'Intervals87.passed7' depends on axioms: [propext]
+Intervals87.passed8 : Intervals87.good Intervals87.test8 = true
+'Intervals87.passed8' depends on axioms: [propext]
+Intervals87.passed9 : Intervals87.good Intervals87.test9 = true
+'Intervals87.passed9' depends on axioms: [propext]
+Intervals87.passed10 : Intervals87.good Intervals87.test10 = true
+'Intervals87.passed10' depends on axioms: [propext]
+Intervals87.passed11 : Intervals87.good Intervals87.test11 = true
+'Intervals87.passed11' depends on axioms: [propext]
+Intervals87.passed12 : Intervals87.good Intervals87.test12 = true
+'Intervals87.passed12' depends on axioms: [propext]
+Intervals87.passed13 : Intervals87.good Intervals87.test13 = true
+'Intervals87.passed13' depends on axioms: [propext]
+Intervals87.allPassed : Intervals87.examples.all Intervals87.good = true
+'Intervals87.allPassed' depends on axioms: [propext]
+Intervals87.excluded (q : Intervals87.Trial) (h : q ∈ Intervals87.examples) {s : Nat} (d : Window80.Target s) :
+  ¬System75.Feasible (↑s) q.r 9 q.X
+'Intervals87.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cases79.K8D037.batch :
+  (decide ((Batch79.entire Cases79.K8D037.layout).length = 6) &&
+      Batch79.accepts 0 Cases79.K8D037.layout.r Cases79.K8D037.layout.k (Batch79.entire Cases79.K8D037.layout)
+        Cases79.K8D037.tests) =
+    true
+'Cases79.K8D037.batch' depends on axioms: [propext]
+Cases79.K8D037.clear : Batch79.Direct Cases79.K8D037.layout
+'Cases79.K8D037.clear' depends on axioms: [propext]
+Cases79.K8D041.batch :
+  (decide ((Batch79.entire Cases79.K8D041.layout).length = 9) &&
+      Batch79.accepts 0 Cases79.K8D041.layout.r Cases79.K8D041.layout.k (Batch79.entire Cases79.K8D041.layout)
+        Cases79.K8D041.tests) =
+    true
+'Cases79.K8D041.batch' depends on axioms: [propext]
+Cases79.K8D041.clear : Batch79.Direct Cases79.K8D041.layout
+'Cases79.K8D041.clear' depends on axioms: [propext]
+Cases79.K8D043.batch :
+  (decide ((Batch79.entire Cases79.K8D043.layout).length = 8) &&
+      Batch79.accepts 0 Cases79.K8D043.layout.r Cases79.K8D043.layout.k (Batch79.entire Cases79.K8D043.layout)
+        Cases79.K8D043.tests) =
+    true
+'Cases79.K8D043.batch' depends on axioms: [propext]
+Cases79.K8D043.clear : Batch79.Direct Cases79.K8D043.layout
+'Cases79.K8D043.clear' depends on axioms: [propext]
+Cases79.K8D045.batch :
+  (decide ((Batch79.entire Cases79.K8D045.layout).length = 3) &&
+      Batch79.accepts 0 Cases79.K8D045.layout.r Cases79.K8D045.layout.k (Batch79.entire Cases79.K8D045.layout)
+        Cases79.K8D045.tests) =
+    true
+'Cases79.K8D045.batch' depends on axioms: [propext]
+Cases79.K8D045.clear : Batch79.Direct Cases79.K8D045.layout
+'Cases79.K8D045.clear' depends on axioms: [propext]
+Cases79.K8D046.batch :
+  (decide ((Batch79.entire Cases79.K8D046.layout).length = 1) &&
+      Batch79.accepts 0 Cases79.K8D046.layout.r Cases79.K8D046.layout.k (Batch79.entire Cases79.K8D046.layout)
+        Cases79.K8D046.tests) =
+    true
+'Cases79.K8D046.batch' depends on axioms: [propext]
+Cases79.K8D046.clear : Batch79.Direct Cases79.K8D046.layout
+'Cases79.K8D046.clear' depends on axioms: [propext]
+Cases79.K8D047.batch :
+  (decide ((Batch79.entire Cases79.K8D047.layout).length = 2) &&
+      Batch79.accepts 0 Cases79.K8D047.layout.r Cases79.K8D047.layout.k (Batch79.entire Cases79.K8D047.layout)
+        Cases79.K8D047.tests) =
+    true
+'Cases79.K8D047.batch' depends on axioms: [propext]
+Cases79.K8D047.clear : Batch79.Direct Cases79.K8D047.layout
+'Cases79.K8D047.clear' depends on axioms: [propext]
+Cases79.K8D048.batch :
+  (decide ((Batch79.entire Cases79.K8D048.layout).length = 1) &&
+      Batch79.accepts 0 Cases79.K8D048.layout.r Cases79.K8D048.layout.k (Batch79.entire Cases79.K8D048.layout)
+        Cases79.K8D048.tests) =
+    true
+'Cases79.K8D048.batch' depends on axioms: [propext]
+Cases79.K8D048.clear : Batch79.Direct Cases79.K8D048.layout
+'Cases79.K8D048.clear' depends on axioms: [propext]
+Cases79.K8D049.batch :
+  (decide ((Batch79.entire Cases79.K8D049.layout).length = 2) &&
+      Batch79.accepts 0 Cases79.K8D049.layout.r Cases79.K8D049.layout.k (Batch79.entire Cases79.K8D049.layout)
+        Cases79.K8D049.tests) =
+    true
+'Cases79.K8D049.batch' depends on axioms: [propext]
+Cases79.K8D049.clear : Batch79.Direct Cases79.K8D049.layout
+'Cases79.K8D049.clear' depends on axioms: [propext]
+Cases79.K8D051.batch :
+  (decide ((Batch79.entire Cases79.K8D051.layout).length = 4) &&
+      Batch79.accepts 0 Cases79.K8D051.layout.r Cases79.K8D051.layout.k (Batch79.entire Cases79.K8D051.layout)
+        Cases79.K8D051.tests) =
+    true
+'Cases79.K8D051.batch' depends on axioms: [propext]
+Cases79.K8D051.clear : Batch79.Direct Cases79.K8D051.layout
+'Cases79.K8D051.clear' depends on axioms: [propext]
+Cases79.K8D053.batch :
+  (decide ((Batch79.entire Cases79.K8D053.layout).length = 2) &&
+      Batch79.accepts 0 Cases79.K8D053.layout.r Cases79.K8D053.layout.k (Batch79.entire Cases79.K8D053.layout)
+        Cases79.K8D053.tests) =
+    true
+'Cases79.K8D053.batch' depends on axioms: [propext]
+Cases79.K8D053.clear : Batch79.Direct Cases79.K8D053.layout
+'Cases79.K8D053.clear' depends on axioms: [propext]
+Cases79.K8D054.batch :
+  (decide ((Batch79.entire Cases79.K8D054.layout).length = 5) &&
+      Batch79.accepts 0 Cases79.K8D054.layout.r Cases79.K8D054.layout.k (Batch79.entire Cases79.K8D054.layout)
+        Cases79.K8D054.tests) =
+    true
+'Cases79.K8D054.batch' depends on axioms: [propext]
+Cases79.K8D054.clear : Batch79.Direct Cases79.K8D054.layout
+'Cases79.K8D054.clear' depends on axioms: [propext]
+Cases79.K8D055.batch :
+  (decide ((Batch79.entire Cases79.K8D055.layout).length = 4) &&
+      Batch79.accepts 0 Cases79.K8D055.layout.r Cases79.K8D055.layout.k (Batch79.entire Cases79.K8D055.layout)
+        Cases79.K8D055.tests) =
+    true
+'Cases79.K8D055.batch' depends on axioms: [propext]
+Cases79.K8D055.clear : Batch79.Direct Cases79.K8D055.layout
+'Cases79.K8D055.clear' depends on axioms: [propext]
+Cases79.K8D057.batch :
+  (decide ((Batch79.entire Cases79.K8D057.layout).length = 8) &&
+      Batch79.accepts 0 Cases79.K8D057.layout.r Cases79.K8D057.layout.k (Batch79.entire Cases79.K8D057.layout)
+        Cases79.K8D057.tests) =
+    true
+'Cases79.K8D057.batch' depends on axioms: [propext]
+Cases79.K8D057.clear : Batch79.Direct Cases79.K8D057.layout
+'Cases79.K8D057.clear' depends on axioms: [propext]
+Cases79.K8D058.batch :
+  (decide ((Batch79.entire Cases79.K8D058.layout).length = 6) &&
+      Batch79.accepts 0 Cases79.K8D058.layout.r Cases79.K8D058.layout.k (Batch79.entire Cases79.K8D058.layout)
+        Cases79.K8D058.tests) =
+    true
+'Cases79.K8D058.batch' depends on axioms: [propext]
+Cases79.K8D058.clear : Batch79.Direct Cases79.K8D058.layout
+'Cases79.K8D058.clear' depends on axioms: [propext]
+Cases79.K8D059.batch :
+  (decide ((Batch79.entire Cases79.K8D059.layout).length = 9) &&
+      Batch79.accepts 0 Cases79.K8D059.layout.r Cases79.K8D059.layout.k (Batch79.entire Cases79.K8D059.layout)
+        Cases79.K8D059.tests) =
+    true
+'Cases79.K8D059.batch' depends on axioms: [propext]
+Cases79.K8D059.clear : Batch79.Direct Cases79.K8D059.layout
+'Cases79.K8D059.clear' depends on axioms: [propext]
+Cases79.K8D329.batch :
+  (decide ((Batch79.entire Cases79.K8D329.layout).length = 6) &&
+      Batch79.accepts 0 Cases79.K8D329.layout.r Cases79.K8D329.layout.k (Batch79.entire Cases79.K8D329.layout)
+        Cases79.K8D329.tests) =
+    true
+'Cases79.K8D329.batch' depends on axioms: [propext]
+Cases79.K8D329.clear : Batch79.Direct Cases79.K8D329.layout
+'Cases79.K8D329.clear' depends on axioms: [propext]
+Cases79.K8D333.batch :
+  (decide ((Batch79.entire Cases79.K8D333.layout).length = 9) &&
+      Batch79.accepts 0 Cases79.K8D333.layout.r Cases79.K8D333.layout.k (Batch79.entire Cases79.K8D333.layout)
+        Cases79.K8D333.tests) =
+    true
+'Cases79.K8D333.batch' depends on axioms: [propext]
+Cases79.K8D333.clear : Batch79.Direct Cases79.K8D333.layout
+'Cases79.K8D333.clear' depends on axioms: [propext]
+Cases79.K8D335.batch :
+  (decide ((Batch79.entire Cases79.K8D335.layout).length = 8) &&
+      Batch79.accepts 0 Cases79.K8D335.layout.r Cases79.K8D335.layout.k (Batch79.entire Cases79.K8D335.layout)
+        Cases79.K8D335.tests) =
+    true
+'Cases79.K8D335.batch' depends on axioms: [propext]
+Cases79.K8D335.clear : Batch79.Direct Cases79.K8D335.layout
+'Cases79.K8D335.clear' depends on axioms: [propext]
+Cases79.K8D337.batch :
+  (decide ((Batch79.entire Cases79.K8D337.layout).length = 3) &&
+      Batch79.accepts 0 Cases79.K8D337.layout.r Cases79.K8D337.layout.k (Batch79.entire Cases79.K8D337.layout)
+        Cases79.K8D337.tests) =
+    true
+'Cases79.K8D337.batch' depends on axioms: [propext]
+Cases79.K8D337.clear : Batch79.Direct Cases79.K8D337.layout
+'Cases79.K8D337.clear' depends on axioms: [propext]
+Cases79.K8D338.batch :
+  (decide ((Batch79.entire Cases79.K8D338.layout).length = 2) &&
+      Batch79.accepts 0 Cases79.K8D338.layout.r Cases79.K8D338.layout.k (Batch79.entire Cases79.K8D338.layout)
+        Cases79.K8D338.tests) =
+    true
+'Cases79.K8D338.batch' depends on axioms: [propext]
+Cases79.K8D338.clear : Batch79.Direct Cases79.K8D338.layout
+'Cases79.K8D338.clear' depends on axioms: [propext]
+Cases79.K8D339.batch :
+  (decide ((Batch79.entire Cases79.K8D339.layout).length = 1) &&
+      Batch79.accepts 0 Cases79.K8D339.layout.r Cases79.K8D339.layout.k (Batch79.entire Cases79.K8D339.layout)
+        Cases79.K8D339.tests) =
+    true
+'Cases79.K8D339.batch' depends on axioms: [propext]
+Cases79.K8D339.clear : Batch79.Direct Cases79.K8D339.layout
+'Cases79.K8D339.clear' depends on axioms: [propext]
+Cases79.K8D340.batch :
+  (decide ((Batch79.entire Cases79.K8D340.layout).length = 2) &&
+      Batch79.accepts 0 Cases79.K8D340.layout.r Cases79.K8D340.layout.k (Batch79.entire Cases79.K8D340.layout)
+        Cases79.K8D340.tests) =
+    true
+'Cases79.K8D340.batch' depends on axioms: [propext]
+Cases79.K8D340.clear : Batch79.Direct Cases79.K8D340.layout
+'Cases79.K8D340.clear' depends on axioms: [propext]
+Cases79.K8D341.batch :
+  (decide ((Batch79.entire Cases79.K8D341.layout).length = 2) &&
+      Batch79.accepts 0 Cases79.K8D341.layout.r Cases79.K8D341.layout.k (Batch79.entire Cases79.K8D341.layout)
+        Cases79.K8D341.tests) =
+    true
+'Cases79.K8D341.batch' depends on axioms: [propext]
+Cases79.K8D341.clear : Batch79.Direct Cases79.K8D341.layout
+'Cases79.K8D341.clear' depends on axioms: [propext]
+Cases79.K8D342.batch :
+  (decide ((Batch79.entire Cases79.K8D342.layout).length = 5) &&
+      Batch79.accepts 0 Cases79.K8D342.layout.r Cases79.K8D342.layout.k (Batch79.entire Cases79.K8D342.layout)
+        Cases79.K8D342.tests) =
+    true
+'Cases79.K8D342.batch' depends on axioms: [propext]
+Cases79.K8D342.clear : Batch79.Direct Cases79.K8D342.layout
+'Cases79.K8D342.clear' depends on axioms: [propext]
+Cases79.K8D343.batch :
+  (decide ((Batch79.entire Cases79.K8D343.layout).length = 9) &&
+      Batch79.accepts 0 Cases79.K8D343.layout.r Cases79.K8D343.layout.k (Batch79.entire Cases79.K8D343.layout)
+        Cases79.K8D343.tests) =
+    true
+'Cases79.K8D343.batch' depends on axioms: [propext]
+Cases79.K8D343.clear : Batch79.Direct Cases79.K8D343.layout
+'Cases79.K8D343.clear' depends on axioms: [propext]
+Tree88.size : Tree88.grid.length = 132
+'Tree88.size' does not depend on any axioms
+Tree88.allGroups (h : ∀ (j : Nat), j < 22 → Rename79.CoveredList 8 8 Tree88.disks (Tree88.sub j)) :
+  Rename79.CoveredList 8 8 Tree88.disks (List.filter Tree88.four (Polygon72.candidates 8 8))
+'Tree88.allGroups' depends on axioms: [propext, Quot.sound]
+Tree88.batch0 : Rename79.checkList 8 8 Tree88.disks (Tree88.sub 0) Tree88.moves0 = true
+'Tree88.batch0' depends on axioms: [propext]
+Tree88.batch1 : Rename79.checkList 8 8 Tree88.disks (Tree88.sub 1) Tree88.moves1 = true
+'Tree88.batch1' depends on axioms: [propext]
+Tree88.batch2 : Rename79.checkList 8 8 Tree88.disks (Tree88.sub 2) Tree88.moves2 = true
+'Tree88.batch2' depends on axioms: [propext]
+Tree88.batch3 : Rename79.checkList 8 8 Tree88.disks (Tree88.sub 3) Tree88.moves3 = true
+'Tree88.batch3' depends on axioms: [propext]
+Tree88.batch4 : Rename79.checkList 8 8 Tree88.disks (Tree88.sub 4) Tree88.moves4 = true
+'Tree88.batch4' depends on axioms: [propext]
+Tree88.batch5 : Rename79.checkList 8 8 Tree88.disks (Tree88.sub 5) Tree88.moves5 = true
+'Tree88.batch5' depends on axioms: [propext]
+Tree88.batch6 : Rename79.checkList 8 8 Tree88.disks (Tree88.sub 6) Tree88.moves6 = true
+'Tree88.batch6' depends on axioms: [propext]
+Tree88.batch7 : Rename79.checkList 8 8 Tree88.disks (Tree88.sub 7) Tree88.moves7 = true
+'Tree88.batch7' depends on axioms: [propext]
+Tree88.batch8 : Rename79.checkList 8 8 Tree88.disks (Tree88.sub 8) Tree88.moves8 = true
+'Tree88.batch8' depends on axioms: [propext]
+Tree88.batch9 : Rename79.checkList 8 8 Tree88.disks (Tree88.sub 9) Tree88.moves9 = true
+'Tree88.batch9' depends on axioms: [propext]
+Tree88.batch10 : Rename79.checkList 8 8 Tree88.disks (Tree88.sub 10) Tree88.moves10 = true
+'Tree88.batch10' depends on axioms: [propext]
+Tree88.batch11 : Rename79.checkList 8 8 Tree88.disks (Tree88.sub 11) Tree88.moves11 = true
+'Tree88.batch11' depends on axioms: [propext]
+Tree88.batch12 : Rename79.checkList 8 8 Tree88.disks (Tree88.sub 12) Tree88.moves12 = true
+'Tree88.batch12' depends on axioms: [propext]
+Tree88.batch13 : Rename79.checkList 8 8 Tree88.disks (Tree88.sub 13) Tree88.moves13 = true
+'Tree88.batch13' depends on axioms: [propext]
+Tree88.batch14 : Rename79.checkList 8 8 Tree88.disks (Tree88.sub 14) Tree88.moves14 = true
+'Tree88.batch14' depends on axioms: [propext]
+Tree88.batch15 : Rename79.checkList 8 8 Tree88.disks (Tree88.sub 15) Tree88.moves15 = true
+'Tree88.batch15' depends on axioms: [propext]
+Tree88.batch16 : Rename79.checkList 8 8 Tree88.disks (Tree88.sub 16) Tree88.moves16 = true
+'Tree88.batch16' depends on axioms: [propext]
+Tree88.batch17 : Rename79.checkList 8 8 Tree88.disks (Tree88.sub 17) Tree88.moves17 = true
+'Tree88.batch17' depends on axioms: [propext]
+Tree88.batch18 : Rename79.checkList 8 8 Tree88.disks (Tree88.sub 18) Tree88.moves18 = true
+'Tree88.batch18' depends on axioms: [propext]
+Tree88.batch19 : Rename79.checkList 8 8 Tree88.disks (Tree88.sub 19) Tree88.moves19 = true
+'Tree88.batch19' depends on axioms: [propext]
+Tree88.batch20 : Rename79.checkList 8 8 Tree88.disks (Tree88.sub 20) Tree88.moves20 = true
+'Tree88.batch20' depends on axioms: [propext]
+Tree88.batch21 : Rename79.checkList 8 8 Tree88.disks (Tree88.sub 21) Tree88.moves21 = true
+'Tree88.batch21' depends on axioms: [propext]
+Tree88.full : Rename79.CoveredList 8 8 Tree88.disks (List.filter Tree88.four (Polygon72.candidates 8 8))
+'Tree88.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tree88.clear (z : Batch79.Disk) : z ∈ Tree88.disks → Batch79.Direct z
+'Tree88.clear' depends on axioms: [propext]
+Tree88.impossible {s : Int} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {vs : List HalfNet.V}
+  {M : HalfNet.V → Polygon72.Word} (g : Poly.Dissection s 8 ps) (a : Fan70.Complex s 8 ps c f)
+  (m : Polygon72.Chart s 8 ps c f 8 ys vs M) (h : c.nodes.length = 4) : False
+'Tree88.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tree88.fiveNodes {s : Int} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  (g : Poly.Dissection s 8 ps) (d : Dual69.Data s 8 ps c f) : 5 ≤ c.nodes.length
+'Tree88.fiveNodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tree88.eight {s : Int} {ps : List Poly.Box} (g : Poly.Dissection s 8 ps) :
+  ∃ c f, Dual69.Data s 8 ps c f ∧ 5 ≤ c.nodes.length
+'Tree88.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tree88.reduce {D : List Batch79.Disk} (p : Tree88.CoversEight D) (q : Screening85.Small 8 D) : ¬Poly.Attainable 8
+'Tree88.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cases79.K7D004.batch :
+  (decide ((Batch79.entire Cases79.K7D004.layout).length = 26) &&
+      Batch79.accepts 0 Cases79.K7D004.layout.r Cases79.K7D004.layout.k (Batch79.entire Cases79.K7D004.layout)
+        Cases79.K7D004.tests) =
+    true
+'Cases79.K7D004.batch' depends on axioms: [propext]
+Cases79.K7D004.clear : Batch79.Direct Cases79.K7D004.layout
+'Cases79.K7D004.clear' depends on axioms: [propext]
+Cases79.K7D005.batch :
+  (decide ((Batch79.entire Cases79.K7D005.layout).length = 17) &&
+      Batch79.accepts 0 Cases79.K7D005.layout.r Cases79.K7D005.layout.k (Batch79.entire Cases79.K7D005.layout)
+        Cases79.K7D005.tests) =
+    true
+'Cases79.K7D005.batch' depends on axioms: [propext]
+Cases79.K7D005.clear : Batch79.Direct Cases79.K7D005.layout
+'Cases79.K7D005.clear' depends on axioms: [propext]
+Cases79.K7D006.batch :
+  (decide ((Batch79.entire Cases79.K7D006.layout).length = 27) &&
+      Batch79.accepts 0 Cases79.K7D006.layout.r Cases79.K7D006.layout.k (Batch79.entire Cases79.K7D006.layout)
+        Cases79.K7D006.tests) =
+    true
+'Cases79.K7D006.batch' depends on axioms: [propext]
+Cases79.K7D006.clear : Batch79.Direct Cases79.K7D006.layout
+'Cases79.K7D006.clear' depends on axioms: [propext]
+Cases79.K7D007.batch :
+  (decide ((Batch79.entire Cases79.K7D007.layout).length = 20) &&
+      Batch79.accepts 0 Cases79.K7D007.layout.r Cases79.K7D007.layout.k (Batch79.entire Cases79.K7D007.layout)
+        Cases79.K7D007.tests) =
+    true
+'Cases79.K7D007.batch' depends on axioms: [propext]
+Cases79.K7D007.clear : Batch79.Direct Cases79.K7D007.layout
+'Cases79.K7D007.clear' depends on axioms: [propext]
+Cases79.K7D008.batch :
+  (decide ((Batch79.entire Cases79.K7D008.layout).length = 31) &&
+      Batch79.accepts 0 Cases79.K7D008.layout.r Cases79.K7D008.layout.k (Batch79.entire Cases79.K7D008.layout)
+        Cases79.K7D008.tests) =
+    true
+'Cases79.K7D008.batch' depends on axioms: [propext]
+Cases79.K7D008.clear : Batch79.Direct Cases79.K7D008.layout
+'Cases79.K7D008.clear' depends on axioms: [propext]
+Cases79.K7D009.batch :
+  (decide ((Batch79.entire Cases79.K7D009.layout).length = 16) &&
+      Batch79.accepts 0 Cases79.K7D009.layout.r Cases79.K7D009.layout.k (Batch79.entire Cases79.K7D009.layout)
+        Cases79.K7D009.tests) =
+    true
+'Cases79.K7D009.batch' depends on axioms: [propext]
+Cases79.K7D009.clear : Batch79.Direct Cases79.K7D009.layout
+'Cases79.K7D009.clear' depends on axioms: [propext]
+Twin89.rightArea {s a b : Int} (h : Rebuild77.small s { x := a, y := b }) :
+  (Poly.tight { a := -s, b := a, c := -s, d := b, e := -s, f := s }).area = Twin89.mass s a b
+'Twin89.rightArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+Twin89.leftArea {s a b : Int} (h : Rebuild77.small s { x := a, y := b }) :
+  (Poly.tight { a := -s, b := s, c := b, d := s, e := -s, f := a + b }).area = Twin89.mass s (a + b) (-b)
+'Twin89.leftArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+Twin89.monotone {a b : Int} (h : 0 < b) : max 0 a ^ 2 ≤ max 0 (a + b) ^ 2
+'Twin89.monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+Twin89.unequal {s a b : Int} (l : -s < a) (h : 0 < b) : Twin89.mass s (a + b) (-b) < Twin89.mass s a b
+'Twin89.unequal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Twin89.level {s a b : Int} (h : Rebuild77.small s { x := a, y := b })
+  (e : Twin89.mass s (a + b) (-b) = Twin89.mass s a b) : b = 0
+'Twin89.level' depends on axioms: [propext, Classical.choice, Quot.sound]
+Twin89.impossible {s a b : Int} (z : 0 < s) (h : Rebuild77.small s { x := a, y := b })
+  (u : 7 * (Poly.tight { a := -s, b := s, c := b, d := s, e := -s, f := a + b }).area = 6 * s ^ 2)
+  (v : 7 * (Poly.tight { a := -s, b := a, c := -s, d := b, e := -s, f := s }).area = 6 * s ^ 2) : False
+'Twin89.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Twin89.split {R : Search74.Row} {rs : Search74.Table} {P : System75.Positions} (h : List.map Prod.fst P = R :: rs) :
+  ∃ u Q, P = (R, u) :: Q ∧ List.map Prod.fst Q = rs
+'Twin89.split' depends on axioms: [propext]
+Twin89.decodePair {s : Int} {P : System75.Positions} (h : List.map Prod.fst P = Twin89.lone)
+  (m : ∀ (x : Search74.Row × HalfNet.V), x ∈ P → Rebuild77.small s x.snd) (g : Rebuild77.trial s 7 7 P = true)
+  (a : 0 < s) : False
+'Twin89.decodePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Twin89.excluded {s : Int} (a : 0 < s) : ¬Rebuild77.Possible s 7 7 Twin89.lone
+'Twin89.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cases79.K7D010.batch :
+  (Batch79.entire Cases79.K7D010.layout).length = 29 ∧
+    Linear78.remaining 0 7 7 (Batch79.entire Cases79.K7D010.layout) Cases79.K7D010.tests = [Twin89.lone]
+'Cases79.K7D010.batch' depends on axioms: [propext]
+Cases79.K7D010.clear {s : Int} (h : 0 < s) (X : Search74.Table) :
+  X ∈ Batch79.entire Cases79.K7D010.layout → ¬Rebuild77.Possible s 7 7 X
+'Cases79.K7D010.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cases79.K7D048.batch :
+  (decide ((Batch79.entire Cases79.K7D048.layout).length = 26) &&
+      Batch79.accepts 0 Cases79.K7D048.layout.r Cases79.K7D048.layout.k (Batch79.entire Cases79.K7D048.layout)
+        Cases79.K7D048.tests) =
+    true
+'Cases79.K7D048.batch' depends on axioms: [propext]
+Cases79.K7D048.clear : Batch79.Direct Cases79.K7D048.layout
+'Cases79.K7D048.clear' depends on axioms: [propext]
+Cases79.K7D049.batch :
+  (decide ((Batch79.entire Cases79.K7D049.layout).length = 17) &&
+      Batch79.accepts 0 Cases79.K7D049.layout.r Cases79.K7D049.layout.k (Batch79.entire Cases79.K7D049.layout)
+        Cases79.K7D049.tests) =
+    true
+'Cases79.K7D049.batch' depends on axioms: [propext]
+Cases79.K7D049.clear : Batch79.Direct Cases79.K7D049.layout
+'Cases79.K7D049.clear' depends on axioms: [propext]
+Cases79.K7D050.batch :
+  (decide ((Batch79.entire Cases79.K7D050.layout).length = 27) &&
+      Batch79.accepts 0 Cases79.K7D050.layout.r Cases79.K7D050.layout.k (Batch79.entire Cases79.K7D050.layout)
+        Cases79.K7D050.tests) =
+    true
+'Cases79.K7D050.batch' depends on axioms: [propext]
+Cases79.K7D050.clear : Batch79.Direct Cases79.K7D050.layout
+'Cases79.K7D050.clear' depends on axioms: [propext]
+Cases79.K7D051.batch :
+  (decide ((Batch79.entire Cases79.K7D051.layout).length = 20) &&
+      Batch79.accepts 0 Cases79.K7D051.layout.r Cases79.K7D051.layout.k (Batch79.entire Cases79.K7D051.layout)
+        Cases79.K7D051.tests) =
+    true
+'Cases79.K7D051.batch' depends on axioms: [propext]
+Cases79.K7D051.clear : Batch79.Direct Cases79.K7D051.layout
+'Cases79.K7D051.clear' depends on axioms: [propext]
+Cases79.K7D052.batch :
+  (decide ((Batch79.entire Cases79.K7D052.layout).length = 31) &&
+      Batch79.accepts 0 Cases79.K7D052.layout.r Cases79.K7D052.layout.k (Batch79.entire Cases79.K7D052.layout)
+        Cases79.K7D052.tests) =
+    true
+'Cases79.K7D052.batch' depends on axioms: [propext]
+Cases79.K7D052.clear : Batch79.Direct Cases79.K7D052.layout
+'Cases79.K7D052.clear' depends on axioms: [propext]
+Leaf89.size : Leaf89.grid.length = 42
+'Leaf89.size' does not depend on any axioms
+Leaf89.allGroups (h : ∀ (j : Nat), j < 7 → Rename79.CoveredList 7 7 Leaf89.disks (Leaf89.sub j)) :
+  Rename79.CoveredList 7 7 Leaf89.disks (List.filter Leaf89.four (Polygon72.candidates 7 7))
+'Leaf89.allGroups' depends on axioms: [propext, Quot.sound]
+Leaf89.batch0 : Rename79.checkList 7 7 Leaf89.disks (Leaf89.sub 0) Leaf89.moves0 = true
+'Leaf89.batch0' depends on axioms: [propext]
+Leaf89.batch1 : Rename79.checkList 7 7 Leaf89.disks (Leaf89.sub 1) Leaf89.moves1 = true
+'Leaf89.batch1' depends on axioms: [propext]
+Leaf89.batch2 : Rename79.checkList 7 7 Leaf89.disks (Leaf89.sub 2) Leaf89.moves2 = true
+'Leaf89.batch2' depends on axioms: [propext]
+Leaf89.batch3 : Rename79.checkList 7 7 Leaf89.disks (Leaf89.sub 3) Leaf89.moves3 = true
+'Leaf89.batch3' depends on axioms: [propext]
+Leaf89.batch4 : Rename79.checkList 7 7 Leaf89.disks (Leaf89.sub 4) Leaf89.moves4 = true
+'Leaf89.batch4' depends on axioms: [propext]
+Leaf89.batch5 : Rename79.checkList 7 7 Leaf89.disks (Leaf89.sub 5) Leaf89.moves5 = true
+'Leaf89.batch5' depends on axioms: [propext]
+Leaf89.batch6 : Rename79.checkList 7 7 Leaf89.disks (Leaf89.sub 6) Leaf89.moves6 = true
+'Leaf89.batch6' depends on axioms: [propext]
+Leaf89.full : Rename79.CoveredList 7 7 Leaf89.disks (List.filter Leaf89.four (Polygon72.candidates 7 7))
+'Leaf89.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+Leaf89.fromDirect {z : Batch79.Disk} (q : Batch79.Direct z) : Leaf89.Invalid z
+'Leaf89.fromDirect' depends on axioms: [propext, Classical.choice, Quot.sound]
+Leaf89.clear (z : Batch79.Disk) : z ∈ Leaf89.disks → Leaf89.Invalid z
+'Leaf89.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Leaf89.impossible {s : Int} {ps ys : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box} {vs : List HalfNet.V}
+  {M : HalfNet.V → Polygon72.Word} (g : Poly.Dissection s 7 ps) (a : Fan70.Complex s 7 ps c f)
+  (m : Polygon72.Chart s 7 ps c f 7 ys vs M) (h : c.nodes.length = 4) : False
+'Leaf89.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Leaf89.fiveNodes {s : Int} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  (g : Poly.Dissection s 7 ps) (d : Dual69.Data s 7 ps c f) : 5 ≤ c.nodes.length
+'Leaf89.fiveNodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Leaf89.seven {s : Int} {ps : List Poly.Box} (g : Poly.Dissection s 7 ps) :
+  ∃ c f, Dual69.Data s 7 ps c f ∧ 5 ≤ c.nodes.length
+'Leaf89.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+Leaf89.reduce {D : List Batch79.Disk} (p : Leaf89.CoversSeven D) (q : Screening85.Small 7 D) : ¬Poly.Attainable 7
+'Leaf89.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+NodeFloor90.minimum {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  (j : Floor69.Range k) (g : Poly.Dissection s k ps) (d : Dual69.Data s k ps c f) : 5 ≤ c.nodes.length
+'NodeFloor90.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+NodeFloor90.contacts {s : Int} {k : Nat} {ps : List Poly.Box} (j : Floor69.Range k) (g : Poly.Dissection s k ps) :
+  2 * (↑k + 4) ≤ Net45.tot ps (Dual69.degree ps) ∧
+    Net45.tot ps (Dual69.degree ps) ≤ 2 * (3 * ↑k - Dual69.outerCount s ps - 3)
+'NodeFloor90.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+NodeFloor90.trivalent {s : Int} {k : Nat} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  (d : Dual69.Data s k ps c f) (h : ↑c.nodes.length = 2 * ↑k - c.r - 2) (v : HalfNet.V) :
+  v ∈ c.nodes → Dual69.valence ps v = 3
+'NodeFloor90.trivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+NodeFloor90.sevenRim {s : Int} {ps : List Poly.Box} {c : Net45.Graph} {f : HalfNet.V → Poly.Box}
+  (g : Poly.Dissection s 7 ps) (d : Dual69.Data s 7 ps c f) (p : Dual69.outerCount s ps = 7) :
+  c.nodes.length = 5 ∧ Net45.tot ps (Dual69.degree ps) = 22 ∧ ∀ (v : HalfNet.V), v ∈ c.nodes → Dual69.valence ps v = 3
+'NodeFloor90.sevenRim' depends on axioms: [propext, Classical.choice, Quot.sound]
+NodeFloor90.ranges {s : Int} {k : Nat} {ps : List Poly.Box} (j : Floor69.Range k) (g : Poly.Dissection s k ps) :
+  ∃ c f,
+    Dual69.Data s k ps c f ∧
+      5 ≤ c.nodes.length ∧
+        ↑c.nodes.length ≤ 2 * ↑k - c.r - 2 ∧
+          (k = 7 → 5 ≤ c.r) ∧ (c.r + Net45.tot c.nodes fun v => max 0 (c.deg v - 4)) ≤ 2 * ↑c.nodes.length
+'NodeFloor90.ranges' depends on axioms: [propext, Classical.choice, Quot.sound]

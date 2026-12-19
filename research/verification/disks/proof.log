@@ -1,0 +1,40 @@
+replaying Words
+'Disk71.spineVanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disk71.surfaceFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disk71.dropFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disk71.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disk71.takeTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disk71.Top.inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disk71.Top.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disk71.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disk71.beginDomain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disk71.allStarts' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BoundaryRecursion
+'Polygon72.coverAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Polygon72.diskFound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Polygon72.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Polygon72.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Polygon72.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PolygonEnumeration
+replaying Turning
+'Turn73.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Directions
+replaying Patterns
+'Search74.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Search74.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Search74.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SearchCompleteness
+'System75.systems' depends on axioms: [propext, Classical.choice, Quot.sound]
+'System75.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying IntegerModel
+'Transfer76.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer76.atMost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer76.noSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RecordTransfer
+'Rebuild77.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rebuild77.smallOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rebuild77.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Reconstruction
+'Readback.verified42' depends on axioms: [propext, Quot.sound]
+'Readback.twelve' depends on axioms: [propext, Quot.sound]
+replaying EndChecks

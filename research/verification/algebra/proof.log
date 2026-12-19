@@ -1,0 +1,173 @@
+'Chart99.projectValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FreeForms
+'Chart99.exactForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chart99.freeInside' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ProjectChart
+'Chart99.sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chart99.seeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OffsetSign
+'Lock100.each' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FixedPoint
+'Chart99.activeValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chart99.exactArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EnvelopeFields
+'Lock100.sameScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lock100.identify' depends on axioms: [propext]
+replaying RatioShape
+'Prime98.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DirectionsMod
+'Prime98.noZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PrimeProducts
+'Sparse97.timesValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SparseArea
+'Sparse97.trimOk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sparse97.updateOk' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ClearContent
+'Sparse97.normalZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ReduceRows
+'Sparse97.chainZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying AreaProgram
+'Sparse97.vanished' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying HornerRows
+'Sparse97.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sparse97.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying NoAreaRoot
+'Sparse97.system' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EquationSet
+'Sparse97.rejectEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ReadSystem
+'Chart99.encodeValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PointCodes
+'Chart99.geometryValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chart99.vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TilesToPolys
+'Chart99.noLeaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying AreaLink
+'Chart99.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignTree
+replaying ReadTrace
+'Lock100.rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TwinTest
+'Case101.twin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Case101.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DirectCases
+'Local102.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LocalTable
+'Unary103.invariant' depends on axioms: [propext]
+'Unary103.block' depends on axioms: [propext, Quot.sound]
+replaying UnaryBlock
+'Unary103.UnaryRows0.verified' depends on axioms: [propext, Quot.sound]
+replaying UnaryRows0
+'Unary103.UnaryRows1.verified' depends on axioms: [propext, Quot.sound]
+replaying UnaryRows1
+'Unary103.UnaryRows2.verified' depends on axioms: [propext, Quot.sound]
+replaying UnaryRows2
+'Unary103.UnaryRows3.verified' depends on axioms: [propext, Quot.sound]
+replaying UnaryRows3
+'Unary103.Elim00.verified' depends on axioms: [propext]
+replaying Elim00
+'Unary103.Elim01.verified' depends on axioms: [propext]
+replaying Elim01
+'Unary103.Elim02.verified' depends on axioms: [propext]
+replaying Elim02
+'Unary103.Elim03.verified' depends on axioms: [propext]
+replaying Elim03
+'Unary103.Elim04.verified' depends on axioms: [propext]
+replaying Elim04
+'Unary103.Elim05.verified' depends on axioms: [propext]
+replaying Elim05
+'Unary103.Elim06.verified' depends on axioms: [propext]
+replaying Elim06
+'Unary103.Elim07.verified' depends on axioms: [propext]
+replaying Elim07
+'Unary103.Elim08.verified' depends on axioms: [propext]
+replaying Elim08
+'Unary103.result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unary103.distinct' depends on axioms: [propext, Quot.sound]
+replaying UnaryBank
+'Check102.bankSafe' depends on axioms: [propext, Quot.sound]
+'Check102.catalogSafe' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying WholeDisk
+'Local102.ChartProof00.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ChartProof00
+'Local102.ChartProof01.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ChartProof01
+'Local102.ChartProof02.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ChartProof02
+'Local102.ChartProof03.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ChartProof03
+'Local102.ChartProof04.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ChartProof04
+'Local102.ChartProof05.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ChartProof05
+'Local102.ChartProof06.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ChartProof06
+'Local102.ChartProof07.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ChartProof07
+'Local102.ChartProof08.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ChartProof08
+'Batch101.Strict00.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Strict00
+'Batch101.Strict01.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Strict01
+'Batch101.Strict02.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Strict02
+'Batch101.Strict03.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Strict03
+'Batch101.Strict04.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Strict04
+'Batch101.Strict05.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Strict05
+'Batch101.Strict06.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Strict06
+'Batch101.Strict07.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Strict07
+'Batch101.Strict08.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Strict08
+'Batch101.Strict09.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Strict09
+'Batch101.Strict10.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Strict10
+'Batch101.Strict11.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Strict11
+'Batch101.Strict12.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Strict12
+'Batch101.Strict13.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Strict13
+'Batch101.Strict14.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Strict14
+'Batch101.Strict15.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Strict15
+'Batch101.Strict16.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Strict16
+'Batch101.Strict17.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Strict17
+'Batch101.Strict18.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Strict18
+'Batch101.Strict19.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Strict19
+'Batch101.Strict20.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Strict20
+'Batch101.Strict21.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Strict21
+'Batch101.Strict22.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Strict22
+'Batch101.Strict23.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Strict23
+'Batch101.Strict24.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Strict24
+'Batch101.Strict25.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Strict25
+'Batch101.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch101.distinct' does not depend on any axioms
+replaying TwinsDone
+'Local102.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Local102.distinct' does not depend on any axioms
+replaying Endpoints
+'Check102.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check102.fromBoolean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check102.reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying MinimumCheck
+'Unary103.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unary103.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Remainder

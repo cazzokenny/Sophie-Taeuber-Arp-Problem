@@ -1,0 +1,44 @@
+Private verification 857   2026-12-18
+Lean 4.28.0, x86_64-unknown-linux-gnu
+The 821 non-root module source hashes and the 969 previously cited signatures
+and axiom reports match the previous edition exactly.
+36 added source modules, 2761 lines, 266 explicit theorem headers.
+Lake build completed successfully (861 jobs). All 25 warnings are in older sources.
+The two entry points are separate from the source module count.
+The combined replay log includes earlier records for the 821 unchanged modules.
+Each of the 36 added modules passed leanchecker --verbose in this run.
+A second directory used the existing 821 compiled modules and Poly entry.
+The 36 new files and Plus were recompiled there and all new files replayed.
+The root replay completed in both directories. The reports for Claims and
+AuditAll matched byte for byte between the two directories.
+1258 references to 1235 different declarations across 78 items.
+68564 environment declarations, including 50339 theorem entries and
+18225 other entries. Dependencies only propext, Quot.sound and Classical.choice.
+The recheck log retains the 31 unchanged program records verbatim and adds
+a new independent run of interfaces.py. All 31 older scripts are byte-identical.
+New checks include 262144 edge masks, 1098 labelled graphs and 1950 double Y placements.
+These finite examples are a cross-check of the geometric proof.
+04.06 and 05.15 share a result. 04.07 and 05.16 share a second result.
+05.17 gives the prime reduction. 04.02, 04.08 and 05.18 are partial.
+67 proved, 10 partial, 1 conditional count and 44 without a full match.
+The index counts claims in the stated models. Translation review, computational
+completeness where required and independent manuscript review remain separate.
+
+SHA-256 for cross-checks
+b6b06c367d741e86de057e5d4840132359606f6b5e0c7d7de16b29c9db809e14  index/replay.csv
+397b193f284b9d0aed22ecae34b9f366267292b34b6519b57a32e192143c9971  index/Claims.txt
+c02f58aafffd4b141fdf86fcc6f105a8e1cdb463fbbada4ee8889b7572c3e345  index/declarations.csv
+3a78ced55523043756e538eb78cb1a756062c6cb1d4b2c375baa8275c082e031  index/statements.csv
+77a65da789da5acdf79d58ff29b3cb3a4ecd830c7b97b460ed8b59fee8c874a1  index/outstanding-zh.csv
+8742839d77974ac0990f308ba810b6a7fe87cfa079062dd48ae7718850a6ea39  index/release-zh.csv
+a0c42644d9d9f12ea729c72ce91aac06a6d48767ae7089391f7dcc62656b71e4  logs/replay57.log
+6479376cdc980733f70f961d17fc5237a60254abbe44bf8f6e1e92503840ec22  logs/second57.log
+f301d515e5046aebfb3ab3b01d65bbeeb94d9e57e2b0110cdfdf85419e9be3e4  logs/recheck57.log
+5532cec24f87dd30c4b3a677d3704e931057399d049bb094d1e8b907f36b45f5  logs/axioms57.log
+50ccb43dc452de1636424923fcfaf00d5848359b4f74bc9e2e6b6a9a43b97976  audit/Study04-05-Interfaces.pdf
+701142737f1a30e4ce2411156c1c1a92f68084240276a5c037a551b4ebe648a0  audit/Study04-05-Interfaces.tex
+90eae929f10578b6f1b43b6477bb44256caa9255587b14ebf914c3dbe40a2ee6  audit/INTERFACES.md
+a186c9f579d94db29a750a17939b2c6cdee648163cd2f73774a48a278a280836  audit/interfaces.py
+1d57ac6a6bc842ce002672fee051616fe8ee1f045cb2e19979089728f304092c  src/Plus.lean
+15782426e18772dd08e99d161665bfb8e185426f2941fab66d0a48c5d88bce9d  src/Poly.lean
+80711d0ee08dd68db9fa9bc4a82c724087d69fb71581c699b1166b668daec73f  verify.sh

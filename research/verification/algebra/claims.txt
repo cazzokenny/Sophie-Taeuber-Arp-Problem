@@ -1,0 +1,834 @@
+FreeForms 32 21
+ProjectChart 42 18
+OffsetSign 54 23
+FixedPoint 41 18
+EnvelopeFields 52 22
+RatioShape 10 9
+DirectionsMod 22 21
+PrimeProducts 51 30
+SparseArea 92 51
+ClearContent 28 18
+ReduceRows 43 18
+AreaProgram 13 5
+HornerRows 20 14
+NoAreaRoot 27 7
+EquationSet 47 27
+ReadSystem 50 6
+PointCodes 27 17
+TilesToPolys 11 8
+AreaLink 27 6
+SignTree 62 25
+ReadTrace 41 0
+TwinTest 40 11
+DirectCases 51 19
+LocalTable 10 4
+UnaryBlock 39 13
+UnaryRows0 36 19
+UnaryRows1 36 19
+UnaryRows2 36 19
+UnaryRows3 32 17
+Elim00 3 2
+Elim01 3 2
+Elim02 3 2
+Elim03 3 2
+Elim04 3 2
+Elim05 3 2
+Elim06 3 2
+Elim07 3 2
+Elim08 3 2
+UnaryBank 22 14
+WholeDisk 78 36
+ChartProof00 5 2
+ChartProof01 5 2
+ChartProof02 5 2
+ChartProof03 5 2
+ChartProof04 5 2
+ChartProof05 5 2
+ChartProof06 5 2
+ChartProof07 5 2
+ChartProof08 5 2
+Strict00 4 2
+Strict01 4 2
+Strict02 4 2
+Strict03 4 2
+Strict04 4 2
+Strict05 4 2
+Strict06 4 2
+Strict07 4 2
+Strict08 4 2
+Strict09 4 2
+Strict10 4 2
+Strict11 4 2
+Strict12 4 2
+Strict13 4 2
+Strict14 4 2
+Strict15 4 2
+Strict16 4 2
+Strict17 4 2
+Strict18 4 2
+Strict19 4 2
+Strict20 4 2
+Strict21 4 2
+Strict22 4 2
+Strict23 4 2
+Strict24 4 2
+Strict25 4 2
+TwinsDone 7 6
+Endpoints 8 6
+MinimumCheck 14 9
+Remainder 6 5
+Supplementary modules 79
+Declarations 1383, theorem entries 649, other entries 734
+Theorem dependencies #[propext, Quot.sound, Classical.choice]
+Other dependencies #[propext, Quot.sound, Classical.choice]
+Unary103.minimum reaches Check102.minimum
+Unary103.minimum reaches Unary103.checked
+Unary103.minimum reaches Unary103.result
+Unary103.minimum reaches Unary103.verified
+Unary103.minimum reaches Unary103.allExtra
+Unary103.minimum reaches Sparse97.rejectEntry
+Unary103.minimum reaches Unary103.invariant
+Unary103.minimum reaches Unary103.pick
+Unary103.minimum reaches Unary103.UnaryRows0.family0
+Unary103.minimum reaches Unary103.UnaryRows0.family4
+Unary103.minimum reaches Unary103.UnaryRows0.family8
+Unary103.minimum reaches Unary103.UnaryRows0.family12
+Unary103.minimum reaches Unary103.UnaryRows0.family16
+Unary103.minimum reaches Unary103.UnaryRows0.family20
+Unary103.minimum reaches Unary103.UnaryRows0.family24
+Unary103.minimum reaches Unary103.UnaryRows0.family28
+Unary103.minimum reaches Unary103.UnaryRows0.verified
+Unary103.minimum reaches Unary103.UnaryRows1.family1
+Unary103.minimum reaches Unary103.UnaryRows1.family5
+Unary103.minimum reaches Unary103.UnaryRows1.family9
+Unary103.minimum reaches Unary103.UnaryRows1.family13
+Unary103.minimum reaches Unary103.UnaryRows1.family17
+Unary103.minimum reaches Unary103.UnaryRows1.family21
+Unary103.minimum reaches Unary103.UnaryRows1.family25
+Unary103.minimum reaches Unary103.UnaryRows1.family29
+Unary103.minimum reaches Unary103.UnaryRows1.verified
+Unary103.minimum reaches Unary103.UnaryRows2.family2
+Unary103.minimum reaches Unary103.UnaryRows2.family6
+Unary103.minimum reaches Unary103.UnaryRows2.family10
+Unary103.minimum reaches Unary103.UnaryRows2.family14
+Unary103.minimum reaches Unary103.UnaryRows2.family18
+Unary103.minimum reaches Unary103.UnaryRows2.family22
+Unary103.minimum reaches Unary103.UnaryRows2.family26
+Unary103.minimum reaches Unary103.UnaryRows2.family30
+Unary103.minimum reaches Unary103.UnaryRows2.verified
+Unary103.minimum reaches Unary103.UnaryRows3.family3
+Unary103.minimum reaches Unary103.UnaryRows3.family7
+Unary103.minimum reaches Unary103.UnaryRows3.family11
+Unary103.minimum reaches Unary103.UnaryRows3.family15
+Unary103.minimum reaches Unary103.UnaryRows3.family19
+Unary103.minimum reaches Unary103.UnaryRows3.family23
+Unary103.minimum reaches Unary103.UnaryRows3.family27
+Unary103.minimum reaches Unary103.UnaryRows3.verified
+Unary103.minimum reaches Unary103.Elim00.verified
+Unary103.minimum reaches Unary103.Elim01.verified
+Unary103.minimum reaches Unary103.Elim02.verified
+Unary103.minimum reaches Unary103.Elim03.verified
+Unary103.minimum reaches Unary103.Elim04.verified
+Unary103.minimum reaches Unary103.Elim05.verified
+Unary103.minimum reaches Unary103.Elim06.verified
+Unary103.minimum reaches Unary103.Elim07.verified
+Unary103.minimum reaches Unary103.Elim08.verified
+Unary103.pointwise reaches Check102.reduced
+Unary103.pointwise reaches Unary103.checked
+Unary103.pointwise reaches Unary103.result
+Unary103.distinct reaches Unary103.uniqueKeys
+Sparse97.exclude reaches Sparse97.vanished
+Sparse97.exclude reaches Sparse97.hornerOk
+Sparse97.exclude reaches Sparse97.chainZero
+Sparse97.exclude reaches Sparse97.stepZero
+Sparse97.exclude reaches Sparse97.pairZero
+Sparse97.exclude reaches Sparse97.reduceOk
+Sparse97.exclude reaches Prime98.noZero
+Sparse97.exclude reaches Prime98.safeNonzero
+Sparse97.exclude reaches Prime98.impossible
+Sparse97.exclude reaches Prime98.projective
+Sparse97.rejectEntry reaches Sparse97.system
+Sparse97.rejectEntry reaches Sparse97.quadVal
+Sparse97.rejectEntry reaches Sparse97.exclude
+Sparse97.rejectEntry reaches Sparse97.affineVal
+Chart99.noLeaf reaches Chart99.vanishes
+Chart99.noLeaf reaches Chart99.positiveValue
+Chart99.noLeaf reaches Chart99.geometryValue
+Chart99.noLeaf reaches Chart99.encodeValue
+Chart99.noLeaf reaches Chart99.exactArea
+Chart99.noLeaf reaches Sparse97.exclude
+Chart99.reject reaches Chart99.walkSound
+Chart99.reject reaches Chart99.sign
+Chart99.reject reaches Chart99.eliminates
+Chart99.reject reaches Chart99.noLeaf
+Chart99.reject reaches Chart99.seeds
+Lock100.rejected reaches Lock100.collision
+Lock100.rejected reaches Lock100.unique
+Lock100.rejected reaches Lock100.identify
+Lock100.rejected reaches Lock100.sameScale
+Lock100.rejected reaches Lock100.each
+Lock100.rejected reaches Lock100.coordinate
+Lock100.rejected reaches Lock100.lowerOk
+Check102.fromBoolean reaches Check102.minimum
+Check102.fromBoolean reaches Check102.bankSafe
+Check102.fromBoolean reaches Check102.small
+Check102.fromBoolean reaches Check102.blocksOfAll
+Check102.fromBoolean reaches Check102.catalogSafe
+Check102.fromBoolean reaches Check102.rowSafe
+Check102.fromBoolean reaches Check102.itemSafe
+Check102.fromBoolean reaches Checks96.minimum
+Check102.fromBoolean reaches Case101.ruled
+Check102.fromBoolean reaches Chart99.reject
+Check102.fromBoolean reaches Batch101.all
+Check102.fromBoolean reaches Lock100.rejected
+Check102.fromBoolean reaches Batch101.Strict00.verified
+Check102.fromBoolean reaches Batch101.Strict01.verified
+Check102.fromBoolean reaches Batch101.Strict02.verified
+Check102.fromBoolean reaches Batch101.Strict03.verified
+Check102.fromBoolean reaches Batch101.Strict04.verified
+Check102.fromBoolean reaches Batch101.Strict05.verified
+Check102.fromBoolean reaches Batch101.Strict06.verified
+Check102.fromBoolean reaches Batch101.Strict07.verified
+Check102.fromBoolean reaches Batch101.Strict08.verified
+Check102.fromBoolean reaches Batch101.Strict09.verified
+Check102.fromBoolean reaches Batch101.Strict10.verified
+Check102.fromBoolean reaches Batch101.Strict11.verified
+Check102.fromBoolean reaches Batch101.Strict12.verified
+Check102.fromBoolean reaches Batch101.Strict13.verified
+Check102.fromBoolean reaches Batch101.Strict14.verified
+Check102.fromBoolean reaches Batch101.Strict15.verified
+Check102.fromBoolean reaches Batch101.Strict16.verified
+Check102.fromBoolean reaches Batch101.Strict17.verified
+Check102.fromBoolean reaches Batch101.Strict18.verified
+Check102.fromBoolean reaches Batch101.Strict19.verified
+Check102.fromBoolean reaches Batch101.Strict20.verified
+Check102.fromBoolean reaches Batch101.Strict21.verified
+Check102.fromBoolean reaches Batch101.Strict22.verified
+Check102.fromBoolean reaches Batch101.Strict23.verified
+Check102.fromBoolean reaches Batch101.Strict24.verified
+Check102.fromBoolean reaches Batch101.Strict25.verified
+Check102.reduced reaches Check102.pointwise
+Check102.reduced reaches Checks96.minimum
+Check102.reduced reaches Local102.proved
+Check102.reduced reaches Local102.tested
+Check102.reduced reaches Local102.sound
+Check102.reduced reaches Local102.ready
+Check102.reduced reaches Chart99.reject
+Check102.reduced reaches Case101.twin
+Check102.reduced reaches Case101.cut
+Check102.reduced reaches Local102.ChartProof00.verified
+Check102.reduced reaches Local102.ChartProof01.verified
+Check102.reduced reaches Local102.ChartProof02.verified
+Check102.reduced reaches Local102.ChartProof03.verified
+Check102.reduced reaches Local102.ChartProof04.verified
+Check102.reduced reaches Local102.ChartProof05.verified
+Check102.reduced reaches Local102.ChartProof06.verified
+Check102.reduced reaches Local102.ChartProof07.verified
+Check102.reduced reaches Local102.ChartProof08.verified
+Chart99.zeroValue (u : Nat → Int) (w : Linear78.Vec) (h : (List.all w fun x => x == 0) = true) : Linear78.value u w = 0
+'Chart99.zeroValue' depends on axioms: [propext, Quot.sound]
+Chart99.sameValue {f g : Linear78.Form} (h : Chart99.same f g = true) (s : Int) (u : Nat → Int) :
+  Linear78.eval s u f = Linear78.eval s u g
+'Chart99.sameValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chart99.noValue (w : Linear78.Vec) : Linear78.value (fun x => 0) w = 0
+'Chart99.noValue' depends on axioms: [propext]
+Chart99.mixed (s : Int) (u : Nat → Int) (w : Linear78.Vec) (fs : List Linear78.Form) :
+  Linear78.eval s u (Chart99.mix w fs) = Linear78.value (Chart99.env s u fs) w
+'Chart99.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chart99.pulled (s : Int) (u : Nat → Int) (fs : List Linear78.Form) (f : Linear78.Form) :
+  Linear78.eval s u (Chart99.pull fs f) = Linear78.eval s (Chart99.env s u fs) f
+'Chart99.pulled' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chart99.mixZero {s : Int} {u : Nat → Int} (w : Linear78.Vec) {qs : List Linear78.Form}
+  (h : ∀ (f : Linear78.Form), f ∈ qs → Linear78.eval s u f = 0) : Linear78.eval s u (Chart99.mix w qs) = 0
+'Chart99.mixZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chart99.projectValue {s : Int} {u : Nat → Int} (F : List Linear78.Form) (w : Linear78.Vec) {qs : List Linear78.Form}
+  (h : ∀ (f : Linear78.Form), f ∈ qs → Linear78.eval s u f = 0) :
+  Linear78.eval s u (Chart99.mix w (F ++ qs)) = Linear78.value (Chart99.env s u F) (List.take F.length w)
+'Chart99.projectValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chart99.eqnValid {s : Int} {r : Nat} {P : System75.Positions} (t : System75.test s r P = true) (j : Nat × Nat) :
+  Linear78.eval s (Linear78.coords P) (Chart99.eqn (Linear78.sites (List.map Prod.fst P)) j) = 0
+'Chart99.eqnValid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chart99.smallNormal {s : Int} {r : Nat} {P : System75.Positions} (z : 0 < s) (t : System75.test s r P = true) (j : Nat)
+  (a : Int) :
+  -s < Linear78.eval s (Linear78.coords P) (Linear78.normal j a) ∧
+    Linear78.eval s (Linear78.coords P) (Linear78.normal j a) < s
+'Chart99.smallNormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chart99.freeInside {s : Int} {r : Nat} {P : System75.Positions} (z : 0 < s) (t : System75.test s r P = true)
+  (d : Chart99.MapData) : Linear78.Inside s (Chart99.free s P d)
+'Chart99.freeInside' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chart99.fill {s : Int} {r : Nat} {P : System75.Positions} {d : Chart99.MapData} (t : System75.test s r P = true)
+  (v : Chart99.valid (List.map Prod.fst P) d = true) :
+  Chart99.env s (Chart99.free s P d) (Chart99.matrix d) = Linear78.coords P
+'Chart99.fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chart99.exactForm {s : Int} {r : Nat} {P : System75.Positions} {d : Chart99.MapData} (t : System75.test s r P = true)
+  (v : Chart99.valid (List.map Prod.fst P) d = true) (p : Linear78.Form) :
+  Linear78.eval s (Chart99.free s P d) (Chart99.pull (Chart99.matrix d) p) = Linear78.eval s (Linear78.coords P) p
+'Chart99.exactForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chart99.sign {s : Int} {r k : Nat} {P : System75.Positions} {d : Chart99.MapData} (cfg : Chart99.Context s r k P d)
+  {b : Chart99.Bound} {f : Linear78.Form} (h : Chart99.force (List.map Prod.fst P) r k d f b = true) :
+  0 < Linear78.eval s (Chart99.free s P d) f
+'Chart99.sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chart99.eliminates {s : Int} {r k : Nat} {P : System75.Positions} {d : Chart99.MapData}
+  (cfg : Chart99.Context s r k P d) {b : Chart99.Bound} (h : Chart99.assumes (List.map Prod.fst P) r k d b = true) :
+  False
+'Chart99.eliminates' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chart99.strictValid {s : Int} {r k : Nat} {P : System75.Positions} {d : Chart99.MapData}
+  (cfg : Chart99.Context s r k P d) (f : Linear78.Form) :
+  f ∈ Chart99.strict d (List.map Prod.fst P) → 0 < Linear78.eval s (Chart99.free s P d) f
+'Chart99.strictValid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chart99.seeds {s : Int} {r k : Nat} {P : System75.Positions} {d : Chart99.MapData} (cfg : Chart99.Context s r k P d) :
+  Chart99.HoldsAll s (Chart99.free s P d)
+    (Chart99.strict d (List.map Prod.fst P) ++ Chart99.weak d (List.map Prod.fst P) r)
+'Chart99.seeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lock100.lowerOk {s : Int} {r k : Nat} {P : System75.Positions} {d : Chart99.MapData} (cfg : Chart99.Context s r k P d)
+  {b : Chart99.Bound} {f : Linear78.Form} (h : Lock100.lower (List.map Prod.fst P) r k d f b = true) :
+  0 ≤ Linear78.eval s (Chart99.free s P d) f
+'Lock100.lowerOk' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lock100.coordinate {s D : Int} {r k : Nat} {P : System75.Positions} {d : Chart99.MapData}
+  (cfg : Chart99.Context s r k P d) {l : List Lock100.Lock} (h : Lock100.pins (List.map Prod.fst P) r k d D l = true)
+  (i : Nat) : D * Chart99.free s P d i = s * Lock100.guess l i
+'Lock100.coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lock100.homogeneous {s D : Int} {x y : Nat → Int} (h : ∀ (j : Nat), D * x j = s * y j) (a : Linear78.Vec) :
+  D * Linear78.value x a = s * Linear78.value y a
+'Lock100.homogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lock100.each {s D : Int} {r k : Nat} {P : System75.Positions} {d : Chart99.MapData} (cfg : Chart99.Context s r k P d)
+  {l : List Lock100.Lock} (h : Lock100.pins (List.map Prod.fst P) r k d D l = true) (p : Linear78.Form) :
+  D * Linear78.eval s (Chart99.free s P d) p = s * Linear78.eval D (Lock100.guess l) p
+'Lock100.each' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chart99.nonnegative {s : Int} {v : Nat → Int} {L : List Linear78.Form} (h : Chart99.HoldsAll s v L) (l : List Nat) :
+  0 ≤ Linear78.eval s v (Chart99.gather L l)
+'Chart99.nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chart99.lesser {s : Int} {v : Nat → Int} {L : List Linear78.Form} {a b : Linear78.Form} {p : Chart99.Choice}
+  (h : Chart99.HoldsAll s v L) (u : Chart99.verifyChoice L a b p = true) :
+  Linear78.eval s v (if p.fst = true then b else a) = min (Linear78.eval s v a) (Linear78.eval s v b)
+'Chart99.lesser' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chart99.capValue {s : Int} {r k : Nat} {P : System75.Positions} {d : Chart99.MapData} (cfg : Chart99.Context s r k P d)
+  (i : Nat) (a : Int) :
+  Linear78.eval s (Chart99.free s P d) (Chart99.cap (List.map Prod.fst P) d i a) = System75.bound s P i a
+'Chart99.capValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chart99.activeValue {s : Int} {r k : Nat} {P : System75.Positions} {d : Chart99.MapData}
+  (cfg : Chart99.Context s r k P d) {L : List Linear78.Form} (h : Chart99.HoldsAll s (Chart99.free s P d) L)
+  {t : Chart99.Face} (u : Chart99.testFace (List.map Prod.fst P) d L k t = true) (a : Int) (ea : a ∈ Search74.axes) :
+  Linear78.eval s (Chart99.free s P d) (Chart99.active (List.map Prod.fst P) d t a) =
+    Rebuild77.clipped (System75.bound s P t.i) a
+'Chart99.activeValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chart99.tightArea (B : Int → Int) : (Poly.tight (Rebuild77.unpackBox B)).area = Chart99.valueArea (Rebuild77.clipped B)
+'Chart99.tightArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chart99.exactArea {s : Int} {r k : Nat} {P : System75.Positions} {d : Chart99.MapData} (cfg : Chart99.Context s r k P d)
+  {t : Chart99.Face} {L : List Linear78.Form} (u : Chart99.testFace (List.map Prod.fst P) d L k t = true) :
+  ↑k * Chart99.valueArea (Rebuild77.clipped (System75.bound s P t.i)) = 6 * s ^ 2
+'Chart99.exactArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lock100.mulMin {D : Int} (z : 0 < D) (a b : Int) : min a b * D = min (a * D) (b * D)
+'Lock100.mulMin' depends on axioms: [propext, Quot.sound]
+Lock100.mulMax {D : Int} (z : 0 < D) (a b : Int) : max a b * D = max (a * D) (b * D)
+'Lock100.mulMax' depends on axioms: [propext, Quot.sound]
+Lock100.scaleTight {D : Int} (z : 0 < D) (B : Int → Int) :
+  Poly.stretch D (Poly.tight (Rebuild77.unpackBox B)) = Poly.tight (Rebuild77.unpackBox fun a => B a * D)
+'Lock100.scaleTight' depends on axioms: [propext, Quot.sound]
+Lock100.sameScale {s D : Int} {r k : Nat} {P : System75.Positions} {d : Chart99.MapData} {l : List Lock100.Lock}
+  (cfg : Chart99.Context s r k P d) (h : Lock100.pins (List.map Prod.fst P) r k d D l = true) (i : Nat) :
+  Poly.stretch D (Rebuild77.decode s P i) = Poly.stretch s (Lock100.shape (List.map Prod.fst P) d D l i)
+'Lock100.sameScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lock100.inject {D : Int} {p q : Poly.Box} (z : 0 < D) (h : Poly.stretch D p = Poly.stretch D q) : p = q
+'Lock100.inject' depends on axioms: [propext]
+Lock100.identify {D : Int} (p q : Poly.Box) (j : Nat) (z : 0 < D) :
+  Poly.pairOK (Poly.stretch D p) (Poly.stretch D q) j ↔ Poly.pairOK p q j
+'Lock100.identify' depends on axioms: [propext]
+Prime98.scaled (a b t : Int) (l : Five.Co) : Five.hom (a * t) (b * t) l = t ^ (List.length l - 1) * Five.hom a b l
+'Prime98.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+Prime98.unit {p : Nat} {a : Int} (pr : Poly.IsPrime p) (h : a % ↑p ≠ 0) : ∃ t, a * t % ↑p = 1
+'Prime98.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Prime98.vanish {p : Nat} {a b : Int} {l : Five.Co} (q : Five.hom a b l % ↑p = 0) (t : Int) :
+  Five.hom (a * t % ↑p) (b * t % ↑p) l % ↑p = 0
+'Prime98.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+Prime98.projective {p : Nat} {l : Five.Co} (h : Prime98.test p l = true) : Poly.IsPrime p ∧ Five.Avoid l p
+'Prime98.projective' depends on axioms: [propext, Classical.choice, Quot.sound]
+Prime98.impossible {p : Nat} {l : Five.Co} (h : Prime98.test p l = true) (x : Rat) : Five.val x l ≠ 0
+'Prime98.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Prime98.combineVal (x : Rat) (a : Int) (p q : Five.Co) :
+  Five.val x (Prime98.combine a p q) = ↑a * Five.val x p + Five.val x q
+'Prime98.combineVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Prime98.productVal (x : Rat) (p q : Five.Co) : Five.val x (Prime98.multiply p q) = Five.val x p * Five.val x q
+'Prime98.productVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Prime98.safeNonzero {x : Rat} {positive : Bool} (u : positive = true → 0 < x) {z : Prime98.Factor}
+  (h : Prime98.safe positive z = true) : Five.val x z.snd ≠ 0
+'Prime98.safeNonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Prime98.noZero {x : Rat} {positive : Bool} (u : positive = true → 0 < x) {l : List Prime98.Factor}
+  (h : l.all (Prime98.safe positive) = true) : Five.val x (Prime98.polynomial l) ≠ 0
+'Prime98.noZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse97.varValue (x : Sparse97.Point) (a : Nat) (m : Sparse97.Mono) :
+  Sparse97.mon x (Sparse97.addVar a m) = x a * Sparse97.mon x m
+'Sparse97.varValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse97.shiftValue (x : Sparse97.Point) (a b : Sparse97.Mono) :
+  Sparse97.mon x (Sparse97.shift a b) = Sparse97.mon x a * Sparse97.mon x b
+'Sparse97.shiftValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse97.scaleValue (x : Sparse97.Point) (c : Int) (u : Sparse97.Mono) (p : Sparse97.Pol) :
+  Sparse97.val x (Sparse97.scale c u p) = ↑c * Sparse97.mon x u * Sparse97.val x p
+'Sparse97.scaleValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse97.constValue (x : Sparse97.Point) (c : Int) : Sparse97.val x (Sparse97.const c) = ↑c
+'Sparse97.constValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse97.atomValue (x : Sparse97.Point) (i : Nat) : Sparse97.val x (Sparse97.atom i) = x i
+'Sparse97.atomValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse97.appendValue (x : Sparse97.Point) (p q : Sparse97.Pol) :
+  Sparse97.val x (p ++ q) = Sparse97.val x p + Sparse97.val x q
+'Sparse97.appendValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse97.mergeValue (x : Sparse97.Point) (n : Nat) (p q : Sparse97.Pol) :
+  Sparse97.val x (Sparse97.merge n p q) = Sparse97.val x p + Sparse97.val x q
+'Sparse97.mergeValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse97.addValue (x : Sparse97.Point) (p q : Sparse97.Pol) :
+  Sparse97.val x (Sparse97.add p q) = Sparse97.val x p + Sparse97.val x q
+'Sparse97.addValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse97.timesValue (x : Sparse97.Point) (p q : Sparse97.Pol) :
+  Sparse97.val x (Sparse97.times p q) = Sparse97.val x p * Sparse97.val x q
+'Sparse97.timesValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse97.divides (d : Int) (p : Sparse97.Pol) :
+  Sparse97.content d p ∣ d ∧ ∀ (t : Sparse97.Term), t ∈ p → Sparse97.content d p ∣ t.snd
+'Sparse97.divides' depends on axioms: [propext, Quot.sound]
+Sparse97.castDivide {b c : Int} (h : b ∣ c) : ↑(c / b) * ↑b = ↑c
+'Sparse97.castDivide' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse97.valDivide {b : Int} {q : Sparse97.Pol} (x : Sparse97.Point) (h : ∀ (t : Sparse97.Term), t ∈ q → b ∣ t.snd) :
+  Sparse97.val x (Sparse97.divide b q) * ↑b = Sparse97.val x q
+'Sparse97.valDivide' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse97.nonzero {b : Int} (h : b ≠ 0) : ↑b ≠ 0
+'Sparse97.nonzero' depends on axioms: [propext, Quot.sound]
+Sparse97.trimOk {x : Sparse97.Point} {a : Sparse97.Frac} {z : Rat} (h : Sparse97.Represents x a z) :
+  Sparse97.Represents x (Sparse97.trim a) z
+'Sparse97.trimOk' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse97.updateOk {x : Sparse97.Point} {a : Sparse97.Frac} {z : Rat} (h : Sparse97.Represents x a z) (m : Sparse97.Mono)
+  (f : Sparse97.Pol) (hf : Sparse97.val x f = 0) (b c : Int) : Sparse97.Represents x (Sparse97.update a b c m f) z
+'Sparse97.updateOk' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse97.representsZero {x : Sparse97.Point} {a : Sparse97.Frac} {z : Rat} (h : Sparse97.Represents x a z)
+  (e : a.fst = []) : z = 0
+'Sparse97.representsZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse97.found {α β : Type} {l : List α} {f : α → Option β} {y : β} (h : List.findSome? f l = some y) :
+  ∃ t, t ∈ l ∧ f t = some y
+'Sparse97.found' depends on axioms: [propext, Quot.sound]
+Sparse97.memberHit {B : Sparse97.Rows} {p : Sparse97.Pol} {h : Sparse97.Hit} (v : Sparse97.locate B p = some h) :
+  h.snd.snd.snd ∈ B
+'Sparse97.memberHit' depends on axioms: [propext, Quot.sound]
+Sparse97.reduceOk {x : Sparse97.Point} {z : Rat} {a : Sparse97.Frac} {B : Sparse97.Rows} (h : Sparse97.zeroAt x B)
+  (v : Sparse97.Represents x a z) (n : Nat) : Sparse97.Represents x (Sparse97.reduce B n a) z
+'Sparse97.reduceOk' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse97.pairZero {x : Sparse97.Point} {p q : Sparse97.Pol} (u : Sparse97.val x p = 0) (w : Sparse97.val x q = 0) :
+  Sparse97.val x (Sparse97.pairRow p q) = 0
+'Sparse97.pairZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse97.normalZero {x : Sparse97.Point} {B : Sparse97.Rows} {p : Sparse97.Pol} (h : Sparse97.zeroAt x B)
+  (u : Sparse97.val x p = 0) : Sparse97.val x (Sparse97.normal B p) = 0
+'Sparse97.normalZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse97.fetchZero {x : Sparse97.Point} {B : Sparse97.Rows} (b : Sparse97.zeroAt x B) (i : Nat) :
+  Sparse97.val x (Sparse97.fetch B i) = 0
+'Sparse97.fetchZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse97.stepZero {x : Sparse97.Point} {P B : Sparse97.Rows} (p : Sparse97.zeroAt x P) (b : Sparse97.zeroAt x B)
+  (c : Sparse97.Command) : Sparse97.val x (Sparse97.step P B c) = 0
+'Sparse97.stepZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse97.runZero {x : Sparse97.Point} {P B : Sparse97.Rows} (p : Sparse97.zeroAt x P) (b : Sparse97.zeroAt x B)
+  (cs : List Sparse97.Command) : Sparse97.zeroAt x (Sparse97.run P cs B)
+'Sparse97.runZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse97.chainZero {x : Sparse97.Point} {P : Sparse97.Rows} (p : Sparse97.zeroAt x P) (cs : List Sparse97.Command) :
+  Sparse97.zeroAt x (Sparse97.chain P cs)
+'Sparse97.chainZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse97.trimNZ {a : Sparse97.Frac} (v : a.snd ≠ 0) : (Sparse97.trim a).snd ≠ 0
+'Sparse97.trimNZ' depends on axioms: [propext, Quot.sound]
+Sparse97.updateNZ {a : Sparse97.Frac} (v : a.snd ≠ 0) (b c : Int) (m : Sparse97.Mono) (f : Sparse97.Pol) :
+  (Sparse97.update a b c m f).snd ≠ 0
+'Sparse97.updateNZ' depends on axioms: [propext]
+Sparse97.reduceNZ (B : Sparse97.Rows) {a : Sparse97.Frac} (v : a.snd ≠ 0) (n : Nat) : (Sparse97.reduce B n a).snd ≠ 0
+'Sparse97.reduceNZ' depends on axioms: [propext, Quot.sound]
+Sparse97.hornerOk {x : Sparse97.Point} {B : Sparse97.Rows} {H : Sparse97.Pol} (h : Sparse97.zeroAt x B) (l : List Int) :
+  Sparse97.Represents x (Sparse97.horner B H l) (Five.val (Sparse97.val x H) l) ∧ (Sparse97.horner B H l).snd ≠ 0
+'Sparse97.hornerOk' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse97.vanished {x : Sparse97.Point} {B : Sparse97.Rows} {H : Sparse97.Pol} {l : List Int} (h : Sparse97.zeroAt x B)
+  (e : (Sparse97.horner B H l).fst = []) : Five.val (Sparse97.val x H) l = 0
+'Sparse97.vanished' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse97.exclude {x : Sparse97.Point} {P : Sparse97.Rows} {c : Sparse97.Certificate} (e : Sparse97.certify P c = true)
+  (pos : c.positive = true → 0 < Sparse97.val x c.H) : ¬Sparse97.zeroAt x P
+'Sparse97.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse97.reject {P : Sparse97.Rows} {c : Sparse97.Certificate} (e : Sparse97.factorsOnly P c = true)
+  (x : Sparse97.Point) : ¬Sparse97.zeroAt x P
+'Sparse97.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse97.joinVal (x : Sparse97.Point) (q : List Sparse97.Pol) :
+  Sparse97.val x (Sparse97.join q) = (List.map (Sparse97.val x) q).sum
+'Sparse97.joinVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse97.dotVal (x : Sparse97.Point) (c : List Int) (q : List Sparse97.Pol) :
+  Sparse97.val x (Sparse97.dot c q) = Sparse97.scalar c (List.map (Sparse97.val x) q)
+'Sparse97.dotVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse97.columnsVal (x : Sparse97.Point) (I : List Nat) :
+  List.map (Sparse97.val x) (Sparse97.columns I) = Sparse97.variables I x
+'Sparse97.columnsVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse97.upperVal (x : Sparse97.Point) (q : List Sparse97.Pol) :
+  List.map (Sparse97.val x) (Sparse97.upper q) = Sparse97.triangle (List.map (Sparse97.val x) q)
+'Sparse97.upperVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse97.affineVal (x : Sparse97.Point) (I : List Nat) (c : List Int) :
+  Sparse97.val x (Sparse97.affine I c) = Sparse97.scalar c (Sparse97.variables I x)
+'Sparse97.affineVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse97.quadVal (x : Sparse97.Point) (I : List Nat) (c : List Int) :
+  Sparse97.val x (Sparse97.quad I c) = Sparse97.scalar c (Sparse97.triangle (Sparse97.variables I x))
+'Sparse97.quadVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse97.system (x : Sparse97.Point) {I : List Nat} {A : List (List Int)} {c : Sparse97.Certificate}
+  (e : Sparse97.certify (Sparse97.rows I A) c = true) (u : c.positive = true → 0 < Sparse97.val x c.H) :
+  ¬∀ (a : List Int), a ∈ A → Sparse97.scalar a (Sparse97.triangle (Sparse97.variables I x)) = 0
+'Sparse97.system' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse97.rejectEntry {e : Sparse97.Entry} (v : e.accept = true) (x : Sparse97.Point) : ¬Sparse97.Solution e x
+'Sparse97.rejectEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chart99.restore {I : List Nat} (p : Chart99.permutation I = true) (j : Nat) : Chart99.undo I (Chart99.index I j) = j
+'Chart99.restore' depends on axioms: [propext, Quot.sound]
+Chart99.pointAt {s : Int} {I : List Nat} (z : 0 < s) (v : Nat → Int) (p : Chart99.permutation I = true) (j : Nat) :
+  Chart99.point s v I (Chart99.index I j) * ↑s = ↑(v j)
+'Chart99.pointAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chart99.encodeRest {s : Int} {I : List Nat} (z : 0 < s) (p : Chart99.permutation I = true) (v : Nat → Int) (i : Nat)
+  (a : Linear78.Vec) :
+  Sparse97.val (Chart99.point s v I) (Chart99.encodeVec I i a) * ↑s = ↑(Linear78.value (fun j => v (i + j)) a)
+'Chart99.encodeRest' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chart99.encodeValue {s : Int} {I : List Nat} (z : 0 < s) (p : Chart99.permutation I = true) (v : Nat → Int)
+  (f : Linear78.Form) : Sparse97.val (Chart99.point s v I) (Chart99.encode I f) * ↑s = ↑(Linear78.eval s v f)
+'Chart99.encodeValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chart99.positiveValue {s : Int} {v : Nat → Int} {I : List Nat} (z : 0 < s) (p : Chart99.permutation I = true)
+  {f : Linear78.Form} (b : 0 < Linear78.eval s v f) : 0 < Sparse97.val (Chart99.point s v I) (Chart99.encode I f)
+'Chart99.positiveValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chart99.evalProduct {s : Int} {I : List Nat} (z : 0 < s) (p : Chart99.permutation I = true) (v : Nat → Int)
+  (a b : Linear78.Form) :
+  Sparse97.val (Chart99.point s v I) (Chart99.product I a b) * ↑s ^ 2 = ↑(Linear78.eval s v a * Linear78.eval s v b)
+'Chart99.evalProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chart99.geometryValue {s : Int} {k : Nat} {I : List Nat} (z : 0 < s) (p : Chart99.permutation I = true) (v : Nat → Int)
+  (b : Int → Linear78.Form) :
+  Sparse97.val (Chart99.point s v I) (Chart99.geometry I k b) * ↑s ^ 2 =
+    ↑((↑k * Chart99.valueArea fun i => Linear78.eval s v (b i)) - 6 * s ^ 2)
+'Chart99.geometryValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chart99.vanishes {s : Int} {r k : Nat} {P : System75.Positions} {d : Chart99.MapData} {I : List Nat}
+  {L : List Linear78.Form} {t : Chart99.Face} (cfg : Chart99.Context s r k P d) (p : Chart99.permutation I = true)
+  (h : Chart99.HoldsAll s (Chart99.free s P d) L) (u : Chart99.testFace (List.map Prod.fst P) d L k t = true) :
+  Sparse97.val (Chart99.point s (Chart99.free s P d) I) (Chart99.equation (List.map Prod.fst P) d I k t) = 0
+'Chart99.vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chart99.noLeaf {s : Int} {r k : Nat} {P : System75.Positions} {d : Chart99.MapData} {L : List Linear78.Form}
+  (cfg : Chart99.Context s r k P d) (h : Chart99.HoldsAll s (Chart99.free s P d) L) {B : Chart99.DB}
+  (b : Chart99.Checked B) {a : Chart99.Leaf} (u : Chart99.link B (List.map Prod.fst P) k d L a = true) : False
+'Chart99.noLeaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chart99.walkSound {s : Int} {r k : Nat} {P : System75.Positions} {d : Chart99.MapData} {B : Chart99.DB}
+  (cfg : Chart99.Context s r k P d) (b : Chart99.Checked B) (q : Chart99.Tree) {L : List Linear78.Form}
+  (h : Chart99.HoldsAll s (Chart99.free s P d) L) (u : Chart99.walk B (List.map Prod.fst P) r k d q L = true) : False
+'Chart99.walkSound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chart99.reject {s : Int} {r k : Nat} {d : Chart99.MapData} {B : Chart99.DB} (z : 0 < s) (b : Chart99.Checked B)
+  {X : Search74.Table} {q : Chart99.Tree} (u : Chart99.accepts B X r k d q = true) : ¬Rebuild77.Possible s r k X
+'Chart99.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lock100.atIndex {s : Int} {k : Nat} {P : System75.Positions} {i : Nat} (h : i < k) :
+  (Rebuild77.rebuild s k P)[i]? = some (Rebuild77.decode s P i)
+'Lock100.atIndex' depends on axioms: [propext]
+Lock100.unique {s : Int} {r k : Nat} {P : System75.Positions} {d : Chart99.MapData} (cfg : Chart99.Context s r k P d)
+  {i j t : Nat} (l : i < j) (m : j < k) (v : t < 12) : ¬Poly.pairOK (Rebuild77.decode s P i) (Rebuild77.decode s P j) t
+'Lock100.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lock100.collision {s : Int} {r k : Nat} {P : System75.Positions} {d : Chart99.MapData} (cfg : Chart99.Context s r k P d)
+  {a : Lock100.Double} (h : Lock100.pins (List.map Prod.fst P) r k d a.D a.targets = true)
+  (t : Lock100.twins (List.map Prod.fst P) k d a = true) : False
+'Lock100.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lock100.rejected {s : Int} {r k : Nat} {d : Chart99.MapData} {X : Search74.Table} {a : Lock100.Double} (z : 0 < s)
+  (e : Lock100.verify X r k d a = true) : ¬Rebuild77.Possible s r k X
+'Lock100.rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+Case101.twin {a : Case101.Input} {l : Chart99.Tape} (e : Case101.fromTwin a l = true) : Case101.excludes a
+'Case101.twin' depends on axioms: [propext, Classical.choice, Quot.sound]
+Case101.cut {a : Case101.Input} {l : Chart99.Tape} (e : Case101.fromCut a l = true) : Case101.excludes a
+'Case101.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+Case101.closedCons {a : Case101.Input} {l : List Case101.Input} (u : Case101.excludes a) (v : Case101.closed l) :
+  Case101.closed (a :: l)
+'Case101.closedCons' depends on axioms: [propext, Classical.choice, Quot.sound]
+Case101.ruled {l : List Case101.Input} {k r : Nat} {X : Search74.Table} (e : Case101.closed l)
+  (t : Case101.listed l k r X = true) {s : Int} (h : 0 < s) : ¬Rebuild77.Possible s r k X
+'Case101.ruled' depends on axioms: [propext, Classical.choice, Quot.sound]
+Local102.ready {A : Local102.Store} (a : Local102.good A = true) : Chart99.Checked (Local102.lookup A)
+'Local102.ready' depends on axioms: [propext, Quot.sound]
+Local102.sound {a : Case101.Input} {l : Chart99.Tape} {A : Local102.Store} (h : Local102.test a l A = true) :
+  Case101.excludes a
+'Local102.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unary103.pick (c : Unary103.Core) (a b : List (List Int)) :
+  Sparse97.fetch (Unary103.extend c a b).P a.length = Sparse97.quad (List.range c.size) c.row
+'Unary103.pick' depends on axioms: [propext]
+Unary103.keep (c : Unary103.Core) (a b : List (List Int)) :
+  Sparse97.chain (Unary103.extend c a b).P (Unary103.extend c a b).steps = [Sparse97.quad (List.range c.size) c.row]
+'Unary103.keep' depends on axioms: [propext]
+Unary103.invariant (c : Unary103.Core) (a b : List (List Int)) :
+  (Unary103.extend c a b).accept = (Unary103.extend c [] []).accept
+'Unary103.invariant' depends on axioms: [propext]
+Unary103.block {c : Unary103.Core} (h : (Unary103.extend c [] []).accept = true) (l : List Unary103.Slot) :
+  Unary103.Valid (List.map (Unary103.pack c) l)
+'Unary103.block' depends on axioms: [propext, Quot.sound]
+Unary103.append {x y : Unary103.Cases} (a : Unary103.Valid x) (b : Unary103.Valid y) : Unary103.Valid (x ++ y)
+'Unary103.append' depends on axioms: [propext]
+Unary103.one {r : Nat × Chart99.Tape} (a : Local102.good [r] = true) : Unary103.Valid [Unary103.unpackOne r]
+'Unary103.one' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows0.family0 :
+  Unary103.Valid (List.map (Unary103.pack Unary103.UnaryRows0.core0) Unary103.UnaryRows0.slots0)
+'Unary103.UnaryRows0.family0' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows0.family4 :
+  Unary103.Valid (List.map (Unary103.pack Unary103.UnaryRows0.core4) Unary103.UnaryRows0.slots4)
+'Unary103.UnaryRows0.family4' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows0.family8 :
+  Unary103.Valid (List.map (Unary103.pack Unary103.UnaryRows0.core8) Unary103.UnaryRows0.slots8)
+'Unary103.UnaryRows0.family8' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows0.family12 :
+  Unary103.Valid (List.map (Unary103.pack Unary103.UnaryRows0.core12) Unary103.UnaryRows0.slots12)
+'Unary103.UnaryRows0.family12' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows0.family16 :
+  Unary103.Valid (List.map (Unary103.pack Unary103.UnaryRows0.core16) Unary103.UnaryRows0.slots16)
+'Unary103.UnaryRows0.family16' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows0.family20 :
+  Unary103.Valid (List.map (Unary103.pack Unary103.UnaryRows0.core20) Unary103.UnaryRows0.slots20)
+'Unary103.UnaryRows0.family20' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows0.family24 :
+  Unary103.Valid (List.map (Unary103.pack Unary103.UnaryRows0.core24) Unary103.UnaryRows0.slots24)
+'Unary103.UnaryRows0.family24' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows0.family28 :
+  Unary103.Valid (List.map (Unary103.pack Unary103.UnaryRows0.core28) Unary103.UnaryRows0.slots28)
+'Unary103.UnaryRows0.family28' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows0.verified : Unary103.Valid Unary103.UnaryRows0.records
+'Unary103.UnaryRows0.verified' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows0.count : List.length Unary103.UnaryRows0.records = 562
+'Unary103.UnaryRows0.count' does not depend on any axioms
+Unary103.UnaryRows1.family1 :
+  Unary103.Valid (List.map (Unary103.pack Unary103.UnaryRows1.core1) Unary103.UnaryRows1.slots1)
+'Unary103.UnaryRows1.family1' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows1.family5 :
+  Unary103.Valid (List.map (Unary103.pack Unary103.UnaryRows1.core5) Unary103.UnaryRows1.slots5)
+'Unary103.UnaryRows1.family5' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows1.family9 :
+  Unary103.Valid (List.map (Unary103.pack Unary103.UnaryRows1.core9) Unary103.UnaryRows1.slots9)
+'Unary103.UnaryRows1.family9' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows1.family13 :
+  Unary103.Valid (List.map (Unary103.pack Unary103.UnaryRows1.core13) Unary103.UnaryRows1.slots13)
+'Unary103.UnaryRows1.family13' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows1.family17 :
+  Unary103.Valid (List.map (Unary103.pack Unary103.UnaryRows1.core17) Unary103.UnaryRows1.slots17)
+'Unary103.UnaryRows1.family17' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows1.family21 :
+  Unary103.Valid (List.map (Unary103.pack Unary103.UnaryRows1.core21) Unary103.UnaryRows1.slots21)
+'Unary103.UnaryRows1.family21' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows1.family25 :
+  Unary103.Valid (List.map (Unary103.pack Unary103.UnaryRows1.core25) Unary103.UnaryRows1.slots25)
+'Unary103.UnaryRows1.family25' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows1.family29 :
+  Unary103.Valid (List.map (Unary103.pack Unary103.UnaryRows1.core29) Unary103.UnaryRows1.slots29)
+'Unary103.UnaryRows1.family29' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows1.verified : Unary103.Valid Unary103.UnaryRows1.records
+'Unary103.UnaryRows1.verified' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows1.count : List.length Unary103.UnaryRows1.records = 209
+'Unary103.UnaryRows1.count' does not depend on any axioms
+Unary103.UnaryRows2.family2 :
+  Unary103.Valid (List.map (Unary103.pack Unary103.UnaryRows2.core2) Unary103.UnaryRows2.slots2)
+'Unary103.UnaryRows2.family2' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows2.family6 :
+  Unary103.Valid (List.map (Unary103.pack Unary103.UnaryRows2.core6) Unary103.UnaryRows2.slots6)
+'Unary103.UnaryRows2.family6' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows2.family10 :
+  Unary103.Valid (List.map (Unary103.pack Unary103.UnaryRows2.core10) Unary103.UnaryRows2.slots10)
+'Unary103.UnaryRows2.family10' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows2.family14 :
+  Unary103.Valid (List.map (Unary103.pack Unary103.UnaryRows2.core14) Unary103.UnaryRows2.slots14)
+'Unary103.UnaryRows2.family14' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows2.family18 :
+  Unary103.Valid (List.map (Unary103.pack Unary103.UnaryRows2.core18) Unary103.UnaryRows2.slots18)
+'Unary103.UnaryRows2.family18' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows2.family22 :
+  Unary103.Valid (List.map (Unary103.pack Unary103.UnaryRows2.core22) Unary103.UnaryRows2.slots22)
+'Unary103.UnaryRows2.family22' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows2.family26 :
+  Unary103.Valid (List.map (Unary103.pack Unary103.UnaryRows2.core26) Unary103.UnaryRows2.slots26)
+'Unary103.UnaryRows2.family26' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows2.family30 :
+  Unary103.Valid (List.map (Unary103.pack Unary103.UnaryRows2.core30) Unary103.UnaryRows2.slots30)
+'Unary103.UnaryRows2.family30' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows2.verified : Unary103.Valid Unary103.UnaryRows2.records
+'Unary103.UnaryRows2.verified' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows2.count : List.length Unary103.UnaryRows2.records = 120
+'Unary103.UnaryRows2.count' does not depend on any axioms
+Unary103.UnaryRows3.family3 :
+  Unary103.Valid (List.map (Unary103.pack Unary103.UnaryRows3.core3) Unary103.UnaryRows3.slots3)
+'Unary103.UnaryRows3.family3' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows3.family7 :
+  Unary103.Valid (List.map (Unary103.pack Unary103.UnaryRows3.core7) Unary103.UnaryRows3.slots7)
+'Unary103.UnaryRows3.family7' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows3.family11 :
+  Unary103.Valid (List.map (Unary103.pack Unary103.UnaryRows3.core11) Unary103.UnaryRows3.slots11)
+'Unary103.UnaryRows3.family11' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows3.family15 :
+  Unary103.Valid (List.map (Unary103.pack Unary103.UnaryRows3.core15) Unary103.UnaryRows3.slots15)
+'Unary103.UnaryRows3.family15' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows3.family19 :
+  Unary103.Valid (List.map (Unary103.pack Unary103.UnaryRows3.core19) Unary103.UnaryRows3.slots19)
+'Unary103.UnaryRows3.family19' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows3.family23 :
+  Unary103.Valid (List.map (Unary103.pack Unary103.UnaryRows3.core23) Unary103.UnaryRows3.slots23)
+'Unary103.UnaryRows3.family23' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows3.family27 :
+  Unary103.Valid (List.map (Unary103.pack Unary103.UnaryRows3.core27) Unary103.UnaryRows3.slots27)
+'Unary103.UnaryRows3.family27' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows3.verified : Unary103.Valid Unary103.UnaryRows3.records
+'Unary103.UnaryRows3.verified' depends on axioms: [propext, Quot.sound]
+Unary103.UnaryRows3.count : List.length Unary103.UnaryRows3.records = 105
+'Unary103.UnaryRows3.count' does not depend on any axioms
+Unary103.Elim00.verified : Local102.good [Unary103.Elim00.record] = true
+'Unary103.Elim00.verified' depends on axioms: [propext]
+Unary103.Elim01.verified : Local102.good [Unary103.Elim01.record] = true
+'Unary103.Elim01.verified' depends on axioms: [propext]
+Unary103.Elim02.verified : Local102.good [Unary103.Elim02.record] = true
+'Unary103.Elim02.verified' depends on axioms: [propext]
+Unary103.Elim03.verified : Local102.good [Unary103.Elim03.record] = true
+'Unary103.Elim03.verified' depends on axioms: [propext]
+Unary103.Elim04.verified : Local102.good [Unary103.Elim04.record] = true
+'Unary103.Elim04.verified' depends on axioms: [propext]
+Unary103.Elim05.verified : Local102.good [Unary103.Elim05.record] = true
+'Unary103.Elim05.verified' depends on axioms: [propext]
+Unary103.Elim06.verified : Local102.good [Unary103.Elim06.record] = true
+'Unary103.Elim06.verified' depends on axioms: [propext]
+Unary103.Elim07.verified : Local102.good [Unary103.Elim07.record] = true
+'Unary103.Elim07.verified' depends on axioms: [propext]
+Unary103.Elim08.verified : Local102.good [Unary103.Elim08.record] = true
+'Unary103.Elim08.verified' depends on axioms: [propext]
+Unary103.allExtra : Unary103.Valid Unary103.exceptions
+'Unary103.allExtra' depends on axioms: [propext, Quot.sound]
+Unary103.size : List.length Unary103.records = 1005
+'Unary103.size' depends on axioms: [propext]
+Unary103.verified : Unary103.Valid Unary103.records
+'Unary103.verified' depends on axioms: [propext, Quot.sound]
+Unary103.result {q : Nat × Option Sparse97.Entry} (h : q ∈ Unary103.records) :
+  ∃ e, q.snd = some e ∧ e.accept = true ∧ ∀ (x : Sparse97.Point), ¬Sparse97.Solution e x
+'Unary103.result' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unary103.uniqueKeys {n : Nat} {l : List Nat} (h : Unary103.separate n l = true) : l.Nodup
+'Unary103.uniqueKeys' depends on axioms: [propext, Quot.sound]
+Unary103.distinct : Unary103.keys.Nodup
+'Unary103.distinct' depends on axioms: [propext, Quot.sound]
+Check102.bankSafe {E : Array Sparse97.Entry} (a : Check102.goodBank E = true) : Chart99.Checked (Check102.bank E)
+'Check102.bankSafe' depends on axioms: [propext, Quot.sound]
+Check102.itemSafe {B : Chart99.DB} {S : List Search74.Table} {A : List Case101.Input} {z : Batch79.Disk}
+  {X : Search74.Table} (b : Chart99.Checked B) (c : Case101.closed A) (n : ¬X ∈ S) {p : Check102.Ticket}
+  (h : Check102.single B S A z X p = true) : Check102.Ruled z X
+'Check102.itemSafe' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check102.rowSafe {B : Chart99.DB} {S : List Search74.Table} {A : List Case101.Input} {z : Batch79.Disk}
+  {X : Search74.Table} (b : Chart99.Checked B) (c : Case101.closed A) {xs : List Search74.Table}
+  {ps : List Check102.Ticket} (h : Check102.rowsOK B S A z xs ps = true) (m : X ∈ xs) (n : ¬X ∈ S) : Check102.Ruled z X
+'Check102.rowSafe' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check102.catalogSafe {B : Chart99.DB} {S : List Search74.Table} {A : List Case101.Input} {z : Batch79.Disk}
+  {X : Search74.Table} (b : Chart99.Checked B) (c : Case101.closed A) {D : List Batch79.Disk}
+  {ps : List (List Check102.Ticket)} (h : Check102.catalogOK B S A D ps = true) (m : z ∈ D) (x : X ∈ Batch79.entire z)
+  (n : ¬X ∈ S) : Check102.Ruled z X
+'Check102.catalogSafe' depends on axioms: [propext, Classical.choice, Quot.sound]
+Local102.ChartProof00.verified : Case101.excludes Local102.ChartProof00.item
+'Local102.ChartProof00.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Local102.ChartProof01.verified : Case101.excludes Local102.ChartProof01.item
+'Local102.ChartProof01.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Local102.ChartProof02.verified : Case101.excludes Local102.ChartProof02.item
+'Local102.ChartProof02.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Local102.ChartProof03.verified : Case101.excludes Local102.ChartProof03.item
+'Local102.ChartProof03.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Local102.ChartProof04.verified : Case101.excludes Local102.ChartProof04.item
+'Local102.ChartProof04.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Local102.ChartProof05.verified : Case101.excludes Local102.ChartProof05.item
+'Local102.ChartProof05.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Local102.ChartProof06.verified : Case101.excludes Local102.ChartProof06.item
+'Local102.ChartProof06.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Local102.ChartProof07.verified : Case101.excludes Local102.ChartProof07.item
+'Local102.ChartProof07.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Local102.ChartProof08.verified : Case101.excludes Local102.ChartProof08.item
+'Local102.ChartProof08.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Batch101.Strict00.verified : Case101.excludes Batch101.Strict00.item
+'Batch101.Strict00.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Batch101.Strict01.verified : Case101.excludes Batch101.Strict01.item
+'Batch101.Strict01.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Batch101.Strict02.verified : Case101.excludes Batch101.Strict02.item
+'Batch101.Strict02.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Batch101.Strict03.verified : Case101.excludes Batch101.Strict03.item
+'Batch101.Strict03.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Batch101.Strict04.verified : Case101.excludes Batch101.Strict04.item
+'Batch101.Strict04.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Batch101.Strict05.verified : Case101.excludes Batch101.Strict05.item
+'Batch101.Strict05.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Batch101.Strict06.verified : Case101.excludes Batch101.Strict06.item
+'Batch101.Strict06.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Batch101.Strict07.verified : Case101.excludes Batch101.Strict07.item
+'Batch101.Strict07.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Batch101.Strict08.verified : Case101.excludes Batch101.Strict08.item
+'Batch101.Strict08.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Batch101.Strict09.verified : Case101.excludes Batch101.Strict09.item
+'Batch101.Strict09.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Batch101.Strict10.verified : Case101.excludes Batch101.Strict10.item
+'Batch101.Strict10.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Batch101.Strict11.verified : Case101.excludes Batch101.Strict11.item
+'Batch101.Strict11.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Batch101.Strict12.verified : Case101.excludes Batch101.Strict12.item
+'Batch101.Strict12.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Batch101.Strict13.verified : Case101.excludes Batch101.Strict13.item
+'Batch101.Strict13.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Batch101.Strict14.verified : Case101.excludes Batch101.Strict14.item
+'Batch101.Strict14.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Batch101.Strict15.verified : Case101.excludes Batch101.Strict15.item
+'Batch101.Strict15.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Batch101.Strict16.verified : Case101.excludes Batch101.Strict16.item
+'Batch101.Strict16.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Batch101.Strict17.verified : Case101.excludes Batch101.Strict17.item
+'Batch101.Strict17.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Batch101.Strict18.verified : Case101.excludes Batch101.Strict18.item
+'Batch101.Strict18.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Batch101.Strict19.verified : Case101.excludes Batch101.Strict19.item
+'Batch101.Strict19.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Batch101.Strict20.verified : Case101.excludes Batch101.Strict20.item
+'Batch101.Strict20.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Batch101.Strict21.verified : Case101.excludes Batch101.Strict21.item
+'Batch101.Strict21.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Batch101.Strict22.verified : Case101.excludes Batch101.Strict22.item
+'Batch101.Strict22.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Batch101.Strict23.verified : Case101.excludes Batch101.Strict23.item
+'Batch101.Strict23.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Batch101.Strict24.verified : Case101.excludes Batch101.Strict24.item
+'Batch101.Strict24.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Batch101.Strict25.verified : Case101.excludes Batch101.Strict25.item
+'Batch101.Strict25.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Batch101.count : Batch101.records.length = 26
+'Batch101.count' does not depend on any axioms
+Batch101.distinct : (List.map Case101.Input.X Batch101.records).Nodup
+'Batch101.distinct' does not depend on any axioms
+Batch101.all : Case101.closed Batch101.records
+'Batch101.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Local102.tested : Case101.closed Local102.sample
+'Local102.tested' depends on axioms: [propext, Classical.choice, Quot.sound]
+Local102.total : Local102.known.length = 35
+'Local102.total' does not depend on any axioms
+Local102.distinct : (List.map Case101.Input.X Local102.known).Nodup
+'Local102.distinct' does not depend on any axioms
+Local102.proved : Case101.closed Local102.known
+'Local102.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check102.small {k : Nat} {D : List Batch79.Disk} {V : List Motion94.Witness} {B : Chart99.DB} (b : Chart99.Checked B)
+  (a : Check102.Blocks B D V) : Checks96.SmallTask k D V
+'Check102.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check102.seven {B : Chart99.DB} (b : Chart99.Checked B) (v : Check102.Seven B) : ¬Poly.Attainable 7
+'Check102.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check102.eight {B : Chart99.DB} (b : Chart99.Checked B) (v : Check102.Eight B) : ¬Poly.Attainable 8
+'Check102.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check102.blocksOfAll {D : List Batch79.Disk} {V : List Motion94.Witness} {B : Chart99.DB}
+  {L : List (List Check102.Ticket)}
+  (u : Check102.catalogOK B (List.map Motion94.Witness.X V) Batch101.records D L = true) : Check102.Blocks B D V
+'Check102.blocksOfAll' depends on axioms: [propext]
+Check102.minimum {B : Chart99.DB} (b : Chart99.Checked B) (s : Check102.Seven B) (t : Check102.Eight B) :
+  (∀ (k : Nat), Poly.Attainable k → 9 ≤ k) ∧
+    Poly.Attainable 9 ∧
+      ∀ (j : Int), 0 < j → (∃ ps, Poly.Dissection (4788 * j) 9 ps) ∧ ∃ ps, Poly.Dissection (504 * j) 9 ps
+'Check102.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check102.fromBoolean {E : Array Sparse97.Entry} {P Q : List (List Check102.Ticket)} (h : Check102.Final E P Q = true) :
+  (∀ (k : Nat), Poly.Attainable k → 9 ≤ k) ∧ Poly.Attainable 9
+'Check102.fromBoolean' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check102.pointwise {k : Nat} {D : List Batch79.Disk} {V : List Motion94.Witness} {B : Chart99.DB}
+  (b : Chart99.Checked B) (a : Check102.Left B D V) : Checks96.SmallTask k D V
+'Check102.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check102.reduced {B : Chart99.DB} (b : Chart99.Checked B) (a : Check102.Left B Mirror95.basis7 Stabilizer7.cases)
+  (c : Check102.Left B Mirror95.basis8 Stabilizer8.cases) : (∀ (k : Nat), Poly.Attainable k → 9 ≤ k) ∧ Poly.Attainable 9
+'Check102.reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unary103.checked {B : Chart99.DB} (h : Unary103.Other B) : Chart99.Checked B
+'Unary103.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unary103.seven {B : Chart99.DB} (h : Unary103.Other B) (s : Check102.Seven B) : ¬Poly.Attainable 7
+'Unary103.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unary103.eight {B : Chart99.DB} (h : Unary103.Other B) (t : Check102.Eight B) : ¬Poly.Attainable 8
+'Unary103.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unary103.minimum {B : Chart99.DB} (h : Unary103.Other B) (s : Check102.Seven B) (t : Check102.Eight B) :
+  (∀ (k : Nat), Poly.Attainable k → 9 ≤ k) ∧
+    Poly.Attainable 9 ∧
+      ∀ (j : Int), 0 < j → (∃ ps, Poly.Dissection (4788 * j) 9 ps) ∧ ∃ ps, Poly.Dissection (504 * j) 9 ps
+'Unary103.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unary103.pointwise {B : Chart99.DB} (h : Unary103.Other B) (s : Check102.Left B Mirror95.basis7 Stabilizer7.cases)
+  (t : Check102.Left B Mirror95.basis8 Stabilizer8.cases) : (∀ (k : Nat), Poly.Attainable k → 9 ≤ k) ∧ Poly.Attainable 9
+'Unary103.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]

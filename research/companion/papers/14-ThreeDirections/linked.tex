@@ -1,0 +1,72 @@
+\head{8\quad Beyond recursion\enspace /\enspace two linked junctions}
+Join two interior points by a grid segment. At each endpoint let the two remaining rays at $120^\circ$ to that segment continue to the boundary. This gives four regions, yet neither of the junctions is a full Y in its parent.
+
+\key{Theorem 5.} For any prime $p\ge11$ and $2\le m<p/3$, such a compatible layout of $R_m$ must have its connector parallel to the long side, at half the short dimension. The two regions along that segment are congruent trapezoids. If they are both subdivided recursively into tiles of area $A$, one tile from each must be congruent. The other two regions may be subdivided arbitrarily.
+
+\art{.96}{junctions}
+\captext{A compatible example at $p=71$, $m=7$. Left, the four weights. Right, a strip has been removed from each middle trapezoid. The coloured tiles are congruent. The outer regions are left unchanged. Here the half-turn relating the trapezoids is about the midpoint of their shared edge.}
+
+\key{Diagonal connector.} Here is the two-junction case of the zigzag argument of [3]. Use width $1$ and height $h=mA$. Place the lower point at $(x_0,t_0)$ and the upper at $(x_1,h-t_1)$, with $x_0>x_1$. Then $h=t_0+t_1+x_0-x_1$. At the bottom the right box has area $(1-x_0)t_0=bA$. At the top the left box has area $x_1t_1=b'A$. If $k$ is the sum of the two lower weights, the areas give
+\[
+ \begin{aligned}
+ \Delta &=x_0^2-x_1^2=2kA-2t_0,\\
+ \Delta'&=(1-x_1)^2-(1-x_0)^2=2(m-k)A-2t_1.
+ \end{aligned}
+\]
+Call a rational number with negative valuation at a prime $q$ a number with a pole there. At any pole of $x_0$, the box equation makes $t_0$ integral at $q$ since $A$ has at most a simple pole. Thus $\Delta$ has at most a simple pole, forcing $x_1$ to have a pole of the same order. The converse follows by the top equation. Consequently $p\Delta,p\Delta'$ are integers. Since $0<\Delta<1$, both abscissae have poles at $p$. Now $2pt_0$ is an integer and $t_0$ is integral at $p$, so $2t_0$ is integral. Likewise $2t_1$ is integral, contradicting $h<1$.
+
+\key{Side-parallel connector.} Order the dimensions as width $w$, height $h$ so that the connector runs from $(s,t)$ to $(w-r,t)$. Thus $s,r>0$, $s+r<w$, $0<t<h$ and $wh=mA$. The left junction sends rays down and up-left, the right one up and down-right. Write $a,b$ for the outer left and right weights and $c,e$ for the lower and upper weights. The sloping rays may hit the vertical sides or the horizontal sides. “Horizontal” and “vertical” below refer to coordinates in the oblique basis. A ray through a corner may be included in either corresponding case.
+
+\vfill
+\captext{Consequence for Theorem 1. In either arm one can also allow this four-region step as its first move, with arbitrary refinements of the two outer regions and recursive refinements of the two middle ones. Each arm using it is imperfect. The proof of §1 still applies, with the original recursion in the remainder.}
+\newpage
+\head{9\quad Where the sloping rays end}
+\key{Both hit vertical sides.} Suppose $s\le h-t$ and $r\le t$. With $T=2t$, direct area calculations give
+\[
+ s(s+T)=2aA,\quad r(r+2h-T)=2bA,\quad
+ s^2-r^2=2(a+c)A-wT.\tag{4}
+\]
+Indeed the lower region has area $(w-s)t-r^2/2$. Write $S=s+r$.
+
+At a prime $q\ne p$, if $s$ has a pole of order $d$, then $T$ has the same pole and $s+T$ has valuation at least $d+\nu_q(2)$. The difference of squares in (4) has valuation at least $-d$, so $r$ must have a pole of order $d$ too. The same argument starts with $r$ by a half-turn. Thus $S$ is integral away from $p$, and at such common poles
+\[
+ \nu_q(S+2h)\ge d+\nu_q(2).\tag{5}
+\]
+
+At $p$, both $T$ and $2h-T$ must have poles. Otherwise one of the first two products in (4) could only be integral or have a pole of even order. If $T$ has pole order $d>1$, then $2h-T$ has that same order. Each of $s,r$ has valuation $-d$ or $d-1$. The last equation has pole order $d$ or $d+1$, less than $2d$, forcing both to have poles. In that event
+\[
+ s^2=T^2+O_p(-1),\qquad r^2=(2h-T)^2+O_p(-1),
+\]
+where $O_p(-1)$ has valuation at least $-1$. Indeed the first product in (4) gives $\nu_p(s+T)=d-1$, and similarly for $r$. Hence $(w+4h)T=4h^2+O_p(-1)$. This is impossible since $w+4h$ has a simple pole and $4h^2$ has pole order at most two. Thus $T$ and $2h-T$ have only simple poles, and $s,r$ are units or have simple poles.
+
+If $w=mA$, the last equation in (4) has pole order two. Both $s,r$ cannot have poles, by the same estimate $(w+4h)T=4h^2+O_p(-1)$ with $h=1$. Say only $s$ does, by a half-turn. Reducing (4) after multiplying by $p^2$ gives $ps\equiv-pT\equiv pw\pmod p$. Then $pS$ is an integer congruent to $pw$ but $0<pS<pw<p$, impossible.
+
+If $w=1$, both $s,r$ must have poles at $p$. A single pole contradicts the last equation, and no poles would make $S$ an integer in $(0,1)$. Thus $S+2h$ is integral at $p$ by the products in (4), hence is an integer in $(0,3)$. Inequality (5) now excludes all other poles of $s,r$. It follows that $s+T$ and $r+2h-T$ are integers, using (4) at $p$ and $w=1$ in the last equation elsewhere. Each lies strictly between zero and two, hence both equal one. Then $2=S+2h=2(a+b+m)A$, impossible modulo three.
+\newpage
+\head{10\quad The only surviving position}
+\key{Mixed ends.} By a half-turn assume $s\le h-t$ and $r\ge t$. Now
+\[
+ aA=st+s^2/2,\qquad bA=rh-t^2/2,\qquad cA=(w-s-r)t+t^2/2.
+\]
+Let $x=t/h$, $d=h^2/(2A)=D/E$ reduced, and $F=(m-b)x-c+dx^2(1-x)$. Substitution gives $F=xsh/A$ and
+\[
+ F(F+4dx^2)=4ad x^2.\tag{6}
+\]
+For $x=l/v$ reduced we have $v^2\mid D$. In fact after multiplying each factor on the left by $Ev^3$, they become
+\[
+ E((m-b)l-cv)v^2+Dl^2(\alpha v-l),\qquad \alpha=1,5,
+\]
+with product $4aDEl^2v^4$. If $\nu_q(D)<2\nu_q(v)$, each factor has valuation $\nu_q(D)$, contradicting the product. For $h=1$, $D=p$ is squarefree, impossible. For $h=mA$, $D\mid3m^2$ gives $v\mid m$, so $t=3j/p$ for an integer $0<j<m$. The first area equation gives integrality of $s$ away from $p$. Since $0<s<1$, it has a pole at $p$, necessarily simple as $t$ has a simple pole. Hence $s+2t$ is an integer in $(0,2)$, equal to one. This forces $p=6(a+j)$, impossible.
+
+\key{Both hit horizontal sides.} Here $s\ge h-t$, $r\ge t$, so $w>h$ and $h=mA$. The two outer areas are $aA=sh-(h-t)^2/2$ and $bA=rh-t^2/2$. Substituting in $cA=(w-s-r)t+t^2/2$ gives
+\[
+ c=(m-a-b)x+\frac{3m^2}{2p}x(1-x)(2x-1).
+\]
+For $x=l/v$ reduced, $v^2\mid3m^2(2l-v)$, so $v\mid2m$. Reducing modulo $p$ gives $p\mid l(v-l)(2l-v)$, hence $x=1/2$. Conversely, take $s=a/m+h/8$, $r=b/m+h/8$. Whenever $s,r\ge h/2$, $s+r<1$ and $c=e=(m-a-b)/2$ is a positive integer, this produces the claimed layout.
+
+\key{Why refinement still repeats a shape.} Each middle trapezoid has height $mA/2$ and weight $n\le m/2$. For even $m$ use Lemma 3 with $m/2$. For odd $m$ the following changes prove the same lemma. In the base test replace $(n,i)$ by $(4n,4i)$. Then $-3m<v<2m$ and $3m^2\mid16n^2-v^2$. Thus $(16n^2-v^2)/m^2$ is one of $-6,-3,0,3$. Only zero is possible modulo eight for odd $m$, again excluding a split.
+
+For the first Y case $d=3m^2/(8p)$ gives $s=3v/(2p)$ with $0<v<m$ and the same contradiction modulo $p$. In (1) double the scaling of $s,q$ and replace $(n,i,j)$ by $(4n,4i,4j)$. Both $U,V$ still lie in $(0,3m^2)$, with $C=8pn+3m^2$. The new right sides are $24ipm^2,24jpm^2$. The same bounds and divisibility arguments apply through $Y=2m^2$, $L=12j$. Thus $(6pj-m^2)(8n-6j)=24im^2$. Since $m$ is odd, $m^2\mid3j(4n-3j)$, a positive number at most $4n^2<m^2$. Following the two trapezoids to weight one now gives the forced pair.\fin
+
+\vfill
+\captext{As a check on the converse, \texttt{linked.py} verifies the four polygon areas and the half-turn for all $14{,}495$ parameter choices with $a\le b$ through $p=199$. The classification itself is proved above for every prime $p\ge11$.}

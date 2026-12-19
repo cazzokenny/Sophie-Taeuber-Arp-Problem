@@ -1,0 +1,313 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[left=23mm,right=23mm,top=24mm,bottom=23mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor,fancyhdr,tikz}
+\usepackage[T1]{fontenc}
+\usepackage[expansion=false]{microtype}
+\usepackage[bookmarks=false,hidelinks]{hyperref}
+\hypersetup{pdftitle={From a dissection to a numbered search},pdfauthor={Hexagon Studies, private supplement}}
+\definecolor{fog}{HTML}{D6E5E4}\definecolor{clay}{HTML}{EB9D59}
+\definecolor{sand}{HTML}{F7E6C6}\definecolor{leaf}{HTML}{5AB887}
+\definecolor{water}{HTML}{5DA8E0}
+\definecolor{ink}{HTML}{183346}\definecolor{sea}{HTML}{006A61}
+\definecolor{warn}{HTML}{964A1F}\definecolor{shade}{HTML}{ECF5F1}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{sea} HEXAGON STUDIES \quad / \quad STUDIES 01 + 02}
+\fancyhead[R]{\small\sffamily\color{ink} SUPPLEMENT \quad / \quad 19 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{warn} Private review \quad / \quad 2614-module edition}
+\fancyfoot[R]{\small\sffamily\bfseries\color{sea}\thepage\quad / \quad 12}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}\linespread{1.15}
+\newcommand{\head}[1]{\par{\Large\sffamily\bfseries\color{ink}#1\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\large\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\R}{\mathbb Z_{(p)}}
+\newcommand{\dx}{d_x}\newcommand{\dz}{d_z}
+\newcommand{\entry}[1]{\par\vfill{\color{sea}\hrule}\vspace{4pt}{\footnotesize\sffamily\color{sea} Lean 4.28.0 \quad #1\par}}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\newcommand{\boxx}{\mathcal{R}}
+\newcommand{\cf}[1]{{\color{sea}\bfseries #1}}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\raggedbottom
+\begin{document}
+\color{ink}
+\head{From a dissection to a numbered search}
+{\large\sffamily\color{sea}Completeness for seven, eight and nine tiles}\par
+\medskip
+A regular hexagon of positive integral side $s$ is cut into $k$ convex lattice polygons with edges in the three grid directions. The tiles have equal area and no two are congruent. Areas count elementary triangles. This supplement treats $7\leq k\leq9$.
+
+\sub{Main implication}
+For every such dissection there is a numbered disk in the output of \id{Polygon72.candidates}. Choose any order of its junctions and any directed edge to fix the initial direction. The output of \id{Search74.fast} contains a table obtained from that same dissection. In the chosen frame there are integer coordinates that pass the segment, boundary, area and repetition tests. The decoder recovers all the original tiles up to one global isometry and one permutation.
+
+\begin{center}
+\begin{tikzpicture}[font=\small\sffamily, every node/.style={align=center}]
+\foreach \x/\t/\s in {0/Dissection/tiles,3.87/Disk/face words,7.74/Directions/angles,11.61/Positions/coordinates}{
+\fill[shade] (\x,0) rectangle +(3.25,1.40);
+\node[text=ink] at (\x+1.625,.90) {\bfseries \t};
+\node[text=sea] at (\x+1.625,.43) {\s};}
+\foreach \x in {3.29,7.16,11.03} \draw[->,very thick,sea] (\x,.70)--+(.53,0);
+\end{tikzpicture}
+\end{center}
+
+\sub{Scope}
+The proof covers a labelled search before reducing by automorphisms. It uses the previous connectivity and face theorems, including the exclusion of disconnected configurations. It does not assume that the geometric input has one of the disk types found by a program.
+
+The outstanding problem is arithmetic. One must exclude all feasible tables for seven and eight tiles. For nine tiles at side at most 504, it suffices to force a match with the terminal records. Checking all 42 supplied records proves a different implication, discussed on page 10.
+
+\entry{Rebuild77.actual \quad Search74.exhaustive \quad System75.systems}
+\newpage
+\head{1 \quad A boundary cut without a drawing}
+Orient every triangular face of the augmented dual consistently. Vertices represent tiles. A directed interior side occurs once in each direction. The exterior boundary has one occurrence in its prescribed direction. These properties follow from the face construction in the previous supplement.
+
+\sub{Filling integer circulations}
+Let $I(p,q)$ be an integer on directed edges with
+\[
+ I(p,q)=-I(q,p),\qquad \sum_q I(p,q)=0.
+\]
+The key fact is that $I$ is a sum of oriented triangle boundaries with integer coefficients. To see this, pick a triangle with an exposed side $(a,b)$ and subtract $I(a,b)$ times its oriented boundary. The new current vanishes on that side. Remove the side and the triangle. The other two sides provide a detour, preserving connectivity.
+
+Repeat until no triangles remain. The free-side property of the underlying complex supplies an exposed side for every nonempty subfamily. The final connected graph on $k$ vertices has $k-1$ edges. A circulation on it vanishes. Indeed a nonzero value would have to cross a cut whose only edge is that edge, whereas summing the vertex equations on one side of the cut gives zero. Undoing the eliminations gives the desired coefficients.
+
+\sub{Why the coefficients help}
+Across a directed side the difference of the coefficients on its two sides is the prescribed current, with the missing exterior coefficient taken as zero. In particular the coefficients agree across any side on which the current vanishes. Restriction of the filling property after a rooted deletion is proved explicitly.
+
+This argument uses incidence and connectivity throughout. It supplies the separation step for the boundary recursion without assuming an embedding theorem for the auxiliary graph.
+
+\entry{Disk71.spineVanish \quad Disk71.fillAux \quad Disk71.surfaceFull}
+\newpage
+\head{2 \quad Peeling a rooted triangle}
+Write $r$ for the number of outer tiles and $g=k-r$ for the number of inner tiles. Start at the directed side $(r-1,0)$. Peeling its incident triangle leaves two possibilities for the third vertex.
+
+\begin{center}
+\begin{tikzpicture}[scale=.87,font=\sffamily\small]
+\begin{scope}
+\coordinate (a) at (0,0);\coordinate (b) at (5.7,0);\coordinate (x) at (2.85,1.55);
+\fill[shade] (a)--(b)--(6.2,2.2)--(3.9,3.35)--(1.8,3.35)--(-.5,2.2)--cycle;
+\draw[sea,thick] (a)--(-.5,2.2)--(1.8,3.35)--(3.9,3.35)--(6.2,2.2)--(b);
+\filldraw[fill=sand,draw=warn,thick] (a)--(b)--(x)--cycle;
+\node[above] at (x) {$x$};
+\foreach \p/\t in {a/$0$,b/$r-1$}{\node[below] at (\p) {\t};}
+\node[below,text=sea] at (2.85,-.63) {New boundary vertex};
+\end{scope}
+\begin{scope}[xshift=9cm]
+\coordinate (a) at (0,0);\coordinate (b) at (5.7,0);\coordinate (x) at (2.85,3.35);
+\filldraw[fill=shade,draw=sea,thick] (a)--(-.5,2.2)--(1.2,3.35)--(x)--cycle;
+\filldraw[fill=fog,draw=sea,thick] (x)--(4.6,3.35)--(6.2,2.2)--(b)--cycle;
+\filldraw[fill=sand,draw=warn,thick] (a)--(b)--(x)--cycle;
+\node[above] at (x) {$j$};
+\foreach \p/\t in {a/$0$,b/$r-1$}{\node[below] at (\p) {\t};}
+\node[below,text=sea] at (2.85,-.63) {Two boundary chains};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+
+If $x$ is interior, the remaining polygon has parameters $(r+1,g-1)$. The erased side is absent, as required by the reconstruction test.
+
+If $x=j$ is on the boundary, the remaining boundary is a pair of closed chains meeting at $j$. Fill the current of the first chain as in section 1. Group triangles by whether their coefficient is zero. Across the internal paired sides there is no jump. The jump equations on the two chains then give the exact oriented boundary of each subfamily. A two-vertex chain represents a single edge with no interior tiles.
+
+\sub{Numbering}
+The split has boundary lengths $j+1$ and $r-j$. Interior labels are apportioned between the two children. The proof tracks every triangle and every tile through the renamings. The boundary labels form the first $r$ positions and the remaining tile list is a permutation of the interior tiles. The depth $r+2g-2$ equals the number of triangles. It decreases under the recursion.
+
+\entry{Disk71.separate \quad Disk71.peel \quad Disk71.numbered \quad Screen.Disk.enumerate}
+\newpage
+\head{3 \quad Restoring the polygonal faces}
+A junction with $m$ incident tiles gives a cyclic word of $m$ distinct tile numbers. Here $3\le m\le6$. Its fan triangulation has $m-2$ triangles. A triangle key starts at its least label and retains orientation.
+
+\begin{center}
+\begin{tikzpicture}[scale=.9,font=\sffamily\small]
+\foreach \i/\l in {0/0,1/3,2/5,3/8,4/2}{
+\coordinate (p\i) at ({90+72*\i}:1.7);
+\node at ({90+72*\i}:2.09) {\l};}
+\fill[shade] (p0)--(p1)--(p2)--(p3)--(p4)--cycle;
+\draw[sea,thick] (p0)--(p1)--(p2)--(p3)--(p4)--cycle;
+\draw[warn,thick] (p2)--(p0)--(p3);
+\draw[->,thick,sea] (2.65,0)--(4,0);
+\node[anchor=west,text=ink] at (4.5,.78) {Fan \quad $(0,3,5),\ (0,5,8),\ (0,8,2)$};
+\node[anchor=west,text=ink] at (4.5,0) {Word \quad $(0,3,5,8,2)$};
+\node[anchor=west,text=sea] at (4.5,-.78) {Three keys removed at once};
+\end{tikzpicture}
+\end{center}
+
+The executable search picks the first remaining triangle. It tries every word whose fan uses that key and lies entirely in the remaining set. It removes all keys in the chosen fan and repeats. Each true junction occurs in the menu because the construction tries all three choices of the initial fan vertex. Distinct junctions have disjoint sets of keys. Hence the true junction containing the pivot is always a legal choice.
+
+\sub{A safe degree test}
+While a face is unresolved, count all of its triangles separately. This can only overestimate the final number of incidences at an inner tile. A count below four therefore excludes a branch. Once all faces are recovered the test uses their actual incidences.
+
+The chart gives both permutations, one of the tiles and one of the junctions. It identifies the directed sides of each word and the wraparound boundary sides with the corresponding physical contacts.
+
+\entry{Polygon72.candidates \quad Polygon72.coverAll \quad Polygon72.Chart \quad Polygon72.disks}
+\newpage
+\head{4 \quad Gaps, turns and straight continuations}
+Reflect the lattice once by $(x,y)\mapsto(-y,-x)$ so that the first tile of a directed transition lies on the right of its ray. Number the directions from $0$ through $5$ starting at $(1,0)$ and proceeding counterclockwise.
+
+\sub{Two local counts}
+For tile $p$ at junction $v$, let $g(p,v)$ count the elementary sectors occupied by the tile. Let $b(p,v)$ count the supporting vertices of the tile equal to $v$, with multiplicity. If $p$ is incident at $v$, then
+\[
+ 1\le g(p,v)\le 3,\qquad b(p,v)=3-g(p,v).
+\]
+A zero-length side makes two supporting vertices coincide. Counting that vertex twice gives the correct turn. Each interior supporting vertex must be a network node. Otherwise the only available cut rays would be collinear, forcing $g=3$ and $b=0$ there.
+
+The gaps around a junction sum to six. Each inner tile accumulates six units of turn at junctions. At least four different junctions contribute positively, since each positive side has its own initial direction and there are at least four positive sides. For a boundary tile, at least two of its six supporting vertices lie on the rim, counted with multiplicity. Its interior turn is therefore at most four.
+
+\sub{Forbidden configurations}
+An interior interface read from its two ends gives opposite directions. A straight continuation in the table yields a wall of elementary cuts. If the trace ends on the rim, continuation outside the parent contributes no occupied gate. Concatenating these facts gives a full ray. Two opposite full rays give a chord. Three alternating full rays give the forbidden three-arm configuration. Both were excluded for these orders by the earlier geometric proof.
+
+\entry{Turn73.atSide \quad Turn73.positiveTurns \quad Turn73.borderFour \quad Turn73.uncluttered}
+\newpage
+\head{5 \quad A search that preserves every real table}
+For the cyclic word $(a_0,\ldots,a_{m-1})$ at one junction, a row contains quadruples $(a_j,a_{j+1},g_j,d_j)$. The first two entries give a directed side. The last two give a gap and its outgoing direction. Beginning with the direction immediately before the first tile, the menu uses
+\[
+ g_j\in\{1,2,3\},\qquad \sum_j g_j=6,\qquad
+ d_j\equiv d_{j-1}+g_j\pmod 6 .
+\]
+The sum and the recurrence are proved for the geometric input. The search can anchor an arbitrary directed pair at direction zero. The common supporting line of two adjacent tiles has a unique orientation with the first tile on its right. Subtracting that direction from every code gives a single shift that works for all junctions.
+
+\sub{Visiting the junctions in any order}
+Suppose the rows already visited give an inner tile $T$ units of turn and $C$ positive turns. Let $m'$ be the number of its remaining occurrences. Then
+\[
+ T\le6,\qquad T+2m'\ge6,\qquad C+m'\ge4.
+\]
+The proof counts the remaining incidences directly in the unvisited words. Every contribution is between zero and two, and each incidence adds at most one positive turn. The running total for each outer tile is at most four.
+
+A row must agree with all earlier reversed edges. Immediate forbidden spoke patterns can be tested before the other rows are known. The final test follows straight continuations for at most the number of junctions. Every trace it rejects supplies a forbidden geometric configuration by section 4.
+
+\sub{Implementation}
+The fast implementation precomputes the list of choices for each junction. Its result equals the original recursive enumeration as a list, including order and multiplicities.
+
+\entry{Search74.safePrune \quad Search74.safeRay \quad Search74.anyOrder \quad Search74.fastEq}
+\newpage
+\head{6 \quad The boundary formula on the integer grid}
+Let $H_d$ be the outward support indexed by a side traversed with the tile on the left, in the original coordinates. The side length is
+\[
+ L_d=H_{d-1}+H_{d+1}-H_d .
+\]
+The six $H_d$ are at most $s$. A side of length zero has two positive neighbours. A supporting vertex strictly inside the hexagon contributes one unit to the sum of turns $\tau$, including multiplicities.
+
+\sub{A local accounting identity}
+For each positive side assign a value at its initial vertex only when that vertex is on the rim. Use $2H_{d-1}-s$ when $H_d=s$ and $3s-2H_d$ otherwise. Use the same rule at the final vertex with $H_{d+1}$ in place of $H_{d-1}$. Interior and skipped endpoints contribute zero.
+
+At a rim vertex between consecutive positive sides at least one of their supports equals $s$. The two contributions sum to $2s$. If a zero-length side intervenes, its support is the sum of its neighbours. At least one of the three supports equals $s$. Substitution gives $4s$ for the pair. A telescoping correction at each skipped side implements this rule in the six-term sum.
+
+There are $6-\tau$ rim vertices counted with multiplicity. A side with $H_d=s$ contributes twice its length. For an outer tile the only remaining contributions come from the two inward interfaces. Write their supports as $H_i,H_j$. Thus the total outer length $\lambda$ satisfies
+\[
+ 2s(6-\tau)=2\lambda+6s-2H_i-2H_j.
+\]
+In the program frame the displacement on the outgoing spoke is $b_a$ and that on the preceding spoke is $b_{a-1}$. The signed interpretation gives
+\[
+ \boxed{\lambda=(3-\tau)s+b_a-b_{a-1}\ \geq\ 0.}
+\]
+This includes coincident outer endpoints. The calculation uses no shrinking or limiting argument.
+
+\entry{Turn73.balance \quad Turn73.perimeter \quad Turn73.signedArc \quad System75.arcValue}
+\newpage
+\head{7 \quad Evaluating the geometry of a table}
+Fix the chosen direction frame. At a junction $P=(x,y)$ the six determinants $N_d(P)=[e_d,P]$ are
+\[
+    (y,-x,-x-y,-y,x,x+y).
+\]
+The evaluator reads a position for each row. For a directed edge from $P$ to $Q$ in direction $d$ it requires
+\[
+    N_d(P)=N_d(Q),\qquad N_{d-1}(Q)-N_{d-1}(P)\ge1 .
+\]
+Each of the six coordinates at $P$ must lie strictly between $-s$ and $s$. The displacement read from a spoke supplies its term in the boundary formula. The proof covers every matching reversed side in the table, independently of storage order.
+
+\sub{Recovering all six supports}
+Start with $B_d=s$ for each tile. An outgoing interface assigns the determinant to the tile on its right and the negative determinant to the opposite normal of the other tile. Repeated assignments agree. A positive side either lies on the outer boundary or has a unit interface whose two incident tiles occur in the chart. Hence each positive side receives its exact support.
+
+A missing side needs a separate argument. If $L_d=0$, then $H_d=H_{d-1}+H_{d+1}$ and both neighbouring sides have positive length. In the program frame, with the indices transported accordingly, the tight supports satisfy
+\[
+               h_d=\min\{B_d,B_{d-1}+B_{d+1}\}.
+\]
+The six minima are precisely the operation \id{Poly.tight} on the raw box. It follows that the entire list decoded from a real table is the original ordered list after the common reflection and rotation. This equality also fixes which label belongs to each tile.
+
+\entry{System75.readBound \quad System75.verified \quad Rebuild77.saturate \quad Rebuild77.recoverList}
+\newpage
+\head{8 \quad What can now be tested}
+\sub{Necessary linear rows}
+Normalise all supports by $s$. Write $x$ for the tight support vector and $b$ for the normalised bounds read from the table. Let
+\[
+ (Cx)_d=x_{d-1}+x_{d+1}-x_d,\qquad A(x)=x^\mathsf{T}Cx .
+\]
+The proof establishes $Cx\ge0$, $x\le b\le\mathbf1$ and $kA(x)=6$. For every rational test vector $a$ with $Ca\ge0$, $A(a)>0$ and every pair of rational numbers $T,U$ satisfying $U>0$ and $kT^2\le6A(a)U^2$, the existing mixed-area inequality gives
+\[
+                 U(Ca)^\mathsf{T}b-T\ge0 .
+\]
+For $k=9$ the bounds also satisfy $b_i+b_{i+3}\ge1/6$ for each $i$ and $\sum_i b_i\ge2$. These conclusions apply in the frame chosen by the search. A cyclic shift of the six coordinates preserves the area form and the side inequalities.
+
+\sub{The integer test at a proposed point}
+The function \id{Rebuild77.trial} checks the strict coordinate bounds, reversed edges and rim lengths. It then decodes every tile, checks that each is a valid tight box with $k$ times its area equal to $6s^2$, and tests each pair under all twelve frame actions and the translation aligning its lower supports. A positive match certifies a repeated shape.
+
+The true table passes these checks. The proof uses the original dissection's noncongruence hypothesis after transporting the whole drawing. The combination of the executable test and the necessary area rows is called \id{Rebuild77.Possible}. Its purpose is to allow certified rejection. The converse is not required for that purpose.
+
+\entry{Turn73.ModelRows \quad System75.readRows \quad Rebuild77.pieceSound \quad Rebuild77.actual}
+\newpage
+\head{9 \quad The last 42 records}
+The order-nine archive contains 42 pairs. Each pair supplies a junction word with outgoing directions and a list of raw bounds at the indicated grid scale. For each row the reader recovers two independent components among $y,-x,-x-y$. They determine the integer position. Every occurrence is checked against the corresponding determinant.
+
+\begin{center}
+\begin{tabular}{lr}
+\hline
+\textbf{Quantity} & \textbf{Count}\\ \hline
+Paired terminal inputs & 42\\
+Junction rows & 374\\
+Boxes checked in both loose and tight form & 378\\
+Inputs below side 504 & 16\\
+Inputs rejected by the final piece test & 30\\
+Inputs retained by the final piece test & 12\\ \hline
+\end{tabular}
+\end{center}
+
+\id{Readback.verified42} is proved by kernel reduction on seven groups of six pairs. It verifies the determinants, the final separator and turn checks, the direct coordinate test, both lists of bounds and agreement with the stored survivor bit. \id{Readback.twelve} counts the survivors. A separate executable regression checks the 374 local menus and rejects a deliberately out-of-range point in each of the 42 inputs.
+
+\sub{How the records enter the classification}
+A match requires one tile permutation and one dihedral action such that each directed contact required by a stored word occurs in the generated table in that frame, with its normal. Extra contacts are harmless. The realised contacts imply the support comparisons of \id{ContactOrder.retained}. The previously verified rigidity and classification theorem then gives the lower bound and the twelve layouts, conditional on the remaining coverage check.
+
+\entry{Transfer76.save \quad Rebuild77.sufficient \quad Readback.verified42 \quad Readback.twelve}
+\newpage
+\head{10 \quad A comparison of the actual lists}
+The executable Lean generator and the archived edge-deletion search were run at each of the 15 pairs $(k,r)$. Every directed edge, boundary cycle, inner degree and Euler count was checked. Canonicalisation used the same archived labelling convention on both sides. The sets of cyclic face words agreed exactly.
+
+\begin{center}
+\begin{tabular}{rrrrr}
+\hline
+$k$ & Triangulations & Pass degree & Emitted lists & Disk classes\\ \hline
+7 & 331 & 95 & 1,635 & 41\\
+8 & 2,131 & 451 & 15,129 & 221\\
+9 & 14,435 & 2,270 & 168,934 & 1,405\\ \hline
+\end{tabular}
+\end{center}
+
+The direction comparison used each of the 1,667 canonical disks, in the visit order supplied by the archived C++ engine. The first direction was normalised to zero. Both engines used the four-unit upper bound for boundary turns. Sorting the full gap and direction words on each disk gave exact list equality before taking a quotient. Within each disk the comparison also rejected any repeated table.
+
+\begin{center}
+\begin{tabular}{rrrr}
+\hline
+$k$ & Full tables & Orbits, cap four & Orbits, cap six\\ \hline
+7 & 23,196 & 10,696 & 11,673\\
+8 & 504,047 & 303,193 & 353,842\\
+9 & 11,543,964 & 8,771,834 & \textit{unused}\\ \hline
+\end{tabular}
+\end{center}
+
+Both orbit columns use the original C++ symmetry test. Restoring the six-unit setting reproduces the larger counts in Study 01. Study 02 already uses four units. The order-nine orbit counts agree separately at all six rim lengths.
+
+The numerical comparisons here are reproducible computations. The kernel theorem proves coverage before the quotient. It makes no assumption about the numerical census or the correctness of either canonicaliser.
+
+\entry{disks.log \quad angles.log \quad loose.log \quad compare.py \quad verify\_angles.py}
+\newpage
+\head{11 \quad Open obligations and verification}
+\sub{Seven and eight}
+For each order and every positive integer side, each generated disk must admit a visit order and anchor such that every returned table fails \id{Possible}. The side is unbounded. An exclusion for a finite set of scales alone cannot settle this part. The target is the hypothesis of \id{Rebuild77.smallOrders}.
+
+\sub{Nine}
+It suffices to treat the 168 positive multiples of three through 504. For each disk, choose a visit order and an anchor. Every possible table must satisfy \id{Transfer76.Matches}. This is the proposition \id{Rebuild77.FinalCheck}. Its implication to the old coverage condition is a theorem, and the hypothesis remains open.
+
+The existing optimised order-nine search works on symmetry representatives. It reports 8,603,452 box exclusions, 168,312 empty intervals, 28 denominator exclusions and 42 terminal records. A proof using those computations must justify the reduction to representatives and the transfer of each exclusion to the integer system. Direct certificates for the labelled search would also suffice.
+
+\sub{Reproduction}
+After building the base library, run \id{bash disks/check.sh --all} from the verification directory. The proof run checks the supplementary modules with the Lean kernel, audits declaration dependencies, and replays the terminal inputs. The census uses Lean's native compiler, Python and a C++17 compiler. No native computation is introduced as a proof axiom.
+
+\sub{Provenance}
+This private supplement continues the Hexagon Studies project directed by CazzoKenny. GPT-6.3 Astra developed the formalisation and verification programs. GPT-6.2 Sol assisted with ideas and reading in earlier research. The manuscript collection and prior audit materials remain available for independent review.
+
+\entry{Rebuild77.FinalCheck \quad Rebuild77.nine \quad Rebuild77.smallOrders}
+\end{document}

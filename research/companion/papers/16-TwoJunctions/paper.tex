@@ -1,0 +1,377 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=182mm,paperheight=248mm,left=16mm,right=16mm,top=18mm,bottom=18mm]{geometry}
+\usepackage[no-math]{fontspec}\usepackage{amsmath,amssymb,graphicx,xcolor}
+\usepackage{fancyhdr}
+\setsansfont{Latin Modern Sans}
+\setmainfont{Latin Modern Roman}
+\definecolor{navy}{HTML}{173653}
+\definecolor{teal}{HTML}{056B62}
+\definecolor{ink}{HTML}{192D3F}
+\definecolor{muted}{HTML}{4F6473}
+\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}
+\setlength{\headheight}{20pt}\addtolength{\topmargin}{-6pt}\setlength{\headsep}{9pt}
+\setlength{\footskip}{24pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\bfseries\color{teal}\fontsize{8}{9}\selectfont HEXAGON PARTITIONS  /  TWO FULL Ys}
+\fancyhead[R]{\sffamily\color{muted}\fontsize{8}{9}\selectfont STUDY 16\quad /\quad 14 DEC 2026}
+\fancyfoot[L]{\sffamily\color{muted}\fontsize{8.5}{10}\selectfont CazzoKenny\quad /\quad Sophie Taeuber-Arp problem}
+\fancyfoot[R]{\sffamily\bfseries\color{navy}\small\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{teal}\leaders\hrule height 0.6pt\hfill}}
+\newcommand{\head}[1]{\par{\sffamily\bfseries\color{navy}\fontsize{17}{20}\selectfont #1\par}\vspace{2pt}}
+\newcommand{\key}[1]{{\sffamily\bfseries\color{teal}#1}\enspace}
+\newcommand{\captext}[1]{{\sffamily\color{muted}\fontsize{9.3}{11.3}\selectfont #1\par}}
+\newcommand{\fin}{\hfill\ensuremath{\square}}
+\newcommand{\val}{\nu_2}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\RR}{\mathcal R}
+\emergencystretch=1.5em
+\raggedbottom
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\art}[2]{\par\centerline{\includegraphics[width=#1\linewidth]{#2.pdf}}}
+\newcommand{\base}{\mathcal{B}}
+\newcommand{\sect}[1]{\par\vspace{2pt}{\sffamily\color{navy}\bfseries\large #1\par}}
+\begin{document}\color{ink}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{3pt}
+\special{pdf:docinfo << /Title (Two full Ys still leave a congruent pair in eight hexagon sectors) /Subject (A scale-independent obstruction to perfect recursive refinements) >>}
+\newcommand{\pp}{119\,989\,756\,886\,297}
+\newcommand{\sfk}{\operatorname{sf}}
+\newcommand{\lgx}{\log_2}
+\newcommand{\ce}[1]{\left\lceil#1\right\rceil}
+\newcommand{\fl}[1]{\left\lfloor#1\right\rfloor}
+\newcommand{\pg}[1]{\newpage\head{#1}}
+\newcommand{\join}[2]{\noindent\makebox[.5\linewidth][c]{#1}\makebox[.5\linewidth][c]{#2}\par}
+{\sffamily\bfseries\color{navy}\fontsize{21}{24}\selectfont Two full Ys still leave a congruent pair\\in eight hexagon sectors\par}
+\vspace{4pt}
+One of the trapezoids from the six-junction construction [1] admits a subdivision into $1\,692\,338$ equal-area tiles with $1\,692\,337$ shapes. Could two full Y cuts remove the final repetition? Here we exclude both ways of placing the Ys, at every lattice scale, provided all other cuts are of the ordinary types in §1.
+
+\art{.98}{two}
+{\sffamily\color{navy}\small\bfseries\join{In different branches}{One inside the other}}
+\captext{Schematic layouts. The second Y is orange. On the right it lies in one child of the green Y. The drawings illustrate incidence only.}
+
+\sect{A stronger statement}
+In a recursive subdivision of the narrow trapezoid, count each full Y and each cut of a trapezoid parallel to its bases. A side cut of a parallelogram costs nothing, as does a chord in its third direction. Write $C$ for the total count.
+
+\key{Theorem.} Let $P=\pp$. For every $k$ in §1 the maximum number of congruence classes among the $k$ unit tiles, over all scales and all subdivisions with $C\le2$, is
+\[
+ \boxed{\quad k-1.\quad}
+\]
+Consequently a perfect refinement must have $C\ge3$. This covers two Ys, one Y plus a base cut, and two base cuts. The six junctions of the initial cycle are outside this count. The upper bound holds even with rational vertices at outer side one.
+
+\key{A restriction independent of the cut count.} Start a box of weight $k-1$ or $k-2$ at the original width, peel alternating unit strips, then use a full Y. Even allowing arbitrarily many later cuts, §12 shows that the number of strips before that Y must be between 14 and 1023 inclusive.
+
+\key{What remains.} With exactly two Ys a perfect refinement would require at least one additional base cut. Paper 17 treats one additional base cut. It also leaves open other junction patterns and nonrecursive subdivisions.
+\vfill
+\captext{Computer-assisted research draft. The theorem concerns one specified trapezoid in each of eight layouts. Paper 07 treats $P$ by a different construction.}
+\linespread{1.075}\selectfont
+\setlength{\parskip}{5pt}
+\pg{1\quad Model and the one-pair construction}
+Use coordinates in a unit basis at $60^\circ$. The grid directions have $x$, $y$ or $x+y$ constant. Normalize the regular hexagon to side one and measure area by the determinant in this basis. Its area is 3. A unit has area $A=3/P$, where $P=\pp$. A region of area $mA$ has weight $m$.
+
+For each entry in the following list put $W=12k/P$ and $r=1/4+W/2$. The input is the trapezoid
+\[
+ T(W,r)=\{0\le x\le W,\quad 0\le y\le r-x\}.
+\]
+\begin{center}
+\begin{tabular}{rrrr}
+$254\,744$&$289\,779$&$716\,677$&$833\,152$\\
+$1\,198\,076$&$1\,575\,863$&$1\,657\,303$&$1\,692\,338$
+\end{tabular}
+\end{center}
+Put $K=1\,692\,338$. We have $W(r-W/2)=kA$ and $W^2<2A$ by $24K^2<P$. These are the minimum-depth sectors of [1]. The proof uses the eight explicit inputs only.
+
+\key{Rules.} In a current region draw a chord, or draw three grid rays $120^\circ$ apart from a single interior point to the boundary. The latter is a full Y. Vertices are rational. Clearing all denominators gives a lattice dissection. All children have positive integral weights. A perfect refinement ends in units, with congruence forbidden even after reflection. A box means a grid parallelogram.
+
+\art{.98}{moves}
+\captext{From left to right, a box side cut, a third-direction chord, a full Y, and a trapezoid base cut. Only the last two count towards $C$. Trapezoid leg cuts also have cost zero.}
+
+\key{Sharpness.} Peel a box of weight $k-1$ from the trapezoid, leaving a unit trapezoid. The box has dimensions $W$ and $(k-1)/(4k)$. Alternate the side directions of unit strips until weight two, then bisect. At outer side $4Pk(k-1)!$ all cuts are integral. The two directions have different exponents at $P$ throughout, since each update multiplies a length by $(m-1)/m$ with $m<P$. Congruent strips must therefore match the same directions. For a strip peeled at $m\ge3$, the next cut shortens its full side direction. Every later unit box has strictly smaller extent there. Exactly the last two boxes coincide in shape. This proves attainability with $C=0$.
+
+\pg{2\quad Which branches can contain a counted cut?}
+Suppose there is a perfect refinement with $C\le2$. A triangular child would be equilateral with squared side $6m/P$ for $0<m<P$, impossible over the rationals by the exponent of $P$.
+
+\key{Zero counted cuts.} A leg cut in a trapezoid peels a box and preserves the height of the trapezoid child. The height here means the grid length of either leg. A third-direction chord in a box produces two trapezoids of the same height, the shorter box side. Other positions would cut off a triangle.
+
+A box of weight above one cannot be perfect without a counted cut. If it has only side cuts, a deepest split produces two congruent units. At a third-direction chord follow the trapezoid child on each side through all leg cuts. The two terminal unit trapezoids have identical height and equal area, hence the same bases. This also gives a pair. In a perfect trapezoid with no counted cut, each peeled box must therefore be a unit. Two would be congruent. Its weight is at most two.
+
+\key{From a box to the next event.} A side cut producing one unit and a nonunit box is a strip cut. Consecutive strips before any other event must alternate directions, or two full lengths and their areas agree. If a third-direction chord occurs, at least one of its two trapezoid chains must itself take a counted cut. Otherwise two terminal trapezoids coincide, even if special cuts are used in peeled boxes. This gives a counted cut at the current width.
+
+\art{.82}{peel}
+\captext{Alternating strips in a box. The amber region continues the path. Its fractional change in a shortened dimension depends only on the two weights.}
+
+\key{The two cases.} A counted cut on the initial trapezoid chain occurs at the original width. Otherwise this chain peels boxes and ends in a unit trapezoid. At most one peeled box can be a unit. Each nonunit box needs at least one counted cut.
+
+If there are two nonunit boxes, they get one cut each. If there is just one, its initial weight is $m_0=k-1$ or $k-2$. Follow its strip sequence. A split into two nonunit boxes again leaves one counted cut in each. In both split cases take the smaller branch. Its strip sequence ends in a counted cut or a third-direction chord as above. In the absence of a split we reach a counted cut with at most one further counted cut available anywhere. These cases exhaust the possibilities.
+
+\pg{3\quad Two lists of rational widths}
+Write $x=12z/P$ for the width, initially $W$ so that $z=k$. In each box on the preceding paths, $x$ is the length parallel to the initial width and $y$ the other length. Both lengths are nonincreasing, $x\le W$, $y\le1/4$, and $xy=mA$ at weight $m$. For $m\ge2$ we have $x^2<2A\le xy$, so $x$ is indeed the shorter side. Thus $1\le z\le k$, and $z$ is a unit at $P$ since all preceding weight ratios have numerator and denominator below $P$.
+
+\key{No split before the cut.} The strip at weight $n$ multiplies $x$ by $(n-1)/n$ precisely when it shortens $x$. Alternation gives the list
+\[
+ z=k\prod_{j=h,h-2,\ldots,r+1}\frac{j-1}{j},\qquad
+ h\in\{k-1,k-2,k-3\},\qquad r=h+1,h-1,\ldots\ \ge 3. \tag{1}
+\]
+The empty product includes the original width. The index $h$ is the first possible weight shortening $x$. The suffix of an actual path may include a step preserving $x$. That leaves the same entry in (1).
+
+\key{One split before the cut.} For $f\in\{0,1\}$ define
+\[
+ H_f(n)=\prod_{\substack{2\le j\le n\\j\equiv f\bmod2}}\frac{j-1}{j},
+ \qquad H_0(n)H_1(n)=1/n\quad(n\ge1).
+\]
+Let $m$ be the weight at the split, $s\le m/2$ the weight of its smaller child, and $t$ the weight in that branch when its strip sequence stops. Let $a,b$ be the shortening parities before and after the split. With $\epsilon=1$ for a split shortening $x$ and 0 otherwise, the width belongs to
+\[
+ z=k\frac{H_a(m_0)}{H_a(m)}
+       \left(\frac{s}{m}\right)^\epsilon
+       \frac{H_b(s)}{H_b(t)},\qquad
+ 3\le t\le s,\quad 2s\le m\le m_0. \tag{2}
+\]
+A box of weight two cannot be perfect. Its only possible first cut bisects a centrally symmetric box through its centre. We may therefore take $t\ge3$. For two boxes peeled from the original trapezoid use $m=m_0=k-1,\ \epsilon=0$, permitting slack in the weight bound. The pair $m_0=k-2$ with $a\ne(k-1)\bmod2$ duplicates a subrange for $m_0=k-1$, since $H_a$ is unchanged. Thus there are three initial choices per $k$ and twelve choices including $\epsilon,b$.
+\pg{4\quad The two area tests}
+Set $d=x^2/(2A)=24z^2/P<1$. The tests in this section are necessary. We discard further geometric restrictions such as avoidance of congruences with previously peeled tiles.
+
+\key{Full Y.} In a box $[0,w]\times[0,v]$ choose the ray directions $(1,0),(-1,1),(0,-1)$ by a half-turn. Write $(s,t)$ for the apex, reusing these letters locally. If $s+t>v$, the isometry $(X,Y)\mapsto(v-Y,w-X)$ exchanges the side labels and puts the apex in the case $s+t\le v$. The lower right box and the left trapezoid have areas
+\[
+ (w-s)t=iA,\qquad st+s^2/2=jA.
+\]
+If $v=x$, then $s(2t+s)\le v^2<2A$, impossible. Hence $w=x$. In a trapezoid $T(x,r)$ reflection in its symmetry axis permits the same ray directions. If $t>r-x$, the right sector has area $((r-t)^2-s^2)/2<x^2/2<A$. Otherwise the same two area formulas hold with $w=x$. Eliminating $t$ and setting $\xi=s/x$ gives
+\[
+ \boxed{d\xi^2(1-\xi)=j-(i+j)\xi,\qquad 0<\xi<1.} \tag{3}
+\]
+
+\key{Base cut.} The two bases at weight $m=i+j$ have lengths $mA/x\pm x/2$. Cut off weight $i$ from the long end at a fraction $\eta$ of the height. Integration of the cross sections gives
+\[
+ i=m\eta+d\eta(1-\eta),\qquad 0<\eta<1.
+\]
+The discriminant must be a rational square, so
+\[
+ \boxed{(d+i+j)^2-4id\ \text{is a square in }\Q.} \tag{4}
+\]
+
+\key{Allowed weights in the tests.} With list (1) at most one further counted cut is available. In (3), if $i>1$ and $j>2$, the box and the trapezoid would each require a further cut by §2. Thus $i=1$ or $j\le2$. In (4) at least one of $i,j$ is at most two. For list (2) the other branch already needs a counted cut. Now in (3) both $i=1$ and $j\le2$ are necessary, and in (4) both $i,j\le2$ are necessary. In every physical case $i+j\le k$.
+
+\pg{5\quad Prime factors forced by a Y}
+Write $z=a/b$ in lowest terms. Write $P s/12=z\xi=n/v$ in lowest terms with $n,v>0$. By (3),
+\[
+ D=jPv^2-24n^2,\quad E=(i+j)Pv^2-24n^2,\qquad
+ z=\frac{nE}{vD}.
+\]
+Here $n/v<z\le K$ and $D>0$. Since $z$ is a unit at $P$, neither $n$ nor $v$ is divisible by $P$. Indeed if $P\mid v$ both $D,E$ are units there. If $P\mid n$ both have exponent one.
+
+\key{Cancellation bound.} Let $g=\gcd(nE,vD)$. We claim $g\mid24ij$. At $q\nmid v$, the contribution from $\gcd(n,D)$ divides $j$ and the contribution from $\gcd(E,D)$ divides $i$ by subtraction, using $P\nmid n$. At $q\mid v$ one has $q\nmid n$, so only 2 and 3 can contribute. At 3 the exponent of $E$ is one. At 2 with $4\mid v$ it is three. If $\nu_2(v)=1$, then
+\[
+ \nu_2(g)=\min(\nu_2(E),1+\nu_2(D))\le 1+\nu_2(E-D)=3+\nu_2(i).
+\]
+This proves the claim. As $E>(i+j-1)Pv^2$ and $D>(P-24K^2)v^2$,
+\[
+ n^3<\frac{24ijK^2}{(i+j-1)P}\,a< 2^{21}a,\qquad
+ v^3<\frac{24ij}{jP-24K^2}\,b < b. \tag{5}
+\]
+For the last bound use $24K<P-24K^2$. The same derivation in the final Y case $i=1,j\le2$ gives $n^3<2a$ and $v^3<2^{-39}b$.
+
+\key{Nonsquares.} For $q\ge5$ call it a bad prime for $c$ if $24Pc$ is a nonzero nonsquare modulo $q$. Such a $q$ cannot divide $cPv^2-24n^2$. If $v$ is a unit this follows by reducing the equation, and otherwise $n$ is a unit. Thus the full bad part of $a$ for $c=i+j$ divides $n$. The full bad part of $b$ for $c=j$ divides $v$. Here the bad part is the product of all bad prime powers in the indicated integer. This turns (5) into two tests on $z$ alone.
+
+\pg{6\quad Checking long strip sequences for a Y}
+In list (1) use $L=k-r$ and define
+\[
+ R_L=\prod_{u=k-L}^{k-1}u^{(-1)^{u+1}},\qquad A_L=\operatorname{num}(R_L).
+\]
+If $h$ is even then $z$ is $R_L$ times a correction. If $h$ is odd then $1/z$ is $R_L$ times a correction. The correction uses $k$ or $1/k$ and removes at most two terms above $h$. Its unreduced numerator times denominator is at most $K^3<2^{63}$.
+
+For a positive integer $M$ put $F_c(M)=3\lgx M_{\rm bad}-\lgx M$ with the bad part for $c$ from §5. Multiplying a fraction by a correction can decrease this score on its reduced numerator by at most twice the log of the product of the correction's two parts. This follows prime by prime, since a factor changes its score with slope 2 or $-1$ in log units, or zero on the denominator side. By (5) there must be some $1\le c\le k$ for which
+\[
+ F_c(A_L)<21+126=147. \tag{6}
+\]
+
+\key{Interval certificate.} For $1024\le L\le k-1$ we disprove (6) using only integer arithmetic. Begin at $\ell=1024$. A block runs to $r'=\min(k-1,\ell+\lfloor\ell/24\rfloor)$ inclusive. The next block begins at $r'+1$. Set
+\[
+ \lambda_q=\lfloor6\lgx q\rfloor,\quad
+ e_q=\min_{L\ {\rm in\ block}}\nu_q(A_L),\qquad
+ U=\max_{L\ {\rm in\ block}}\sum_q(\lambda_q+1)\nu_q(A_L).
+\]
+The floor uses the bit length of $q^6$. For every block \texttt{ylong.cpp} checks
+\[
+ 3\min_{1\le c\le k}\sum_{q\ {\rm bad\ for}\ c}\lambda_q e_q > U+6\cdot150. \tag{7}
+\]
+This proves $F_c(A_L)>150$. In forming the minimum exponent we may include the preceding endpoint, weakening the certificate. The program keeps signed prime exponents of $R_L$ and takes the positive parts. For a prime $q$, the bad indices $c$ form a periodic bit array obtained from the nonzero squares modulo $q$. Only changes in a block's common exponents need to be added. A second run uses block divisor 29. Shorter sequences are checked in §11.
+
+\pg{7\quad Prime factors forced by a base cut}
+Write $\eta=u/(u+v)$ with $u,v>0$ coprime. In this section and the next put $S=u+v$, $T=iv-ju$ and $m=i+j$. From the area equation,
+\[
+ \frac{24z^2}{P}=\frac{S T}{uv},\qquad T>0,\qquad
+ \frac TS=d\eta(1-\eta).
+\]
+Use $\sfk(M)$ for the positive squarefree part of $M$. Then
+\[
+ \sfk(uv)=P H x_0,\qquad H\mid 6,\quad x_0\mid ij. \tag{8}
+\]
+Indeed $\gcd(uv,S)=1$ and $\gcd(uv,T)\mid ij$ by coprimality. Hence each odd exponent outside $2,3,P$ in $uv$ must come from a prime dividing $ij$. Since $z$ is a $P$-unit and $i,j<P$, one of $u,v$ must be divisible by $P$, and $S,T$ are then units there. Thus $\nu_P(uv)=1$.
+
+\key{Forbidden primes.} Take $q\ge5$ dividing $a$ in $z=a/b$ with $q\nmid Pij$. It cannot divide $uv$, so divides $S$ or $T$. If it divides $S$ then $u/v\equiv-1$, requiring $-P H x_0$ to be a square. If it divides $T$ then $u/v\equiv i/j$, requiring $P H y_0$ to be a square, where $y_0=ij/x_0$. Consequently
+\[
+ \left(\frac{-P H x_0}{q}\right)=\left(\frac{P H y_0}{q}\right)=-1 \tag{9}
+\]
+excludes this pair. Here the parentheses denote Legendre symbols. When $q\mid ij$ at least one symbol is zero, so the test remains safe.
+
+\key{Large powers of two.} We will also use
+\[
+ 2\nu_2(a)\le\lgx a+90. \tag{10}
+\]
+The canceling factor in $a^2/b^2=PST/(24uv)$ is at most $24Pij$. Since $\eta\ge1/(m+1)$, $1-\eta\ge1/m$ and $z\ge1$, we have $T/S\ge24/(Pm(m+1))$. Thus $S^2\le a^2 Pijm(m+1)$ and $S<2^{66}a$. Finally $T<S$, $\gcd(S,T)\mid m$, and hence $2\nu_2(a)\le\nu_2(ST)\le\lgx S+\lgx m$. This gives (10).
+\pg{8\quad Two checks for base cuts}
+\key{Long sequences in (1).} Let $L\ge3072$. When $h$ is even take odd primes $q$ in $[k-3072,k-3]$. They occur in the numerator $a$ since $2q>h$. When $h$ is odd and $r>k/2$, use primes $q$ with $2q$ in this interval. The even term $2q$ contributes $q$ to $a$ and neither $q$ nor $3q$ can occur in the product.
+
+At least one of $i,j$ is at most two, so $x_0y_0=ij\le2k$. For each of the two prime lists take the largest 128 primes or all if fewer. For every $H=1,2,3,6$ and every positive pair $x_0y_0\le2k$, \texttt{baselong.cpp} finds a prime satisfying (9). It uses bit sets for the two signs and excludes zero symbols. For $h$ odd and $r\le k/2$ the program instead adds the exponents of $(j-1)/j$ in (1) and checks
+\[
+ 12\nu_2(a)-\sum_q(\lambda_q+1)\nu_q(a)>540.
+\]
+This contradicts (10) and completes the long sequences.
+
+\key{Base cuts in (2).} Both $i,j$ lie in $\{1,2\}$. Write the squarefree parts of $u,v,S,T$ as $c,d',e,f$. At a prime outside $2,3,P$, the four entries cannot share a factor in pairs since $\gcd(S,T)\mid m$ and $\gcd(uv,T)\mid ij$. All four exponents there are even. Thus $c,d'$ divide $6P$, $e,f$ divide 6, $\gcd(c,d')=1$, and $6Pcd'ef$ is a square.
+
+For each candidate write $u=cX^2$, $v=d'Y^2$, $S=eR^2$, $T=fZ^2$. Test the two defining equations for $S,T$ modulo 256 and 81, disallowing simultaneous vanishing of $u,v$ modulo 2 and 3 respectively. At $P\mid c$, require $d'e,id'f$ to be squares modulo $P$. At $P\mid d'$ require $ce,-jcf$ to be squares there. Direct enumeration in \texttt{classes.py} leaves
+\[
+\begin{array}{cc|cccc}
+ i&j&c&d'&e&f\\\hline
+ 1&1&1&3P&1&2\\
+ 1&1&6P&1&1&1\\
+ 1&2&6P&1&1&1\\
+ 2&1&3P&1&1&2\\
+ 2&2&3P&1&1&2
+\end{array}
+\]
+Every surviving residue pair has $16\nmid ST$, hence $\nu_2(z)\le0$. Also $3\mid cd'$ so $3\nmid ST$ and $\nu_3(z)<0$.
+
+\pg{9\quad Tests on the smaller branch}
+\key{Base cut.} For $q\ge5$ dividing $a$, the possibilities for $S$ or $T$ from §7 now impose two simultaneous square tests per possibility. The entries in at least one row below must both be squares modulo $q$.
+\[
+ \begin{array}{c|cc}
+            & \text{from }u/v&\text{from the other factor}\\ \hline
+ q\mid S &-cd'& m d'f\\
+ q\mid T &ijcd'& mjd'e
+ \end{array}
+\]
+Indeed in the first row $T\equiv mv$, while in the second $jS\equiv mv$. No $q$ here divides $ijmP$. This supplies the last tests on the five classes in §8.
+
+\key{Full Y.} Here $i=1$ and $j=1,2$. In addition to the bad primes of §5, mark 2 as bad on both sides. For $l=1,2,3$ one has
+\[
+ \nu_2(lPv^2-24n^2)\le4.
+\]
+If $v$ is odd the exponent is at most one. If $4\mid v$ it is three. For $\nu_2(v)=1$ the only tie occurs at $l=2$. Removing a factor 8 leaves $P(v/2)^2-3n^2\equiv-2\bmod8$. Consequently the marked parts on the two sides divide $16n$ and $16v$, and at most one side uses the extra factor 16 because $a,b$ are coprime.
+
+Write $F_a,F_b$ for the scores of §6 on $a,b$ with this extra mark, using $c=j+1,j$ respectively. The bounds following (5) now give
+\[
+ F_a\le13,\qquad F_b\le-27,\qquad F_a+F_b\le-26.
+\]
+To lower bound six times any score, use weight $2\lambda_q$ for a marked prime and $-\lambda_q-1$ otherwise, times the exponent on the relevant side.
+
+\key{Base cut scores.} For each row of §8 add, for every forbidden $q\ge5$, the quantity
+\[
+ \max(1,\lfloor\lgx q\rfloor-8)^2\,\nu_q(a).
+\]
+Its required value is zero. The positive weights make large prime factors especially useful for rejecting intervals. Also impose the inequalities at 2 and 3 of §8. The same interval algorithm handles both types of cut.
+
+\pg{10\quad Covering every split}
+Use $[n]_f$ for the largest integer at most $n$ of parity $f$. The identity $H_0(n)H_1(n)=1/n$ in §3 absorbs the fraction $s/m$ into the three variable factors in (2). In the next display $H(N)$ denotes $H_{N\bmod2}(N)$. Put
+\[
+ M=[m]_{a\oplus\epsilon},\quad B=[s]_{b\oplus\epsilon},
+ \quad D=[t]_b
+\]
+where $\oplus$ is addition modulo two. Since $H_f(n)=H_f([n]_f)$,
+\[
+ z=kH_a(m_0)
+ \begin{cases}
+ H(B)/(H(M)H(D))&\epsilon=0,\\
+ H(M)/(H(B)H(D))&\epsilon=1 .
+ \end{cases} \tag{11}
+\]
+Use the indicated parities and the expanded ranges
+\[
+ 5\le M\le m_0,\quad 2\le B\le\lfloor m_0/2\rfloor,\quad
+ 2\le D\le B+1,\qquad 2B\le M+1 .
+\]
+If $\epsilon=0$ and $B=D$ the width is already in (1). These cases are also sent separately to the final modular check as unchanged widths.
+
+\key{Interval arithmetic.} The program \texttt{fork.cpp} partitions each axis into blocks of $2^{18}$ consecutive positions of its parity and subdivides a surviving cube into eight children. Geometric pruning uses only inequalities certified by the endpoints. For each score a prime exponent $v=\nu_q(z)$ contributes
+\[
+ p\max(v,0)+n\max(-v,0).
+\]
+On increasing $v$ by one its contribution falls by at most $\max(0,-p,n)$. On decreasing $v$ by one it falls by at most $\max(0,p,-n)$. For a sum of scores use the combined coefficients. Signed exponents themselves fit the same rule.
+
+Each two-unit advance of an index multiplies its $H$ by $(j-1)/j$ at the new index $j$. Add the loss bounds of its individual prime factors in both directions along each axis. From a central sample, take the larger loss to either endpoint per axis, then sum over axes. The sampled score minus this sum bounds every point from below. Reject only when every option fails a necessary inequality. At singleton cubes retain all options passing the exact integer scores. The second run changes both the block size and the central sample.
+
+\pg{11\quad Residue checks and conclusion}
+\key{Short sequences.} For (1) with $L<1024$ for Ys or $L<3072$ for base cuts, fix the small weight and test the other over the full interval $1,\ldots,k$. The three Y cases fix $i=1$ or $j=1,2$. The four base cases fix either $i$ or $j$ at 1 or 2. This deliberately includes some cases twice and many impossible weights.
+
+Use odd auxiliary primes $q$ not dividing $24P$. Skip a prime if it hits $k$ or any numerator or denominator in the product (1), making $d$ a unit for every test that is used. A rational root of (3) must be integral at $q$ since the leading coefficient is a unit. If $i=1$, enumerate $x\in\mathbb F_q$ except 1 and mark
+\[
+ j=d x^2+x/(1-x).
+\]
+If $j$ is fixed, enumerate $x\ne0$ and mark $i=j(1/x-1)+dx(x-1)$. For (4) simply test squares, including zero. In \texttt{prefix.cpp} the marks repeat with period $q$. Intersect the first 15 usable masks, then check individual survivors at further primes. Every record in each case fails.
+
+\key{Split sequences.} For the leaves from §10, \texttt{residues.cpp} uses primes $q>K$. All products in (11) are units. For each $q$, precompute the squares and inverse squares of both $H$ sequences by their two-step recurrences. A table lists the allowed types for each residue of $d$. For (3) with $i=1$ and $j=1,2$, mark
+\[
+ d=\frac{j-(j+1)x}{x^2(1-x)},\qquad x\ne0,1.
+\]
+For (4) use the four ordered square tests. Each record carries the intersection of its allowed types as primes are added. Here too all masks become empty.
+
+\key{An additional consequence.} Even with a higher budget, a first counted cut reached by exactly a prefix of form (1) cannot satisfy any of the small-weight alternatives for that list. For a base cut both children must therefore have weight at least three. For a Y the distinguished box and trapezoid must each have weight at least three, since a weight-two box is impossible. Thus each needs its own further counted cut. This observation requires the stated prefix. It need not hold after other splits.
+
+\key{Conclusion.} The zero-count case is impossible by §2. Any perfect refinement at count one or two would supply a width in (1) or (2) satisfying the corresponding test in §4. Sections 5--11 eliminate every possibility. Section 1 supplies the matching construction with one congruent pair.\fin
+\pg{12\quad When can the first Y appear?}
+The two-cut theorem leaves open how to start a construction with more cuts. We can restrict one natural starting sequence even without a bound on the number of subsequent cuts.
+
+\key{Proposition.} Take the box of weight $m_0=k-1$ or $k-2$ and width $W$ as in §3. Peel $u$ unit strips in alternating directions, then apply a full Y directly to the remaining box. For all eight inputs, integral positive child weights and a rational apex require
+\[
+ \boxed{14\le u\le 1023.}
+\]
+This is a necessary interval. We have no assertion of existence inside it. Neither a split into two nonunit boxes nor a base cut is allowed in this prefix.
+
+\key{Proof.} The Y has a width in (1). The $r$ in that formula is the remaining weight or one more, depending on the final strip direction. For zero strips choose $r=m_0+1$. Thus $u\le L=k-r\le u+2$. Section 6 excludes $L\ge1024$ using only $1\le j,i+j\le k$, without the small-weight alternatives of §4.
+
+For the other end of the interval, use §5 with unrestricted positive $i,j$ and $i+j\le k$. Cross multiplication gives
+\[
+ Pv^2\big((av-bn)j-bni\big)=24n^2(av-bn).
+\]
+Since $\gcd(n,Pv)=1$, we get $Pv^2\mid24(av-bn)$. Reduction modulo $v$ also gives $v\mid24b$. The second bound in (5) implies
+\[
+ v^3\le\left\lfloor\frac{24Kb}{P-24K^2}\right\rfloor.
+\]
+For each such divisor $v$ put $B=24b/v$ and $M=Pv/\gcd(24,v)$. Multiplying the divisibility by 24 and cancelling $v$ shows
+\[
+ Bn\equiv24a\pmod M.
+\]
+If $g=\gcd(B,M)$ divides $24a$, then $g\mid24$ since $B\mid24b$. Hence $M/g\ge Pv/576>kv$, leaving at most one $n$ in $0<n<kv$.
+
+For $L<16$, \texttt{early.py} factors the successive terms of the width product and enumerates all divisors allowed above. Across 184 indexed widths and $312\,897$ denominator visits, no coprime candidate survives. The code also tests the original congruence modulo $Pv^2$ directly. Thus $16\le L<1024$, giving the claim.\fin
+\pg{13\quad Reproduction and check counts}
+The companion archive contains the verification programs, the input vectors, the two sets of logs and the figure sources. Run \texttt{sh verify.sh} for the primary computation or \texttt{sh verify.sh --alternate} for the other parameter choices. Assertions must be enabled.
+
+\key{Before a split.} Counts in the right column include repetition, unused geometric options, and ordered weight assignments.
+\begin{center}
+\begingroup\renewcommand{\arraystretch}{1.2}\small
+\begin{tabular}{lrr}
+Test & Widths or blocks & Records\\ \hline
+Y, $L<1024$ & $12\,280$ & $37\,843\,576\,860$\\
+Base, $L<3072$ & $36\,856$ & $151\,440\,050\,896$\\
+Y, common factors (7) & $1\,315$ & $1\,425\,591\,493$\\
+Base, symbol pairs (9) & $16$ lists & $1\,953\,007\,280$
+\end{tabular}\endgroup
+\end{center}
+The short tests use the first 185 primes above 2000 and 5600 respectively, stopping early once no weight remains. The alternate starts are 4100 and 7700. In (7) the minimum difference between the two sides is 1258 in the primary run and 1334 in the second. The latter uses 1582 blocks. In (10) the smallest integer left side after the rearrangement in §8 is $151\,829$, compared with 540.
+
+\key{After a split.} Each type uses 96 choices of the initial weight and parities, including both split directions. The following are the records before the final prime tests.
+\begin{center}
+\begingroup\renewcommand{\arraystretch}{1.2}\small
+\begin{tabular}{lrrr}
+Test & Singleton cubes & Retained & Added unchanged widths\\ \hline
+Y & $1\,072\,005\,210$ & $46\,190\,288$ & $12\,326\,868$\\
+Base & $157\,918\,032$ & $1\,717\,388$ & $12\,326\,868$
+\end{tabular}\endgroup
+\end{center}
+Using successive primes above $K$ takes 43 and 25 primes respectively to leave zero. The second run uses initial blocks of $2^{17}$ and the other middle position in every nonsingleton interval. The sorted retained records agree by SHA-256 in all 192 cases. The prime sequence above $2\,000\,000$ then takes 46 and 27 primes respectively. These are cross-checks of the same arguments.
+
+\vfill
+\captext{[1] \emph{A six-junction cycle in the regular hexagon and the single prime it admits}, project draft, 14 December 2026.}
+\captext{[2] \emph{Prime-power dilations and local perfect partitions in eight hexagon cycles}, project draft, 14 December 2026. The one-pair construction and first-cut geometry here follow [2].}
+
+\clearpage\input{review}\end{document}

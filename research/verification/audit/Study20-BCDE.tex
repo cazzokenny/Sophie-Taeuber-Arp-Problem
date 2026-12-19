@@ -1,0 +1,331 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=23mm,right=23mm,top=24mm,bottom=23mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor,fancyhdr,tikz}
+\usepackage[T1]{fontenc}
+\usepackage[expansion=false]{microtype}
+\usepackage[bookmarks=false,hidelinks]{hyperref}
+\hypersetup{pdftitle={Cut counts, the square criterion and the split families},pdfauthor={Hexagon Studies, private supplement}}
+\definecolor{fog}{HTML}{D6E5E4}\definecolor{clay}{HTML}{EB9D59}
+\definecolor{sand}{HTML}{F7E6C6}\definecolor{leaf}{HTML}{5AB887}
+\definecolor{water}{HTML}{5DA8E0}
+\definecolor{ink}{HTML}{183346}\definecolor{sea}{HTML}{006A61}
+\definecolor{warn}{HTML}{964A1F}\definecolor{shade}{HTML}{ECF5F1}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{sea} HEXAGON STUDIES \quad / \quad STUDY 20}
+\fancyhead[R]{\small\sffamily\color{ink} PROOF SUPPLEMENT \quad / \quad 18 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{warn} Private review \quad / \quad 763-module edition}
+\fancyfoot[R]{\small\sffamily\bfseries\color{sea}\thepage\quad / \quad 11}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\linespread{1.10}
+\newcommand{\head}[1]{\par{\Large\sffamily\bfseries\color{ink}#1\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\large\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\R}{\mathbb Z_{(p)}}
+\newcommand{\dx}{d_x}\newcommand{\dz}{d_z}
+\newcommand{\entry}[1]{\par\vfill{\color{sea}\hrule}\vspace{4pt}{\footnotesize\sffamily\color{sea} Lean 4.28.0 \quad #1\par}}
+\newcommand{\note}[1]{\par{\small\sffamily\color{warn}#1\par}}
+\begin{document}\color{ink}
+\head{1\quad The rank argument in Theorem B}
+\note{This supplement replaces the disputed rank step in Study 20, \S6, and the resulting case analysis for Theorem B. The proofs of C and D use the resulting layout. Pages 5 and 6 give a direct proof of E.}
+Use the integer grid obtained by clearing the rational denominators. Its outer side is $s$, and $|x|,|y|,|z|\le s$ with $z=x+y$. Areas below are determinant areas. There are $p=3m+\rho\ge7$ tiles, with $p$ prime, $\rho\in\{1,2\}$, and each has area $3s^2/p$. All except two pentagons are parallelograms. Repeated shapes are allowed.
+
+In the $(x,z)$ chart, orient the two unpaired edges horizontally. Denote their left endpoints by $(X,Z)$ on top of $C$ and $(Y,W_0)$ at the bottom of $D$. Their common length is $k>0$. Set
+\[
+ T=Z-X,\quad B=W_0-Y,\qquad \dx=Y-X,\quad \dz=Z-W_0.
+\]
+Each bounding rectangle has both spans strictly greater than $k$, by the five positive edge lengths. The arithmetic part of \S5 gives $\nu_p(k/s)=-1$. Call a length regular if its quotient by $s$ lies in $\R$. The levels $T,B$ and all levels of horizontal-sided parallelograms are regular.
+
+\sub{The surviving labels leave an ambiguity}
+Descend along each horizontal-sided parallelogram, keeping $x$ or $z$ fixed. These are the active tiles. Order the unit intervals on each cut by increasing horizontal coordinate. A full step has regular displacement. The event at $C$ deletes $k$ slots and that at $D$ inserts $k$. Let $a,b$ be their starting ranks, counted from zero. Unchanged surviving labels alone allow the following example.
+\begin{center}
+\begin{tikzpicture}[x=.9cm,y=.57cm]
+\foreach \y/\lab in {2/Top,1/Middle,0/Bottom}
+  \node[anchor=east,font=\sffamily\small] at (-.55,\y){\lab};
+\foreach \y/\seq in {2/{0,1,2,3,4,5,6},1/{0,1,2,A,B,3,4,5,6},0/{0,A,B,3,4,5,6}}{
+ \foreach \q [count=\i from 0] in \seq{
+  \gdef\co{shade}
+  \foreach \v in {1,2}{\ifnum\pdfstrcmp{\q}{\v}=0\relax\gdef\co{cyan!18}\fi}
+  \foreach \v in {A,B}{\ifnum\pdfstrcmp{\q}{\v}=0\relax\gdef\co{orange!35}\fi}
+  \node[fill=\co,minimum width=8mm,minimum height=5mm,font=\sffamily\small] at (\i,\y){\q};
+ }}
+\end{tikzpicture}
+\end{center}
+Here the deletion and insertion intervals are adjacent. This is an order example only. To prove the theorem we must exclude its geometric realization.
+
+Assume $pk\le\rho s$. The boundary moment and travel lemmas reduce the problem to the aligned case and the two cases on pages 3 and 4. Indeed $pk d_i=s^2(p-3n_i)$ where $n_i$ counts the parallelograms with no side along a level of coordinate $i$, and $|d_i|<2s$. Thus each integer factor is $1$ when $\rho=1$ and is $2$ or $-1$ when $\rho=2$. Two positive factors force alignment since both displacements would be at least $s$ and $\dx+\dz=T-B\le2s$.
+
+With a negative factor put $u=s^2/(pk)$. Then $s/2\le u<s$. The strict upper bound follows from $T>-s$ and $B<s$ in the double-negative case, or from $2u<2s$ in the mixed case. Two negative factors give insertion first. One negative factor gives deletion first.
+\entry{Two20.reduction \quad Path20.classify \quad Path20.adjacentExample \quad Cut20.bySides}
+
+\newpage
+\head{2\quad Counting the exterior slots}
+For $-s\le y<s$, write $U_y(x)$ for the number of active slots with left endpoint less than $x$ on the upper side of the cut at height $y$. Define $V_y$ on the lower side. Their increments in $x$ are zero or one. At the two ends use the exterior boundary itself as the missing list of slots. Conservation gives
+\[
+ U_y(s)=s+k\,\mathbf1_{T\le y}-k\,\mathbf1_{B\le y}.
+\]
+Indeed $V_{y+1}(s)=U_y(s)$, and the change across an interior cut is the signed contribution of the two events. This includes an event on the boundary by the exterior convention.
+
+\sub{A common central region}
+Fix $L,R\ge0$ with $L+R\le s$ such that each event has at least $L$ slots before and $R$ after its block on the longer list. For the prefix count $F$ on either side call a vertex central if
+\[
+                         L\le F(x)\le F(s)-R.
+\]
+Insertion or deletion of the block preserves this test. In fact the change in the prefix equals the length of the part of the block to its left, while the total changes by $k$.
+
+The test is constant on the lattice vertices of each inactive tile. To see this, take one vertical or horizontal grid edge of the tile in the $(x,z)$ chart. The difference of the adjacent prefix counts along the edge, after passing through a cut if necessary, is the indicator of a crossing active strip. An incident cell of the inactive tile excludes that strip. The total count is unchanged between the two cuts. These unit steps connect the vertices of the tile, including both clipped rectangles. Each pentagon has a central vertex at its short side.
+
+\sub{Why there is no inactive tile outside}
+The remaining inactive tiles are rectangles in $(x,z)$. Let $K$ consist of those failing the test. At any vertex of nonregular height their signed corner counts cancel. Indeed the four incident cell indicators, with alternating signs in the two grid directions, sum over the tiling to the mixed difference of the outside hexagon. This is zero there. Active tiles can contribute only at their regular end levels. Among inactive tiles the test is common to all incident tiles, so restricting to $K$ preserves cancellation.
+
+Weight a corner by $((z-x)/s)^2$. Nonregular heights cancel, and all remaining weights lie in $\R$. The sum on a rectangle of spans $w,h$ is $-2wh/s^2=-6/p$. Consequently $p\mid |K|$. Both pentagons are excluded from $K$, so $K$ is empty.
+
+At $x$ on either cut, at most one slot is gained per unit of horizontal distance. Applying the test at the extremal vertices now places every inactive tile within
+\[
+                       L-s\le x,z\le s-R.
+\]
+\entry{Cut20.rowCount \quad Cut20.same \quad Cut20.cornerCancel \quad Cut20.closedGaps \quad Cut20.innerFixed}
+
+\newpage
+\head{3\quad Insertion before deletion}
+In this case $\rho=2$, $p\ge11$, $\dx=\dz=-u$, $s\le2u$, $u<s$, $pku=s^2$ and $B-T=2u$. Thus $T<0<B$. The starting ranks are equal or differ by $k$. For instance if $a<b$, a gap would give displacement $k$ modulo the regular lengths. A proper overlap would show successively that $X-a$, $(X-a)-(Y-b)$ and $-k-(Y-b)$ are regular, impossible. The opposite order gives the same restriction.
+
+Put $t=\min(a,b)$, $E=|a-b|$, $L=t$, $R=s-E-t$. Page 2 applies. In a row let $\ell=\max(-s,-s-y)$ and $r=\min(s,s-y)$. All slots in the two outer ranges of lengths $L,R$ are active. Hence
+\[
+                    F(\ell+L)=L,\qquad F(r-R)=F(s)-R.
+\]
+On the left exterior the direction is fixed $z$ below zero and fixed $x$ above zero. The right exterior has the opposite assignment. This follows by comparing these unit-slope prefixes at successive levels. On the upper right, the last slot meeting the boundary is tested using its right endpoint. The argument allows a zero exterior width.
+
+\sub{Whole tiles at the two events}
+The starting coordinates of the two blocks satisfy
+\[
+      a-s<Z,\quad X+k<a,\qquad b-s<Y,\quad W_0+k<b .
+\]
+For $a=b$ these follow from the central bounds and the strict pentagon spans. For $b=a+k$, follow middle rank $a+k$ down to the bottom and rank $a+k-1$ back up to the top. Order gives $X+k\le a$, $a-s+k\le Y$. Equality in either would make $k$ regular, since $a-X$ and $Y-a$ are regular by travel. For $a=b+k$ the same slot comparison in $z$ gives $b-s+k<Z$ and $W_0+k<b$. The other two inequalities in each case follow from the spans.
+
+In an active tile the prefix rises by one at every slot. These four strict inequalities preclude its run through the designated slot reaching either outer range. The forced outer directions then confine the entire tile to the central region. Contact with the pentagon fixes its lower or upper endpoint.
+
+\sub{The area contradiction}
+Summing the remaining active capacity gives $2sE+2ku$. One tile already needs $3s^2/p=3ku$, excluding $E=0$. For $E=k$ the two tiles are distinct. A common tile would have height at least $2u$ and width greater than $u-k$, too large since $5k<2u$ by $p\ge11$. Two whole tiles need $6ku\ge2k(s+u)$. In fact neither of these tiles uses any of the $k>0$ central slots in the top unit row. The tile at $D$ ends at $B<s$. The one at $C$ cannot reach $s$ since $X=Y+u>t-s+k$ in the fixed-$x$ case, and $Z=W_0-u<t$ in the fixed-$z$ case. This excludes equality too.
+\entry{Cut20.touchC \quad Cut20.touchD \quad Cut20.reverseBounds \quad Cut20.noDouble \quad Cut20.excludeInsert}
+
+\newpage
+\head{4\quad Mixed displacements and the two squares}
+\sub{The remaining case of Theorem B}
+When deletion comes first, the two starting ranks must be equal, since any mismatch gives a surviving label change of $k$. The resulting travel bounds give $\dx,\dz\le s$. Thus in the mixed case the positive displacement equals $s$, the other is $-s/2$, $pk=2s$ and $T-B=s/2$. Write $t=a=b$ and take $L=t$, $R=s-k-t$.
+
+If $\dz=s$ then $Z=t$, $W_0=t-s$, by the central bounds. The strict pentagon spans give $X<t$ and $Y>t-s$, hence $B<0<T$. In the other case $\dx=s$ gives $X=t-s$ and $Y=t$, so $Z>t-s$ and $W_0<t$, again $B<0<T$.
+
+An active tile crossing zero would lie entirely in the central region by the forced directions on page 3. Yet $U_0(s)=s-k=L+R$ leaves no active slot there. Thus the upper half contains an integer $n$ of whole active tiles. Counting slots there gives
+\[
+             s^2-kT=\frac{3ns^2}{p},\qquad (p-3n)s=2T.
+\]
+This contradicts $0<2T<s$.
+
+\sub{The aligned conclusion}
+Only $\dx=\dz=s$ remains. Necessarily $pk=\rho s$, $T=s$ and $B=-s$. The aligned layout lemma gives a grid offset $t$ with $pt=3si$ for an integer $0\le i\le m$. The pentagons and all parallelograms lacking horizontal sides exactly cover
+\[
+             H_s\cap\{t-s\le x,z\le t+k\}.
+\]
+The four residual arms have respective widths $t,t,s-k-t,s-k-t$, height $s$ and the prescribed directions. Empty arms contribute no tile. Dividing lengths by $s$ proves the claimed bound, equality description and quantization. The formal statement checks all three choices of the unpaired direction and either input order.
+
+\sub{Theorem C, forward implication}
+Assume perfection at equality with $\rho=2$ and $p\ge11$. In each half join the two arms. In the upper half use $(x+s,y)$ on the left and $(z-k,y)$ on the right. In the lower half use $(z+s,y+s)$ on the left and $(x-k,y+s)$ on the right. The two charts have disjoint half-open images meeting at column $t$. They cover $[0,s-k)\times[0,s)$.
+
+Normalize each rectangle by these two side lengths. Each new area is $1/m$, so there are $m$ rectangles in each square. Equal widths anywhere would give identical ordered spans by the equal-area condition. The original two parallelograms would be congruent. Thus all $2m$ widths are distinct. Primality of $p+2$ is unnecessary for this direction.
+\entry{Cut20.excludeMixed \quad Cut20.theoremBGrid \quad Join20.sheetCovers \quad Join20.necessity}
+
+\newpage
+\head{5\quad A direct seam proof for Theorem E}
+Take $p\ge11$ and $q=p+2$ both prime and assume equality in B. Then $p=3m+2$. Use outer side one from here on and put $c=2/p$. Complete the two pentagons to their bounding rectangles. In the $(x,z)$ chart they restore the two triangular corners of the central square of side $S=1+c=q/p$. Translate its lower left corner to the origin.
+
+The two arm squares account for $2m$ tiles even when shapes repeat, by the coverage and area argument on page 4. This leaves $m$ ordinary rectangles and two completed corners. For a frame rectangle $D$ of width $w$ and height $h$ define
+\[
+ \omega(D)=
+ \begin{cases}3&\text{ordinary},\\2&\text{completed corner}.\end{cases}
+ \qquad pwh\equiv\omega(D)\pmod{q\mathbb Z_{(q)}} .
+\]
+Indeed $pwh=3$ on ordinary rectangles and $pwh=3+2/p=2+q/p$ at either corner. All weights are positive and their sum is $3m+4=q$.
+
+\sub{A test on one side of a seam}
+Suppose the completed square has a vertical internal seam at $d$. For any functions $F,G$ on the finite endpoint grid,
+\[
+   \sum_D \Delta_D F\,\Delta_D G=(F(S)-F(0))(G(S)-G(0)),
+\]
+where the differences use horizontal and vertical endpoints respectively. Expand each difference into elementary intervals, then sum by coverage. The formula is unchanged by T-junctions.
+
+Write $\mathfrak m=q\mathbb Z_{(q)}$. Set $G(v)=0$ for $v\in\mathfrak m$ and $G(v)=v$ otherwise. Both frame ends have value zero. With $F(u)=\min(u,d)$ only the left half contributes. Multiply by $p$. A rectangle whose two vertical endpoints lie in $\mathfrak m$ contributes zero. Every other rectangle contributes $\omega(D)$ modulo $\mathfrak m$. For two endpoints outside this follows directly. With precisely one endpoint inside, $h\notin\mathfrak m$, so $h^{-1}\in\mathbb Z_{(q)}$ and $pw=(pwh)h^{-1}$ is integral at $q$. Dropping that endpoint changes the product by an element of $\mathfrak m$.
+
+The resulting integer sum is divisible by $q$. It is strictly smaller than $q$ because at least one positive weight lies in the opposite half. It must be zero. Repeat with $F(u)=\max(u,d)$ for the other half. Every height therefore lies in $\mathfrak m$. For a horizontal seam exchange the two coordinates to get the assertion for widths.
+
+\note{Without a seam either of the first two alternatives of \S15 also gives a positive component on every ordinary rectangle. The proof uses only this consequence. Page 11 proves the full trichotomy separately.}
+\entry{Mate20.completed \quad Mate20.moment \quad Mate20.fullPrice \quad Mate20.noCharge \quad Mate20.seamPole}
+
+\newpage
+\head{6\quad Retaining a terminal shape forces a pair}
+Set
+\[
+ W=1-c=\frac{3m}{p},\qquad
+ R=\prod_{\substack{3\le j\le m\\j\ {\rm odd}}}\frac{j-1}{j},
+ \qquad T_0=(mR)^{-1}.
+\]
+The two target shapes are parallelograms with unordered adjacent sides
+\[
+                         F_1=\{WR,T_0\},\qquad F_2=\{WT_0,R\}.
+\]
+Both sides of either target are units at $q$. By page 5 no such parallelogram can lie in the central frame under the seam hypothesis. The same exclusion follows from either stated non-unit alternative without a seam. Each retained shape therefore lies in an arm.
+
+\sub{Identifying the horizontal side}
+For an equal-area rational rectangle tiling of a unit square with $m$ tiles, every span is a unit at a prime larger than $m$. This is the full-square denominator lemma in the rectangle development (\texttt{Rect.Square.punit}). Its application to both orientations gives integrality of each span and its inverse. In particular if the normalized rectangle has width $w$ and height $h$, then $h$ is integral at $p$, while $Ww$ has order $-1$. Hence a target can match the corresponding arm parallelogram only in the prescribed order.
+
+In the first case $w=R$. In the second case $h=R$. The same argument proves the arm comparison used in the reverse direction of C. Two normalized rectangles producing equal unordered side pairs after horizontal scaling by $W$ already had equal widths.
+
+\sub{Recovering two occurrences}
+The numerators of the product for $R$ include all even factors of $(m-1)!$ and its denominators are odd. Thus $\nu_2(R)=\nu_2((m-1)!)>0$. Apply the extremal rectangle lemma of \S17, transposing the unit square in the second case. It yields two occurrences with identical projection intervals in the specified direction and identical transverse lengths. Sending both back through the appropriate arm charts gives a pair of congruent tiles of the retained shape.
+
+Finally $R\ne T_0$ since $mR^2=1$ would contradict the positive exponent of $R$ at 2. The $p$ test fixes the ordering, so no tile represents both shapes. If both are retained the two pairs are disjoint. The formal conclusion uses two-element sublists, preserving multiplicity in the original oriented list.
+
+\sub{The distinction between retention and construction}
+Theorem E does not require either shape to occur. In the construction on pages 7 to 10 we can choose the arms to retain both shapes, or use the hypothesis of C to give a perfect dissection instead.
+\note{Project credit follows the study archive. CazzoKenny chose the research direction. GPT-6.3 Astra developed proofs and drafts, with ideas and reading assistance from GPT-6.2 Sol. This supplement records an internal review.}
+\entry{Rect.extremal \quad Mate20.armMatches \quad Mate20.twice \quad Mate20.disjointPairs \quad Mate20.theoremE}
+
+\newpage
+\head{7\quad Constructing the middle of the hexagon}
+Return to Theorem C. Suppose $p\ge11$ and $p+2$ are prime. Reduction modulo 3 and 2 gives $p=3m+2$ with $m$ odd and at least 3. For the construction change the outer side to $p$. The target area is $A=3p$, the unpaired side is 2 and the completed central square has side $S=p+2$. Use offset zero. In coordinates $X=x+p$, $Z=z+p$ the two clips are at the upper left and lower right.
+
+\sub{The split parameter}
+Choose any even $j$ from 2 through $m-1$, and set $k=m+2-j$. Here $k$ labels the second column. It is odd and at least 3. Define
+\[
+                 w_r=(rA+2)/S,\qquad w_j+w_k=S .
+\]
+The identity follows from $S^2=(m+2)A+4$. In each column choose the corner to be clipped as local origin. Use $(X,S-Z)$ in the first and $(S-X,Z)$ in the second. Both start with spans $(w_r,S)$.
+
+\sub{Alternating cuts}
+At weight $d$ a remaining rectangle of spans $(u,v)$ has area $dA+2$. If $d>1$, remove the strip at the far end of the second coordinate with thickness $A/u$. The new spans, with coordinates exchanged, are $(v-A/u,u)$. They are positive and their product is $(d-1)A+2$. Stop at weight 1. Each retained span exceeds 2, since its product with the other span is at least $A+2>2S$. Each earlier strip therefore avoids the open corner square of side 2. Only the final rectangle loses a triangle, of area 2. Its four remaining original sides are positive.
+
+The coverage identity on page 5 holds at every stage. Indeed the contribution of a strip cancels the new endpoint terms of the remaining frame. Transposition exchanges the functions, and reflection reverses endpoints. Adding the two columns cancels the terms on their common edge.
+
+\sub{Why ordered spans cannot repeat within a column}
+A strip spans the full current width. When at least two tiles remain, the next cut shortens that width. Its own extent and the extents of all later tiles in that direction are then strictly smaller. When only the terminal rectangle remains, its area before clipping is $A+2$, unlike the strip. This gives an induction on the number of remaining tiles. It remains to rule out exchanges of the two spans and matches between columns.
+
+\sub{The untrimmed and trimmed areas}
+In the integer scaling by $d$, let $U,V$ be the two spans of a completed box and let $K=2d$ for a corner, $K=0$ otherwise. The doubled area of the actual polygon is $2UV-K^2=6pd^2$ in both cases. Multiplication by $p$ gives $6(pd)^2$, as required by the dissection predicate.
+\entry{Split20.Column.moment \quad Split20.Column.distinct \quad Split20.middle \quad Fit20.separateTip}
+
+\newpage
+\head{8\quad Separating shapes and assembling the grid}
+\sub{A fixed order at the second prime}
+Put $q=p+2$. At every weight $1\le d\le m$, the number $dA+2$ is a unit at $q$ because its residue equals $-2(3d-1)$, with $0<3d-1<q$. The area $A$ is also a unit. Each initial physical width has order $-1$ and height has order $1$. A strip and its remainder share one span with the original rectangle. Their area orders are zero, so these signs persist. The formal argument needs only that widths are nonintegral at $q$ and heights have positive order. This prohibits exchanges of the spans.
+
+\sub{A distinction at 2}
+Write $O=\mathbb Z_{(2)}$. For a column starting at weight $r$ with first span $u$, track $u$ at an even weight and $u^{-1}$ at an odd weight. If this quantity belongs to $I=O$ or $I=2O$, the same is true after a step. At an even weight the new tracked quantity is $u/((r-1)A+2)$ with odd denominator factor. At an odd weight it is $((r-1)A+2)/u$. The identical reasoning for a strip uses $A$ in place of the remainder area. At the terminal rectangle the product is $A+2$, a unit at 2.
+
+Thus every physical width in the even column belongs to $2O$ and every inverse width in the odd column belongs to $O$. The columns have no common width. For pentagons a congruence would preserve the unique unpaired side and the unordered spans of the completed rectangle. The same distinction therefore applies to the two pentagons.
+
+\sub{The two outer arms}
+Stretch the two supplied unit squares by factors $3m,p$. Every resulting span is integral at $q$, excluding matches with central pieces. The $p$ test on page 6 and the distinct widths give pairwise noncongruence in the arms. Use $(z-2,y)$ on top and $(x-2,y+p)$ below. In the central square keep $-p\le y\le p$.
+
+Clear denominators simultaneously. The formal proof evaluates rectangular endpoint identities at step functions on the scaled grid. On a unit triangle with lower indices $(i,j,h)$ one has $i+j\le h\le i+j+1$. These inequalities put the triangle in exactly one of the three charts. They also verify the support bounds. The trimmed corners have five positive sides. Their area and the area of every untrimmed piece agree. This proves the converse in C with the original grid definition.
+
+\sub{The congruence test used by the code}
+For spans $U,V$ and clip $K$ as above, the three strip widths are a permutation of $U,V,U+V-K$. The last is largest since both spans exceed $K$. Write $M$ for their maximum and $D$ for their sum. Then $D-2M=K$, $D-M=U+V$, and their minimum is $\min(U,V)$. These invariants recover the clip and both unordered spans, so they suffice for the noncongruence check.
+\entry{Split20.across \quad Split20.poles \quad Fit20.chart \quad Fit20.assemble \quad Fit20.theoremC}
+
+\newpage
+\head{9\quad Arranging exactly two repeated pairs}
+The unconditional construction for Theorem D uses two transposed square tilings. Set $a=1/m$. In a remaining rectangle of spans $(x,y)$ with $n$ tiles still to place, maintain
+\[
+          0<x\le y,\qquad xy=na,\qquad x(y-x)<a.
+\]
+This holds for the unit square. Remove a horizontal strip spanning $x$ and put $z=y-a/x$. For $n\ge2$ one has $0<z<x$. The transposed remainder has spans $(z,x)$ and $z(x-z)<a$ since $x-z\le a/x$. At weight 2 the last two rectangles have identical ordered sizes.
+
+\sub{No further matches}
+For $n\ge2$ we have $x^2>(n-1)a\ge a$. Hence the strip's thickness $a/x$ is strictly less than its length. For $n>2$ induction bounds both spans of every later tile by $z<x$. Both later spans also exceed $a/x$ by the area equation. Thus no new equal ordered sizes appear. No width in this square can equal any height in it, including on the terminal pair. Consequently the transposed square has no width in common with the first.
+
+Stretch and assemble as on page 8. In the grid the two last tiles of either arm are translates. Dropping the last tile from each arm leaves $p-2$ pairwise noncongruent representatives. This establishes the exact multiplicities.
+
+\begin{center}
+\begin{tikzpicture}[x=3.25cm,y=3.25cm,line join=round]
+\path[fill=sand,draw=ink,line width=.32pt] (-1.0000000,0.0000000) -- (-0.8390093,-0.2788441) -- (-0.5649708,0.1958044) -- (-0.7259615,0.4746485) -- cycle;
+\path[fill=clay,draw=ink,line width=.32pt] (-0.7259615,0.4746485) -- (-0.5649708,0.1958044) -- (-0.2801858,0.6890667) -- (-0.3823529,0.8660254) -- (-0.5000000,0.8660254) -- cycle;
+\path[fill=sand,draw=ink,line width=.32pt] (0.1176471,0.0000000) -- (-0.2801858,0.6890667) -- (-0.3910807,0.4969910) -- (0.0067521,-0.1920757) -- cycle;
+\path[fill=sand,draw=ink,line width=.32pt] (-0.2925881,0.3263968) -- (-0.3910807,0.4969910) -- (-0.8390093,-0.2788441) -- (-0.7405167,-0.4494383) -- cycle;
+\path[fill=sand,draw=ink,line width=.32pt] (0.0067521,-0.1920757) -- (-0.2925881,0.3263968) -- (-0.4399711,0.0711220) -- (-0.1406308,-0.4473504) -- cycle;
+\path[fill=sand,draw=ink,line width=.32pt] (-0.2931792,-0.1831289) -- (-0.4399711,0.0711220) -- (-0.7405167,-0.4494383) -- (-0.5937249,-0.7036892) -- cycle;
+\path[fill=clay,draw=ink,line width=.32pt] (-0.1406308,-0.4473504) -- (-0.2931792,-0.1831289) -- (-0.5937249,-0.7036892) -- (-0.5000000,-0.8660254) -- (-0.3823529,-0.8660254) -- cycle;
+\path[fill=fog,draw=ink,line width=.32pt] (-0.3823529,-0.8660254) -- (0.5000000,-0.8660254) -- (0.6000000,-0.6928203) -- (-0.2823529,-0.6928203) -- cycle;
+\path[fill=fog,draw=ink,line width=.32pt] (-0.2823529,-0.6928203) -- (-0.0617647,-0.6928203) -- (0.3382353,0.0000000) -- (0.1176471,0.0000000) -- cycle;
+\path[fill=fog,draw=ink,line width=.32pt] (-0.0617647,-0.6928203) -- (0.6000000,-0.6928203) -- (0.7333333,-0.4618802) -- (0.0715686,-0.4618802) -- cycle;
+\path[fill=water,draw=ink,line width=.32pt] (0.0715686,-0.4618802) -- (0.4024510,-0.4618802) -- (0.6691176,0.0000000) -- (0.3382353,0.0000000) -- cycle;
+\path[fill=water,draw=ink,line width=.32pt] (0.4024510,-0.4618802) -- (0.7333333,-0.4618802) -- (1.0000000,0.0000000) -- (0.6691176,0.0000000) -- cycle;
+\path[fill=fog,draw=ink,line width=.32pt] (0.1176471,0.0000000) -- (0.2941176,0.0000000) -- (-0.2058824,0.8660254) -- (-0.3823529,0.8660254) -- cycle;
+\path[fill=fog,draw=ink,line width=.32pt] (0.2941176,0.0000000) -- (1.0000000,0.0000000) -- (0.8750000,0.2165064) -- (0.1691176,0.2165064) -- cycle;
+\path[fill=fog,draw=ink,line width=.32pt] (0.1691176,0.2165064) -- (0.4044118,0.2165064) -- (0.0294118,0.8660254) -- (-0.2058824,0.8660254) -- cycle;
+\path[fill=leaf,draw=ink,line width=.32pt] (0.4044118,0.2165064) -- (0.8750000,0.2165064) -- (0.6875000,0.5412659) -- (0.2169118,0.5412659) -- cycle;
+\path[fill=leaf,draw=ink,line width=.32pt] (0.2169118,0.5412659) -- (0.6875000,0.5412659) -- (0.5000000,0.8660254) -- (0.0294118,0.8660254) -- cycle;
+\node[below,font=\sffamily\small] at (0,-.90){$p=17,\ j=2$};
+\end{tikzpicture}
+\hspace{6mm}
+\begin{tikzpicture}[x=3.25cm,y=3.25cm,line join=round]
+\path[fill=sand,draw=ink,line width=.32pt] (-1.0000000,0.0000000) -- (-0.6811146,-0.5523258) -- (-0.5427650,-0.3126974) -- (-0.8616505,0.2396284) -- cycle;
+\path[fill=sand,draw=ink,line width=.32pt] (-0.6476886,-0.1309644) -- (-0.5427650,-0.3126974) -- (-0.1222910,0.4155849) -- (-0.2272146,0.5973180) -- cycle;
+\path[fill=sand,draw=ink,line width=.32pt] (-0.8616505,0.2396284) -- (-0.6476886,-0.1309644) -- (-0.4414946,0.2261741) -- (-0.6554565,0.5967669) -- cycle;
+\path[fill=clay,draw=ink,line width=.32pt] (-0.6554565,0.5967669) -- (-0.4414946,0.2261741) -- (-0.2272146,0.5973180) -- (-0.3823529,0.8660254) -- (-0.5000000,0.8660254) -- cycle;
+\path[fill=sand,draw=ink,line width=.32pt] (0.1176471,0.0000000) -- (-0.1222910,0.4155849) -- (-0.3061620,0.0971111) -- (-0.0662239,-0.3184739) -- cycle;
+\path[fill=sand,draw=ink,line width=.32pt] (-0.1885000,-0.1066854) -- (-0.3061620,0.0971111) -- (-0.6811146,-0.5523258) -- (-0.5634526,-0.7561223) -- cycle;
+\path[fill=clay,draw=ink,line width=.32pt] (-0.0662239,-0.3184739) -- (-0.1885000,-0.1066854) -- (-0.5634526,-0.7561223) -- (-0.5000000,-0.8660254) -- (-0.3823529,-0.8660254) -- cycle;
+\path[fill=fog,draw=ink,line width=.32pt] (-0.3823529,-0.8660254) -- (0.5000000,-0.8660254) -- (0.6000000,-0.6928203) -- (-0.2823529,-0.6928203) -- cycle;
+\path[fill=fog,draw=ink,line width=.32pt] (-0.2823529,-0.6928203) -- (-0.0617647,-0.6928203) -- (0.3382353,0.0000000) -- (0.1176471,0.0000000) -- cycle;
+\path[fill=fog,draw=ink,line width=.32pt] (-0.0617647,-0.6928203) -- (0.6000000,-0.6928203) -- (0.7333333,-0.4618802) -- (0.0715686,-0.4618802) -- cycle;
+\path[fill=water,draw=ink,line width=.32pt] (0.0715686,-0.4618802) -- (0.4024510,-0.4618802) -- (0.6691176,0.0000000) -- (0.3382353,0.0000000) -- cycle;
+\path[fill=water,draw=ink,line width=.32pt] (0.4024510,-0.4618802) -- (0.7333333,-0.4618802) -- (1.0000000,0.0000000) -- (0.6691176,0.0000000) -- cycle;
+\path[fill=fog,draw=ink,line width=.32pt] (0.1176471,0.0000000) -- (0.2941176,0.0000000) -- (-0.2058824,0.8660254) -- (-0.3823529,0.8660254) -- cycle;
+\path[fill=fog,draw=ink,line width=.32pt] (0.2941176,0.0000000) -- (1.0000000,0.0000000) -- (0.8750000,0.2165064) -- (0.1691176,0.2165064) -- cycle;
+\path[fill=fog,draw=ink,line width=.32pt] (0.1691176,0.2165064) -- (0.4044118,0.2165064) -- (0.0294118,0.8660254) -- (-0.2058824,0.8660254) -- cycle;
+\path[fill=leaf,draw=ink,line width=.32pt] (0.4044118,0.2165064) -- (0.8750000,0.2165064) -- (0.6875000,0.5412659) -- (0.2169118,0.5412659) -- cycle;
+\path[fill=leaf,draw=ink,line width=.32pt] (0.2169118,0.5412659) -- (0.6875000,0.5412659) -- (0.5000000,0.8660254) -- (0.0294118,0.8660254) -- cycle;
+\node[below,font=\sffamily\small] at (0,-.90){$p=17,\ j=4$};
+\end{tikzpicture}
+\end{center}
+
+\note{Two actual layouts at the same outer side. The two blue tiles form one pair and the two green tiles form the other. The orange pentagons mark the two clipped corners. The drawings use the rational coordinates checked in the companion test.}
+\entry{Split20.alternating \quad Split20.twoArms \quad Fit20.armPair \quad Fit20.sublistDistinct \quad Fit20.double}
+
+\newpage
+\head{10\quad Distinguishing the full layouts}
+\sub{The unique internal seam}
+The first strip spans a column's width, leaving no vertical seam in its interior. The first horizontal cut is the only horizontal seam there. Indeed the first strip excludes all cuts in its interior, and the remaining column has no vertical seam in the transposed chart. In the two columns these cuts have heights $A/w_j$ and $S-A/w_k$ from the bottom. Since $w_j S>2A$ and $w_k S>2A$, the heights are on opposite sides of $S/2$. Hence the completed square has a single full internal seam, at $X=w_j$.
+
+\sub{Recovering the parameter from actual grid tiles}
+In these coordinates the top pentagon starts at $x=-p$ on its short side and the bottom pentagon starts at $z=-p$. A symmetry must map exceptional pieces to exceptional pieces. Testing the twelve symmetries at the top pentagon, using all five positive edge lengths, leaves the identity and $(x,y,z)\mapsto(z,-y,x)$. The test is unchanged by a common dilation.
+
+The central pieces are exactly those with both maximum $x$ and maximum $z$ at most 2 before dilation. Read their bounding rectangles in those coordinates, restoring the two clips, and undo the common dilation. The two surviving symmetries act by the identity and transposition. In fact the square argument allows every symmetry of the square. Its seam has distances $w_j,w_k$ from the two parallel sides. Their unordered values determine the two weights and their unique even member $j$. Reordering tiles changes none of this information.
+
+\sub{The count and its hypothesis}
+There are $(m-1)/2$ even choices. The finitely many coordinate lists admit a common integer multiplier, also shared by the two families when the square hypothesis holds. The proof uses existence of this multiplier and injectivity of the index map, without expanding the lists at the large parameter.
+
+\[
+ p=119\,989\,756\,886\,297,\qquad
+ \frac{m-1}{2}=19\,998\,292\,814\,382 .
+\]
+Lean verifies primality for both $p$ and $p+2$. The displayed number is a lower bound for inequivalent layouts with exactly two repeated pairs. The same lower bound for perfect layouts requires the two square tilings in C. This argument does not supply them.
+\entry{Split20.families \quad Fit20.reduce \quad Fit20.project \quad Fit20.latticeFamilies \quad Fit20.theoremDP}
+\newpage
+\head{11\quad The three possibilities for the completed square}
+Use the setting of page 5, without assuming a seam. This proves the additional assertion in Study 20, \S\S15--16. Put $R=\mathbb Z_{(q)}$. For every rectangle $D$, including each completed corner, the pair $(\nu_q(w),\nu_q(h))$ is the same throughout the square. Its only possible values are
+\[
+       (1,-1),\qquad (-1,1),\qquad (0,0).
+\]
+\sub{A residue class containing one interval contains them all}
+Choose one coordinate, say the vertical one, an endpoint $u$, and $r=1$ or $2$. Set $I=u+q^rR$ and define $G(v)=0$ on $I$ and $G(v)=v-u$ elsewhere. Use $F(x)=x$ in the coverage identity on page 5. A rectangle with both vertical endpoints in $I$ contributes zero. Every other rectangle gives
+\[
+          pw\,\Delta_D G\equiv pwh\equiv\omega(D)\pmod{qR}.
+\]
+Indeed, two endpoints outside $I$ give the original difference. With exactly one endpoint inside, $h\notin q^rR$, so $\nu_q(h)\le r-1$. Since $pwh$ is a unit, $\nu_q(pw)\ge1-r$. Removing the inside term changes the product by an element of $qR$.
+
+Apply the same endpoint test to the outer square. Its charge $pS^2=q^2/p$ lies in $qR$. With exactly one endpoint in $I$ the change is in $qR$ because $pS=q$ and the removed term is in $q^rR$. Thus the sum of the weights of the rectangles with at least one endpoint outside $I$ vanishes modulo $q$. If any rectangle has both endpoints inside, the sum is strictly below $q$. Positivity forces it to be zero.
+\sub{The two thresholds}
+If any height belongs to $qR$, use its lower endpoint as $u$ at $r=1$. Every height then belongs to $qR$. No height can belong to $q^2R$ because the same test at $r=2$ would put both frame endpoints in one class, whereas $S=q/p$ has order one. Hence all heights have order one and all widths have order minus one. Exchange axes to treat a width in $qR$.
+
+If neither direction has a positive order, the unit area of each rectangle at $q$ forces both orders to vanish. A full seam excludes this last alternative by page 5. The classification makes no existence claim for the all-unit case.
+\entry{Mate20.propagate \quad Mate20.frameOrder \quad Mate20.sectionFifteen \quad Mate20.seamNotUnits}
+\end{document}

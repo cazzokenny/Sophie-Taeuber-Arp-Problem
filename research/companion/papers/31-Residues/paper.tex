@@ -1,0 +1,66 @@
+\input{common}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\deficit}{\Delta}
+\newcommand{\vpp}{v_p}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\setlength{\parskip}{2pt}
+\title[Hexagon studies \quad / \quad 31]{Corner cancellation, balanced subfamilies and active returns}
+\author{CazzoKenny}
+\date{Research manuscript \quad\textbullet\quad December 2026}
+\begin{document}
+\begin{abstract}
+We derive a divisibility test from directed corners, then compare three ranks that must fall after reduction at the prime of an equal-area dissection. The counts concern a selected proper subfamily and must be applied with the specified support convention.
+\end{abstract}
+\maketitle
+
+\section{Two different cancellation tests}
+Use $f=(x,y,-x-y)$ and orient tile boundaries counterclockwise. Fix a subring $R\subset\Q$ containing $\Z$. Label supports by $(a,[f_a])$ modulo $R$ and corners by all three classes. Record the signed length increment of $f_{a+1}$ on a side of type $a$. For a selection $I$ let $B$ be the vector of sums on support labels. At a corner label let $C_a$ count ends minus starts on direction $a$.
+\begin{theorem}
+For the ring of rationals with denominators prime to $n$, if $B=0$ and all $C_a=0$ then $n\mid6|I|$. For $n\ge11$ and a nonempty proper selection this gives a nontrivial common divisor of $n$ and $|I|$.
+\end{theorem}
+\begin{proof}
+Use one representative $z$ per support label and write actual readings as $t=e+z$ with $e$ integral in the chosen ring. For each polygon doubled area $Q$ is quadratic. Its derivative in a support direction equals twice the signed length, by sweeping a strip. Hence $Q(t)=Q(e)+2z\cdot B(t)-Q(z)$, with the contributions summed over the selection. At a turn from $a$ to $a+1$ the contribution to $Q(z)$ is $2z_az_{a+1}+z_{a+1}^2$, with the reverse turn giving the negative. Zero endpoint counts say the three signed turn multiplicities coincide. Their common multiplier acts on $(z_1+z_2+z_3)^2$ by expansion. This lies in $R$ since every actual vertex has coordinate sum zero. Therefore $6|I|/n\in R$, as claimed. If the gcd were one then $n\mid6$, impossible.
+\end{proof}
+Grouping corner-balanced pieces and joining the remaining length exchanges consequently gives a connected graph at prime order whenever its components would have zero total $B$. The same proof works for a disconnected geometric selection. It gives no implication from a high shape count alone to a disconnected exchange graph.
+
+\section{The symmetric corner matrix}
+Now $R=\mathcal O=\Z_{(p)}$, $p\ge11$. Collect the preceding quadratic in a symmetric integral matrix $K$. If $B$ vanishes, $Kz$ is integral locally whereas $z^TKz$ is nonintegral for $0<|I|<p$. If a maximal nonzero minor were a unit, one could solve $Ke=Kz$ in $\mathcal O$ using that minor and zeroing the remaining variables. Symmetry would give $z^TKz=e^TKz\in\mathcal O$. Thus all full-rank minors are divisible by $p$. More precisely on
+\[
+ \{x:Kx\in\mathcal O^N\}/(\mathcal O^N+\ker_\Q K)
+\]
+the pairing modulo $\mathcal O$ is perfect by local diagonalization. If $z$ has order $p^e$ and its self-pairing order $p^j$, its cyclic subgroup meets its orthogonal complement in order $p^{e-j}$. The total group order is at least $p^{2e-j}$. This gives the same divisibility exponent for the gcd of the maximal minors. Here $j=1$.
+
+Write $b_I$ for the number of tiles with nonzero individual corner record. The local matrix estimate of Stress, pp.~7--9 bounds the nuclear norm of the sum by $8b_I$. It first removes balanced corner squares in the quotient and identifies coincident opposite supports. For rank $d$ every maximal minor is bounded by the product of the nonzero singular values and hence by $(8b_I/d)^d\le\exp(8b_I/\mathrm e)<19^{b_I}$. The two-tile classification of Stress, pp.~10--13 shows that opposite nonzero length records on just two residual tiles force their corners to cancel as well. With the one-tile exclusion this proves the bound $\max(3,\lceil\log_{19}p\rceil)$ on both sides, whenever each support class is exactly length-balanced. The complement is balanced with the exterior identified in the quotient.
+
+\section{Two reductions modulo one}
+A different local test uses a side of length $r/2$, $r$ a positive integer with $6r^2<p$. Both the support positions and the signed length totals on their classes are now taken modulo $\Z$. Denote a tile record by $G_i$. The opposite-record theorem of Period, pp.~3--21 states
+\[
+ G_i=-G_j\ne0\quad\Longrightarrow\quad i,j\text{ are congruent parallelograms or congruent trapezoids}.
+\]
+The scale condition makes the determinant area $3r^2/(4p)<1/8$. With opposite slots $x_a\pm h/2$, width $w_a=x_b+x_c$, merged supports contribute only $[h]$. A direction with two nonzero entries fixes the opposite matching up to interchange. The proof uses separate one- and two-entry classifications under the strict small-area inequality. Here the reduction modulo integers is essential. Record matches at different permissible scales can be combined when their original unordered pairs differ.
+
+A complementary test in Spectrum, pp.~16--17 selects one axis on each tile, edge sums $R_i,R_j>0$ there, a side on each remaining axis and the sum of the signed imbalances. If the common denominator $M$ of these seven readings satisfies $6M^2<p$, scaling by $M$ gives area below $1/2$. The first-axis mean is at least $1/2$ and a nonzero chosen transverse integer would force area at least $1/2$. Thus the four transverse choices vanish. The pieces are trapezoids. Using $d_a=\sigma_a6/(pR_a)$, $\sigma_a=\pm1$, the signed sum and the first-axis readings force equal shapes by the cited denominator lemma. In its local-integrality version, a nonmatch requires some product $R_a b_{ak}$ to have denominator at least $p/6$ or $\sigma_iR_j+\sigma_jR_i$ to have denominator greater than $p/8$.
+
+\section{Continuous supports and three directions}
+Use the resolved continuous supports of Paper 08, giving each missing slot a private node. Let $B_a$ be incidence from negative to positive, $C_a$ its head part and $u_a$ the negative lengths. Closure makes the signed difference $h_i$ independent of direction. The balance reads $B_a u_a+C_a h$ equal to the exterior load. Sum within each direction component to obtain a zero-one matrix $N$ with one entry per direction in each column. For the full diagram the row relations are the two differences of directional totals, by the propagation lemma of Zones, pp.~7--8. In particular the rank is the row count minus two in every field.
+
+Select a nonempty proper subfamily balanced modulo $\mathcal O$ at each support. Restrict its component matrix to columns with $h_i\notin\mathcal O$. Zones, pp.~9--10 proves a rank drop. Indeed a unit full-rank minor would permit an integral correction of the imbalances to solve the homogeneous component equations. Tree flows in each direction then correct the edge lengths integrally to exact balance. The polarized area identity gives local integrality of the selected area, impossible. In a nonzero $d$-minor expand along one direction. The row choices use disjoint column sets of sizes $a_j$, with $\sum a_j\le d$. The remaining two-direction matrix is signed bipartite incidence after changing row signs, and has minors at most one by leaf expansion or a row dependence. Hence $p\le\prod a_j\le3^{d/3}$. Each side therefore has at least $\lceil3\log_3 p\rceil$ tiles with pole imbalance.
+
+\section{A single boundary circuit}
+For a simple oriented boundary circuit, combine straight passages and order them independently along each maximal support. Mark a gap between consecutive passages active if the prefix sum of signed passage lengths is outside $\mathcal O$. Classify gaps as inside or outside. The chord expansion of Chords, pp.~3--6 pairs inside and outside gaps by a matrix $C$ of signed chord crossings multiplied by determinants of the two direction vectors. With active prefix vectors $x,y$ it gives
+\[
+ Cy,C^Tx\text{ integral locally},\qquad x^TCy\equiv-3|I|/p\pmod{\mathcal O}.
+\]
+Erasing integral coordinates preserves this statement by first changing one side then the other. The same minor argument forces a rank drop. Chords on one side form a disjoint family, whose complementary regions have a tree as dual graph. Each opposite chord crosses a directed tree path. Consequently the unweighted crossing matrix is a network matrix with all minors of absolute value at most one, by appending path columns to the reduced tree incidence matrix and applying Cramer's rule.
+
+For a full-rank $d$-minor let $m_a$ count row and column occurrences of direction $a$. Replace this direction by the negative sum of the other two and expand multilinearly. Each term splits into two crossing minors after reordering. Thus $p\le2^{m_a}$ for each $a$, and $\sum m_a=2d$. Each direction has at least $\lceil\log_2p\rceil$ active gaps in total. Each side has at least $\lceil(3/2)\log_2p\rceil$ of them. This last argument requires a simple boundary.
+
+\section*{Sources and contributions}
+\small\raggedright
+This article consolidates the project notes \file{Hexagon-Residue}, \file{Hexagon-Stress}, \file{Hexagon-Period}, \file{Hexagon-Zones}, \file{Hexagon-Chords}. Numbered companion papers refer to the two volumes of \emph{Hexagon studies}. 
+\par CazzoKenny directed the project, selected the questions and requested the comparisons and verification. GPT-6.3 Astra developed the project derivations, calculations and draft arguments. \AIcredit
+\end{document}

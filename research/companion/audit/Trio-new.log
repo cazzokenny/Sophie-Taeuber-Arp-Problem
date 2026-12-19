@@ -1,0 +1,64 @@
+primary logs agree with the eight inputs and reported coverage.
+alternate logs agree with the eight inputs and reported coverage.
+Verified the cycle polygons, narrow heights, base sums and weights.
+i j c d e f
+1 1 1 359969270658891 1 2
+1 1 719938541317782 1 1 1
+1 2 719938541317782 1 1 1
+2 1 359969270658891 1 1 2
+2 2 359969270658891 1 1 2
+For each row, 16 does not divide S*T and 3 divides c*d.
+prefixes 592 maximum primes 41
+33822 subset records, 24394 after range and cubic bound, zero survivors
+seconds 1 35.0708
+seconds 0 53.6134
+seconds 2 29.5699
+seconds 3 23.2751
+seconds 4 25.1204
+seconds 5 25.7453
+seconds 6 22.8129
+seconds 7 24.41
+seconds 8 25.5475
+seconds 9 28.643
+seconds 10 24.6676
+seconds 12 28.1988
+seconds 11 39.5559
+seconds 13 19.9114
+seconds 14 38.6089
+seconds 15 23.1713
+seconds 17 21.8769
+seconds 18 8.77598
+seconds 16 31.9386
+seconds 20 8.59691
+seconds 21 14.9553
+seconds 19 24.876
+seconds 22 10.0837
+seconds 23 33.4151
+time 0 132.963
+time 1 147.047
+time 3 88.232
+time 2 109.571
+time 5 65.2032
+time 4 73.7145
+time 6 66.3278
+time 7 65.4623
+time 9 32.0685
+time 8 55.3898
+time 10 32.7491
+time 12 15.8693
+time 11 28.5867
+time 13 15.8069
+time 14 15.3466
+time 15 12.023
+time 16 12.9615
+time 18 2.60197
+time 19 2.43748
+time 20 2.61617
+time 17 11.9489
+time 21 1.96805
+time 22 1.92753
+time 23 1.99627
+Skipping the searches reused from the previous note.
+43 primes through 1692989 left 0
+25 primes through 1692737 left 0
+All requested primary checks passed.

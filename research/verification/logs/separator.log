@@ -1,0 +1,16 @@
+All 2 <= K < 24 cap equations give exactly the central cuts [(2, 1), (4, 2), (6, 3), (8, 4), (10, 5), (12, 6), (14, 7), (16, 8), (18, 9), (20, 10), (22, 11)]
+Whole Y with i < j, K 3 rational q []
+Whole Y with i < j, K 4 rational q []
+Whole Y with i < j, K 5 rational q [-3]
+Whole Y with i < j, K 6 rational q []
+Whole Y with i < j, K 7 rational q [-3]
+Whole Y with i < j, K 8 rational q [-3, 3/2]
+Whole Y with i < j, K 9 rational q [-3]
+Full Y count triples checked (including K=9) 11
+Half Y branches with positive third count, m 2 0
+Half Y branches with positive third count, m 3 2
+Half Y branches with positive third count, m 4 6
+Double Y elimination in a, degree 7 rational roots []
+Double Y elimination in a, degree 8 rational roots []
+Clipped double Ys 3718 below / at / above transition [715, 286, 2717]
+PASS. Symbolic rational-root checks and finite polygon tests are distinct.

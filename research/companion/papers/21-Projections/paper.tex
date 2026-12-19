@@ -1,0 +1,61 @@
+\input{common}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\deficit}{\Delta}
+\newcommand{\vpp}{v_p}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\setlength{\parskip}{2pt}
+\title[Hexagon studies \quad / \quad 21]{Rational rectangle tilings at order twenty-three}
+\author{CazzoKenny}
+\date{Research manuscript \quad\textbullet\quad December 2026}
+\begin{document}
+\begin{abstract}
+How many widths can an equal-area rational tiling have? At order 23 the maximum is 22. Forbidding equal projection intervals on either axis lowers it to 19. We prove the reduction to marked plane maps, give a computation extending the census in Paper 12 and compare the resulting bounds with a separate public solution of the minimum-order problem.
+\end{abstract}
+\maketitle
+
+\section{The distinction between position and size}
+Scale the two coordinates separately to obtain the unit square. An alignment means equality of closed projection intervals on at least one axis. Equal widths need not have the same starting point. Put $d=n-\#\{\text{widths}\}$. Equal areas imply that the numbers of distinct heights and widths coincide.
+\begin{theorem}[Computer-assisted]
+For $2\le n\le23$ the minimum of $d$ is one. For unaligned tilings the first possible order is 20 and the minima at orders $20,21,22,23$ are $10,10,4,4$. A proper rectangular union of two through 23 tiles in a larger all-distinct-width tiling is impossible.
+\end{theorem}
+\begin{center}
+\includegraphics[width=.98\linewidth]{panels.pdf}\\
+\small From left to right, 22 widths at order 23, 19 with no alignment at the same order, and 24 at order 24. Orange marks tiles in repeated width classes. The right panel uses the coordinates of platers and contributors.
+\end{center}
+The last assertion follows by rescaling the union. A repeated width forces a translated copy, so the result excludes perfect integer squares of these orders as well. The right panel has 48 different side lengths. The public project cited below also treats the lower bound with distinct widths. We include our calculation to establish the additional extremum with the positional restriction and to document the route to the hexagon problem.
+\section{The reduction}
+Use horizontal segments as vertices, rectangles as edges, and close the exterior by an edge from bottom $s$ to top $t$. Vertex levels are $h_s=0,h_t=1$. At each vertex the outgoing sum of $c_{ij}/(h_i-h_j)$ vanishes with $c=1$ on ordinary edges and $-n$ on the return. This is width balance. Dual increments are these currents divided by $n$, up to a global sign. Summing divergences proves their path independence. In particular both projections are determined. This construction allows four tiles to meet at a point, since the horizontal segments can be continued through such a point.
+
+Take the least order at least two with $d=0$, or with $d\le b$ and no alignments, for a fixed $b$. Parallel ordinary edges violate either requirement. There is no cut vertex. From an interior vertex one can both ascend and descend strictly until reaching a pole. A component cut off from the two poles would violate this property. If two vertices separate the graph, select a component without poles. The surviving poles are joined by the return. Include the component and the edges from it to both separating vertices $u,v$. The same operation works for an ordinary $st$ edge by taking $u=s,v=t$. The component touches both vertices. A path through the omitted portion accommodates the new return. There remain $m$ ordinary edges with $2\le m<n$.
+
+The levels at $u,v$ differ by strict ascent. Rescale their difference to one. The inner equations persist, and multiplying them and the two boundary divergences by their new levels and summing shows that the new terminal current has magnitude $m$. Dual increments are rescaled by a common nonzero factor. The dual levels on the retained faces are consequently related by one affine map, as detailed in Paper 12, section on scaling. One may equivalently work with the two potentials without asserting that an arbitrary solution is geometrically embedded. Neither deletion nor common rescaling increases the width deficit or creates alignment. Minimality now gives a simple 3-connected map. A map on at most three vertices would have a nonterminal vertex of degree two, forcing equal consecutive drops and identical dual intervals.
+
+\section{Finite test and independent readback}
+We use the factorial denominator lemma, the plane map construction and the lifting proof of Paper 12. For clarity, the finite computation has the following endpoints. Start at $K_4$, inserting an edge or subdividing one or two edges and joining the new vertices to a vertex or each other, subject to simplicity and planarity. Retain canonical cyclic words up to reversal. Duality exchanges the two projections. At order 23 there are $5\,623\,571$ unmarked maps before selecting the smaller vertex side, with both choices allowed at equality. The scan retains $2\,815\,119$ maps and tests all 24 markings, including equivalent markings.
+
+For a prime $q>n$, force the sole unknown neighbour in a reciprocal equation, or branch over its field if no equation forces a level. A zero edge difference is forbidden. By the denominator lemma this loses no rational solution. Lift $x=n!h$ one digit at a time. The interior Jacobian is a signed Laplacian with inverse squared differences as weights. If any branch is singular change prime for the marking. A residue above $n!$ cannot recover. At modulus greater than $n!$ test the unique possible vector over $\Q$. The largest prime used at order 23 is 43, with no unresolved case. The implementation and raw trace are in the Twin archive, \file{calc/ordinary}. The table counts records, with multiplicity, under this marking convention.
+\begin{center}
+\begin{tabular}{rrrrr}\toprule
+$n$&Markings&Exact&Most widths in table&Unaligned\\\midrule
+19&442620&220&16&0\\
+20&1520505&374&18&2\\
+21&5363732&573&17&0\\
+22&18924124&1070&21&1\\
+23&67562856&1835&20&0\\\bottomrule
+\end{tabular}
+\end{center}
+The entries in the fourth column concern only the reduced maps. To recompute them, traverse each dart by taking the predecessor at its head. Give each orbit one dual vertex. Starting at zero, propagate signed increments $D^2 c_e/[n(x_i-x_j)]$ with $D=n!$. Check integrality, return consistency, both spans, all areas, containment and pairwise separation. Compare interval pairs separately on each axis. The new reader finds a repeated drop in every one of the 4,376 records. The only unaligned records have ten widths twice at order 20 and eighteen widths once at order 22. Thus the minimal counterexamples for deficit zero or for unaligned deficit below the asserted bounds cannot occur. The kernel checks two selected equal drops per record as one pair of indexed edges. The extraction, completeness and projection calculation remain conventional computations.
+
+\section{Sharpness}
+Start with two vertical halves and add a top and a right strip alternately. At step $m+1$ compress the old figure by $m/(m+1)$ transversely to the new strip. No tile previously spanned the new direction, so exactly one new width appears. For unaligned sharpness take the reduced examples at 20 and 22 and add one top strip to each. The old horizontal projections are proper and each new vertical interval lies above all old ones. At 23 the four repeated widths are $1/16,5/32,15/32,35/64$, each twice. Exact tables and their independent arithmetic checks accompany this article.
+For the two-pentagon geometry of Paper 20 with shortest single edge $c=\rho/p$, $p=3m+\rho$, the two joined rectangle lists each have order $m$. At $p=71$ this forces two disjoint losses. The strip construction realizes 69 shapes. This argument does not treat a longer single edge.
+
+\section*{Sources and contributions}
+\small\raggedright
+This article consolidates the project notes \file{Mondrian-Guide}, \file{Mondrian-Rigidity}, \file{Mondrian-Seam}, \file{Hexagon-Lock}, \file{Hexagon-Twin}. Numbered companion papers refer to the two volumes of \emph{Hexagon studies}. The independent public computation and its scope are described in \href{https://github.com/platers/mondrian-problem/blob/main/perfect/search/Minimum.md}{platers, \emph{Minimum}}. The construction is credited to \plat\ We make no priority claim for the minimum.
+\par CazzoKenny directed the project, selected the questions and requested the comparisons and verification. GPT-6.3 Astra developed the project derivations, calculations and draft arguments. \AIcredit
+\end{document}

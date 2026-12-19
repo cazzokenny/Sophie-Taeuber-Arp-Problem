@@ -1,0 +1,68 @@
+Private verification 2214   19 December 2026
+Lean 4.28.0   x86_64-unknown-linux-gnu   7e01a1bf5c70fc6167d49c345d3bf80596e9a79b
+The 493 new non-root modules have 25943 lines including generated data and 1321 public theorem headers, including auxiliary results.
+All 1721 previous non-root files match by SHA-256. The 3083 earlier indexed types and dependency reports agree byte for byte.
+Non-root source lines 291637. The two roots add 553 lines.
+The primary check compiled the additions with Lean against earlier modules and updated the Plus root.
+A separate directory reused previous prerequisites. Lake compiled every new module and the updated Plus root.
+The final lake build Plus succeeded with 2218 jobs. Existing source warnings numbered 25. No warnings in the added modules.
+Verbose kernel replay covered every one of the 2214 non-root modules.
+replay67.log is an inventory of successful leanchecker processes in index order, matched to source digests.
+Both roots were replayed. Success leaves roots67.log empty.
+second67.log records the second build by source digest. Roots, AuditAll, Trace67, Controls67 and Claims matched byte for byte.
+The final Claims transcript used 29 primary and 32 secondary batches of complete check/axiom pairs, reassembled in order.
+The 3380 references before the scale extension also matched an unsplit primary pass and a 31-part second pass.
+3449 references, 3215 distinct names and 104 of 122 indexed statements with references.
+137814 declarations including 103683 theorem entries and 34131 other entries. These include generated entries.
+The combined dependencies of theorems and other declarations are propext, Classical.choice and Quot.sound.
+Five dependency traces reach the 75 short blocks, 153 prime blocks and 24 interval lists.
+All three delay results also reach 566 divisor blocks and 144 unrestricted short-width proofs.
+The six regression groups check 27 positive and negative conditions.
+All 46 Python calculations passed. The strip audit separately checked 12900 polynomial tests and 837 intervals.
+Of 7703960 divisor occurrences, 467059 met the cube bound. Of these, 307131 had a solvable linear congruence and none had an in-range numerator.
+For 15.01 the branch equations now imply the scale restriction or a bounded base-cut search.
+A prime power requires a specific divisor of the row weight of size at least 4211. The two separate checks of this subcase
+covered 25990866 coefficient pairs and 73778833 visits to the remaining factor. The same sole row fails both orders by parity.
+The parity contradictions are proved in Lean. Completeness of the enumeration and the geometric extraction of the event remain open.
+15.02 is proved in the counted trace model with a lattice construction. The lower endpoint for 16.02 and 16.03 is strengthened.
+The first Y needs at least 15 strips, or 16 for a width-preserving first step. The upper endpoint 1023 and the general exclusion in 17.02 are open in Lean.
+85 proved, 18 partial, 1 conditional count and 18 open. Of 39 studies, 15 have all tracked items matched.
+SHA-256 for cross-checks
+964cd52401585dbe5ac0575290e17da61f4c8a7042a1d482fd63f5d090021ad1  README.md
+52759c0d1b7bbc61ae15613a9bc1c793463cb2795aae9717fcec47b82e043e68  说明.md
+06e9c2387dbd4ce3c1623b56b7247bdef1713199b32d275cb3a59608361d6f51  verify.sh
+48d63237657789b439faa6afedc5056baaf04db59ababd6bebe46f34e8edc0e8  src/Plus.lean
+15782426e18772dd08e99d161665bfb8e185426f2941fab66d0a48c5d88bce9d  src/Poly.lean
+f383a2b922818be8fd0c1cc1dc18d60256ea6bd1cc6bd586114e8eec21235edc  audit/STRIPS.md
+f6bedbcf1c43623bc1bbc100f53e026a8a5bb6203bd7f5b5970492737ef0095a  audit/Study15-16-Strips.pdf
+91d0e5c934d811c6556c6e9236c93eecbad68f4e1e5621f0c672c9b7997153cb  audit/Study15-16-Strips.tex
+d31c563f57ecc271f66e3c990444da3c637a38f999619cbf06b2b1e25b87aa81  audit/strip_check.py
+0c2934588313c600bd6519d1d4abf8a44f3f3a456aab543ec647524dfc8d5487  audit/power_check.py
+cdb17aa2df26c43eab896e34de169e7a1a41dd09aa57a8b032fbb412ec817692  audit/power_scan.cpp
+cfd77361488d5344ae14c6d9b9817fe0029a2b42bdf712c50810cb5307bcbd20  index/AuditAll.lean
+bd2a004fcbdf586dda76dfec82c3364cea84c0d7b5e57bee5803e98ecc19d501  index/Claims.lean
+7da6545ca7dc9fc981d525fa2c4edffb8c1a83250bea9c170f4cc8395380ed42  index/Claims.txt
+c5d439221d76b3e31807959e91d277ba50a79a396d4238ed6d787ad3cd7171fd  index/Controls66.lean
+d6dfc534ac98e5ad7684a9b64be0ab9afcab175b99d3d0c27a91ae15b51deaf7  index/Controls67.lean
+6b5333ba0d73d00ab2ba2b598252fb1cbac6ad23e308540316469e69714222df  index/Roots.lean
+c7a2b19f10c52f3f8efb2661ea2027b4b689470c8af8319a71c99249bf501a91  index/Trace66.lean
+890e18b338fda5784d03e3706f00b5e47de680b6aa927b346b437a3a531fcc80  index/Trace67.lean
+e5d44f0afc127fcee863da2d407f01309bd899416bfce2d2daa0971f5bcf1e25  index/declarations.csv
+fe36fc851dd8ffacb66296bd17da50874b69df5287294ef64255f538da87c8fa  index/edition.csv
+07ee66d84943d09c891022d54e010fdafc74ccb7a291aa1efc957d0ec8448f3b  index/matched.tsv
+405703f970c8250a5d8101e366a625876e57426f23fb1a9f8e73ba8471849061  index/outstanding-zh.csv
+a15883abad2c6734588fb88cb66405cd86979c71b3f1d384fc36dbb3fb61db0e  index/papers-zh.csv
+4106c7016eb4a9ad917c8674f9184a21c967d548d0e7abab5b1d171b9a798541  index/release-zh.csv
+c6e5ef442cae099e67c43f5f6c29fdd26d7d19348874d435a7e959e48e2d2c1e  index/replay.csv
+fc3dca8d21391920d4d76df636be050105f5bbdcee7a8622c19d6fd10b413b9a  index/sites.csv
+7395ddb586a62a6bec41ab8ce0d69cae367b6752f5cb9f20cbf858339e00df78  index/statements.csv
+b95548b3c81ae11ae848d6a6a204ee81b2e5fd605ba81422e9e10df24e4c66a3  logs/axioms67.log
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  logs/roots67.log
+ca4b5956f367be8fc3a62190fdc2e9fd7b8f4cb7ca7261df1c4f1c2b3d0bd26d  logs/strips67.log
+ca40e02eed868231c8b754d401ab7f2530349475b24022c2990906c93c1f4d45  logs/factors67.log
+3672b2dc21b5d2d4d3284aeafe2c43d1302d9abbc1fa3dc2cfc4b4d281e8507c  logs/power67.log
+4260351e7337d247879ac80e5f47dd5a107cdd3d8dd9d1dfb278852e2596a492  logs/trace67.log
+5e8bf438d3e29cd5f3f623fff417f118b7d62e04f31f231d47ff36f9a72de7e1  logs/controls67.log
+9bc2fa2538b2ec660d2fee918044fa03596a3e23c7090e2224409cc1d81df350  logs/replay67.log
+cccc4ef3f1dc524fadc8eeb068f3ebf0367cda219e266cba2087387d59e9de1f  logs/recheck67.log
+c1ec34c2c0fb95ad9069f5ce9339fb49c21c554f3d09d105c9df833355ffba34  logs/second67.log

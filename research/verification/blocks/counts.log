@@ -1,0 +1,17 @@
+Complete signed tapes 22 Unary indices 1005
+Checks of quadratic identities and variable orders
+Dimension 1 cores 101 substitutions 101 order 7 35 order 8 818
+Dimension 3 cores 3 substitutions 46 order 7 47 order 8 391
+Dimension 4 cores 55 substitutions 741 order 7 317 order 8 1958
+Dimension 5 cores 674 substitutions 2398 order 7 691 order 8 3249
+Reconstructed matrices 7506 omitted rows exchanged 3432
+Worked example 33 maps, 390 archive entries
+Order 7 used 1304 certified 1144 remaining 160
+Leaf visits 4459 covered 4059 tables 4388 all leaves covered 4002 some 0
+Matrix records by dimension 35 47 317 691
+Order 8 used 15056 certified 7369 remaining 7687
+Leaf visits 36893 covered 16773 tables 35993 all leaves covered 16252 some 94
+Matrix records by dimension 817 391 1958 3249
+All request lists match, with 20 unreferenced certified keys.
+PASS 8513 of 16360 referenced keys, 20832 of 41352 leaf visits.
+Membership here concerns the arithmetic bank. A table also needs its geometric proof.

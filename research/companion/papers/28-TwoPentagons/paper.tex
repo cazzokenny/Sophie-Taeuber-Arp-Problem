@@ -1,0 +1,79 @@
+\input{common}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\deficit}{\Delta}
+\newcommand{\vpp}{v_p}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\setlength{\parskip}{2pt}
+\title[Hexagon studies \quad / \quad 28]{Two pentagons in a prime dissection of the regular hexagon}
+\author{CazzoKenny}
+\date{Research manuscript \quad\textbullet\quad December 2026}
+\begin{document}
+\begin{abstract}
+We assemble the geometric reduction to marked corner networks and the computations giving exactly $p-2$ shapes for the fourteen primes from 11 through 61 in the two-pentagon class. We isolate the more restrictive double-L geometry, where a separate chain argument imposes large lower bounds on corner groups.
+\end{abstract}
+\maketitle
+
+\section{What is being maximized}
+Let $H=\{\max(|x|,|y|,|x+y|)\le1\}$ in triangular coordinates. Require rational vertices, convex tiles of determinant area $A=3/p$, and the three grid directions. A parallelogram is ordinary. An exceptional pentagon has a single side with no parallel opposite. Allow translations, rotations and reflection. In this article $M_5(p)$ fixes two pentagons and no other exceptions. The result assembled below is computer-assisted.
+\[
+ \begin{array}{c|rrrrrrr}
+ p&11&13&17&19&23&29&31\\
+ M_5&9&11&15&17&21&27&29\\
+ \hline
+ p&37&41&43&47&53&59&61\\
+ M_5&35&39&41&45&51&57&59
+ \end{array}
+\]
+The alternating construction of Paper 07 supplies the lower bounds, independently checked here by the integral support tables \file{Strip11} through \file{Strip61}. We specify the prior geometric lemmas used in the upper bound, since applying any one of them outside its contact convention changes the problem.
+
+\section{The seam reductions}
+Write $\mathcal O=\Z_{(p)}$. The two lengths of an ordinary tile multiply to $3/p$. Their valuations add to $-1$, so exactly one direction has length outside $\mathcal O$. Label that direction and the support level modulo $\mathcal O$ of its two parallel edges. This label agrees on the two supports because the transverse span is integral at $p$. Retain positive-length contacts, never joining through points.
+
+\paragraph{Boundary and chain lemmas.}
+Junction, pp.~2--14, groups the inter-label boundaries into at most $4r$ simple paths between exceptional corners for $r$ exceptions. For $r=2,p\ge7$ four paths suffice, each from one exception to the other. Chains, pp.~5--10, groups ordinary edges across whole facial boundaries, introduces one vertex per group, retains the flags at the exceptional ends and deletes unflagged support leaves. Each occupied label then gives a chain apart from at most one label of cycle rank one. Its order-17 realization shows why dropping that last case fails. This grouping is finer information than the lengths on a single seam.
+
+\paragraph{Continuous networks.}
+A two-terminal selection balances the lengths on the two banks at every internal support. Its minimality excludes a proper such selection of at least two tiles. Lock proves that a minimal selection of size at least three in the pole direction already fills a parallelogram in place. For two exceptions Switch gives the alternative for continuous ends. Either the union is a parallelogram, or every track turns through a middle single tile, with at least two such tiles mutually congruent. A gap at an end forces a trapezoid. Quota shows that a gapped bottom forces a unique different transverse direction at the top and every track finishes by turning. The latter two assertions use two exceptions. Paper 29 explains why mere equality of coordinates of disconnected supports cannot replace continuity.
+
+\paragraph{Coarsening.}
+Merge ordinary pieces with the same direction pair across positive-length contacts. For two pentagons or at least one trapezoid among two exceptions, Faces selects two ordinary types with at most six nonrectangular components and at most nine common-direction whole lengths after merging. If the deficit $\Delta=p-s$ is at most one and either there is no two-terminal network or some prime $P\ge6(p-2)$ lacks a perfect dissection, the merged diagram has at most 92 vertices, or 88 at deficit zero. Ports sharpens the geometric input to at most three reflex corners in the selected types and at most one independent cycle in their whole-edge graph. Under perfection with their rectangular components single, this graph is a forest with at most six whole lengths. These conditional bounds are not used to truncate unrestricted diagrams.
+
+\paragraph{Parallelism.}
+The essential geometric input is Pocket, pp.~2--19. For $p\ge7$ the two single sides are parallel. Its contradiction argument joins a pair of opposite edges through a pentagon. On the side excluding the third ordinary type the adjacent region is forced. A cycle would require total corner width at least $1+c$ where at most one is available. In the tree case merging that region leaves one trivalent branching point. Summing the two displacement types separately along the path between exterior sides leaves a nonempty proper union with area in $\mathcal O$. This last contradiction is immediate since $3j/p\notin\mathcal O$ for $0<j<p$. We use the contact and tree classification of Pocket as a lemma. Its complete case proof remains in the source dossier.
+
+\section{From parallel sides to a finite computation}
+The boundary identity of Paper 20 gives common length $c$ for the two single sides. With $C=pc$ the corner reduction gives $0<C$, $C^2<6p$, $v_p(C)=0$, and horizontal ordinary widths have valuation $-1$. Following horizontal intervals from top to bottom gives two through bands of total width $1-c$. Each half has one base frame without extension. When nonempty it is a rectangle of width $3r/p$ for some positive integer $r$. An extended frame with extension height $0<u<1$ becomes a rectangle on inserting a marked corner. In units of $p$ times the area the ordinary weights are three, total weight is $P=pW$ for frame width $W$ and the corner weight is $B=P-3n=C(1-u)$. Here $n$ counts its ordinary tiles.
+
+For the marked rectangle encode horizontal levels as in Paper 21. With integral positive weights, a denominator bound is the product of the distinct nonempty proper subset sums of the positive weights. Indeed follow a prime-adic ball about one end of an ordinary drop through levels one up to its positive valuation. At most one pole belongs to a ball. During consecutive levels $r,\ldots,s$ with constant internal weight $K$, positivity fixes the internal edges. Multiply the balance at the smallest ball by the displacement from its pole or an arbitrary internal level. Each internal edge contributes its weight. Each crossing term has valuation at least $s-r+1$. Thus $q^{s-r+1}\mid K$. Distinct runs have distinct weights. The product bound follows first for positive valuations of drops. Applying the corresponding argument to dual drops and summing along paths bounds the denominators of primal levels, with the return normalization accounted for as in Twin, p.~5. Rational weights must be cleared first. Corner records and their compatible scaling are those of Corner, pp.~2--8 and Twin, pp.~4--7.
+
+\paragraph{Compatibility and terminal scan.}
+The parallel class through 53 is covered by Corner. At 59 and 61 assume $\Delta\le1$. Two nontrivial unextended frames each incur a loss by Paper 21. With both through widths positive and the intact frames on the same side, both must therefore be singletons, using the one loss. The complementary distinct-width records of total weight $p-3$ with equal $C$ and disjoint actual widths have empty intersection. On opposite sides one frame has one tile and the other $r$, forcing $C=p-3-3r$. The remaining tables have totals $p-3,C+3$ with the additional forbidden scaled width three. Again the intersection is empty.
+
+With one positive base width, an intact half forces integral $C$, absent among the 11 and 38 filtered distinct-width records respectively. With two genuine notches one half has distinct widths. Intersect its records with the other half allowing one loss. Twin, pp.~8--10 rules out uncompressed matches and inner compression. A first singleton would have scaled width $p$ or three, excluded by the valuation or the other half's obligatory three. In the remaining three-connected step let $d$ be the ordinary positions, one having compressed weight $3k$ with $k\ge2$. The adjacent corner has weight $t=p-3(d-1+k)>0$. Testing the required marked scale before lifting leaves the following census.
+\begin{center}\begin{tabular}{lrr}\toprule
+ &59&61\\\midrule
+ordinary positions&4--18&4--19\\
+$(d,k)$ pairs&120&136\\
+target ratios&1360&639\\
+maps after dual selection&32068&104473\\
+marks including $k$&61209864&220803204\\
+ratio and direction trials&772737656&2639275760\\
+unresolved&0&0\\\bottomrule\end{tabular}\end{center}
+The final exclusions use the archived \file{check59.log}, \file{check61.log}, positive controls and associated exact tables. The counts include symmetric markings. This completes the deduction from the stated enumeration and geometric lemmas. It proves no upper bound for unrestricted exceptional types.
+
+\section{The narrower double-L branch}
+In coordinates $x+y+z=0$ take the two unit frames $-1\le z\le0,0\le y\le1$ and $0\le z\le1,-1\le x\le0$, removing respectively $z>-\alpha_1,y<c$ and $z<\alpha_2,x>-c$. Impose the original continuation of the two width-$c$ sides to the pentagons. Write $B_i=p-3n_i$, $C=pc=r/s$ reduced and $h=pc^2$. The area equation is $B_i=C\alpha_i$. Join gives $h<\max(B_1,B_2)$, with $3h>B_1B_2$ forcing corner occupation. In that case neither band turns and $r^2+pB_i s^2$ enters the prime-factor test of Join. No assumption on repetitions is needed here.
+
+In the completed frame the two facing horizontal edges have the same level exactly when the number $M$ of intervening ordinary tiles of the designated type is zero. With $M=0$ there is one width of negative valuation in each generic row. Step excludes this case through 61 if at most one tile follows the turns and through 101 if a completed pentagon occupies the corner. In the general branch group those $M$ tiles along complete pure vertical seams. Peel shows that the groups form a single chain between the facing levels. One counts each group by its two terminal heights. The opposite chain is taken along complete pure horizontal seams. In the branch with both missing weights two and a completed frame at the corner, Rail gives $\Delta\ge2$ for $p>39M+146$ if each right group has at most six tiles and each populated left group has one boundary tile. Its sixteen-tile version uses $p>99M+386$. The right turn at $c$ lies inside a group of at least five.
+
+The later numerical restrictions concern only $p=119989756886297$, $C=2R/5$, $R\equiv2\bmod3$, $5\nmid R$, $2\sqrt6-4<C^2/p<2$. There are $3\,403\,536$ parameter values. In the notation of Twin, pp.~12--19, the completed square has side $S=1+c$, $L=K=c+2/C$, $Lt=W(K-\mu)=A+c^2/2$, $c<t\le\mu$ and $K-\mu>c$. The horizontal-support count minus one is $u_*=M-f_Y$, with $f_Y$ the number of pure internal vertical seams. The intersection graph with the opposite supports is a forest. A shortest cycle would enclose an area integral at $p$ after translation, contradicting a proper tile count. This bounds the total of nonrectangular straight groups and height changes by $u_*$. The admissible forest and interval computations give $J+Z\ge202158038493$ for the two designated runs with both small corner groups as in Twin, and the earlier bound $3066295$ for the turn group when the left tiles do not extend below the specified edge. The restrictions do not exclude the family. The forest, marked-minor and corner calculations remain cited computational inputs.
+
+\section*{Sources and contributions}
+\small\raggedright
+This article consolidates the project notes \file{Hexagon-Corner}, \file{Hexagon-Junction}, \file{Hexagon-Chains}, \file{Hexagon-Lock}, \file{Hexagon-Switch}, \file{Hexagon-Quota}, \file{Hexagon-Faces}, \file{Hexagon-Ports}, \file{Hexagon-Pocket}, \file{Hexagon-Join}, \file{Hexagon-Step}, \file{Hexagon-Peel}, \file{Hexagon-Rail}, \file{Hexagon-Twin}. Numbered companion papers refer to the two volumes of \emph{Hexagon studies}. 
+\par CazzoKenny directed the project, selected the questions and requested the comparisons and verification. GPT-6.3 Astra developed the project derivations, calculations and draft arguments. \AIcredit
+\end{document}

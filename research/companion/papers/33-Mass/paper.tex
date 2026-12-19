@@ -1,0 +1,127 @@
+\input{common}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\deficit}{\Delta}
+\newcommand{\vpp}{v_p}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\setlength{\parskip}{2pt}
+\title[Hexagon studies \quad / \quad 33]{Counting shape classes and tracing symmetry through a hexagonal dissection}
+\author{CazzoKenny}
+\date{Research manuscript \quad\textbullet\quad December 2026}
+\begin{document}
+\begin{abstract}
+At outer side $p$ the half-integral candidate count is asymptotic to $17p/24$ or $5p/8$ according to $p\bmod4$. We evaluate the count with a cutoff on opposite-side difference, then use junctions to exclude near-perfect dissections supported on any fixed denominator set. A second argument bounds the number of centrally symmetric tiles using a trace recurrence.
+\end{abstract}
+\maketitle
+
+\section{Candidate classes}
+Use determinant area in the triangular basis. Paper 32 identifies the congruence data for integral slots and integral area $A$ as integers $0\le v\le a\le b\le c$ satisfying $ab+bc+ca-v^2=A$. Here $v$ is half the absolute opposite-side difference. Each tuple gives a closed convex boundary by reading $a,b,c$ cyclically with alternating additions of $\pm v$, omitting zero lengths. No embedding condition is imposed.
+
+Let $\chi$ be the nonprincipal character modulo four, $G=\sum_{j\ge1}\chi(j)/j^2$, $A=2^eA_o$ with $A_o$ odd, and put
+\[
+ R(A)=\left(1-\frac{\chi(A_o)}{2^{e+2}}\right)
+ \prod_{q^k\parallel A,\ q\ {\rm odd\ prime}}\sum_{j=0}^k(\chi(q)/q)^j.
+\]
+On $T=\{0\le y\le x\le1/2\}$ define
+$J(\lambda)=\frac12\int_T\min((1-x^2-y^2)^{-1},\lambda^2/y^2)\,dx\,dy$.
+
+\begin{theorem}
+Uniformly in $\lambda\ge0$, the number of candidates with $v\le\lambda\sqrt A$ is
+\[
+ C_\lambda(A)=A R(A)J(\lambda)/G+O_\epsilon(A^{15/16+\epsilon}).
+\]
+Moreover $J(1)=G/12$ and $J(\lambda)\le\lambda/\sqrt2$.
+\end{theorem}
+\begin{proof}
+Set $s=a+b$, $u=a$, $s(a+c)=A+u^2+v^2$. Thus $s\le X=\sqrt{2A}$. For each $s$ count solutions of $u^2+v^2\equiv-A\bmod s$ at $(x,y)=(u,v)/s\in T$, subject to $x^2+y^2\ge1-A/s^2$ and $y\le\lambda\sqrt A/s$. This recovers $b,c$ uniquely.
+
+Write $N_s$ for the unrestricted residue count and $g(s)=N_s/s$. Both are multiplicative. At odd $q\nmid A$, $N_q=q-\chi(q)$ by counting solutions of $(x-z)(x+z)=c$ for $c\ne0$ and taking the quadratic character sum. Every solution lifts $q$ ways per step. For odd $q\mid A$ put $P=(q-1)(1+\chi(q))$. The nonzero vectors lift the same way, giving $N_q=P+1$ and for $k\ge2$
+\[
+ N_{q^k}(A)=Pq^{k-1}+{\bf1}_{q^2\mid A}\,q^2N_{q^{k-2}}(A/q^2).
+\]
+The second term counts two divisible coordinates. Summing the geometric series gives
+$(1-1/q)\sum_{k\ge0}N_{q^k}q^{-2k}=(1-\chi(q)/q^2)\sum_{j=0}^{\nu_q(A)}(\chi(q)/q)^j$.
+At two, $g(2^k)=1$ through $e+1$ and $1-\chi(A_o)$ thereafter. Indeed for even $A$ the map $(x,y)\mapsto(x+y,x-y)$ has kernel of order two and image the same-parity pairs, reducing $g$ to the preceding level at $A/2$. For odd $A$ direct counts at four and eight are zero or $8,16$ according as $-A$ is $3$ or $1$ modulo four. Adding $2^{k-1}$ to the odd coordinate for $k\ge3$ toggles the next bit. Half of the pairs admit four lifts each.
+
+Write $g=1*h$ under divisor convolution. The recurrences give $g(s)\le\tau(s)$ and $\sum_d|h(d)|/\sqrt d\ll_\epsilon A^\epsilon$, since away from $2A$ only $h(q)=-\chi(q)/q$ contributes at a prime, and the remaining local factors are $1+O(q^{-1/2})$. Expanding and summing the arithmetic progression, with the same bound for the tail, gives
+\[
+ \sum_{s\le t}N_s=\frac{R(A)}{2G}t^2+O_\epsilon(t^{3/2}A^\epsilon).
+\]
+
+We justify replacing each residue count in a moving rectangle by area times $N_s$. For $q\nmid2A$, the circle and a nontrivial translate meet in at most two points. Their difference equation is a line, and a line on the circle would have null direction orthogonal to its base point, forcing the latter to be null. Thus for the additive Fourier sum $S_q$ of the circle, orthogonality gives $\sum_\xi|S_q(\xi)|^4\le3q^2N_q^2$. The norm-one rotation group has $q-\chi(q)$ elements and acts freely on nonzero frequencies. Indeed the determinant of a rotation minus the identity is $2(1-a)$ for diagonal entry $a$, zero only at the identity. Hence every nonzero sum is $O(q^{3/4})$.
+
+Write $s=ab$ with $a$ the product of good primes occurring just once. Chinese remaindering gives
+$|S_s(k,l)|\ll_\epsilon s^\epsilon b a^{3/4}\gcd(a,k,l)^{1/4}$.
+The allowed $b$ satisfy $\sum b^{-3/4}\ll_\epsilon A^\epsilon$ by the Euler product, since good prime powers have exponent at least two. For $0<d=\gcd(k,l)\le X$ expand the gcd bound by summing over divisors of $d$. This gives
+$\sum_{a\le Y}a^{3/4}\gcd(a,d)^{1/4}\ll Y^{7/4}\tau(d)$.
+Summing first over $s$ and using interval Fourier coefficients $O(1/(1+|k|))$ for centred frequencies gives total rectangle error $O_\epsilon(X^{7/4}A^\epsilon)$, with logarithms absorbed by decreasing the initial exponent. Rounding the zero coefficient costs $O(\sum N_s/s)$.
+
+The vertical sections of the required region are nested as $x$ increases. Using $H=\lceil X^{1/8}\rceil$ equal strips, inner and outer rectangles differ in area by $O(1/H)$. The error becomes $O_\epsilon((HX^{7/4}+X^2/H)A^\epsilon)$. At a fixed point sum the main term through $t=\sqrt A\min((1-x^2-y^2)^{-1/2},\lambda/y)$. This proves the formula.
+
+For $\lambda=1$ integrate first in $y$ and set $x=\sin\theta$. With $F(t)=\int_0^t\log\tan w\,dw$ one gets
+$2J(1)=\int_0^{\pi/6}\operatorname{arctanh}(\tan\theta)\,d\theta=(F(5\pi/12)-F(\pi/4))/2$.
+The substitution $u=\tan w$ gives $F(\pi/4)=-G$ by the geometric series. Integrating the product formula $\tan(3w)=\tan w\tan(\pi/3+w)\tan(\pi/3-w)$ to $\pi/12$ and using reflection gives $F(5\pi/12)=2F(\pi/4)/3$. For the other bound integrate $t\,dt$ up to the minimum defining the cutoff before squaring. At height $t$ the available area is at most $\lambda/(2t)$ and $t\le\sqrt2$.
+\end{proof}
+
+\section{Individual denominators}
+Let $p\ge11$ be prime, outer side $p$ and $m$ the least multiplier clearing a tile's slots. A multiple dividing condition is counted at $A=3pm^2$. Put $\sigma=\chi(p)$. For multipliers dividing $1$ and $2$ the coefficients of $p$ at full range are respectively
+$\frac16(1+\sigma/p)(1+\sigma/4)$ and
+$\frac23(1+\sigma/p)(1+\sigma/16)$.
+Thus for $p\equiv1,3\bmod4$ the integer counts are respectively $5p/24,p/8$ to leading order. Half-integral counts are $17p/24,5p/8$. The increase is $p/2+o(p)$ in either case.
+
+For minimum multiplier exactly $m$, Möbius inversion gives the coefficient of $p\cdot12J(\lambda)/G$ as
+\[
+ K_m^*=\frac{m^2}6(1+\sigma/p)\prod_{q\mid m,\ q\nmid6p}(1+\chi(q)/q)
+ \begin{cases}1+\sigma/4& m\text{ odd},\\3/4& m\text{ even}.\end{cases}
+\]
+Indeed subtracting $q^{-2}$ times the local sum two powers earlier leaves $1+\chi(q)/q$, and the two-adic difference is $3/4$.
+
+\begin{corollary}
+For fixed finite $S$, with $s$ shapes, $\Delta=p-s$, $\delta=(\Delta+\#\{i:m_i\notin S\})/p$ and $K=\max(1,\sum_{m\in S}K_m^*)$, one has $\delta\ge(5775K^2+3)^{-1}-o_S(1)$.
+\end{corollary}
+\begin{proof}
+The empirical distribution function of $r_i=|v_i|/\sqrt{A_i}$ in any matching scales is at most $\delta+10K\lambda+o_S(1)$ at $\lambda$, by the theorem and $G>0.85$. Integrating its upper tail against $2\lambda$ gives mean square at least $(1-\delta)_+^3/(300K^2)-o_S(1)$. The nonhexagon estimate in Paper 32 gives at most $p\delta+o_S(p)$ such tiles. Its corrected energy bound gives mean square at most $77\delta/4+o_S(1)$. Use $(1-\delta)_+^3\ge1-3\delta$.
+\end{proof}
+
+\section{A symmetry constraint on actual neighbours}
+Return to signed $v$ and means $x_j$. The positive Hermitian matrix
+\[
+ H=\begin{pmatrix}x_0+x_1&x_0+iv\\x_0-iv&x_0+x_2\end{pmatrix}
+\]
+has determinant $A$. Under a fixed-frame linear seam deformation $H_i+tW_i$, signed areas still sum to the frame area by edge cancellation. With $R_i=H_i^{-1/2}W_iH_i^{-1/2}=z_i I+T_i$, $\tr T_i=0$, comparison of coefficients gives $\sum z_i=0$ and $\sum z_i^2=\frac12\sum\tr(T_i^2)$. Another positive equal-area solution would give $z_i\ge0$ by AM--GM on eigenvalues of $I+R_i$, forcing all $W_i=0$.
+
+Put $f(u)=\arctan(u/\sqrt A)$, $\theta_r=f(\ell_r)$, $\sigma_r=(-1)^r$ and
+$b_r=\sigma_r(\pi/2-\theta_{r-1}-\theta_r-\theta_{r+1})$. The pair-product sum of three consecutive lengths is $A-2\sigma_rx_rv$. The cosine addition formula therefore gives $\operatorname{sgn}b_r=\operatorname{sgn}v$. Also $B=\sum b_r=\sum\sigma_r\theta_r$. At a complete centre, each outgoing angle occurs with opposite coefficients in the two neighbouring contributions, so $\sum_r b_{N_r,r+3}=B_C$. A positive component of complete centres must reach a positive incomplete tile. Otherwise internal terms cancel and the positive outgoing sum equals a nonpositive incoming sum. The same applies to negative components.
+
+Let $U$ be complete centres whose own and six neighbouring tiles are centrally symmetric. All seven are hexagons as both ends of each common side are obtuse. For each of them $\alpha_j=f(x_j)$ satisfies $\sum\alpha_j=\pi/2$. At a centre the two outgoing lengths $c_{r-1},c_r$ beside side $r$ obey $f(c_{r-1})+\alpha_r+f(c_r)=\pi/2$. Hence $f(c_r)-\alpha_{r+2}=\sigma_r d$ for a common $d$. Crossing side $r$ fixes $\alpha_r$ and changes $\alpha_{r+1},\alpha_{r+2}$ by $-\sigma_r d,+\sigma_r d$. Reversing the crossing shows that $d$ is constant within each component of $U$. Zero-step centres repeat a shape on the outside by walking straight to the boundary. In a nonzero component, straight paths in each direction carry two arithmetic progressions, including their endpoints outside $U$. A directional support strictly increases along each path.
+
+Take integral lengths and outer side $L=pm$, $A=3pm^2$. Along a changing progression the successive ratios of
+$Z(u)=(A-u^2+2iu\sqrt A)/(A+u^2)$ equal a nonreal unit-modulus $\xi\in\Q(\sqrt{-3p})$. If $\xi+\bar\xi=a/D$ in lowest terms, then $(2D-a)(2D+a)=3pb^2$ with integral $b$ by squarefreeness. Thus $D>p/4$. The trace recurrence for $V_j=D^j(\xi^j+\bar\xi^j)$ is $V_{j+1}=aV_j-D^2V_{j-1}$, so $V_j\equiv a^j\bmod D$ for $j\ge1$. Two slots $u,w$ at distance $j$ imply $D^j\mid(A+u^2)(A+w^2)$ by taking the trace of $Z(w)\overline{Z(u)}$. Thus their distance is at most
+$R(L)=\lfloor\log(25L^4)/\log(p/4)\rfloor$.
+
+\begin{theorem}
+If $L\le p^C$ for fixed $C\ge1$ and $\Delta\le1$, the number $k$ of tiles without central symmetry satisfies
+$k/p\ge6/(29\lfloor4C\rfloor+19)-o(1)$.
+\end{theorem}
+\begin{proof}
+Let $q$ count parallelograms and $k_j$ asymmetric $j$-gons. There are $F=2q+2k_4+k_5$ acute angles. Symmetric hexagons outside $U$ number at most $b_0=6+3F+k_4+3k_5+6k_6\le6+6q+7k$. Indeed, at a flat junction with $a$ acute and $b$ obtuse angles the direct losses are at most $b+1$. For a mismatch with symmetric neighbours the terminating hexagon must be obtuse, so the extra losses are at most $b$. This costs at most $3a$. Other bad junctions cost at most one per acute angle plus six corners. An asymmetric neighbour can offer at most $1,3,6$ whole sides with two obtuse ends.
+
+The total path count $N$ in the three directions satisfies $2N\le24+13F+3(k_4+3k_5+6k_6)\le24+26q+29k$. Indeed at the flat junction the endpoint budget is at most $4b+5+4b\le13a$. A mismatch loses two usable sides. A candidate with an asymmetric neighbour loses that side and both adjacent sides since the tiles across the latter touch that neighbour. End sides are used only once. Each nonzero-step centre occurs three times. Therefore
+\[
+ s\le q+k+b_0+(R(L)-1)N/3
+ \le 4R(L)+2+\tfrac{26R(L)+16}{6}q+\tfrac{29R(L)+19}{6}k .
+\]
+Now $q\le\lceil\tau(A)/2\rceil+\Delta$ by factoring the area, and eventually $R(L)\le\lfloor4C\rfloor$.
+\end{proof}
+The same argument gives $\log L\ge(1/\log3-o(1))\log p\log\log p$ if $\Delta\le1$ and $k\le p^{1-\eta}$ for fixed $\eta>0$. Indeed $\log\tau(m^2)\le(\log3+o(1))\log m/\log\log m$ by splitting at $\log m/(\log\log m)^3$ and using $2e+1\le3^e$ above it. A fixed proportional violation would give $R=O(\log\log p)$ and $\tau(A)\le p^{1-\epsilon}$.
+
+With no bound on $L$, take $M=p^{1-\eta}$, $0<\eta<1$, and let $e$ count individual multipliers exceeding $M$ at outer side $p$. Any two remaining positions are at distance at most $R(pM)\le7$ for large $p$, by clearing just the endpoint denominators. Thus $3s\le114+125q+140k+3e$ by allowing eight positions on each path. Since $q\le e+\Delta+\sum_{u\le M}\lceil\tau(3pu^2)/2\rceil=e+\Delta+o(p)$, this gives $3p\le140k+128e+128\Delta+o(p)$. Finally reducing $Z(u)$ at $\sqrt{-3p}=0$ at outer side $p$ gives sign $+1$ for $\nu_p(u)>0$, $-1$ otherwise. The three signs multiply to $-1$. The common ratio on each component either preserves all signs or flips both changing signs at each step.
+
+\section*{Sources and contributions}
+\small\raggedright
+This article consolidates the project notes \file{Hexagon-Mass}, \file{Hexagon-Hermitian}. Numbered companion papers refer to the two volumes of \emph{Hexagon studies}. 
+\par CazzoKenny directed the project, selected the questions and requested the comparisons and verification. GPT-6.3 Astra developed the project derivations, calculations and draft arguments. \AIcredit
+\end{document}

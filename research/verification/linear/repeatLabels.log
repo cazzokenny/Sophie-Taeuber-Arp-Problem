@@ -1,0 +1,3 @@
+'Linear78.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window80.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Verified all label changes, including discarded inputs.

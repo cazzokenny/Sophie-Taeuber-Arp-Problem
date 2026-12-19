@@ -1,0 +1,6 @@
+name = "CompanionCertificates"
+version = "0.1.0"
+defaultTargets = ["Poly"]
+
+[[lean_lib]]
+name = "Poly"

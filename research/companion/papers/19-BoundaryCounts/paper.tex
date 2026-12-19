@@ -1,0 +1,335 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=182mm,paperheight=248mm,left=16mm,right=16mm,top=18mm,bottom=18mm]{geometry}
+\usepackage[no-math]{fontspec}\usepackage{amsmath,amssymb,graphicx,xcolor}
+\usepackage{fancyhdr}
+\setsansfont{Latin Modern Sans}
+\setmainfont{Latin Modern Roman}
+\definecolor{navy}{HTML}{173653}
+\definecolor{teal}{HTML}{056B62}
+\definecolor{ink}{HTML}{192D3F}
+\definecolor{muted}{HTML}{4F6473}
+\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}
+\setlength{\headheight}{20pt}\addtolength{\topmargin}{-6pt}\setlength{\headsep}{9pt}
+\setlength{\footskip}{24pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\bfseries\color{teal}\fontsize{8}{9}\selectfont HEXAGON PARTITIONS  /  THREE DIRECTIONS}
+\fancyhead[R]{\sffamily\color{muted}\fontsize{8}{9}\selectfont STUDY 19\quad /\quad 14 DEC 2026}
+\fancyfoot[L]{\sffamily\color{muted}\fontsize{8.5}{10}\selectfont CazzoKenny\quad /\quad Sophie Taeuber-Arp problem}
+\fancyfoot[R]{\sffamily\bfseries\color{navy}\small\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{teal}\leaders\hrule height 0.6pt\hfill}}
+\newcommand{\head}[1]{\par{\sffamily\bfseries\color{navy}\fontsize{17}{20}\selectfont #1\par}\vspace{2pt}}
+\newcommand{\key}[1]{{\sffamily\bfseries\color{teal}#1}\enspace}
+\newcommand{\captext}[1]{{\sffamily\color{muted}\fontsize{9.3}{11.3}\selectfont #1\par}}
+\newcommand{\fin}{\hfill\ensuremath{\square}}
+\newcommand{\val}{\nu_2}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\RR}{\mathcal R}
+\emergencystretch=1.5em
+\raggedbottom
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\art}[2]{\par\centerline{\includegraphics[width=#1\linewidth]{#2.pdf}}}
+\newcommand{\base}{\mathcal{B}}
+\newcommand{\sect}[1]{\par\vspace{2pt}{\sffamily\color{navy}\bfseries\large #1\par}}
+\begin{document}\color{ink}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{3pt}
+\special{pdf:docinfo << /Title (Three boundary counts in a regular hexagon) /Subject (Forced regions, equal-area tilings and the two repeated shapes) >>}
+\newcommand{\pp}{119\,989\,756\,886\,297}
+\newcommand{\mm}{39\,996\,585\,628\,765}
+\newcommand{\llp}{39\,996\,585\,628\,697}
+\newcommand{\vq}{\nu_q}
+\newcommand{\pg}[1]{\newpage\head{#1}}
+\newcommand{\triple}[3]{\noindent\makebox[.333\linewidth][c]{#1}\makebox[.333\linewidth][c]{#2}\makebox[.333\linewidth][c]{#3}\par}
+{\sffamily\bfseries\color{navy}\fontsize{21}{25}\selectfont Three boundary counts in a regular hexagon\par}
+\vspace{3pt}
+A convex grid tile has at most six sides. We count the parallelograms in each orientation directly from the sides of all other tiles. In a family of equal-area tilings this recovers two whole regions after all their seams have been erased.
+
+\art{1}{panels}
+{\sffamily\bfseries\color{navy}\small\triple{One prescribed tile}{Two forced regions}{A filling with two pairs}}
+\captext{Exact example at 17 tiles. The orientation condition of §2 is assumed. The two orange pentagons are distinct. Each of the two dark colours marks one congruent pair in this particular filling.}
+
+\sect{What follows from the boundary}
+\key{Without a prescribed tile.} For every prime greater than three, at least two tiles must be other than parallelograms. Two suffice if repetitions are allowed. This holds without any assumption about the order of cuts.
+
+\key{With the pentagon $C$ of §2 fixed.} Suppose every other non-parallelogram has a longer horizontal bottom than top. Both $U$ and $V$ must be tiled separately. The other non-parallelograms must form one chain in $E$. The inequality is automatic if just one further non-parallelogram is allowed.
+
+\key{At $P=\pp$.} With $C$ fixed and just one other non-parallelogram, the two terminal shapes in the standard alternating construction have a special property. The presence of either shape anywhere forces a second copy of that same shape. In this model a perfect tiling is equivalent to two rational square tilings of $\mm$ rectangles with all widths distinct across both.
+
+\vfill
+\captext{Paper 07 resolves existence for primes at least 73. In particular, the argument does not require a general tiling to contain $C$. The results include arbitrary subdivisions with partial edge contacts. }
+
+\linespread{1.105}\selectfont
+\setlength{\parskip}{5.5pt}
+\pg{1\quad A boundary formula for all three directions}
+Use unit vectors at $60^\circ$, put $z=x+y$, and let $H$ be the hexagon defined by $|x|,|y|,|z|\le1$. Coordinate area is determinant area, so $|H|=3$. All tiles are convex, with rational vertices and edges on lines of constant $x,y$ or $z$. Their common area is $A=3/N$. Clearing denominators produces a triangular-lattice partition. Congruence allows reflection. A tiling is perfect if no two tiles are congruent.
+
+For a tile $F$ and coordinate $i$, let $s^+_i(F),s^-_i(F)$ denote its largest and smallest levels. Let $l^+_i(F),l^-_i(F)$ denote the lengths along the two supporting lines. A point contact has length zero. Use grid units along the lines. Put
+\[
+ J_i(F)=s_i^+(F)l_i^+(F)-s_i^-(F)l_i^-(F).
+\]
+Let $\mathcal D$ contain every tile other than a parallelogram. Write $b=N-|\mathcal D|$ and $n_{ij}$ for the number of parallelograms bounded by levels of $i$ and $j$.
+
+\key{Three counts.} For $\{i,j,k\}=\{x,y,z\}$,
+\[
+ M_i=\frac{2-\sum_{F\in\mathcal D} J_i(F)}{A}
+       =n_{ij}+n_{ik},\qquad \boxed{n_{jk}=b-M_i.} \tag{1}
+\]
+Indeed the two lengths at each internal seam cancel with opposite signs, including after subdivision. Each opposite pair of outer edges gives 2. A parallelogram contributes $A$ for each of its two coordinates and zero for the third. The same argument works with any function of the level in place of the level itself. In particular, choosing the constant function gives signed length conservation.
+
+\sect{At least two non-parallelograms}
+If $N=p>3$ is prime and $\mathcal D$ is empty, (1) gives the noninteger $2p/3$. If there is one such tile, signed lengths force equal opposite edges in each direction, so it is a centrally symmetric hexagon. Write its three side lengths as $a,b',c'>0$. Its area is $ab'+b'c'+c'a=A$, by decomposition into three parallelograms. Its moment for the side of length $a$ is $a(b'+c')=A-b'c'$.
+
+Thus all three products divided by $A$ are strictly between zero and one, sum to one and are congruent to $-2p/3$ modulo one. They must all equal $1/3$. This gives $a^2=1/p$, impossible over the rationals. Attainment with two tiles of this kind is shown in §2.\fin
+
+\pg{2\quad A pentagon and two regions}
+Let $N=3m+\rho\ge5$ with $\rho\in\{1,2\}$. Set
+\[
+ c=\rho/N,\; W=1-c=mA,\; S=1+c,\;
+ \delta=c^2/2,\; t=(A+\delta)/S,\; d=c-t,\; B=1+d.
+\]
+Here $cS<A$, $0<c<t\le B<S$ and $d<0$. Prescribe just the pentagon
+\[
+ C=H\cap\{x\le c,\quad d\le z\le c\}.
+\]
+In the $(x,z)$ chart this is a box of sides $S,t$ with the corner $y>1$ clipped by a triangle of leg $c$. Its area is $St-\delta=A$. Its top horizontal edge has length $c$ and its bottom is a point.
+
+\art{.97}{panels}
+\captext{In the middle picture the uncoloured part is $E$. The right picture is one possible filling. The proof will deduce the boundaries of $U$ and $V$ without assuming a first cut.}
+
+\key{Separation theorem.} Keep $C$ in this position. Suppose each of the other $r$ non-parallelograms has horizontal bottom strictly longer than horizontal top. The three regions below must each be unions of whole tiles.
+\[
+ \begin{aligned}
+ U&=\{0\le y\le1,\ c\le z\le1\},\\
+ V&=\{-1\le y\le0,\ c\le x\le1\},\\
+ E&=H\cap\{x\le c,\ z\le d\}.
+ \end{aligned}
+\]
+The two arms $U,V$ each consist of $m$ parallelograms in their own directions. The $r$ other special tiles form the chain proved in §5. When $r=1$, the hypothesis on horizontal lengths follows from signed length conservation.
+
+\key{Existence.} In local coordinates $\xi=c-x$, $\eta=z+1$, the region $E$ is $[0,S]\times[0,B]$ with $\xi+\eta<c$ removed. Its weight is $m+\rho-1$. Leave a clipped corner box of dimensions $(A+\delta)/B$ and $B$, and cut the rest into unit-area strips, with one unit meaning $A$. Both corner dimensions exceed $c$. Fill each arm by strips as well. This gives exactly two non-parallelograms for every such $N$.
+\pg{3\quad How a long edge forces the first arm}
+Write $D_i$ for the $r$ non-parallelograms other than $C$. Let their lower and upper horizontal lengths be $h_i$ and $e_i$, respectively, and $p_i=h_i-e_i>0$. Signed length conservation gives $\sum p_i=c$.
+
+In the $(x,z)$ chart each $D_i$ is its bounding rectangle $[X_i-a_i,X_i]\times[Z_i,Z_i+b_i]$ with lower-right and upper-left triangles removed. Their legs are $h_i$ and $e_i$. This follows by intersecting the six supporting half-planes. In particular $a_i,b_i\ge h_i$ and
+\[
+ a_i b_i=A+(h_i^2+e_i^2)/2.
+\]
+The upper $z$ edge exceeds the lower one by $p_i$. The left $x$ edge exceeds the right one by $p_i$.
+
+\key{A capacity constraint at $z=d$.} At a generic level $z=s$ let $L(s)$ be the sum of the section lengths of the parallelograms having $z$ sides. A parallelogram contributes a constant length between its two $z$ levels. Below $d$, start with the outer lower edge of length one. Each $D_i$ contributes its upper length if its top has been passed and subtracts its lower length if its bottom has been passed. This partial contribution is at most $p_i$, attained only after both levels.
+
+At $d$ the lower edge of $C$ takes length $S=1+c$. Just above $d$ and before the next distinct level, $L(s)$ is nonnegative but at most $1+\sum p_i-S=0$. Hence each $D_i$ has its upper $z$ level at or below $d$. The conclusion holds even for coincident levels. Thus all the $D_i$ lie in $z\le d$.
+
+\key{Following the horizontal edges.} Start on the outer edge $y=1$ outside $C$. This segment has length $W$ and $c\le z\le1$. Follow points down through parallelograms with horizontal sides, translating parallel to their other sides. At a seam continue into the next such tile. Splitting segments as needed preserves length. Only finitely many paths through vertices can be discarded.
+
+Until $y=0$ these paths must keep $z\ge c$. Otherwise they enter $d<z<c$, entirely inside $C$ for $y\ge0$. Neither a $D_i$ nor an outer lower horizontal edge can stop them there. At every height they fill the entire interval $[c,1]$ in $z$ up to endpoints. Along descent $z$ can only decrease or stay fixed. Its integral is constant, so it stays fixed on every positive-width strip. Thus $U$ is covered by $yz$ parallelograms, possibly extending below it at this stage.
+
+\pg{4\quad Closing the two arms}
+Since $U$ has area $mA$, at least $m$ tiles of type $yz$ are needed. We now obtain the opposite inequality from (1). Write $r_i=a_i-h_i\ge0$. Directly from the two $x$ sides,
+\[
+ \begin{aligned}
+ J_x(D_i)&=a_i(b_i-e_i)-p_i X_i
+       = A+p_i^2/2-e_i r_i-p_i X_i,\\
+ J_x(C)&= A+\delta-c .
+ \end{aligned}
+\]
+With $b=N-1-r$ the total number of parallelograms, equation (1) becomes
+\[
+ A(m-n_{yz})=\sum_i (p_iX_i+e_i r_i)-\delta-\tfrac12\sum_i p_i^2 .
+ \tag{2}
+\]
+Since $X_i\ge-1$ and $\sum_i p_i^2\le c^2$, the right side is at least $-c-c^2>-A$. Integrality forces $n_{yz}\le m$. Thus exactly $m$ such tiles cover $U$, and none can extend outside it.
+
+\sect{A second use of the horizontal edges}
+Write $I_i^-,I_i^+$ for the projections of the bottom and top of $D_i$ onto the $x$ axis. The remaining horizontal-sided parallelograms all have constant $x$ sides. Their opposite horizontal edges project onto identical intervals. Cancel horizontal edges point by point in $x$, accounting for the outer boundary, $C$ and the now sealed $U$. This gives, away from endpoints,
+\[
+ \sum_i (\mathbf{1}_{I_i^-}-\mathbf{1}_{I_i^+})=\mathbf{1}_{[0,c]}. \tag{3}
+\]
+Indeed $C$ and the top of $U$ cover the entire outer top, while the bottom of $U$ projects onto $[c,1]$. The outer bottom projects onto $[0,1]$.
+
+The bottom interval of $D_i$ ends at $X_i$ and the top ends at $X_i-a_i+e_i\le X_i-p_i$. If $\max X_i>c$, just to its left equation (3) has a positive left side and a zero right side. Therefore every $X_i\le c$.
+
+\key{The second arm.} Trace the full edge $x=1$ towards $x=c$. No $D_i$ or $C$ can intervene, and $U$ is sealed. At each level the traces fill $-1\le y\le0$. Along decreasing $x$ the coordinate $y$ cannot decrease, so constant integral forces constant $y$. Thus $V$ is covered by $xy$ tiles. The count on the next page rules out any extension past $x=c$.
+\pg{5\quad A chain in the remaining region}
+The other moments are $J_z(C)=A-\delta$ and
+$J_z(D_i)=A+p_i^2/2-e_i(b_i-h_i)+p_iZ_i$. Thus
+\[
+ A(m-n_{xy})=\delta-\tfrac12\sum_i p_i^2+
+        \sum_i e_i(b_i-h_i)-\sum_i p_i(1+Z_i).
+\]
+Every $Z_i\le d<0$, so this is at least $-c>-A$. As before, $n_{xy}=m$ follows. Hence $V$ is sealed too. All parallelograms left in $E$ have type $xz$, with no horizontal edges.
+
+\art{.95}{chain}
+\captext{Local $(\xi,\eta)$ coordinates drawn at right angles. Left, a box with lower clip $h$ and upper clip $e$. Right, a schematic of the required incidences for three tiles. It does not assert existence of a filling of the grey region.}
+
+\key{Why branching is impossible.} The only horizontal side of $E$ is the segment $y=-1$ of length $c$. Each positive-length bottom of a $D_i$ must meet that segment or tops of earlier $D_j$. Process horizontal levels upwards. When a tile starts, its bottom consumes length $h_i$ and its later top supplies only $e_i<h_i$. Thus the total available length never exceeds $c$. More formally, at a bottom level the sum of bottom lengths is at most $c$ minus the sum of the deficits of all tiles already started strictly below. This follows by cancellation of earlier horizontal contacts. Hence $h_i\le c$.
+
+Both $a_i$ and $b_i$ exceed $c$, since $a_i b_i\ge A>cS$ and both are at most $S$. Two bottom segments meeting end to end at the same level would overlap immediately above it. In $(x,y)$ coordinates their left ends move left at unit speed and their right ends stay fixed for a positive distance, since $a_i,b_i>h_i$.
+
+One tile must therefore take the entire initial segment. Its top, if positive, must be taken by a single next tile. Every tile is reached this way, since tracing any bottom back strictly decreases the level until $-1$. The first $r-1$ tiles are hexagons and the last is a pentagon. In particular, when $r=1$ its only clip is the original lower corner of leg $c$.\fin
+
+\pg{6\quad How many tiles can the chain contain?}
+In local coordinates $\xi=c-x$, $\eta=z+1$, each link of the chain is a box with the lower-left and upper-right corners clipped. Number the boxes in order. Consecutive bounding boxes overlap by $e_i=h_{i+1}$ in each coordinate because their clipped edges agree exactly.
+
+Thus the entire chain, which starts at the origin of the bounding frame, satisfies
+\[
+ \sum_i a_i\le S+\sum_i e_i,\qquad
+ \sum_i b_i\le B+\sum_i e_i,\qquad
+ \sum_i e_i\le(r-1)c.
+\]
+The Cauchy--Schwarz inequality gives
+\[
+ r\sqrt{A}\le\sum_i\sqrt{a_i b_i}\le
+ \sqrt{\Big(\sum_i a_i\Big)\Big(\sum_i b_i\Big)}
+ \le 1+rc.
+\]
+In particular
+\[
+ \boxed{r\le\left\lfloor\frac{1}{\sqrt A-c}\right\rfloor.}
+\]
+At $N=P=\pp$ this gives $r\le6\,324\,286$. The integer bound can be checked by squaring $r\sqrt A\le1+rc$ at the two adjacent integers.
+
+\sect{The case of just one further non-parallelogram}
+For $r=1$ the single tile $D$ is exactly
+\[
+  [0,a]\times[0,b']\quad\text{with}\quad \xi+\eta<c\ \text{removed},
+  \qquad ab'=A+\delta.
+\]
+Its bounding box starts at the origin. Here $a,b'$ need not be prescribed. Erasing $D$ leaves the frame of dimensions $S,B$ with the entire corner box of dimensions $a,b'$ removed. The common clip disappears from the difference. This remaining region is tiled by coordinate rectangles, in the local grid basis.
+
+\key{Distinction between the two results.} The two sealed arms and the chain bound hold for any number of further tiles with positive horizontal deficits. The specific prime test for the corner and the conclusion about moving either repeated shape in §§8--9 assume $r=1$. The perfect-tiling criterion in §10 will cover the larger class too.
+
+\pg{7\quad Counting intervals modulo a prime}
+We give the arithmetic argument for completeness. Take parallelograms with a fixed pair of directions, drawn as coordinate rectangles. In one coordinate assign a directed edge $u\to v$ to each tile interval $[u,v]$. For equal area $A$ its transverse length is $A/(v-u)$. Define
+\[
+ g_r=\sum_{v=r}\frac1{v-u}-\sum_{u=r}\frac1{v-u}.
+\]
+This is signed boundary length divided by $A$. Partial contacts cancel, so for any function $f$ on the levels,
+\[
+ \sum_r g_r f(r)=\sum_{[u,v]}\frac{f(v)-f(u)}{v-u}. \tag{4}
+\]
+The same identity holds for all parallelograms with an $i$ side, allowing both transverse directions, with the boundary data of the other polygons subtracted as in (1).
+
+Let $\vq$ be the exponent of a prime $q$ in a rational, with $\vq(0)=+\infty$. Congruence modulo $q^d$ means that the difference has valuation at least $d$. Fix a centre $a$ and count intervals with both ends in $B_t=\{s:\vq(s-a)\ge t\}$. Denote the count by $K_t$. If $K_i=\cdots=K_j$, then for $u_0\in B_j$,
+\[
+ K_j\equiv\sum_{s\in B_j}(s-u_0)g_s\pmod {q^{j-i+1}}. \tag{5}
+\]
+Use $f(s)=(s-u_0)\mathbf 1_{B_j}(s)$ in (4). Each internal edge contributes 1. By nesting, a crossing edge ends outside $B_i$, so its numerator has valuation at least $j$ and its denominator at most $i-1$. All other edges contribute zero.
+
+\key{Frame lemma.} In a full box of $n$ tiles, normalize both frame sides to one. Any relative side $a'$ satisfies
+\[
+ -\vq(n!)\le\vq(a')\le\vq((n-1)!).
+\]
+For a positive exponent $H$ of a relative side, centre at one end of that interval, and take $t=1,\ldots,H$. Each set misses at least one of 0 and 1. Use the possible single boundary level in the set as $u_0$, or its centre if absent. The right side of (5) is zero. Each count $s$ lies between 1 and $n-1$ (the chosen interval is present, but the full frame is not) and occurs for at most $\vq(s)$ consecutive levels. Summation proves the upper bound. The product of relative sides is $1/n$, giving the lower bound. In particular all relative sides have valuation zero at primes greater than $n$.
+\pg{8\quad Two primes separate the three regions}
+For the rest of the note put
+\[
+ P=\pp=3m+2,\quad m=\mm,\qquad Q=P+2.
+\]
+Both $P$ and $Q$ are prime. They are verified by trial division in the accompanying script. Throughout this section $N=P$ and $r=1$.
+
+\key{The arms.} In either arm the two actual frame sides are $W=3m/P$ and 1. The frame lemma says that the relative dimensions of every tile have valuation zero at both primes. Write $a,b'$ for the actual sides of a tile in frame order, with $a$ in the $W$ direction. Then
+\[
+ (\nu_P(a),\nu_P(b'))=(-1,0),\qquad (\nu_Q(a),\nu_Q(b'))=(0,0).
+\]
+In particular a physical congruence must match the side in the $W$ direction to the corresponding side, even if the tile has been turned or reflected.
+
+\key{The remaining region.} Let $\alpha=1+\delta/A=1+2/(3P)$. Before removing the corner box in §6, the local frame has weight $m+\alpha$, and the corner box has weight $\alpha$. Exactly $m$ ordinary rectangles remain. For $0\le j\le m$,
+\[
+ 3P(\alpha+j)\equiv -2(3j+2)\pmod Q,\qquad 2\le3j+2\le P<Q.
+\]
+Hence all $\alpha+j$ have valuation zero at $Q$.
+
+Normalize the local frame to one by one and write $R,T$ for the corner ratios. Their product is $\alpha/(m+\alpha)$. If one, say $R$, has positive valuation, apply (5) at centre zero and threshold one. The set includes $R$ and misses 1. The corner contributes $g_R=-\alpha/R$, so the count is $-\alpha$ modulo $Q$, impossible in $[0,m]$. Both ratios therefore have valuation zero.
+
+All boundary levels $0,R,1$ and their fluxes are now integral at $Q$, and likewise in the other coordinate. With any centre and threshold one the right side of (5) vanishes modulo $Q$. No interval can have positive valuation since $m<Q$. The normalized area is $1/(m+\alpha)$, so both normalized dimensions have valuation zero. As $S=Q/P$ and $SB=(m+\alpha)A$, the actual exponents at $Q$ are $(1,-1)$. Thus no remaining parallelogram in $E$ is congruent to any arm tile.\fin
+
+\pg{9\quad Either terminal shape forces its own mate}
+\key{An extremal side.} In a full box with $m\ge3$ equal-area tiles in its own two directions, suppose one tile has a relative side of exponent $H=\nu_2((m-1)!)$ at 2. Then the tile has a congruent mate with the very same projection interval.
+
+Indeed the proof of the frame lemma attains equality. Every even count from 2 through $m-1$ must occur for its full allowed run. Since counts decrease weakly, the final count is two. The two internal edges lie in a set containing at most one nonzero boundary flux. An endpoint incident to just one internal edge would have nonzero flux, since that edge has reciprocal length of valuation at most $-H$ and every crossing edge has valuation at least $1-H$. Two distinct intervals would have at least two such endpoints. Hence the intervals coincide. Equal area gives identical dimensions.\fin
+
+\sect{Application to the entire hexagon}
+The standard filling of a $W$ by 1 arm alternately removes full strips, starting with either coordinate and continuing through the bisection at weight two. In the coordinate shortened at odd weights the last two tiles have relative side
+\[
+ R_m=\prod_{\substack{3\le j\le m\\ j\ \mathrm{odd}}}\frac{j-1}{j},
+ \qquad \nu_2(R_m)=\nu_2((m-1)!)=39\,996\,585\,628\,744.
+\]
+The two possible terminal shapes have unordered side lengths
+\[
+ F_1=\{W R_m,1/(mR_m)\},\qquad
+ F_2=\{W/(mR_m),R_m\}.
+\]
+They are different. Exponents at $P$ match only the $W$ entries, which differ at 2 because $m$ is odd and $\nu_2(R_m)>0$.
+
+\key{Forced repetitions.} Fix $C$ and permit just one further non-parallelogram anywhere. A copy of either $F_i$ cannot occur in $E$ by the $Q$ test, since both lengths have exponent zero at $Q$. In either arm the $P$ test identifies the two directions, so the relative side $R_m$ is retained. The extremal side argument forces a mate in the same arm. If both shapes survive, two disjoint congruent pairs are unavoidable.
+
+In particular a perfect repair with these constraints must remove all copies of both shapes. This is a necessary condition. A different filling might avoid both.
+\pg{10\quad An exact rectangle criterion}
+A width list is obtained by tiling a unit square by $m$ rational axis-parallel rectangles of area $1/m$ and recording their horizontal widths, with multiplicity. Require two lists such that all $2m$ entries taken together are distinct.
+
+\key{Equivalence at $P$.} The following three assertions are equivalent.
+
+1. There is a perfect tiling containing the specified $C$ and satisfying the horizontal length hypothesis of §2.
+
+2. There is a perfect tiling containing the specified $C$ and just one further non-parallelogram.
+
+3. There exist two width lists as above for $m=\mm$.
+
+\key{From 1 to 3.} The separation theorem gives both arms. Normalize their $W$ sides to the horizontal side of the unit square and the other sides to the vertical. Two equal widths force equal heights. Undoing both maps gives congruent parallelograms, even across arms, since all grid parallelograms use angles $60^\circ$ and $120^\circ$. Thus all widths are distinct.
+
+\key{From 3 to 2.} Place one tiling in each arm. By the frame lemma at $P$ the sides in the $W$ direction must match under any congruence. The distinct widths preclude this.
+
+In $E$ shorten the two local coordinates alternately, each time cutting a strip of area $A$ from a side far from the clip. Stop at one unit. At each step the retained bounding box has area at least $A+\delta$. Neither side exceeds $S$, so both are at least $t>c$. The original clip survives. The last pentagon has both bounding dimensions strictly below $S$ because $m\ge2$ cuts have occurred. All its edges are shorter than $S$, whereas $C$ has an edge of length $S$.
+
+By §8 all strips have exponent 1 in the $\xi$ direction and $-1$ in the $\eta$ direction at $Q$. A congruence must match these directions. Each strip spans one full side, and the very next cut shortens that side. Both children then have strictly smaller extent there. No later strip repeats it. The $Q$ test also excludes every match with an arm. Thus the tiling is perfect. Finally 2 implies 1 by horizontal length balance.\fin
+
+The equivalence concerns this specified family. A perfect tiling elsewhere in the hexagon problem need not yield these two lists.
+
+\pg{11\quad A sufficient condition within 68 tiles of $m$}
+\key{Transfer theorem.} Suppose a unit square has a rational axis-parallel tiling by some $n$ equal-area rectangles of pairwise distinct widths, where
+\[
+       2\le n\le L=\llp=m-68 .
+\]
+Then the regular hexagon has a perfect $P$-tile partition. In fact it has one in the family of §10. The integer $L$ is prime and $m/2<L<m$.
+
+\key{Preparation.} Use the smallest such $n$. No tile spans a whole side direction. A spanning strip would leave one or two boxes. Any with at least two tiles yields a smaller example after rescaling, while a single tile in a remaining box would repeat the strip. Distinct widths are equivalent to distinct heights by equal area.
+
+In two unit squares remove alternating strips of area $1/m$, using opposite initial axes, down to weight $n$. In the first shorten the horizontal coordinate at odd weights. In the second interchange the axes. The remaining boxes have dimensions $(a,b)$ and $(b,a)$, where
+\[
+ a=\prod_{\substack{n<j\le m\\ j\ \mathrm{odd}}}\frac{j-1}{j},
+ \qquad b=\prod_{\substack{n<j\le m\\ j\ \mathrm{even}}}\frac{j-1}{j}.
+\]
+Insert the same $n$-tile example without exchanging its two coordinates in either box. All new tiles have area $ab/n=1/m$.
+
+\key{No collisions with earlier strips.} Let $u_j$ be the full side of the strip at weight $j$. We have $u_m=1$, $u_{m-1}=(m-1)/m$ and $u_{j-1}u_j=(j-1)/m$. Inductively
+\[
+ (j-1)/j\le u_{j-1}/u_j<1,
+\]
+since this ratio equals $((j-1)/j)/(u_j/u_{j+1})$ below the first step. In particular $u_j^2\ge j^2/(m(j+1))>1/m$ for $j\ge2$, using $u_j u_{j+1}=j/m$ when $j<m$.
+
+The strictly decreasing $u_j$ are the long sides. Corresponding strips in the two squares have different widths because they are transposes of nonsquare rectangles. Noncorresponding strips have different long sides. All inserted rectangles have both dimensions strictly below $u_{n+1}$, as $\max(a,b)=u_{n+1}$ and no template tile spans a side. This handles all comparisons except between inserted tilings.
+
+\pg{12\quad Separating the two copies}
+The inserted widths are $a w_i$ and $b w_j$ where $w_i$ are the widths in the minimal example. The only multiple of $L$ up to $m$ is $L$ itself, and $L$ is odd. The products in §11 give
+\[
+ (\nu_L(a),\nu_L(b))=
+ \begin{cases}(-1,1)&n<L,\\(0,1)&n=L.\end{cases}
+\]
+When $n<L$, all $w_i$ have valuation zero by the frame lemma.
+
+When $n=L$, every $w_i$ has valuation $-1$ or 0. For any centre, take threshold zero in (5) at $q=L$. The set either contains both outer levels 0 and 1 or neither. In the first case the boundary sum is $L$, in the second zero. Its count must therefore be 0 or $L$. If any width has valuation zero, centre the set at its left end. It contains that tile and hence every tile, so all widths have valuation zero. Otherwise all have valuation $-1$.
+
+In either case the two sets of inserted widths have different valuations, completing the construction of both lists. Section 10 proves the transfer theorem.\fin
+
+\key{A finite consequence.} Ruling out a perfect $P$-tile hexagon, even just in the family of §10, would exclude every perfect integer Mondrian square with 2 through $L$ tiles. Indeed, such a square is tiled by pairwise noncongruent, equal-area, axis-parallel rectangles with integer sides. Equal widths would force equal heights, and rescaling gives a rational template of the kind in §11. The bound is sufficient and is not claimed optimal.
+
+\sect{Verification and limits}
+The code uses trial division through the integer square root for $P$, $Q$ and $L$. It checks the chain bound, factorial exponent and prime interval arithmetic. It constructs 65 entire examples for $5\le N\le101$, $3\nmid N$, with 3,461 polygons in total. Exact rational checks include convexity, containment, separation, equal area, the three orientation counts and sampled congruences. For odd examples from 11 onward it checks that the standard filling has two repeated pairs.
+
+These computations check examples and constants. All universal claims use the proofs above. No partition with $P$ individual records is constructed. In particular, the hypothesis of §11 has not been established. Paper 20 drops the prescribed pentagon in the two-exception model.
+
+\vfill
+\captext{Project background. The initial construction appears in \emph{Two repeated pairs and a reduction to rational rectangle tilings}, §1. The local arithmetic method comes from \emph{A forced twin and five fixed positions}, revision 2, §§1--3 and 8. The necessary arguments are included here.}
+\captext{This note is a proposed proof. The examples do not replace independent review.}
+\clearpage\input{review}\end{document}

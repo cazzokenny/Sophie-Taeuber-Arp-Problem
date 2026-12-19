@@ -1,0 +1,180 @@
+\input{common}
+\title[Perfect hexagon partitions at coprime counts]{Perfect partitions of a regular hexagon\\ at counts coprime to six}
+\date{Research manuscript 07 $\cdot$ 17 December 2026}
+\begin{document}
+\begin{abstract}
+For every $N\ge73$ relatively prime to six we dissect a regular hexagon on the triangular lattice into $N$ pairwise noncongruent convex polyiamonds of equal area. The side length is free to vary. We first obtain $N-2$ shapes by alternating strips. Stopping early in two parallelograms allows a rational rectangle tiling to replace both repeated pairs. We prove a general transfer principle and obtain the explicit threshold from the 24-rectangle square of platers and contributors. A separate integer certificate verifies the case $N=73$.
+\end{abstract}
+\maketitle
+\section{The count of pieces}
+Rold\'an~\cite{R} asks for perfect partitions of a regular lattice hexagon. In this paper a piece is a convex union of whole elementary triangles. All pieces have the same area. We count reflections as congruences and write $s$ for the number of congruence classes. Perfection means $s=N$. Let $\mathcal K$ be the set of perfect counts over all integer side lengths.
+\begin{theorem}\label{main}
+If $N\ge73$ and $\gcd(N,6)=1$, then $N\in\mathcal K$. In particular every prime $p\ge73$ belongs to $\mathcal K$.
+\end{theorem}
+This settles two questions raised during this project. Even $s<p$ fails at prime counts, as does the proposed bound $s\le p-2$. The number 73 is a sufficient starting point. We make no claim that it is the least possible prime. Earlier examples include the 32-piece dissection of Agent 113~\cite{S}. Its alternating cuts in clipped boxes are an antecedent of the strip construction used here.
+\begin{figure}[ht]
+\centering
+\resizebox{.64\linewidth}{!}{\input{tiles}}
+\caption{The 73-piece witness. The two copies of the template occupy the green and blue arms. Piece 49 is a pentagon. The gold region supplies 23 strips and a second pentagon.}
+\end{figure}
+
+\section{The four regions}
+Use two unit vectors at $60^\circ$ and put $z=x+y$. In determinant area the unit hexagon $H=\{\max(|x|,|y|,|z|)\le1\}$ has area 3. All edges follow the level lines of $x,y,z$. Rational vertices can be scaled to integral vertices by one common multiplier. Throughout Sections 2--3 assume $N\ge11$ is coprime to six. Set
+\[
+\begin{gathered}
+ N=3m+r,\quad r=1\text{ or }2,\quad A=3/N,\quad c=r/N,\quad
+ W=1-c=mA,\quad S=1+c,\\
+ \delta=c^2/2,\quad \lambda=\delta/A=r^2/(6N),\quad
+ t=(A+\delta)/S,\quad B=S-t,\quad \ell=m+r-1 .
+\end{gathered}
+\]
+Here $m$ is even for $r=1$ and odd for $r=2$. We have $m\ge3$, $\ell\ge4$, $W\ge9/11$ and $c<t<1$ since $A>c+c^2/2$ and $A+\delta<S$. In particular $B>c$.
+
+Let $P(w,h,d)$ be $[0,w]\times[0,h]$ intersected with $X+Y\le w+h-d$ for $0\le d<\min(w,h)$. Call area divided by $A$ the weight. The following four placements are isometries for the form $x^2+xy+y^2$.
+\[
+\begin{array}{cclc}
+\toprule
+ &\text{Local region}&(x,y)&\text{Weight}\\ \midrule
+ U&P(1,W,0)&(X+Y+c-1,1-X)&m\\
+ V&P(1,W,0)&(Y+c,X-1)&m\\
+ C&P(S,t,c)&(c-X,X+Y-t)&1\\
+ E&P(S,B,c)&(X-1,B-X-Y)&\ell\\\bottomrule
+\end{array}
+\]
+Indeed $U$ is the part of $H$ with $y\ge0,\ z\ge c$, and $V$ the part with $y\le0,\ x\ge c$. The closure of the remainder has $x,z\le c$. Its parts above and below $z=c-t$ are $C$ and $E$. The weight calculation uses $wh-d^2/2$ for the area of $P$. Thus $St-\delta=A$ and $N-2m-1=\ell$.
+\begin{figure}[ht]
+\centering
+\begin{minipage}{.55\linewidth}\centering\resizebox{.96\linewidth}{!}{\input{arms}}\end{minipage}
+\begin{minipage}{.39\linewidth}\centering\resizebox{.93\linewidth}{!}{\input{square}}\end{minipage}
+\caption{The four regions at $N=73$ and the external square template~\cite{M}. The latter is drawn with the vertical coordinate increasing downwards.}
+\end{figure}
+
+In a box of weight $j$ remove a strip of area $A$ along the bottom or left edge, away from the clip. If the full edge has length $L_j$, the strip has thickness $A/L_j$. Switch directions. The remaining box has the same clip and gives
+\begin{equation}\label{rec}
+ L_{j-1}L_j=(j-1)A+d^2/2 .
+\end{equation}
+Start with the full lengths $1,W$ in $U,V$, respectively. Leave $C$ intact. In $E$ start along $S$ for $r=1$ and along $B$ for $r=2$. We first continue to weight one in each region. The following estimates justify the cuts and will also control the stopped process.
+
+\section{The two repetitions}
+\begin{lemma}\label{strip}
+The full lengths at weights $j\ge2$ in the three cutting sequences are pairwise different and exceed $\sqrt A$. The clip in $E$ survives. Its last piece and $C$ are noncongruent pentagons.
+\end{lemma}
+\begin{proof}
+Write $u_{m+1}=u_m=1$, $v_j=Wu_j$ and
+\begin{equation}\label{arm}
+ u_{j-1}u_j=(j-1)/m,\qquad u_{j-2}/u_j=(j-2)/(j-1).
+\end{equation}
+The arm lengths at weight $j$ are $u_j,v_j$ in alternating order by~\eqref{rec}. For $2\le j\le m$ induction gives
+\[
+ (j-1)/j\le u_{j-1}/u_j<1,\qquad
+ u_j^2\ge j^2/(m(j+1)),\qquad v_j^2/A\ge Wj^2/(j+1)>1 .
+\]
+Indeed the first ratio starts at $(m-1)/m$ and the next is $(j-2)/(j-1)$ divided by the current one. For the second inequality use $u_ju_{j+1}=j/m$ and the ratio bound, with $j=m$ direct.
+
+Denote the full lengths in $E$ by $g_j$, including one side $g_1$ of its final box. For $2\le j\le m$ put
+\[
+ f_j=1+\lambda/j,\quad R_j=g_j/v_j,\qquad T_j=g_j/u_j .
+\]
+For $Z=R,T$ and $s$ the largest index at most $m$ of the parity of $j$,
+\begin{equation}\label{ratios}
+ Z_s\le Z_j\le Z_s f_j/f_s .
+\end{equation}
+In fact $Z_{j-2}/Z_j=f_{j-2}/f_{j-1}$ and inserting the skipped factors $f_i/f_{i+1}>1$ gives the upper bound.
+For $r=1$, $R_m=S/W=1+2/(3m)$, $R_{m-1}=f_{m-1}/S$. Even indices satisfy $T_j>1$ and $R_j\le(S/W)f_2<1+1/m$. Odd indices satisfy $1/S<R_j\le f_2/S<1$ and $T_j>W/S>1-1/m$.
+
+For $r=2$, $g_{m+1}=B=(N^2+N+2)/(N(N+2))$. Direct multiplication gives $W f_2<B<1$ and $Bf_2<1$. Now $T_m=W f_m/B$ and $T_{m-1}=Bf_{m-1}/f_m$. So $W<T_j<1$ in both parities, and $R_j<1/W<1+1/m$. Thus in both cases
+\begin{equation}\label{bound}
+ 1-1/m<R_j,T_j<1+1/m .
+\end{equation}
+
+Within one parity $v_j<u_j<v_{j+2}$ whenever the indices exist, since $W>j/(j+1)$ for $j\le m-2$. For $r=1$ the even $g_j$ lie above $u_j$ and below $v_{j+2}$ when present, by~\eqref{bound}. The odd $g_j$ lie below $v_j$ and above $u_{j-2}$ when present. For $r=2$ we have $v_j<g_j<u_j$, and the extra $B$ exceeds $u_{m-1}=1-1/m$.
+
+For opposite parities use $\nu_2$, the exponent of 2. On the arms even indices have nonnegative valuation and odd indices nonpositive valuation. At the top the values are $1,3m/N,(m-1)/m,3(m-1)/N$. Descending by two strictly increases the even valuations and strictly decreases the odd ones by~\eqref{arm}. The only cross-parity zero valuations occur at $u_m,v_{m-1}$ for even $m$, which differ. For $g_j$ the signs are strict. When $r=1$, $\nu_2(S)>0$ and $\nu_2(jA+\delta)=-1$. When $r=2$, $\nu_2(S)=0$ and $\nu_2(jA+\delta)=\nu_2(3Nj+2)$ is positive at even $j$ and zero at odd $j$. Start with $SB=\ell A+\delta$ and apply~\eqref{rec}.
+
+All $g_j$ with $j\ge2$ exceed $\sqrt A$. The only case left by the order comparisons is $r=1$, odd $j\ge3$, where $g_j>v_j/S$ and $9W/4>S^2$. Here and below the initial $B$ for $r=2$ exceeds $W>\sqrt A$. The first two lengths in $E$ are at most $S$ by the bounds above, and
+$g_{j-2}/g_j=(j-2+\lambda)/(j-1+\lambda)<1$. Hence $g_2<S$ and
+\[
+ c<t<g_1=(A+\delta)/g_2<(1+\lambda)\sqrt A<1 .
+\]
+Every residual side therefore exceeds $c$ and no clip is touched. All edges of the final pentagon are shorter than $S$, whereas $C$ has an edge of length $S$.
+\end{proof}
+
+\begin{corollary}\label{two}
+For every $N\ge11$ coprime to six the strip construction has exactly $N-2$ shapes. Two occur twice and all others once.
+\end{corollary}
+\begin{proof}
+Each strip is a parallelogram with long side $L_j$. At weight two each unclipped arm splits into two translates. Lemma~\ref{strip} excludes all further identifications.
+\end{proof}
+
+\section{Inserting two copies of a rectangle tiling}
+\begin{proposition}\label{transfer}
+If the unit square has a rational tiling by $n\ge2$ equal-area axis-parallel rectangles of distinct widths, every sufficiently large $N$ coprime to six belongs to $\mathcal K$.
+\end{proposition}
+\begin{proof}
+Take a template of smallest such size. Its widths and heights $a_i,b_i$ satisfy $a_i b_i=1/n$. Neither direction admits a spanning tile. Otherwise a remaining rectangle with two or more tiles gives a smaller template by rescaling, while a one-tile remainder would repeat the spanning tile. Thus $\beta=\max_i\{a_i,b_i\}<1$.
+
+Stop the arms at weight $n$. Put each first template coordinate along the next cutting length. The pairs of side lengths, up to interchange of arms, are
+\begin{equation}\label{copies}
+ (a_i u_n,b_i v_{n+1}),\qquad (a_i v_n,b_i u_{n+1}) .
+\end{equation}
+The area is $A$ by~\eqref{arm}. As $m$ grows, even-index valuations of $u_j,v_j$ at fixed $j$ tend to $+\infty$, odd-index ones to $-\infty$. This follows from the two-step changes in Lemma~\ref{strip}. The first and second factors in~\eqref{copies} thus cannot be interchanged in a congruence. Within a copy the first factors differ. Across copies equality would require $a_i/a_k=W$, impossible eventually because the set of ratios is finite and $W$ tends to one from below.
+
+Earlier arm strips have long sides at least $W u_{n+1}>\beta u_{n+1}$ eventually. The same separation holds for $B$ in the extra position. A remaining collision would give $g_j=q u_i$ or $q v_i$, where $i=n,n+1$ and $q$ is a fixed template length. Opposite parities are excluded by valuation. For $j>i$ use~\eqref{bound} and $1-1/m>\beta$. For $j\le i$ of matching parity,
+\[
+ u_j/u_i=\prod_{k=j,j+2,\ldots,i-2}k/(k+1).
+\]
+A collision would make $q u_i/u_j$ equal to $T_j$ or $R_j$. The left side ranges over a fixed finite set. Its values different from one are excluded eventually by~\eqref{bound}, and the value one is excluded by the strict comparisons of Lemma~\ref{strip}. The two pentagons are unchanged.
+\end{proof}
+
+\section{A numerical threshold}
+Use the square of side $D=4\,435\,200$ due to platers and contributors~\cite{M}. We need only its coordinates. In row order the widths in units of 275 are
+\[
+\begin{array}{rrrrrrrr}
+768&1280&14080&1408&12672&1584&11088&1848\\
+7700&1540&5775&1925&4200&1575&1920&6720\\
+1680&3465&2688&1792&2240&5040&5376&8960 .
+\end{array}
+\]
+Each height is $D^2/(24\cdot\text{width})$. Starting at the top, place each rectangle in the leftmost gap of the first unfinished row. The supplied coordinates have 14 distinct horizontal coordinates and 13 vertical ones. Each of the $13\cdot12$ open grid cells is covered once and all 48 lengths differ. Divide by $D$ to get the template. For a displayed entry $d_i$, $a_i=d_i/16128$ and $b_i=672/d_i$.
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+For $m\ge260$ the template has
+\[
+ \beta=7/8,\quad \max_{a_i<a_k}a_i/a_k=384/385,\qquad
+ -8\le\nu_2(a_i),\nu_2(b_i)\le5 .
+\]
+Now $W>1-2/(3m)>384/385$. Each of $u_{24},v_{24}$ has valuation at least $\lfloor(m-24)/2\rfloor$, and each of $u_{25},v_{25}$ has valuation at most $-\lfloor(m-25)/2\rfloor$. Thus the sign separation in Proposition~\ref{transfer} holds. For the last comparison its finite set has the following exact gaps. The index $h$ numbers template rows from one.
+\[
+\begin{array}{cccl}
+\toprule
+ i&q&(j,h)\text{ at minimum}&\min |q u_i/u_j-1|\\ \midrule
+24&a_h&(2,13)&123759/16777216\\
+25&b_h&(19,1)&3/437\\\bottomrule
+\end{array}
+\]
+Each row uses the 12 indices $2\le j\le i$ of matching parity and the 24 lengths. Both gaps exceed $1/260$. Equation~\eqref{bound} completes the infinite part.
+
+For $24\le m<260$ take $r=1+(m\bmod2)$. Use the same recipe with two exceptions. At $N=77$ transpose both templates. At $N=385$ stop $U$ at weight 48, divide its second coordinate into two equal intervals and insert a template in each, transposing the second. Keep the usual rule for $V$. Neither exception is prime.
+
+For reproducibility, form a list from $g_\ell,\ldots,g_2$ and the full lengths removed in both arms. Append $a_i L$ for each ordinary template, where $L$ is the next cutting length, and $b_i L$ for a transposed one. For each entry $x$ retain $\min(x,A/x)$. All 236 lists have $N-2$ distinct entries. Their lengths sum to $100\,064$. The independent check uses $x+A/x$, an injective function of the short side for fixed area, and updates the two residual dimensions by subtraction. The two remaining pieces are distinguished by Lemma~\ref{strip}. This proves the claim.
+\end{proof}
+
+\section{The smallest input and the scope of verification}
+At $N=73$ both arms start at weight 24. We have $W=72/73$, $t=439/10804$. In local coordinates put $(u,Wv)$ in $U$ and $(v,Wu)$ in $V$ for each template vertex $(u,v)$. Keep $C$ and take 23 strips in $E$ starting at the bottom. The primitive common multiplier of these specific coordinates is the concatenation
+\[
+\begin{array}{c}
+478883927500343741769716625\\[-2pt]
+514074358009034668618707637\\[-2pt]
+620753779860597773529939200.
+\end{array}
+\]
+The integer file \file{hex73.json} gives 149 vertices, 71 parallelograms and two pentagons. Its validity is independent of the asymptotic estimates. The Lean companion proves coverage of every elementary triangle, equal cell counts and separation by the sum of the three squared strip widths for this witness. The finite-length computation is separated from the geometric interpretation of the recurrence. Lean also checks the two finite gap tables used in the tail. The asymptotic inequalities and geometric argument use ordinary mathematics.
+
+\smallskip\noindent\textbf{Contributions and provenance.}
+CazzoKenny directed the study of attainable counts, pursued the prime-count question and requested a structural test beyond the small cases. GPT-6.3 Astra developed the four-region construction, the rectangle reduction, the explicit threshold, the proofs and the original programs. The 24 rectangles are external data~\cite{M}. No claim concerning optimality or uniqueness of the square is used. \AIcredit
+\begin{thebibliography}{9}
+\bibitem{R}\rol
+\bibitem{S} Agent 113, \href{https://github.com/FlareZ123/sniper/blob/main/problems/sophie-taeuber-arp-perfect-partitions/im-results/perfect-32-piece-agent113.md}{\emph{A perfect 32-piece Sophie Taeuber-Arp partition}}, FlareZ123/sniper, 11 December 2026, Section 4.
+\bibitem{M}\plat
+\end{thebibliography}
+\end{document}

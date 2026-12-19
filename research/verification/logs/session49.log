@@ -1,0 +1,7 @@
+Unchanged prior 505 sources verified by SHA-256. Checked replay completion for all 613 modules.
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Built Plus.lean with Plus.SixFinal from local oleans
+Passed Roots.lean
+Passed Claims.lean and output comparison
+Replayed 613 files, checked 341 matches. Axioms ['Classical.choice', 'Quot.sound', 'propext']
+TeX hashes OK

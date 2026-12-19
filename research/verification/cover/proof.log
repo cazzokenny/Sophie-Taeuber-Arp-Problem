@@ -1,0 +1,416 @@
+'Canon92.invGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Canon92.mulGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RimGroup
+'Canon92.spinEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CyclicKey
+'Canon92.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OrderedKey
+replaying CatalogData
+'Canon92.keyIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Canon92.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OrbitKey
+'Slice91.nineEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Slice
+'Canon92.nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Canon92.domainIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Canon92.keyFixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OrbitDomain
+'Canon92.inCatalog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Canon92.noSubstitution' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CertifiedChoice
+'Canon92.align' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying MatchRecords
+'Canon92.changeOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Canon92.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Canon92.exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ChangeOrder
+'Canon92.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Canon92.toLedger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Canon92.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Canon92.emptyNine' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CoverConclusion
+'Canon92.candidateBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Canon92.domainBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LetterBounds
+'Canon92.exactlyOnce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Canon92.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Canon92.generated' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ExactlyOnce
+'Balance93.unitIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balance93.seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BoundaryUnits
+'Balance93.shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balance93.internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SharedLength
+'Balance93.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TotalWork
+'Balance93.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balance93.identical' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SupportRigidity
+'Motion94.captured' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ContactReading
+'Motion94.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Comparison
+'Motion94.noMotion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Motion94.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying NoMotion
+'Mirror95.reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mirror95.follows' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying MirrorCells
+'Mirror95.sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying MirrorSites
+replaying Preferred
+'Mirror95.backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mirror95.atIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ReverseOrder
+'Mirror95.arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying MirrorWords
+'Mirror95.mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying MirrorChart
+'Atlas91.G74.enumerated' does not depend on any axioms
+replaying Atlas74Data
+'Atlas91.G74.batch0' depends on axioms: [propext]
+replaying Atlas74B000
+'Atlas91.G74.covers' depends on axioms: [propext]
+replaying Atlas74
+'Atlas91.G75.enumerated' does not depend on any axioms
+replaying Atlas75Data
+'Atlas91.G75.batch0' depends on axioms: [propext]
+replaying Atlas75B000
+'Atlas91.G75.covers' depends on axioms: [propext]
+replaying Atlas75
+'Atlas91.G76.enumerated' does not depend on any axioms
+replaying Atlas76Data
+'Atlas91.G76.batch0' depends on axioms: [propext]
+replaying Atlas76B000
+'Atlas91.G76.batch1' depends on axioms: [propext]
+replaying Atlas76B001
+'Atlas91.G76.batch2' depends on axioms: [propext]
+replaying Atlas76B002
+'Atlas91.G76.covers' depends on axioms: [propext]
+replaying Atlas76
+'Atlas91.G77.enumerated' does not depend on any axioms
+replaying Atlas77Data
+'Atlas91.G77.batch0' depends on axioms: [propext]
+replaying Atlas77B000
+'Atlas91.G77.batch1' depends on axioms: [propext]
+replaying Atlas77B001
+'Atlas91.G77.batch2' depends on axioms: [propext]
+replaying Atlas77B002
+'Atlas91.G77.batch3' depends on axioms: [propext]
+replaying Atlas77B003
+'Atlas91.G77.batch4' depends on axioms: [propext]
+replaying Atlas77B004
+'Atlas91.G77.batch5' depends on axioms: [propext]
+replaying Atlas77B005
+'Atlas91.G77.covers' depends on axioms: [propext]
+replaying Atlas77
+'Atlas91.sizeSeven' depends on axioms: [propext]
+'Atlas91.coversSeven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atlas91.actualSeven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atlas91.excludeSeven' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying AtlasSeven
+'Atlas91.G84.enumerated' does not depend on any axioms
+replaying Atlas84Data
+'Atlas91.G84.batch0' depends on axioms: [propext]
+replaying Atlas84B000
+'Atlas91.G84.batch1' depends on axioms: [propext]
+replaying Atlas84B001
+'Atlas91.G84.batch2' depends on axioms: [propext]
+replaying Atlas84B002
+'Atlas91.G84.batch3' depends on axioms: [propext]
+replaying Atlas84B003
+'Atlas91.G84.batch4' depends on axioms: [propext]
+replaying Atlas84B004
+'Atlas91.G84.batch5' depends on axioms: [propext]
+replaying Atlas84B005
+'Atlas91.G84.batch6' depends on axioms: [propext]
+replaying Atlas84B006
+'Atlas91.G84.batch7' depends on axioms: [propext]
+replaying Atlas84B007
+'Atlas91.G84.batch8' depends on axioms: [propext]
+replaying Atlas84B008
+'Atlas91.G84.batch9' depends on axioms: [propext]
+replaying Atlas84B009
+'Atlas91.G84.batch10' depends on axioms: [propext]
+replaying Atlas84B010
+'Atlas91.G84.batch11' depends on axioms: [propext]
+replaying Atlas84B011
+'Atlas91.G84.covers' depends on axioms: [propext]
+replaying Atlas84
+'Atlas91.G85.enumerated' does not depend on any axioms
+replaying Atlas85Data
+'Atlas91.G85.batch0' depends on axioms: [propext]
+replaying Atlas85B000
+'Atlas91.G85.batch1' depends on axioms: [propext]
+replaying Atlas85B001
+'Atlas91.G85.batch2' depends on axioms: [propext]
+replaying Atlas85B002
+'Atlas91.G85.batch3' depends on axioms: [propext]
+replaying Atlas85B003
+'Atlas91.G85.batch4' depends on axioms: [propext]
+replaying Atlas85B004
+'Atlas91.G85.batch5' depends on axioms: [propext]
+replaying Atlas85B005
+'Atlas91.G85.batch6' depends on axioms: [propext]
+replaying Atlas85B006
+'Atlas91.G85.batch7' depends on axioms: [propext]
+replaying Atlas85B007
+'Atlas91.G85.batch8' depends on axioms: [propext]
+replaying Atlas85B008
+'Atlas91.G85.covers' depends on axioms: [propext]
+replaying Atlas85
+'Atlas91.G86.enumerated' does not depend on any axioms
+replaying Atlas86Data
+'Atlas91.G86.batch0' depends on axioms: [propext]
+replaying Atlas86B000
+'Atlas91.G86.batch1' depends on axioms: [propext]
+replaying Atlas86B001
+'Atlas91.G86.batch2' depends on axioms: [propext]
+replaying Atlas86B002
+'Atlas91.G86.batch3' depends on axioms: [propext]
+replaying Atlas86B003
+'Atlas91.G86.batch4' depends on axioms: [propext]
+replaying Atlas86B004
+'Atlas91.G86.batch5' depends on axioms: [propext]
+replaying Atlas86B005
+'Atlas91.G86.batch6' depends on axioms: [propext]
+replaying Atlas86B006
+'Atlas91.G86.batch7' depends on axioms: [propext]
+replaying Atlas86B007
+'Atlas91.G86.batch8' depends on axioms: [propext]
+replaying Atlas86B008
+'Atlas91.G86.batch9' depends on axioms: [propext]
+replaying Atlas86B009
+'Atlas91.G86.batch10' depends on axioms: [propext]
+replaying Atlas86B010
+'Atlas91.G86.batch11' depends on axioms: [propext]
+replaying Atlas86B011
+'Atlas91.G86.batch12' depends on axioms: [propext]
+replaying Atlas86B012
+'Atlas91.G86.batch13' depends on axioms: [propext]
+replaying Atlas86B013
+'Atlas91.G86.covers' depends on axioms: [propext]
+replaying Atlas86
+'Atlas91.G87.enumerated' does not depend on any axioms
+replaying Atlas87Data
+'Atlas91.G87.batch0' depends on axioms: [propext]
+replaying Atlas87B000
+'Atlas91.G87.batch1' depends on axioms: [propext]
+replaying Atlas87B001
+'Atlas91.G87.batch2' depends on axioms: [propext]
+replaying Atlas87B002
+'Atlas91.G87.batch3' depends on axioms: [propext]
+replaying Atlas87B003
+'Atlas91.G87.batch4' depends on axioms: [propext]
+replaying Atlas87B004
+'Atlas91.G87.batch5' depends on axioms: [propext]
+replaying Atlas87B005
+'Atlas91.G87.batch6' depends on axioms: [propext]
+replaying Atlas87B006
+'Atlas91.G87.batch7' depends on axioms: [propext]
+replaying Atlas87B007
+'Atlas91.G87.batch8' depends on axioms: [propext]
+replaying Atlas87B008
+'Atlas91.G87.batch9' depends on axioms: [propext]
+replaying Atlas87B009
+'Atlas91.G87.batch10' depends on axioms: [propext]
+replaying Atlas87B010
+'Atlas91.G87.batch11' depends on axioms: [propext]
+replaying Atlas87B011
+'Atlas91.G87.batch12' depends on axioms: [propext]
+replaying Atlas87B012
+'Atlas91.G87.batch13' depends on axioms: [propext]
+replaying Atlas87B013
+'Atlas91.G87.batch14' depends on axioms: [propext]
+replaying Atlas87B014
+'Atlas91.G87.batch15' depends on axioms: [propext]
+replaying Atlas87B015
+'Atlas91.G87.batch16' depends on axioms: [propext]
+replaying Atlas87B016
+'Atlas91.G87.batch17' depends on axioms: [propext]
+replaying Atlas87B017
+'Atlas91.G87.batch18' depends on axioms: [propext]
+replaying Atlas87B018
+'Atlas91.G87.batch19' depends on axioms: [propext]
+replaying Atlas87B019
+'Atlas91.G87.batch20' depends on axioms: [propext]
+replaying Atlas87B020
+'Atlas91.G87.batch21' depends on axioms: [propext]
+replaying Atlas87B021
+'Atlas91.G87.batch22' depends on axioms: [propext]
+replaying Atlas87B022
+'Atlas91.G87.batch23' depends on axioms: [propext]
+replaying Atlas87B023
+'Atlas91.G87.batch24' depends on axioms: [propext]
+replaying Atlas87B024
+'Atlas91.G87.batch25' depends on axioms: [propext]
+replaying Atlas87B025
+'Atlas91.G87.batch26' depends on axioms: [propext]
+replaying Atlas87B026
+'Atlas91.G87.batch27' depends on axioms: [propext]
+replaying Atlas87B027
+'Atlas91.G87.batch28' depends on axioms: [propext]
+replaying Atlas87B028
+'Atlas91.G87.covers' depends on axioms: [propext]
+replaying Atlas87
+'Atlas91.G88.enumerated' does not depend on any axioms
+replaying Atlas88Data
+'Atlas91.G88.batch0' depends on axioms: [propext]
+replaying Atlas88B000
+'Atlas91.G88.batch1' depends on axioms: [propext]
+replaying Atlas88B001
+'Atlas91.G88.batch2' depends on axioms: [propext]
+replaying Atlas88B002
+'Atlas91.G88.batch3' depends on axioms: [propext]
+replaying Atlas88B003
+'Atlas91.G88.batch4' depends on axioms: [propext]
+replaying Atlas88B004
+'Atlas91.G88.batch5' depends on axioms: [propext]
+replaying Atlas88B005
+'Atlas91.G88.batch6' depends on axioms: [propext]
+replaying Atlas88B006
+'Atlas91.G88.batch7' depends on axioms: [propext]
+replaying Atlas88B007
+'Atlas91.G88.batch8' depends on axioms: [propext]
+replaying Atlas88B008
+'Atlas91.G88.batch9' depends on axioms: [propext]
+replaying Atlas88B009
+'Atlas91.G88.batch10' depends on axioms: [propext]
+replaying Atlas88B010
+'Atlas91.G88.batch11' depends on axioms: [propext]
+replaying Atlas88B011
+'Atlas91.G88.batch12' depends on axioms: [propext]
+replaying Atlas88B012
+'Atlas91.G88.batch13' depends on axioms: [propext]
+replaying Atlas88B013
+'Atlas91.G88.batch14' depends on axioms: [propext]
+replaying Atlas88B014
+'Atlas91.G88.batch15' depends on axioms: [propext]
+replaying Atlas88B015
+'Atlas91.G88.batch16' depends on axioms: [propext]
+replaying Atlas88B016
+'Atlas91.G88.batch17' depends on axioms: [propext]
+replaying Atlas88B017
+'Atlas91.G88.batch18' depends on axioms: [propext]
+replaying Atlas88B018
+'Atlas91.G88.batch19' depends on axioms: [propext]
+replaying Atlas88B019
+'Atlas91.G88.batch20' depends on axioms: [propext]
+replaying Atlas88B020
+'Atlas91.G88.batch21' depends on axioms: [propext]
+replaying Atlas88B021
+'Atlas91.G88.batch22' depends on axioms: [propext]
+replaying Atlas88B022
+'Atlas91.G88.batch23' depends on axioms: [propext]
+replaying Atlas88B023
+'Atlas91.G88.batch24' depends on axioms: [propext]
+replaying Atlas88B024
+'Atlas91.G88.batch25' depends on axioms: [propext]
+replaying Atlas88B025
+'Atlas91.G88.batch26' depends on axioms: [propext]
+replaying Atlas88B026
+'Atlas91.G88.batch27' depends on axioms: [propext]
+replaying Atlas88B027
+'Atlas91.G88.batch28' depends on axioms: [propext]
+replaying Atlas88B028
+'Atlas91.G88.batch29' depends on axioms: [propext]
+replaying Atlas88B029
+'Atlas91.G88.batch30' depends on axioms: [propext]
+replaying Atlas88B030
+'Atlas91.G88.batch31' depends on axioms: [propext]
+replaying Atlas88B031
+'Atlas91.G88.batch32' depends on axioms: [propext]
+replaying Atlas88B032
+'Atlas91.G88.batch33' depends on axioms: [propext]
+replaying Atlas88B033
+'Atlas91.G88.batch34' depends on axioms: [propext]
+replaying Atlas88B034
+'Atlas91.G88.batch35' depends on axioms: [propext]
+replaying Atlas88B035
+'Atlas91.G88.batch36' depends on axioms: [propext]
+replaying Atlas88B036
+'Atlas91.G88.batch37' depends on axioms: [propext]
+replaying Atlas88B037
+'Atlas91.G88.batch38' depends on axioms: [propext]
+replaying Atlas88B038
+'Atlas91.G88.batch39' depends on axioms: [propext]
+replaying Atlas88B039
+'Atlas91.G88.batch40' depends on axioms: [propext]
+replaying Atlas88B040
+'Atlas91.G88.batch41' depends on axioms: [propext]
+replaying Atlas88B041
+'Atlas91.G88.batch42' depends on axioms: [propext]
+replaying Atlas88B042
+'Atlas91.G88.batch43' depends on axioms: [propext]
+replaying Atlas88B043
+'Atlas91.G88.batch44' depends on axioms: [propext]
+replaying Atlas88B044
+'Atlas91.G88.batch45' depends on axioms: [propext]
+replaying Atlas88B045
+'Atlas91.G88.covers' depends on axioms: [propext]
+replaying Atlas88
+'Atlas91.sizeEight' depends on axioms: [propext]
+'Atlas91.coversEight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atlas91.actualEight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atlas91.excludeEight' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying AtlasEight
+'Motion94.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Motion94.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Motion94.general' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying AsymmetricSearch
+'Mirror95.turnOver' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mirror95.safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ChooseSide
+'Mirror95.quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mirror95.fixedList' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying MirrorSearch
+'Mirror95.countSeven' does not depend on any axioms
+'Mirror95.lessSeven' depends on axioms: [propext, Quot.sound]
+'Mirror95.reduceSeven' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BasisSeven
+'Mirror95.countEight' does not depend on any axioms
+'Mirror95.lessEight' depends on axioms: [propext, Quot.sound]
+'Mirror95.reduceEight' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BasisEight
+'Mirror95.reduceNine' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BasisNine
+'Stabilizer7Part0.sound' depends on axioms: [propext]
+replaying Stabilizer7Part0
+'Stabilizer7Part1.sound' depends on axioms: [propext]
+replaying Stabilizer7Part1
+'Stabilizer7Part2.sound' depends on axioms: [propext]
+replaying Stabilizer7Part2
+'Stabilizer7.count' depends on axioms: [propext]
+'Stabilizer7.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Stabilizer7
+'Stabilizer8Part0.sound' depends on axioms: [propext]
+replaying Stabilizer8Part0
+'Stabilizer8Part1.sound' depends on axioms: [propext]
+replaying Stabilizer8Part1
+'Stabilizer8Part2.sound' depends on axioms: [propext]
+replaying Stabilizer8Part2
+'Stabilizer8Part3.sound' depends on axioms: [propext]
+replaying Stabilizer8Part3
+'Stabilizer8Part4.sound' depends on axioms: [propext]
+replaying Stabilizer8Part4
+'Stabilizer8Part5.sound' depends on axioms: [propext]
+replaying Stabilizer8Part5
+'Stabilizer8.count' depends on axioms: [propext]
+'Stabilizer8.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Stabilizer8
+'Stabilizer9Part0.sound' depends on axioms: [propext]
+replaying Stabilizer9Part0
+'Stabilizer9.count' does not depend on any axioms
+'Stabilizer9.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Stabilizer9
+'Short96.counts' depends on axioms: [propext]
+'Short96.distinct' does not depend on any axioms
+'Short96.accounts' depends on axioms: [propext, Quot.sound]
+'Short96.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short96.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ShortLedger
+'Checks96.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checks96.retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checks96.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Reduction

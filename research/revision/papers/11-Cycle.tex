@@ -1,0 +1,485 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=182mm,paperheight=248mm,left=16mm,right=16mm,top=18mm,bottom=18mm]{geometry}
+\usepackage[no-math]{fontspec}\usepackage{amsmath,amssymb,graphicx,xcolor}
+\usepackage{fancyhdr}
+\setsansfont{Latin Modern Sans}
+\setmainfont{Latin Modern Roman}
+\definecolor{navy}{HTML}{173653}
+\definecolor{teal}{HTML}{056B62}
+\definecolor{ink}{HTML}{192D3F}
+\definecolor{muted}{HTML}{4F6473}
+\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}
+\setlength{\headheight}{20pt}\addtolength{\topmargin}{-6pt}\setlength{\headsep}{9pt}
+\setlength{\footskip}{24pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\bfseries\color{teal}\fontsize{8}{9}\selectfont HEXAGON PARTITIONS  /  SIX Y JUNCTIONS}
+\fancyhead[R]{\sffamily\color{muted}\fontsize{8}{9}\selectfont SUPPLEMENT A\quad /\quad 17 DEC 2026}
+\fancyfoot[L]{\sffamily\color{muted}\fontsize{8.5}{10}\selectfont Sophie Taeuber-Arp problem\quad /\quad Revised research draft}
+\fancyfoot[R]{\sffamily\bfseries\color{navy}\small\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{teal}\leaders\hrule height 0.6pt\hfill}}
+\newcommand{\head}[1]{\par{\sffamily\bfseries\color{navy}\fontsize{17}{20}\selectfont #1\par}\vspace{2pt}}
+\newcommand{\key}[1]{{\sffamily\bfseries\color{teal}#1}\enspace}
+\newcommand{\captext}[1]{{\sffamily\color{muted}\fontsize{9.3}{11.3}\selectfont #1\par}}
+\newcommand{\fin}{\hfill\ensuremath{\square}}
+\newcommand{\val}{\nu_2}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\RR}{\mathcal R}
+\emergencystretch=1.5em
+\raggedbottom
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\art}[2]{\par\centerline{\includegraphics[width=#1\linewidth]{#2.pdf}}}
+\newcommand{\base}{\mathcal{B}}
+\newcommand{\sect}[1]{\par\vspace{2pt}{\sffamily\color{navy}\bfseries\large #1\par}}
+\begin{document}\color{ink}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{3pt}
+\special{pdf:docinfo << /Title (A six-junction cycle in the regular hexagon and the single prime it admits) /Subject (Prime tile counts on the triangular lattice) >>}
+\newcommand{\pp}{119\,989\,756\,886\,297}
+\newcommand{\FF}{\mathbb F}
+\newcommand{\ee}{\mathbf e}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\dd}{\mathbf d}
+\newcommand{\vct}[1]{\boldsymbol{#1}}
+\newcommand{\br}[1]{\left\{#1\right\}}
+{\sffamily\bfseries\color{navy}\fontsize{21}{24}\selectfont A six-junction cycle in the regular hexagon\\and the single prime it admits\par}
+\vspace{4pt}
+Can a regular lattice hexagon be tiled by a prime number of equal-area convex polyiamonds, all different up to congruence? We examine a possible first step. Connect six Y junctions in a cycle and allocate an integer number of tiles to each region.
+
+\key{Setting.} The regular outer hexagon has side $N$ along grid lines of the triangular lattice, with $N$ a positive integer. Take a convex hexagon strictly inside it with six positive sides in the three grid directions. From each vertex draw the outward grid ray completing a $120^\circ$ Y, up to the outer boundary. We call this a \emph{cycle}. For a prime $p$, the cycle is \emph{compatible} if all vertices are lattice points and each of the seven regions has area a positive integer multiple of $1/p$ of the outer area. Call this integer its weight.
+
+\key{Theorem A.} A compatible cycle exists if and only if
+\[
+ \boxed{\quad p=P=\pp \qquad\text{and}\qquad(4P\mid N\ \text{or}\ 5P\mid N).\quad}
+\]
+\art{.93}{supp-pair}
+\captext{Two exact constructions. The central region is C. The numbers identify sectors, with weights given on page 3. The small side at the bottom of C in the left drawing has positive length.}
+
+\key{Theorem B.} Impose just one further condition. A sector of minimum depth must admit a recursive subdivision into pieces of weight one, with repetitions allowed. Up to scaling, rotations and reflections, exactly eight cycles qualify. Their least possible outer side is $122\,266\,682\,512\,971\,371\,872$. Section 12 gives the eight divisibility conditions.
+
+\key{Theorem C.} Avoiding congruent tiles in that sector alone requires outer side at least $17\,057\,310\,915\,913\,135\,760\,424$ under the same recursive rule.
+
+\vfill
+\captext{Both classifications are computer-assisted and have no search cutoff on $p$ or $N$. A recursive step uses a grid chord or a full Y in one current region, with all vertices on the lattice. The other six regions in Theorem B are left intact. Paper 07 gives perfect prime partitions by a different layout.}
+\newpage
+\linespread{1.14}\selectfont
+\setlength{\parskip}{6pt}
+\head{1\quad From geometry to six quadratics}
+Use unit basis vectors at $60^\circ$ and coordinate area. Divide lengths by $N$. Define
+\[
+ (f_0,\ldots,f_5)=(x,x+y,y,-x,-x-y,-y),\qquad H=\{\max f_i\le1\}.
+\]
+The area of $H$ is $3$. Subscripts are cyclic modulo six. Write the inner supports as $f_i\le1-d_i$. The \emph{depth} $d_i$ is the gap in the $i$th support coordinate. We have
+\[
+ 0<d_i<2,\qquad d_i+d_{i+3}<2,\qquad
+ \ell_i=1+d_i-d_{i-1}-d_{i+1}>0. \tag{1}
+\]
+Indeed $\ell_i$ is the length of inner side $i$, by intersection with its two neighbours. All $Nd_i$ are integers. Spoke $i$ starts at the intersection of supports $i,i+1$ and increases both forms at unit speed. The four other forms do not increase. Hence its length is $\min(d_i,d_{i+1})$.
+
+\key{Sector area.} In sector $i$, take a slice at $f_i=1-d_i+s$ for $0\le s\le d_i$. Its length is
+\[
+ \ell_i+s-(s-d_{i-1})_+-(s-d_{i+1})_+,\qquad a_+=\max(a,0).
+\]
+For instance, when $i=0$ the lower endpoint follows $x+y=d_5-d_0$ until $y=-1$, and the upper follows $y=d_0-d_1$ until $x+y=1$. Their difference gives the formula. Rotation handles the other five sides.
+
+Choose $t_i=1$ if $d_i<d_{i+1}$ and $t_i=0$ if $d_i>d_{i+1}$, resolving ties either way with the word nonconstant. Integrating gives the doubled areas
+\begin{align*}
+ Q_i(X)&=X_i(3X_i-2X_{i-1}-2X_{i+1})\\
+ &\hspace{8mm}-t_{i-1}(X_i-X_{i-1})^2-(1-t_i)(X_i-X_{i+1})^2,\\
+ F_i(X,z)&=Q_i(X)+2zX_i,\qquad F_i(d,1)=6k_i/p. \tag{2}
+\end{align*}
+Each $k_i$ is an integer in $(0,p)$. At a local minimum $a=d_i$, the sector is a trapezoid with bases $\ell_i,\ell_i+a$. Its doubled area factors as
+\[
+ F_i(d,1)=a h_i,\qquad h_i=2+3a-2d_{i-1}-2d_{i+1}=2\ell_i+a.
+\]
+Here $0<a<1$ and $a<h_i\le2-a$. The last inequality permits ties.
+
+\sect{Why this layout matters}
+The spokes end at inner vertices where neither incident side continues straight. In the seven-region drawing no interior edge is a full chord of $H$ and no Y has three rays reaching its boundary. This lets us study a layout outside the initial cuts in [2]. The support equations require only that the seven regions be unions of final tiles. Their internal cuts can be chosen later.
+\newpage
+\head{2\quad Two constructions and the small primes}
+For either column pair below, use unscaled coordinates. Set $X_i=Nd_i$, let $V_i$ solve $f_i=N-X_i,\ f_{i+1}=N-X_{i+1}$ and draw the segment
+\[
+ V_i E_i,\qquad E_i=V_i+\min(X_i,X_{i+1})u_i,
+\]
+where the vectors $u_i$ in order are $(1,0),(0,1),(-1,1),(-1,0),(0,-1),(1,-1)$. The outer vertices are $Nu_i$. These formulas specify every vertex integrally.
+\begin{center}
+\begingroup\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.17}
+\begin{tabular}{crrrr}
+&\multicolumn{2}{c}{\color{teal}\bfseries $N=4P$}&\multicolumn{2}{c}{\color{teal}\bfseries $N=5P$}\\
+$i$&$X_i$&$k_i$&$X_i$&$k_i$\\ \hline
+0&455961144148419&37906535745784&419521124737941&29522925483595\\
+1&404669894951409&20908198213142&328733472626499&12984699165083\\
+2&325723818742170&16983863243162&317886740678208&16611243214880\\
+3&256127968173846&13937739064636&274879259933448&13804669502432\\
+4&222849556790016&13360775510920&240250673555100&12872752068828\\
+5&212560953519696&4428353198327&199868351756100&5329822713496\\ \hline
+C& &12464291910326& &28863644737983
+\end{tabular}\endgroup
+\end{center}
+The six checks are $pF_i(X,N)=6N^2k_i$. The remaining weight is $p-\sum k_i$. The program \texttt{witness.py} independently builds the polygons and checks every area by determinants, containment, strict convexity at the listed vertices, the grid directions and pairwise separation by a grid line. Their total area gives coverage. Trial division up to the integer square root verifies primality. Scaling proves sufficiency in Theorem A.
+
+\sect{Two useful exclusions}
+Fewer than seven units cannot fill seven positive regions. At $p=7$ all weights are one. If $M,a$ are the greatest and least depths, (2) gives
+\[
+ 2M-M^2\le F_{\max\ \mathrm{depth}}= F_{\min\ \mathrm{depth}}\le2a-a^2.
+\]
+As $M+a<2$ by (1), $(M-a)(2-M-a)\le0$ forces all depths equal. The regular inner hexagon would have rational side whose square is $1/7$.
+
+There is a short obstruction even at large primes when $N=p\ge11$. At the minimum, put $a=n/p,\ h_i=b/p$. Then $nb=6pk_i$ with $0<n<p$ and $0<b<2p$. Thus $b=p$ and $n=6k_i$ is even. But $b=2p+3n-2X_{i-1}-2X_{i+1}$ is even, a contradiction. To handle unrestricted $N$ we next bound the denominators of $d$.
+\newpage
+\head{3\quad A finite certificate for unbounded sizes}
+For the rest of the proof $p\ge11$. Rotation acts on the word $t$ by cyclic shift and reflection by reversal with bit complementation, up to a shift. The 62 nonconstant words have eight orbits. Put $B=2\,587\,539\,863$. In the table let $R$ be the product of the listed primes, using $R=1$ for an empty list. In each row define
+\[
+ M=2^\alpha3^\beta5^\gamma7^\eta R,\qquad H_*=H_0R.
+\]
+\begin{center}
+\begingroup\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{ccllll}
+Row & Word & $(\alpha,\beta,\gamma,\eta)$ & Primes in $R$ & $H_0$ & Targets $m$\\ \hline
+0&000001&$(8,1,1,0)$&$89,P$&$2^4 3^3$&$X_4$\\
+1&000011&$(9,1,1,4)$&$103,2531$&$3^2$&$X_4$\\
+2&000101&$(5,1,4,1)$&$71,79,B$&$2^4 3^3 7$&$X_3,X_5$\\
+3&000111&$(6,1,0,4)$&$23,271,1129$&$2^4 3^2 7\cdot11$&$X_2,X_3,X_4$\\
+4&001001&$(9,3,1,1)$&none&$5\cdot7$&$X_2 X_5$\\
+5&001011&$(8,1,4,1)$&$23,31$&$2^2 3^2 7$&$X_2 X_4$\\
+6&001101&$(10,1,1,1)$&$23$&$3\cdot5\cdot7$&$X_2,X_5$\\
+7&010101&$(0,1,1,1)$&$13,17,23,79,431$&$2^3 3^5 5\cdot7$&all $X_j$
+\end{tabular}\endgroup
+\end{center}
+\key{Certificate lemma.} Write $(F)$ and $(Q)$ for the ideals generated by the six indicated forms over the integers. The following are coefficient identities for all $0\le j\le5$ and all targets in the corresponding row.
+\begin{align*}
+ MzX_j^6&\in (F,z^2) &&\text{in rows 0--6},\\
+ MX_j^7&\in(Q) &&\text{in row 7},\\
+ H_*m^{\,b}&\in(Q) &&\text{with } b=7\text{ for one variable, }4\text{ for a product}.
+\end{align*}
+The companion file \texttt{identities.json.gz} gives the multipliers. For example the first membership uses rows $X^\lambda F_i$ with $|\lambda|=5$ and $zX^\lambda Q_i$ with $|\lambda|=4$, dropping terms divisible by $z^2$. For a pure target of degree $h$ the rows are $X^\lambda Q_i$ with $|\lambda|=h-2$. All indices and coefficients are integers.
+
+\key{How to check.} The checker \texttt{algebra.py} constructs each row directly from (2) and adds the specified multiples. It compares every coefficient, including zeros, with the target. This verifies 48 denominator identities, 17 target identities and the 15 modular identities in §4. Finding the multipliers by elimination is optional. Their verification requires only integer arithmetic.
+\newpage
+\head{4\quad The pole at the target prime}
+For a prime $q$ let $\nu_q$ denote its valuation. A rational number is $q$-integral if its reduced denominator is prime to $q$. Suppose the largest exponent of $q$ in a denominator of $d$ is $e>0$. Set $z=q^e,\ X=zd$. Then $X$ is $q$-integral with at least one unit coordinate. By (2),
+\[
+ F(X,z)\equiv0\pmod{q^{2e+\nu_q(6)-[q=p]}}. \tag{3}
+\]
+The first identities in §3, evaluated at a unit coordinate, give $e+\nu_q(M)\ge 2e-[q=p]$. For row 7 use $Q(X)=F(X,z)-2zX\equiv0\bmod q^e$ to get the stronger bound $e\le\nu_q(M)$. In particular
+\[
+ e\le\nu_q(M)+[q=p]. \tag{4}
+\]
+All six values $6k_i/p$ have a simple pole at $p$. Thus $p$ occurs in a denominator of $d$. Since $M$ is squarefree above 7, the exponent at $p$ is 1 or 2.
+
+\sect{Two kinds of projective root}
+Now take $q=p$. The primitive vector $X$ satisfies $Q(X)=0\bmod p$. Call this root \emph{regular} if every target $m$ in its row vanishes modulo $p$. This terminology only describes the table and carries no smoothness assumption. All other roots are \emph{exceptional}. By §3 an exceptional root requires $p\mid H_*$. Moreover if $e=2$ then $p^2$ divides every $Q_i(X)$ and $\nu_p(H_*)\le1$, again forcing regularity.
+
+\key{Two large fields.} For row 0 at $P$ and row 2 at $B$ let $v$ be, respectively,
+\begingroup\small
+\begin{align*}
+ v_P={}&(1,-12293038821343,6858173738307,\\
+ &\qquad-13335325799183,-27289833835905,-58189808186035),\\
+ v_B={}&(1,-646203230,-92734421,-639633148,-866715301,-577810200).
+\end{align*}
+\endgroup
+For each target $X_k$ in these rows, $v_k\ne0\bmod q$. The last 15 identities are
+\[
+ X_k^6(v_kX_j-v_jX_k)\in(Q)\quad\text{over }\FF_q,\qquad j\ne k.
+\]
+Direct substitution verifies $Q(v)=0\bmod q$. Every exceptional root has some $X_k\ne0$ and is therefore proportional to $v$. These identities give the exceptional roots in the two largest fields without iteration over either field.
+
+For example, if $q=P$ the table has only $X_4$ as target. Dividing the corresponding five identities by $X_4^6$ on $X_4\ne0$ fixes all ratios $X_j/X_4$. At $B$ use the chart $X_3\ne0$ or $X_5\ne0$.
+
+\vfill
+\captext{The prime $P$ enters as a factor of the polynomial certificates. Section 9 eliminates all the other exceptional possibilities. The explicit examples on page 3 show that this factor is necessary.}
+\newpage
+\head{5\quad The regular roots in characteristic at least 11}
+Here the field has prime order $p\ge11$. Put $b_j=\ee_j+\ee_{j+1}$ in the standard coordinate basis. The other vectors needed are
+\[
+ U=(1,-1,-2,-2,0,0),\quad U'=(-2,0,0,1,-1,-2),\quad U''=(1,0,0,-2,-2,-1).
+\]
+The following table lists all regular roots up to nonzero scalar. In rows 4 and 6 the entire span of $b_0,b_3$ is allowed, excluding zero.
+\begin{center}
+\begingroup\small\renewcommand{\arraystretch}{1.08}\setlength{\tabcolsep}{9pt}
+\begin{tabular}{cll@{\qquad}cll}
+Row & Pairs & Other & Row & Pairs & Other \\ \hline
+0 & $b_0$ & $U$ &4 & $\langle b_0,b_3\rangle$ & $U,U'$\\
+1 & $b_0,b_5$ & $U$ &5 & $b_0,b_5$ & $U,U''$\\
+2 & $b_0$ & none &6 & $\langle b_0,b_3\rangle$ & none\\
+3 & $b_0,b_5$ & none &7 & none & none
+\end{tabular}\endgroup
+\end{center}
+\key{Proof.} The following substitutions in $Q(x)=0$ also verify completeness. Except in row 7, $x_0^2=x_1^2+x_5^2$. A descending stretch of the word has equations of the form $x_{i+1}^2=2x_i(x_i-x_{i-1})$.
+
+\key{Rows 0 and 1.} Set $x_4=0$. Row 0 forces $x_5=0$, while row 1 allows also $x_5=x_0\ne0$, giving $b_5$. With $x_5=0$, $x_1=x_0$ gives $b_0$. Otherwise $x_1=-x_0$, $x_2=\pm2x_0$, $x_3=0$ or $x_2$, and $x_3^2=2x_2(x_2-x_1)$. Only $U$ remains.
+
+\key{Rows 2 and 3.} In row 2, $x_3=x_5=0$ gives $x_4=0$ and $x_2(x_2-x_1)=0$. Together with $x_2^2=2x_1(x_1-x_0)$ this leaves $b_0$. In row 3, $x_2=x_3=x_4=0$ implies $x_1,x_5\in\{0,x_0\}$, giving the two listed pairs.
+
+\key{Row 4.} By a half-turn take $x_2=0$. If $x_5=0$ we obtain the plane. Otherwise $x_1=0$, $x_0=\pm x_5$, $x_3=-x_4$, $x_5=\pm2x_4$. Then $3x_5=2x_4+2x_0$ forces $U'$. The half-turn gives $U$.
+
+\key{Row 5.} Reflect to take $x_4=0$. Now $x_5=0$ or $x_0$. Outside the two pair lines $x_5=0$, $x_1=-x_0$, $x_2=\pm2x_0$, $x_3=\pm x_2$. The equation $3x_2=2x_1+2x_3$ gives $U$. Reflection gives $U''$.
+
+\key{Rows 6 and 7.} In row 6, $x_2=x_5=0$ gives $x_0=x_1$ and $x_3=x_4$. In row 7 every coordinate vanishes. Conversely each entry satisfies the indicated equations.\fin
+\newpage
+\head{6\quad Why the prime occurs only once}
+Let $J(X,z)$ be the derivative of $F$ with respect to $X$ and write $J_Q(X)=J(X,0)$. It is symmetric. The off-diagonal entry for the edge $i,i+1$ is $-2X_i$ if $t_i=1$ and $-2X_{i+1}$ otherwise. Also $J_Q(X)X=2Q(X)$.
+
+Suppose $e=2$ at $p$. Then $F(X,p^2)=0\bmod p^3$ and §4 shows the reduction of $X$ is in §5. We treat its three possible types.
+
+\key{The signed vectors.} For $v=U,U'$ or $U''$ in its indicated row, $Q(v)=0$ over the integers. Deleting row and column zero of $J_Q(v)$ gives determinant of absolute value $128$ or $512$, directly checked in \texttt{algebra.py}. Thus the kernel modulo $p$ is precisely the span of $v$. Write $X=a v+pY$, with $a$ a unit. Reducing the equations modulo $p^2$ forces $J_Q(v)Y=0\bmod p$. Absorbing the multiple of $v$ into $a$, write $X=a v+p^2 Z$. Taking the dot product with $v$ modulo $p^3$ now gives
+\[
+ 0\equiv a p^2 v^{\mathsf T}J_Q(v) Z+2a p^2 v^{\mathsf T}v
+   =20a p^2\pmod {p^3},
+\]
+a contradiction.
+
+\key{A single pair.} For every pair $b_j$ in the table, direct addition gives
+\[
+ Q_j+Q_{j+1}=(X_j-X_{j+1})^2-X_{j-1}^2-X_{j+2}^2. \tag{5}
+\]
+Suppose $X=\lambda b_j\bmod p$ with $\lambda\ne0$. The pair equation at the local maximum has linear part $\pm2\lambda$ times the pair difference, so this difference vanishes modulo $p^2$. In each adjacent flank equation the only first-order term is $-2\lambda$ times the flank variable. Both flanks vanish modulo $p^2$ as well. Thus (5) gives $F_j+F_{j+1}\equiv4\lambda p^2\bmod p^3$, impossible.
+
+\key{Two pairs.} Write $X=\lambda b_0+\mu b_3\bmod p$, with both coefficients nonzero. Both pair differences vanish modulo $p^2$ as above. The two flank equations now have coefficient $-2(\lambda+\mu)$. If it is nonzero, the same contradiction applies. Otherwise subtract (5) for the two pairs. The flank squares cancel and $4p^2(\lambda-\mu)$ cannot vanish modulo $p^3$.
+
+This proves $e=1$. A lone pair is impossible even at $e=1$. Three consecutive zero residues make the middle $F_i(X,p)$ zero modulo $p^2$, whereas $6pk_i$ has valuation one.\fin
+\newpage
+\head{7\quad The other primes in the denominators}
+The next finite calculation records possible fractional parts away from $p$. By (4) it suffices to consider $q\mid M$, $q\ne p$, and $1\le e\le\nu_q(M)$. For each such exponent keep the primitive residues of $X$ modulo $q^e$ which lift to solutions of
+\[
+ F(X,q^e)=0\bmod q^{2e+[q=2\ \mathrm{or}\ 3]}.
+\]
+Also allow no pole. A solution is primitive when some coordinate is a unit. Only necessary local conditions are used.
+
+\key{Odd primes.} Normalize by the first unit coordinate $u=X_j$. Put $Y=X/u,\ z=q^e/u$. First find all projective roots $v$ of $Q=0\bmod q$, with first nonzero entry 1. Choose the first two entries. Knowing $v_{i-1},v_i$, the equation $Q_i=0$ either fixes $v_{i+1}^2$ or is linear in $v_{i+1}$. In the latter case include the full field if the equation vanishes identically. Continue cyclically and test all six equations at the end. The two large fields use §§4--5 instead.
+
+From precision $q^r$ to $q^{r+1}$ add $q^r(\Delta,\epsilon)$ to $(Y,z)$. The exact digit condition is
+\[
+ J_Q(v)\Delta+2v\epsilon=-F(Y,z)/q^r\bmod q,\qquad \Delta_j=0.
+\]
+Require $\epsilon=0$ for $r<e$ and $\epsilon\ne0$ at $r=e$. Solve by field elimination, combining a particular solution with every vector in the kernel. Recover $X=Y/(z/q^e)\bmod q^e$. At final precision $q^2$ only the projection onto $\epsilon$ matters. At precision $q^{2e+1}$ the last digit only needs to exist.
+
+\key{The prime 2.} Enumerate all primitive residues modulo 4 and test modulo 8. For $r\ge2$, changing $X$ by $2^r h$ changes $F$ by $2^{r+1}(J_Q(X)/2)h$ modulo $2^{r+2}$. Thus all admissible digits follow by testing the 64 binary vectors using the parity of $X$. Stop at $r=2e$ with equations valid modulo $2^{2e+1}$.
+
+\key{Combining the residues.} Sum the selected $X_q/q^e$ componentwise modulo one to get $\delta=c/D$ with $0\le c_i<D$ and $\gcd(D,c_0,\ldots,c_5)=1$. Subtracting the contributions for all denominator primes, including $p$, leaves a vector integral at every prime. Thus
+\[
+ d\equiv c/D+v/p\pmod{\Z^6},\qquad v=pd\bmod p,\qquad p\nmid D. \tag{6}
+\]
+The exact common denominator is $pD$. For unspecified $p$, retaining every $q\mid M$ with the option of zero gives a superset of all needed shifts.
+\newpage
+\head{8\quad Excluding the remaining directions}
+\key{Signed lines.} In (6) put $d=Y/D+s v$ with $v$ one of the signed vectors in §5, $Y\equiv c\bmod D$, and $s=a/p$ with $0<a<p$. Break $(0,1)$ at each crossing of an integer by $c_i/D+s v_i$. Between crossings, add a bit $b_i=0$ or 1 to its fractional part. This enumerates $0<d_i<2$. Opposite bits cannot both equal one and the bits must respect the weak comparisons of the word. Apply $\ell_i>0$ and those comparisons to the affine depths. Every nonconstant endpoint has denominator dividing $12D$, as the nonzero slopes divide 12. Thus no actual $s$ is lost by using open intervals. Test constant inequalities separately.
+
+For every retained interval, $C=F(Y,D)/D$ is integral by the local conditions and $W=J(Y,D)v$. Since $Q(v)=0$ over $\Z$, (2) becomes
+\[
+ p C+aW=6Dk.
+\]
+A zero entry in $W$ would remove a required pole. Otherwise $C+zW=0\bmod 6D$ must have a common solution $z=a/p\bmod 6D$. Reduce each linear congruence by its gcd and combine by the generalized Chinese remainder theorem. All fail.
+
+\key{Planes.} The two local minima 2 and 5 and (1) imply that every depth is below one. Indeed both neighbours of a minimum are below one, since each is less than $1+d_i$ minus the other. Hence $c_2,c_5\ne0$. In each pair the difference is determined by its residue modulo one and its sign. Choose $Y\equiv c\bmod D$ accordingly, adding $D$ to the larger member when necessary. Then
+\[
+ d=Y/D+(a b_0+b b_3)/p
+\]
+for integers $a,b$ allowing shifts by multiples of $p$. The quadratic part vanishes identically on the plane. Put $A=J(Y,D)b_0$, $B'=J(Y,D)b_3$. Thus $C$ must lie in the column lattice of $[A\ B'\ 6D I_6]$. By multilinearity the gcd of its maximal minors must divide every maximal minor after adjoining $C$. Every case fails this necessary test.
+
+\begin{center}
+\begingroup\small\setlength{\tabcolsep}{5pt}
+\begin{tabular}{lrrrrrrrr}
+Row&0&1&2&3&4&5&6&7\\ \hline
+Shifts&200&400&576&336&918&3432&360&1568\\
+Line tests&39&96&0&0&110&1626&0&0\\
+Plane tests&0&0&0&0&707&0&283&0
+\end{tabular}\endgroup
+\end{center}
+\captext{These counts are for the superset of §7. They include all actual cases with $p\nmid D$. They complete the exclusion of the regular roots. The next section handles the exceptional roots.}
+\newpage
+\head{9\quad Why the exceptional prime survives}
+\key{Finite fields of order at most 2531.} For each prime above 7 dividing $H_*$ except $B,P$, enumerate the roots by §7, retaining only exceptional directions. This includes 11 in row 3. For each normalized direction $v$, each shift omitting $p$, and each $a=1,\ldots,p-1$, take
+\[
+ d_i=\{c_i/D+a v_i/p\}+b_i,
+\]
+where braces denote fractional part. Enumerate the bit masks in §8, testing positivity, $\ell_i>0$ and the comparisons. For $X=pD d$ the final necessary test is
+\[
+ 6pD^2\mid F_i(X,pD)\qquad(0\le i<6).
+\]
+There are 27 exceptional directions, $1\,656\,952$ tuples before bits and $18\,648$ candidates after the geometric filters. None passes all six divisibilities. The row-by-row counts are in \texttt{verification.txt}.
+
+\sect{A local minimum gives a much smaller test}
+For either large prime, each minimum $j$ used below has $v_j\ne0\bmod p$ by §4. Therefore $d_j$ has a simple pole at $p$. Since $d_j h_j=6k_j/p$, $h_j$ is a unit there. By (6),
+\[
+ 0<h_j<2,\qquad h_j\equiv(3c_j-2c_{j-1}-2c_{j+1})/D\pmod1.
+\]
+There are at most two choices. Let $r$ be the reduced denominator of $c_j/D$. At each prime $q\mid r$, $\nu_q(d_j)=-\nu_q(r)$, so the reduced numerator of $h_j$ must be divisible by $r\gcd(r,6)$. If $d_j$ and its neighbours are 2-integral then $h_j\equiv d_j\bmod 2$, and their product is even. Hence both are even at 2.
+
+\key{At $B$, row 2.} Of 288 shifts, none passes these tests at both minima 3 and 5. This excludes $B$.
+
+\key{At $P$, row 0.} Of 100 shifts, 48 pass at minimum 5. Every one has $c_5=0$ and
+\[
+ D\in\{4,5,12,15,20,60\}.
+\]
+In particular $4P$ or $5P$ divides the common denominator $DP$, which in turn divides $N$. With §2 this proves Theorem A.\fin
+
+For later use, $d_5=n/P$ with $0<n<P$ and $n$ even. For odd $D$ use the parity argument above. For even $D$ the surviving $h_5$ all have even denominator, forcing $n$ even by the product formula. Also $k_5=nh_5/6<n/3$.
+\newpage
+\head{10\quad The narrow trapezoid}
+We prove a rational obstruction valid beyond these cycles. Fix a prime $p\ge11$, an even integer $0<n<p$ and an integer $1\le k<n/3$. Write $A=3/p$ and
+\[
+ T(u,r)=\{0\le x\le u,\ 0\le y\le r-x\},\qquad
+ u=n/p,\qquad r=3k/n+n/(2p)>u.
+\]
+Its area is $kA$. For the lemma we allow rational vertices. A compatible step gives children of positive integer weights. A full Y consists of three grid rays $120^\circ$ apart from an interior point, each extended to the boundary. A chord joins two boundary points.
+
+\key{Lemma.} There is no compatible chord parallel to the bases and no compatible full Y. A recursive refinement into units exists over the rationals exactly when $n^2<6p$.
+
+\key{Base cut.} A cut separating weight $0<i<k$ at the long base requires $r^2-2iA$ to be a rational square. Multiplying through by $(2pn)^2$ gives an integer square
+\[
+ Q^2=(6pk+n^2)^2-24pin^2.
+\]
+Choose the sign of $Q$ so $Q\equiv n^2\bmod p$. Parity gives $Q=n^2+2pv$ with $v$ integral. Then
+\[
+ -3k-n^2/p<v<3k,\qquad p(9k^2-v^2)=n^2(v-3k+6i).
+\]
+Consequently $a=(v^2-9k^2)/n^2$ is integral. The bounds on $v$ give $-1<a<3$ since $3k<n<p$. Reducing $p(9k^2-v^2)$ modulo 2 gives $v\equiv k\bmod2$. Thus $pa=3k-v-6i$ is even. If $a=2$, reduction modulo 3 gives $3\mid n,v$, contradicting $2p=3k-v-6i$. If $a=0$ we get $i=0$ or $k$.
+
+\art{.80}{supp-local}
+\captext{A leg cut and two full Ys. Reflection lets us choose the rays $(1,0),(-1,1),(0,-1)$. In both Y drawings, each coloured sector gives an area equation.}
+
+\key{First Y position.} Let the apex be $(s,t)$, where $0<s<u,\ 0<t<r-s$. If $t\le r-u$ then $(u-s)t=iA$ and $st+s^2/2=jA$. Writing $s/u=a/b$ in lowest terms gives
+\[
+ \frac{n^2}{6p}a^2(b-a)=b^2\big(jb-(i+j)a\big).
+\]
+Hence $b^2\mid n^2$ and $s=v/p$ with $0<v<n$. But $v^2(n-v)=6p(jn-(i+j)v)$ is impossible modulo $p$.
+\newpage
+\head{11\quad The second Y position}
+For $t>r-u$ put $q=r-t$. Then $s<q<u$, $iA=s(r-q)+s^2/2$ and $jA=(q^2-s^2)/2$. Put $U=pns,\ V=pnq,\ C=6pk+n^2$. Now $0<U<V<n^2$ and
+\[
+ U(C-2V+U)=6ipn^2,\qquad V^2-U^2=6jpn^2. \tag{7}
+\]
+Eliminate $V$ to get $(U^2+CU-6ipn^2)^2=4U^2(U^2+6jpn^2)$. The leading coefficient after subtraction is $-3$. Thus $3U$ is integral, as is $3V$ by the second equation. In fact $X=V+U$ is integral. This follows at once for integral $U$. Otherwise $C+3U-2X=6ipn^2/U$ is 3-integral, giving the claim. Put $Y=V-U$. Since $XY$ has $p$-valuation one, $U,V$ cannot both vanish modulo $p$. The second equation then makes both units.
+
+\key{If $V\equiv U\bmod p$.} Equation (7) gives $U\equiv n^2$. Write $X=2n^2-pZ$, $3Y=pL$ with $Z,L$ positive integers. Then
+\[
+ L(2n^2-pZ)=18jn^2,\qquad 2n^2\mid LZ.
+\]
+Since $0<U$ we have $Z+L/3<2n^2/p$. Thus $LZ<3n^4/p^2<3n^2$, forcing $LZ=2n^2$ and $L=p+9j$. Substitution gives $U(12k+Z-L)=12in^2$. But $6U=6n^2-p(3Z+L)$ is a unit at 3 and $Z\not\equiv L\bmod 3$ since $ZL=2n^2$ and $L$ is a unit. This is impossible.
+
+\key{If $V\equiv-U\bmod p$.} Now $U\equiv-n^2/3$. Write $X=pL,\ 3Y=2n^2+pZ$ with $L>0$. Then $L(2n^2+pZ)=18jn^2$, so again $2n^2\mid LZ$. If $Z>0$, $L<2n^2/p$ and $Z<n^2/p$ contradict divisibility.
+
+If $Z=-W<0$, write $LW=2an^2$. Now $L=ap+9j<2p$ forces $a=1$. Substituting gives $U(12k-L+W)=12in^2$. Here $Y=6jn^2/L$ is divisible by 3 and $U=(pL-Y)/2$ is a unit there. Again $W\not\equiv L\bmod3$, a contradiction.
+
+Finally $Z=0$ gives $L=9j$. Integrality of $3U$ forces $j=2\ell$. Hence
+\[
+ (27p\ell-n^2)(2k-3\ell)=6in^2.
+\]
+Thus $n^2$ divides $27\ell(2k-3\ell)$, a positive integer at most $9k^2<n^2$.
+
+Only leg cuts remain. A triangular child would require a rational side with square $6i/p$, impossible. Thus a leg cut peels a parallelogram and leaves a trapezoid of the same height and smaller weight. Following that child to weight one requires $3/n+n/(2p)>n/p$. Conversely, under $n^2<6p$ peel $k-1$ strips of width $3/n$. This proves the lemma.\fin
+\newpage
+\linespread{1.07}\selectfont
+\setlength{\parskip}{5pt}
+\head{12\quad The eight cycles}
+By §9 the minimum in row 0 has $u=n/P$ with $n$ even and $k=k_5<n/3$. Its sector is the trapezoid in §10. The lemma gives the bound
+\[
+ 1\le n\le\lfloor\sqrt{6P}\rfloor=26\,831\,670.
+\]
+Here $d_0\ge d_1\ge\cdots\ge d_5$ and $\ell_5>0$ implies $d_0<1$. Normalize the exceptional vector of §4 to $w_5=1$ modulo $P$. For each of the 48 shifts from §9, (6) gives one possible vector per $n$, without a choice of integer parts,
+\[
+ X_i=(P c_i+D n w_i)\bmod DP,\qquad d_i=X_i/(DP).
+\]
+Test weak descent, positive sides and the six divisibilities of §9. The program \texttt{tiny.cpp} does this by modular addition and exact integer products. Eight vectors survive. Direct polygon checks show that each works, has $D=4$, $h_5=1/2$, $k=n/12$ and strict descent. Starting at the unique maximum, only one traversal is decreasing. Thus the eight are distinct modulo rotations and reflections. Their full integer vectors are in \texttt{eight.txt}.
+
+\art{.90}{supp-eight}
+\captext{Labels give $k$, the weight of sector 5. The orange edge marks its location. The lattice height of that sector is less than $2\times10^{-7}$ times the outer side in all eight diagrams.}
+
+\key{Exact scale.} Write $N=4Ps$. The final trapezoid has long base $3/n+n/(2P)$. Multiplication by $N$ gives $Ps/k+2ns$, integral precisely if $k\mid s$. Conversely the strips of §11 have width $Ps/k$ in lattice units. Hence the admissible sizes for each row are exactly
+\[
+ N=4Pk S,\quad S=1,2,\ldots .
+\]
+At $k=254\,744$ the first is $122\,266\,682\,512\,971\,371\,872$. This proves Theorem B.\fin
+\newpage
+\linespread{1.15}\selectfont
+\setlength{\parskip}{6pt}
+\head{13\quad A compulsory repetition at small scales}
+The equal strips in §11 produce many congruent parallelograms. Could a different recursive refinement remove every repetition? We can rule this out for a range of scales in \emph{each} of the eight cases.
+
+\key{Theorem C.} Take any cycle of §12 at $N=4Pk S$. If $2k^2 S<P$, every recursive lattice refinement of sector 5 into units contains a congruent pair. In particular, a perfect partition built on such a cycle with recursive refinement of this sector must have
+\[
+ N\ge 17\,057\,310\,915\,913\,135\,760\,424.
+\]
+
+\key{Proof.} Work in unscaled lattice coordinates. Put
+\[
+ R=kS,\qquad L=48R^2,\qquad W=48kR.
+\]
+The area of one tile is $LP$, sector 5 has height $W$, and $P\nmid L W$. The bounds $24k^2<P$ from §12 and $2kR<P$ give
+\[
+ W^2<2LP,\qquad W<2SP,\qquad W<RP.
+\]
+By §§10--11 a refinement peels boxes (grid parallelograms) until it reaches one terminal trapezoid. Each box of weight $m$ has dimensions $W$ and $mLP/W=mSP$. In particular $m<k$ and at least one box occurs. If they all have weight one, at least two are congruent, since $k>3$. It suffices to prove that each box of weight at least two forces a pair.
+
+\sect{What remains true after side cuts}
+After any string of box cuts parallel to sides, a descendant box of weight $m$ has dimensions
+\[
+ x\le W,\qquad y=bP,\quad 1\le b\le R,\qquad x b=mL,\qquad P\nmid x. \tag{8}
+\]
+Indeed the area has $P$-valuation one. In a side cut the dimension retained by both children keeps its valuation, so the other dimension also keeps its valuation. Neither dimension increases.
+
+Consider the first step in any such box that is a full Y or a chord in the third direction. If no such step occurs, a deepest split into unit boxes gives two congruent boxes. A third-direction chord must make two trapezoids of common height $h=\min(x,y)\le W$. A triangle is impossible since its integer side squared would have $P$-valuation one. To analyze both options we next exclude full Ys in the box and in these trapezoids, including after leg cuts.
+\newpage
+\head{14\quad The two alternatives in a box}
+\key{Full Ys.} A Y in a box can be put in the first position of §10 with width $w=x$ or $y$. A half-turn chooses the rays. For sides $w,v$ and $s+t>v$, apply $(x',y')\mapsto(v-y',w-x')$ and swap the sides. A Y in either trapezoid, even after peeling boxes, uses $w=h$ in the first position. The second position would have a sector of area less than $h^2/2\le W^2/2<LP$. Thus it suffices to exclude positive integers $s,t,i,j$ satisfying
+\[
+ (w-s)t=iLP,\qquad s(2t+s)=2jLP,\qquad i+j<k. \tag{9}
+\]
+In particular $P\mid s$ or $P\mid w-s$. Otherwise the first equation gives $P\mid t$, contradicting the second modulo $P$.
+
+If $w=bP$, write $s=cP$ with $0<c<b$. Elimination gives
+\[
+ 2L\big(j(b-c)-ci\big)=c^2 P(b-c).
+\]
+The bracket is a positive multiple of $P$ smaller than $kR$, impossible.
+
+If $w=x$, then $P\mid s$ would give $P\mid t$ and $P^2\mid 2jLP$, impossible. Thus $x-s=cP$ with $0<c<W/P<2S$. Now $ct=iL$ and $2t+s\equiv0\bmod P$. Multiply this congruence by $bc$ and use (8) to get
+\[
+ P\mid 2ib+cm,\qquad 0<2ib+cm<2(k-2)R+2Sk=2kR,
+\]
+again impossible.
+
+\key{Base cuts.} In a trapezoid from the third-direction chord, follow the trapezoid child after each leg cut. Its height $h$ stays fixed. At weight $g$ let $r$ be its long base, so $h(2r-h)=2gLP$. Both factors are positive integers at most $2RP$ since $r\le\max(x,y)\le RP$. One factor is $aP$, the other $2gL/a$. A base cut at distance $v$ from the long base would give $v(2r-v)=2iLP$ for some $0<i<g$. Similarly one factor is $cP$ and the other $2iL/c$. Thus
+\[
+ aP+2gL/a=2r=cP+2iL/c,\qquad P\mid gc-ia.
+\]
+But $a,c\le2R$, so $|gc-ia|<2kR<P$. Equality $gc=ia$ forces $a=c$ and then $g=i$.
+
+Only leg cuts can occur. Both branches therefore end in a trapezoid of height $h$ and area $LP$. Those two data fix both bases. The two tiles are congruent, proving Theorem C.\fin
+\newpage
+\linespread{1.07}\selectfont
+\setlength{\parskip}{3pt}
+\head{15\quad Scale bounds and verification}
+For each cycle the minimum possible side with repetitions allowed in sector 5 is $4Pk$. To avoid repetitions there, Theorem C requires at least the scale $\lfloor P/(2k^2)\rfloor+1$. The bound in §13 is the smallest resulting value in the right column.
+
+\begin{center}
+\begingroup\small\renewcommand{\arraystretch}{1.20}\setlength{\tabcolsep}{7pt}
+\begin{tabular}{rrrr}
+$n$&$k$&Excluded $S$&Necessary lower bound for $N$\\ \hline
+3\,056\,928&254\,744&1--924&113\,096\,681\,324\,498\,518\,981\,600\\
+3\,477\,348&289\,779&1--714&99\,443\,663\,635\,757\,178\,918\,180\\
+8\,600\,124&716\,677&1--116&40\,245\,144\,730\,128\,315\,932\,292\\
+9\,997\,824&833\,152&1--86&34\,789\,457\,663\,407\,577\,114\,112\\
+14\,376\,912&1\,198\,076&1--41&24\,151\,150\,459\,179\,603\,648\,096\\
+18\,910\,356&1\,575\,863&1--24&18\,908\,741\,825\,611\,064\,931\,100\\
+19\,887\,636&1\,657\,303&1--21&17\,499\,625\,797\,009\,899\,575\,208\\
+20\,308\,056&1\,692\,338&1--20&17\,057\,310\,915\,913\,135\,760\,424
+\end{tabular}\endgroup
+\end{center}
+\key{Scope.} All seven original regions are required to be unions of tiles. Only sector 5 needs a recursive refinement for the last two theorems. The remaining six could be treated by arbitrary methods. Larger scales, other arrangements of junctions and nonrecursive refinements of the narrow sector remain possible avenues. The inequalities in this table are necessary conditions. No perfect refinement is asserted.
+
+\sect{Reproducing the checks}
+Run \texttt{sh verify.sh} in the companion directory with Python 3.10 or newer and a C++17 compiler supporting signed 128-bit integers. The script works in a temporary directory. The main stages check the example polygons, polynomial identities, local lifts, all exclusions and the eight remaining vectors. The scale table is recomputed from the eight weights.
+
+\texttt{two.cpp} uses signed 64-bit arithmetic on coordinates below $2^{20}$. In \texttt{tiny.cpp} the moduli are at most $60P<7.2\times10^{15}$, and the quadratic products and sums are below $20(60P)^2<2^{127}$. The remaining arithmetic uses Python integers and rational numbers. Floating-point coordinates occur only in the drawings.
+
+\vfill
+\begingroup\setlength{\parskip}{2pt}
+\captext{[1] É. Roldán, \emph{The Sophie Taeuber-Arp Problem: Partitioning Hexagons into Non-Congruent Convex Polyiamonds}, arXiv:2612.12915v1 (2026).}
+\captext{[2] \emph{Three cutting directions and two forced repetitions in recursive hexagon partitions}, project draft, 14 December 2026, §§2--3. Sections 10--11 here extend the trapezoid argument to the required heights.}
+
+\endgroup
+
+\captext{\textbf{Contributions.} CazzoKenny directed the prime-count investigation and questioned the scope of the large-prime restriction. GPT-6.3 Astra derived the cycle classification and wrote the original proofs and programs. The Lean companion checks the two displayed weighted dissections. Exhaustiveness relies on the reductions and programs here. GPT-6.2 Sol in Chat mode suggested ideas and helped him interpret the drafts. This AI-assisted revision awaits external review.}
+\end{document}

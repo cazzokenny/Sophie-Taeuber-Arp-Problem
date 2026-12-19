@@ -1,0 +1,40 @@
+Private verification 763   2026-12-18
+Lean 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b
+694 existing module hashes unchanged, excluding entry points.
+69 new modules, 5546 lines, 373 explicit theorem headers including supporting results.
+22 Cut, 6 Join, 14 Mate, 13 Split and 14 Fit modules for Study 20.
+
+Checks were run in stages. The logs record the successful runs.
+A partial parallel build of two older SixProof modules exited 137.
+One Poly.Shift1 replay was killed during a high-memory pass.
+These were retried with lower concurrency. Final manifests cover every module.
+lake build Plus
+Build completed successfully (767 jobs).
+25 existing linter warnings in FiveWall and Six. No warnings in the additions.
+leanchecker --verbose run separately on each of 763 modules.
+All 763 succeeded. See index/replay.csv and logs/replay52.log for source mapping.
+index/Roots.lean replayed the Poly and Plus entry points.
+The second build compiled all 69 new modules and Plus from source in a separate directory.
+It reused compiled objects only for the 694 unchanged modules and Poly.
+The sources and entry points were compared byte for byte across both directories.
+The second build replayed the 69 new modules, then both entry points.
+The full index/Claims.lean transcript and index/AuditAll.lean output match byte for byte.
+690 checks of 674 distinct names, with all 472 earlier signatures and dependency sets retained.
+The full census covers 65,740 declarations, 48,137 theorem entries and 17,603 others.
+Both groups include compiler-generated declarations. Dependencies in both groups
+are limited to propext, Quot.sound and Classical.choice.
+27 audit programs completed successfully. Some share inputs with the manuscripts.
+The 39 frozen studies have 122 indexed items, of which 57 are proved, 8 partial,
+2 conditional counts, 55 open. Checks of unnumbered claims and external input
+provenance remain. No external peer review is claimed.
+
+SHA-256 for cross-checks
+e442d47d2c76347613ceef4e7a99eb2c49bee6d1428093f7ee85641c58d00ed8  index/replay.csv
+45452923f9ab521ab7c0af6bf65890f546c0e6859fdc0c9b6071d8d009acdbdd  index/Claims.txt
+353b7c35484b2a51bd68a9be66667745eeccd0cfb9b901730b472331c99d4b8c  index/outstanding-zh.csv
+4c58aef9fb7c8a4c5f1d7ac7ba2ba85e5e57e254dbe85cc9a9f548470267762b  index/release-zh.csv
+c34dfb29c714251b650cc914d8d70270dc86a01593cf62c348100f97d94e4444  logs/replay52.log
+dc249f7829389116c70624c4e937ccffd864a07d44373624254c3e7abd7b0925  logs/second52.log
+1ffa220e6964564f981182c74dc628e82146265d7f5ca67f3765ad6419f12df1  logs/recheck52.log
+8f5f49efa2094da8af2f9582bdc79051406b903e902c20f780b787c89b837683  logs/axioms52.log
+5d8b7afda49a5e275afcfd4a19e4058c59e6a7308e52fed76afd402e36c3ba35  audit/Study20-BCDE.pdf

@@ -1,0 +1,12 @@
+Hexagon-Core-checks bash verify.sh
+SHA-256 checks passed
+distinct elliptic models checked 31
+regression previous_family 0 [('bipartite_checks', 20), ('rank_two', 22), ('tested', 297)]
+regression previous_family 1 [('bipartite_checks', 20), ('rank_two', 20), ('tested', 297)]
+regression strip_input 0 [('bipartite_checks', 22), ('rank_two', 28), ('tested', 297)]
+regression strip_input 1 [('bipartite_checks', 24), ('rank_two', 24), ('tested', 297)]
+Certificate and regressions completed.
+Primitive residue pairs agree with printed table P 18
+Primitive residue pairs agree with printed table T 18
+Primitive residue pairs agree with printed table M 16
+Second descent and point-count test agrees for all 31 models
